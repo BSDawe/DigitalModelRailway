@@ -10,12 +10,12 @@ R = dict(gmo=('GMO', 'Gulf, Mobile & Ohio', 'GMO', 'A8123A', 'Gulf, Mobile and O
 for r, (kind, label, ag, col, *_x) in R.items():
     ab_lines.RAILS[r] = dict(kind=kind, label=label, own=r, agency=ag, color=col, pfx='GMOR' if r == 'gmo' else ag)      # rfp_build has the trip ids GMO-n
     ab_lines.EXT_PLACE[r] = lambda name, own=None: (*ST[name.split('|')[1]]['p'], 'hand', 900)
-ab_lines.EXT_GRAPH['sk:gmos'] = gmo_track.graph
+ab_lines.EXT_GRAPH['sk:gmos'] = lambda: gmo_track.graph('other'); ab_lines.EXT_GRAPH['sk:gmom'] = lambda: gmo_track.graph('merchants')
 def tab(b): return re.sub(r'^t0*(\d+).*', r'\1', b)
 def spec(L):
     fn = os.path.join('timetables_gmo', L['key'] + '.csv'); T = ab_lines.ab_table.load(os.path.join(HERE, fn)); n = [r['station'] for r in T['rows']]; e = L['ends']; kind, label, ag, *_x = R[L['road']]
     short = lambda x: re.sub(r' \((Terminal Station|Main Street Station|Union Station|Union Terminal)\)$', '', x); t = sorted({tab(b) for b in L['src']}, key=int)
-    return dict(key=L['key'], rail=L['road'], graph='sk:gmos', legs=[dict(csv=fn)], dirs=['to ' + short(e[1]), 'to ' + short(e[0])], short=ag, label=label, long=f'{short(e[0])} – {short(e[1])}',
+    return dict(key=L['key'], rail=L['road'], graph='sk:gmom' if any('GRANITE' in x for x in n) and not any('VENICE' in x for x in n) else 'sk:gmos', legs=[dict(csv=fn)], dirs=['to ' + short(e[1]), 'to ' + short(e[0])], short=ag, label=label, long=f'{short(e[0])} – {short(e[1])}',
                 src=f"{R[L['road']][4]}, Official Guide, May 1948" + (f" (Table{'s' if len(t) > 1 else ''} {', '.join(t)})" if L['road'] == 'gmo' else ''), cols=None, shift=-10800, tzrows=True, tznote=' Eastern and Central Standard Time as printed, shown in Pacific time.',
                 names={x['col']: x.get('name', '') for x in T['trains']}, notes={}, via=(), noplace=(), force=tuple(x for a, b in zip(n, n[1:]) for x in ((a, b), (b, a))), ends=True, realends=True)
 if __name__ == '__main__':

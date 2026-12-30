@@ -9,17 +9,18 @@ ab_lines.fwd, ab_lines.inv = _T.transform, _I.transform; ab_lines._T, ab_lines._
 FILES = [os.path.join(HERE, 'traces', 'gmo', f) for f in ('gmo.geojson', 'gmo_links.geojson')]
 NAMES = []
 def features(): return [f for fn in FILES if os.path.exists(fn) for f in json.load(open(fn))['features']]
-def feed(add, side='east'):
+def feed(add, side=None):
     NAMES.clear()
     for f in features():
-        if f['properties'].get('side', side) != side: continue      # the loop at Broad Street Station, Richmond
-        g = f['geometry']; p = f['properties']; NAMES.append(p['name'])
-        add(list(zip(*_T.transform(*zip(*[q[:2] for q in g['coordinates']])))), p.get('cost', 1.0), 'b', ('est:' + p['own'] if p['own'] else 'est') if p.get('est') else p['own'])
-def graph(side='east'):
+        if side and f['properties'].get('side', side) != side: continue      # 'merchants': the trains over the Merchants Bridge; 'other': the rest; None (the tools): all
+        g = f['geometry']; p = f['properties']; NAMES.append(p['name']); C = g['coordinates']
+        if side == 'merchants' and p['name'].endswith('#G0'): C = [q for q in C if q[1] > 38.7014]      # the Alton south of the junction near Granite City goes to the Eads Bridge
+        add(list(zip(*_T.transform(*zip(*[q[:2] for q in C])))), p.get('cost', 1.0), 'b', ('est:' + p['own'] if p['own'] else 'est') if p.get('est') else p['own'])
+def graph(side=None):
     h = hashlib.sha1(open(os.path.join(HERE, 'ab_lines.py'), 'rb').read() + open(__file__, 'rb').read())
     for fn in FILES:
         if os.path.exists(fn): h.update(open(fn, 'rb').read())
-    p = os.path.join(tempfile.gettempdir(), 'gmo_graph_' + h.hexdigest()[:12] + side + '.pkl')
+    p = os.path.join(tempfile.gettempdir(), 'gmo_graph_' + h.hexdigest()[:12] + str(side) + '.pkl')
     if os.path.exists(p): return pickle.load(open(p, 'rb'))
     g = ab_lines.make_graph(lambda add: feed(add, side), tie_end=150, tie_loose=60, tie_each=True)
     pickle.dump(g, open(p, 'wb')); return g

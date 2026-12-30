@@ -1,0 +1,34 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=52 dir=down days="Tue,Fri" kind=passenger name="City of Miami"
+#train col=c1 num=53 dir=up days="Mon,Thu,Sun" kind=passenger name="City of Miami"
+#train col=c2 num=10 dir=down days="daily" kind=passenger name="The Seminole"
+#train col=c3 num=9 dir=up days="daily" kind=passenger name="The Seminole"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Birmingham, Ala.|SOU_BIRMINGHAM_AL",1,E,11.07p,9.48a,5.30p,12.25p
+17.5,"Leeds, Ala.|CGA_LEEDS_AL",1,E,,,6.03p,11.37a
+25.0,"Vandiver, Ala.|CGA_VANDIVER_AL",0,E,,,6.20p,11.20a
+27.5,"Sterrett, Ala.|CGA_STERRETT_AL",0,E,,,6.23p,11.17a
+33.9,"Vincent, Ala.|CGA_VINCENT_AL",0,E,,,6.33p,11.05a
+42.0,"Childersburg, Ala.|CGA_CHILDERSBURG_AL",1,E,,,6.45p,10.50a
+51.5,"Sylacauga, Ala.|CGA_SYLACAUGA_AL",1,E,12.23a,8.22a,6.58p,10.34a
+60.6,"Hollins, Ala.|CGA_HOLLINS_AL",0,E,,,7.18p,10.17a
+67.8,"Goodwater, Ala.|CGA_GOODWATER_AL",0,E,,,7.34p,10.08a
+74.1,"Kellyton, Ala.|CGA_KELLYTON_AL",0,E,,,7.41p,9.54a
+79.9,"Alexander City, Ala.|CGA_ALEXANDER_CITY_AL",1,E,12.59a,7.45a,7.48p,9.43a
+90.1,"Jackson's Gap, Ala.|CGA_JACKSONS_GAP_AL",0,E,,,8.07p,9.31a
+94.5,"North Dadeville, Ala.|CGA_NORTH_DADEVILLE_AL",0,E,,,8.13p,9.26a
+101.9,"Camp Hill, Ala.|CGA_CAMP_HILL_AL",0,E,,,8.22p,9.17a
+108.6,"Waverly, Ala.|CGA_WAVERLY_AL",0,E,,,8.31p,9.09a
+112.5,"Gold Ridge, Ala.|CGA_GOLD_RIDGE_AL",0,E,,,8.36p,9.04a
+122.7,"Opelika, Ala.|CGA_OPELIKA_AL",1,E,1.53a,6.55a,8.58p,8.50a
+132.9,"Salem, Ala.|CGA_SALEM_AL",0,E,,,9.14p,8.23a
+137.3,"Bleecker, Ala.|CGA_BLEECKER_AL",0,E,,,9.20p,8.17a
+142.7,"Smith's, Ala.|CGA_SMITHS_AL",0,E,,,,8.09a
+149.3,"Phenix City, Ala.|CGA_PHENIX_CITY_AL",1,E,,,9.36p,7.59a
+151.4,"Columbus, Ga.|SOU_COLUMBUS_GA",1,E,ar 2.35a / lv 2.40a,ar 6.10a / lv 6.15a,ar 9.55p / lv 10.30p,ar 6.55a / lv 7.50a
+162.6,"Ochillee, Ga.|CGA_OCHILLEE_GA",0,E,,,,6.31a
+186.9,"Buena Vista, Ga.|CGA_BUENA_VISTA_GA",0,E,,,11.27p,5.40a
+193.9,"Putnam, Ga.|CGA_PUTNAM_GA",0,E,,,11.35p,5.33a
+201.1,"Ellaville, Ga.|CGA_ELLAVILLE_GA",0,E,,,11.48p,5.22a
+215.1,"Americus, Ga.|CGA_AMERICUS_GA",1,E,4.07a,4.48a,12.12a,5.05a
+250.8,"Albany, Ga.|CGA_ALBANY_GA",1,E,4.47a,4.08a,,

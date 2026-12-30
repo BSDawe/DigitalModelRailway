@@ -1,0 +1,53 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2 dir=down days="daily" kind=passenger
+#train col=c1 num=1 dir=up days="daily" kind=passenger
+#train col=c2 num=10 dir=down days="daily" kind=passenger name="The Seminole"
+#train col=c3 num=9 dir=up days="daily" kind=passenger name="The Seminole"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Birmingham, Ala.|SOU_BIRMINGHAM_AL",1,E,9.10a,8.50p,,
+8.9,"Weems, Ala.|CGA_WEEMS_AL",0,E,9.30a,8.17p,,
+12.2,"McCombs, Ala.|CGA_MCCOMBS_AL",0,E,9.36a,8.09p,,
+17.5,"Leeds, Ala.|CGA_LEEDS_AL",1,E,9.46a,7.59p,,
+25.0,"Vandiver, Ala.|CGA_VANDIVER_AL",0,E,10.05a,7.36p,,
+27.5,"Sterrett, Ala.|CGA_STERRETT_AL",0,E,10.10a,7.31p,,
+33.9,"Vincent, Ala.|CGA_VINCENT_AL",0,E,10.23a,7.19p,,
+42.0,"Childersburg, Ala.|CGA_CHILDERSBURG_AL",1,E,10.36a,7.00p,,
+47.5,"Lipsy, Ala.|CGA_LIPSY_AL",0,E,10.44a,6.52p,,
+51.5,"Sylacauga, Ala.|CGA_SYLACAUGA_AL",1,E,10.50a,6.38p,,
+56.8,"Trammells, Ala.|CGA_TRAMMELLS_AL",0,E,11.13a,6.23p,,
+60.6,"Hollins, Ala.|CGA_HOLLINS_AL",0,E,11.18a,6.18p,,
+63.3,"Parkdale, Ala.|CGA_PARKDALE_AL",0,E,11.23a,6.15p,,
+67.8,"Goodwater, Ala.|CGA_GOODWATER_AL",0,E,11.38a,6.08p,,
+74.1,"Kellyton, Ala.|CGA_KELLYTON_AL",0,E,11.45a,5.55p,,
+79.9,"Alexander City, Ala.|CGA_ALEXANDER_CITY_AL",1,E,11.53a,5.44p,,
+90.1,"Jackson's Gap, Ala.|CGA_JACKSONS_GAP_AL",0,E,12.16p,5.32p,,
+95.2,"Dadeville, Ala.|CGA_DADEVILLE_AL",1,E,12.28p,5.17p,,
+101.9,"Camp Hill, Ala.|CGA_CAMP_HILL_AL",0,E,12.50p,5.03p,,
+108.6,"Waverly, Ala.|CGA_WAVERLY_AL",0,E,1.01p,4.54p,,
+112.5,"Gold Ridge, Ala.|CGA_GOLD_RIDGE_AL",0,E,1.08p,4.49p,,
+117.9,"North Auburn, Ala.|CGA_NORTH_AUBURN_AL",0,E,1.17p,4.42p,,
+122.7,"Opelika, Ala.|CGA_OPELIKA_AL",1,E,1.39p,4.35p,,
+129.3,"Chewacla, Ala.|CGA_CHEWACLA_AL",0,E,1.46p,4.16p,,
+132.9,"Salem, Ala.|CGA_SALEM_AL",0,E,1.56p,4.07p,,
+137.3,"Bleecker, Ala.|CGA_BLEECKER_AL",0,E,2.04p,4.00p,,
+142.7,"Smith's, Ala.|CGA_SMITHS_AL",0,E,2.11p,3.53p,,
+149.3,"Phenix City, Ala.|CGA_PHENIX_CITY_AL",1,E,2.23p,3.44p,,
+151.4,"Columbus, Ga.|SOU_COLUMBUS_GA",1,E,ar 2.40p / lv 2.50p,ar 3.05p / lv 3.35p,11.00p,7.20a
+153.8,"Muscogee, Ga.|CGA_MUSCOGEE_GA",0,E,2.56p,2.35p,,7.00a
+160.5,"Schatulga, Ga.|CGA_SCHATULGA_GA",0,E,3.05p,2.25p,,6.51a
+169.0,"Upatoi, Ga.|CGA_UPATOI_GA",0,E,3.16p,2.12p,11.28p,6.37a
+173.9,"Box Springs, Ga.|CGA_BOX_SPRINGS_GA",0,E,3.22p,2.06p,11.34p,6.27a
+177.4,"Juniper, Ga.|CGA_JUNIPER_GA",0,E,3.29p,2.00p,11.40p,6.21a
+181.1,"Geneva, Ga.|CGA_GENEVA_GA",0,E,3.36p,1.55p,11.46p,6.15a
+187.3,"Junction City, Ga.|CGA_JUNCTION_CITY_GA",0,E,3.44p,1.46p,11.55p,6.03a
+191.9,"Howard, Ga.|CGA_HOWARD_GA",0,E,3.52p,1.36p,12.05a,5.53a
+196.7,"Mizell, Ga.|CGA_MIZELL_GA",0,E,3.59p,1.28p,,5.43a
+201.1,"Butler, Ga.|CGA_BUTLER_GA",0,E,4.09p,1.22p,12.22a,5.36a
+209.5,"Reynolds, Ga.|CGA_REYNOLDS_GA",0,E,4.20p,1.09p,12.35a,5.22a
+215.4,"Nakomis, Ga.|CGA_NAKOMIS_GA",0,E,4.30p,12.59p,,
+222.9,"Fort Valley, Ga.|CGA_FORT_VALLEY_GA",1,E,4.50p,ar 12.47p / lv 12.50p,ar 12.56a / lv 1.05a,4.53a
+230.3,"Powersville, Ga.|CGA_POWERSVILLE_GA",0,E,4.59p,12.38p,,
+234.4,"Byron, Ga.|CGA_BYRON_GA",1,E,5.05p,12.33p,,4.37a
+238.7,"Echeconnee, Ga.|CGA_ECHECONNEE_GA",0,E,5.10p,12.27p,,
+244.6,"Rutland, Ga.|CGA_RUTLAND_GA",0,E,5.16p,12.21p,,
+251.5,"Macon (Terminal Station), Ga.|CGA_MACON_GA",1,E,5.40p,12.10p,1.55a,4.15a

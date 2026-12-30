@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=73 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=74 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Cuthbert, Ga.|CGA_CUTHBERT_GA",1,E,2.25p,9.00a
+10.1,"Coleman, Ga.|CGA_COLEMAN_GA",0,E,2.55p,8.30a
+15.5,"Jones, Ga.|CGA_JONES_GA",0,E,3.03p,8.23a
+16.7,"Pecan, Ga.|CGA_PECAN_GA",0,E,3.10p,8.14a
+20.0,"Killen, Ga.|CGA_KILLEN_GA",0,E,3.20p,8.05a
+21.6,"Fort Gaines, Ga.|CGA_FORT_GAINES_GA",1,E,3.30p,8.00a

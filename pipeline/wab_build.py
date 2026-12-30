@@ -16,8 +16,9 @@ ab_lines.RAILS['ann'] = dict(kind='AN', label='Ann Arbor', own='ann', agency='AN
 ab_lines.RAILS['prr'] = dict(kind='PR', label='Pennsylvania', own='prr', agency='PRR', color='7C3030', pfx='PRR')
 def G(*p): return json.load(open(os.path.join(HERE, 'traces', *p)))['features']
 F = [(f['geometry']['coordinates'], f['properties']['own']) for f in G('wab', 'wab.geojson') + G('wab', 'brendan_chicago_approach.geojson') + G('wab', 'cwi_main.geojson') + G('wab', 'brendan_fort_street_union_depot.geojson')]
-TR = ('McArthur Bridge to Union Station', 'Gratiot St to Merchants Bridge', 'Wellston to Harlem', 'West Approach to Harlem', 'GC Cutoff Jct to Merchants Bridge')
-F += [(f['geometry']['coordinates'], 'union') for f in G('nyc', 'trra_stlouis.geojson') if (f['properties']['name'] or '').startswith(TR)]
+F = [([p for p in c if p[0] > -90.165 and p[1] > 38.7012] if abs(c[0][0] + 90.171417) + abs(c[0][1] - 38.636785) < .0002 else c, w) for c, w in F]      # the Wabash south of Granite City: its trains came off the Merchants Bridge by the Terminal Railroad and Hoyt (Brendan, 30 Dec 2026)
+TR = ('McArthur Bridge to Union Station', 'Gratiot St to Merchants Bridge', 'Wellston to Harlem', 'West Approach to Harlem', 'GC Cutoff Jct to Merchants Bridge', 'Madison Yard to Hoyt', 'Hoyt to Granite City')
+F += [(f['geometry']['coordinates'], 'union') for f in G('nyc', 'trra_stlouis.geojson') + G('nyc', 'trra_hoyt_brendan.geojson') if (f['properties']['name'] or '').startswith(TR)]
 F += [(f['geometry']['coordinates'], 'union') for f in G('ssw', 'stlouis_approach.geojson') if f['geometry']['coordinates'][0][0] < -90.207]
 F += [(f['geometry']['coordinates'], 'cwi') for f in G('maritimes', 'gtw.geojson') if (f['properties']['name'] or '').startswith('Chicago & Western Indiana: GTW junction')]
 F += [(f['geometry']['coordinates'], 'union') for f in G('milw', 'des_moines_union.geojson')]

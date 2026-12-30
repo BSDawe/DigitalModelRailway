@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=2 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Wadley, Ga.|CGA_WADLEY_GA",1,E,9.30a,12.40p
+4.6,"Greenway, Ga.|CGA_GREENWAY_GA",0,E,9.42a,12.22p
+8.3,"Blundale, Ga.|CGA_BLUNDALE_GA",0,E,9.55a,12.10p
+14.2,"Dellwood, Ga.|CGA_DELLWOOD_GA",0,E,10.13a,11.50a
+19.8,"Swainsboro, Ga.|CGA_SWAINSBORO_GA",1,E,10.30a,11.30a

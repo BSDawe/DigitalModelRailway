@@ -1,0 +1,31 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=15 dir=down days="daily" kind=passenger
+#train col=c1 num=16 dir=up days="daily" kind=passenger
+#train col=c2 num=49 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c3 num=50 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Smithville, Ga.|CGA_SMITHVILLE_GA",1,E,5.45a,11.20p,,
+8.2,"Bronwood, Ga.|CGA_BRONWOOD_GA",0,E,5.57a,10.58p,,
+14.2,"Dawson, Ga.|CGA_DAWSON_GA",1,E,6.13a,10.48p,,
+18.2,"Graves, Ga.|CGA_GRAVES_GA",0,E,6.20a,10.41p,,
+24.3,"Shellman, Ga.|CGA_SHELLMAN_GA",0,E,6.30a,10.32p,,
+34.8,"Cuthbert, Ga.|CGA_CUTHBERT_GA",1,E,6.55a,10.18p,10.00a,1.30p
+42.0,"Springvale, Ga.|CGA_SPRINGVALE_GA",0,E,7.08a,9.57p,10.15a,12.45p
+45.4,"Morris, Ga.|CGA_MORRIS_GA",0,E,7.15a,9.52p,10.26a,12.35p
+50.0,"Hatcher, Ga.|CGA_HATCHER_GA",0,E,7.23a,9.45p,10.36a,12.25p
+57.9,"Georgetown, Ga.|CGA_GEORGETOWN_GA",1,E,7.35a,9.34p,10.52a,12.06p
+60.2,"Eufaula, Ala.|CGA_EUFAULA_AL",1,E,7.55a,9.30p,11.00a,11.59a
+67.2,"Lugo, Ala.|CGA_LUGO_AL",0,E,8.06a,9.15p,,
+73.9,"Batesville, Ala.|CGA_BATESVILLE_AL",0,E,8.16a,9.06p,,
+78.4,"Comer, Ala.|CGA_COMER_AL",0,E,8.25a,8.59p,,
+87.1,"Midway, Ala.|CGA_MIDWAY_AL",0,E,8.39a,8.49p,,
+91.4,"Three-Notch, Ala.|CGA_THREE_NOTCH_AL",0,E,8.48a,8.42p,,
+99.9,"Union Springs, Ala.|CGA_UNION_SPRINGS_AL",1,E,9.15a,8.30p,,
+107.5,"Thompson, Ala.|CGA_THOMPSON_AL",0,E,9.29a,8.01p,,
+112.0,"Fitzpatrick, Ala.|CGA_FITZPATRICK_AL",0,E,9.38a,7.54p,,
+115.2,"Mitchell, Ala.|CGA_MITCHELL_AL",0,E,9.44a,7.49p,,
+119.4,"Mathews, Ala.|CGA_MATHEWS_AL",0,E,9.52a,7.43p,,
+125.3,"Pike Road, Ala.|CGA_PIKE_ROAD_AL",1,E,10.01a,7.35p,,
+128.7,"Perry's Mill, Ala.|CGA_PERRYS_MILL_AL",0,E,10.07a,7.30p,,
+130.8,"Barachias, Ala.|CGA_BARACHIAS_AL",0,E,10.11a,7.26p,,
+140.5,"Montgomery, Ala.|LN_MONTGOMERY_AL",1,E,10.45a,7.10p,,

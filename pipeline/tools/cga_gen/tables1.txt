@@ -1,0 +1,129 @@
+# The Central of Georgia Railway, Official Guide, May 1948, pages 667 - 670. Buses (Tables 14 in part, 15) and freight-only lines (11, 17 - 19) left out. Stops by sign without a time are not shown.
+# Two numbers over one column are two trains, joined: 94 - 95, 32 - 33, 92 - 93 change at Macon, 70 - 73 and 72 - 71 at Gordon, 10 - 9 and 10 - 9 (the Seminole; Table 3 has the other number) at Americus.
+= T1 Atlanta - Macon - Savannah
+0 Atlanta (Terminal Station);3.5 Fort McPherson;6.0 East Point;8.4 Hapeville;12.7 Forest Park;16.4 Morrow;20.8 Jonesboro;27.3 Lovejoy;32.3 Hampton;35.6 Sunnyside;41.2 Experiment;42.6 Griffin;48.7 Orchard Hill;54.1 Milner;60.6 Barnesville;65.3 Goggins;71.0 Collier;76.8 Forsyth;81.8 Smarr;88.0 Bolingbroke;90.9 Lorane;102.8 Macon (Terminal Station);112.2 Griswold;118.8 Lewiston;123.1 Gordon;132.0 McIntyre;138.8 Toomsboro;147.2 Oconee;158.5 Tennille;171.5 Davisboro;182.4 Bartow;186.8 Wadley;197.4 Midville;203.6 Herndon;206.9 Rogers;214.9 Millen;219.5 Paramore;223.0 Scarboro;227.3 Rocky Ford;232.2 Ogeechee;236.4 Dover;243.7 Halcyondale;247.8 Oliver;253.3 Egypt;258.6 Tusculum;263.4 Guyton;266.2 Pineora;267.6 Marlow;276.7 Meldrim;281.3 Bloomingdale;284.5 Pooler;290.3 Central Junction;293.7 Savannah
+> t01s
+94 D p Dixie Flyer: Atlanta (Terminal Station) 9.05;Griffin 10.05;Macon (Terminal Station) 11.30
+32 D p The Southland: Atlanta (Terminal Station) 8.00;Macon (Terminal Station) 10.15
+M70 D a: Macon (Terminal Station) 5.30;Griswold 5.55;Lewiston 6.07;Gordon 6.18
+4 D p: Atlanta (Terminal Station) 10.45;Hapeville 11.05;Forest Park 11.10;Morrow 11.14;Jonesboro 11.19;Hampton 11.32;Griffin 11.55;Milner 12.09;Barnesville 12.19;Forsyth 12.38;Macon (Terminal Station) 2.00/2.35;Gordon 3.05;McIntyre 3.22;Toomsboro 3.33;Oconee 3.46;Tennille 4.20;Davisboro 4.38;Bartow 4.54;Wadley 5.07;Midville 5.25;Herndon 5.35;Millen 6.01;Rocky Ford 6.20;Dover 6.43;Oliver 6.59;Egypt 7.06;Guyton 7.20;Meldrim 7.37;Pooler 7.50;Savannah 8.15
+108 D p Nancy Hanks II: Atlanta (Terminal Station) 6.00;Griffin 6.56;Barnesville 7.17;Macon (Terminal Station) 8.05/8.10;Gordon 8.34;Tennille 9.15;Wadley 9.45;Millen 10.15;Dover 10.38;Savannah 11.40
+92 D a The Flamingo - Dixie Limited: Atlanta (Terminal Station) 10.45;Griffin 11.46;Barnesville 12.10;Forsyth 12.30;Macon (Terminal Station) 1.05
+2 D a: Atlanta (Terminal Station) 9.00;Hapeville 9.20;Forest Park 9.25;Morrow 9.30;Jonesboro 9.36;Lovejoy 9.43;Hampton 9.49;Sunnyside 9.53;Experiment 9.59;Griffin 10.09;Orchard Hill 10.17;Milner 10.23;Barnesville 10.30;Goggins 10.35;Collier 10.42;Forsyth 10.51;Smarr 10.57;Bolingbroke 11.04;Lorane 11.08;Macon (Terminal Station) 12.10/12.25;Lewiston 12.49;Gordon 1.00;McIntyre 1.12;Toomsboro 1.22;Oconee 1.35;Tennille 2.00;Davisboro 2.17;Bartow 2.31;Wadley 2.40;Midville 2.55;Herndon 3.04;Rogers 3.09;Millen 3.25;Scarboro 3.37;Rocky Ford 3.44;Ogeechee 3.51;Dover 4.00;Halcyondale 4.10;Oliver 4.16;Egypt 4.24;Tusculum 4.31;Guyton 4.40;Pineora 4.44;Marlow 4.47;Meldrim 5.00;Bloomingdale 5.07;Pooler 5.12;Savannah 5.30
+6 D a: Millen 9.21;Rocky Ford 9.46;Ogeechee 9.56;Dover 10.05;Halcyondale 10.15;Oliver 10.21;Egypt 10.28;Guyton 10.42;Marlow 10.48;Meldrim 10.59;Bloomingdale 11.06;Pooler 11.11;Savannah 11.30
+> t01n up
+107 D a Nancy Hanks II: Savannah 8.00;Dover 8.57;Millen 9.21;Wadley 9.51;Tennille 10.22;Gordon 11.00;Macon (Terminal Station) 11.30/11.35;Barnesville 12.22;Griffin 12.43;Atlanta (Terminal Station) 1.40
+1 D a: Savannah 6.15;Pooler 6.31;Bloomingdale 6.36;Meldrim 6.44;Marlow 6.57;Pineora 7.00;Guyton 7.04;Tusculum 7.13;Egypt 7.21;Oliver 7.30;Halcyondale 7.36;Dover 7.52;Ogeechee 7.58;Rocky Ford 8.07;Scarboro 8.13;Millen 8.35;Rogers 8.45;Herndon 8.50;Midville 9.00;Wadley 9.18;Bartow 9.25;Davisboro 9.41;Tennille 10.32;Oconee 10.50;Toomsboro 11.05;McIntyre 11.16;Gordon 11.35;Lewiston 11.43;Macon (Terminal Station) 12.15/2.45;Lorane 3.04;Bolingbroke 3.08;Smarr 3.15;Forsyth 3.23;Collier 3.29;Goggins 3.35;Barnesville 3.42;Milner 3.50;Orchard Hill 3.56;Griffin 4.05;Experiment 4.07;Sunnyside 4.16;Hampton 4.22;Lovejoy 4.27;Jonesboro 4.36;Morrow 4.41;Forest Park 4.45;Hapeville 4.50;Atlanta (Terminal Station) 5.45
+3 D p: Savannah 10.30;Meldrim 10.57;Guyton 11.15;Egypt 11.28;Oliver 11.35;Dover 11.51;Rocky Ford 12.03;Millen 12.30;Herndon 12.44;Midville 12.54;Wadley 1.13;Bartow 1.21;Davisboro 1.37;Tennille 2.05;Oconee 2.20;Toomsboro 2.33;McIntyre 2.44;Gordon 3.05;Macon (Terminal Station) 3.40/4.05;Bolingbroke 4.27;Forsyth 4.42;Barnesville 5.03;Milner 5.10;Griffin 5.30;Sunnyside 5.40;Hampton 5.45;Atlanta (Terminal Station) 7.00
+95 D a Dixie Flyer: Macon (Terminal Station) 5.03;Griffin 6.30;Atlanta (Terminal Station) 8.00
+33 D a The Southland: Macon (Terminal Station) 6.20;Atlanta (Terminal Station) 9.00
+93 D p Dixie Limited - The Flamingo: Macon (Terminal Station) 3.45;Forsyth 4.18;Barnesville 4.37;Griffin 4.59;Atlanta (Terminal Station) 6.20
+M71 D p: Gordon 9.35;Lewiston 9.45;Griswold 10.01;Macon (Terminal Station) 10.20
+5 D p: Savannah 8.00;Pooler 8.16;Bloomingdale 8.22;Meldrim 8.29;Marlow 8.41;Guyton 8.48;Egypt 9.04;Oliver 9.12;Halcyondale 9.18;Dover 9.30;Ogeechee 9.36;Rocky Ford 9.43;Millen 10.00
+= T14 Millen - Augusta
+0 Millen;5.2 Lawton;7.6 Perkins;10.7 Munnerlyn;15.1 Idlewood;20.8 Waynesboro;27.4 Green's Cut;33.2 McBean;43.4 Nixon;53.9 Augusta
+> t14n
+5 D p: Millen 10.15;Perkins 10.28;Munnerlyn 10.33;Waynesboro 10.50;McBean 11.10;Augusta 11.50
+> t14s up
+6 D a: Augusta 7.50;McBean 8.25;Waynesboro 8.45;Munnerlyn 8.59;Perkins 9.04;Millen 9.15
+= T2 Macon - Albany - Dothan
+0 Macon (Terminal Station);9.4 Walden;17.1 Byron;28.6 Fort Valley;36.3 Marshallville;39.0 Winchester;48.8 Montezuma;50.5 Oglethorpe;60.0 Andersonville;70.4 Americus;82.8 Smithville;88.8 Neyami;95.5 Leesburg;101.0 Forrester;106.1 Albany;116.7 Walker;124.7 Holt;128.6 Leary;141.5 Arlington;148.3 Bancroft;154.6 Blakely;164.9 Hilton;167.6 Columbia!C;180.8 Webb;188.4 Dothan
+> t02s
+95 D p Dixie Flyer: Macon (Terminal Station) 11.45;Fort Valley 12.25;Montezuma 12.56;Oglethorpe 1.01;Americus 1.32;Albany 2.35
+33 D p The Southland: Macon (Terminal Station) 10.30;Americus 12.01;Albany 1.00
+9-a D a The Seminole: Americus 12.12;Smithville 12.29;Leesburg 12.43;Albany 1.10
+93 D p The Flamingo - Dixie Limited: Macon (Terminal Station) 1.15;Fort Valley 1.50;Marshallville 2.01;Montezuma 2.20;Oglethorpe 2.25;Andersonville 2.36;Americus 2.55;Smithville 3.11;Leesburg 3.26;Albany 4.10
+7-d D a: Macon (Terminal Station) 2.30;Byron 2.51;Fort Valley 3.09;Marshallville 3.21;Winchester 3.25;Montezuma 3.42;Oglethorpe 3.48;Andersonville 3.59;Americus 4.18;Smithville 4.35/5.00;Neyami 5.09;Leesburg 5.19;Forrester 5.27;Albany 6.20/7.00;Walker 7.17;Holt 7.29;Leary 7.36;Arlington 8.01;Bancroft 8.13;Blakely 8.26;Hilton 8.46;Columbia 7.52;Webb 8.17;Dothan 8.40
+> t02n up
+8-d D p: Dothan 7.25;Webb 7.37;Columbia 7.57;Hilton 9.01;Blakely 9.20;Bancroft 9.30;Arlington 9.42;Leary 10.05;Holt 10.11;Walker 10.24;Albany 10.55/11.05;Forrester 11.11;Leesburg 11.17;Neyami 11.24;Smithville 11.30/11.50;Americus 12.06;Andersonville 12.22;Oglethorpe 12.34;Montezuma 12.39;Winchester 12.53;Marshallville 12.58;Fort Valley 1.09;Macon (Terminal Station) 2.15
+94 D a Dixie Flyer: Albany 2.10;Americus 3.00;Oglethorpe 3.25;Fort Valley 3.55;Macon (Terminal Station) 4.53
+32 D a The Southland: Albany 3.55;Americus 4.35;Macon (Terminal Station) 6.10
+10-a D a The Seminole: Albany 4.10;Leesburg 4.22;Smithville 4.40;Americus 5.05
+92 D p Dixie Limited - The Flamingo: Albany 12.55;Leesburg 1.08;Smithville 1.23;Americus 1.42;Andersonville 1.57;Oglethorpe 2.13;Montezuma 2.20;Marshallville 2.36;Fort Valley 2.48;Macon (Terminal Station) 3.35
+= T2b Dothan - Hartford
+!C
+188.4 Dothan (Central of Georgia);195.5 Taylor;199.0 Malvern;203.8 Slocomb;210.5 Hartford
+> t02bs
+M77-h D a: Dothan (Central of Georgia) 11.30;Malvern 12.00;Slocomb 12.18;Hartford 12.45
+> t02bn up
+M78-h D p: Hartford 4.00;Slocomb 4.20;Malvern 4.40;Dothan (Central of Georgia) 5.30
+= T3 Birmingham - Columbus - Americus - Albany
+!C
+0 Birmingham;5.9 Irondale;8.9 Weems;12.2 McCombs;17.5 Leeds;25.0 Vandiver;27.5 Sterrett;30.6 Calcis;33.9 Vincent;42.0 Childersburg;47.5 Lipsy;51.5 Sylacauga;56.8 Trammells;60.6 Hollins;63.3 Parkdale;67.8 Goodwater;71.6 Soleo;74.1 Kellyton;79.9 Alexander City;90.1 Jackson's Gap;94.5 North Dadeville;95.2 Dadeville;101.9 Camp Hill;108.6 Waverly;112.5 Gold Ridge;117.9 North Auburn;122.7 Opelika;129.3 Chewacla;132.9 Salem;137.3 Bleecker;142.7 Smith's;149.3 Phenix City;151.4 Columbus!E;155.3 Ft. Benning Junction;159.2 Sand Hill;162.6 Ochillee;165.6 Central Springs;186.9 Buena Vista;193.9 Putnam;201.1 Ellaville;215.1 Americus;227.5 Smithville;250.8 Albany
+> t03s
+52 Tue,Fri p City of Miami: Birmingham 10.07;Sylacauga 11.23;Alexander City 11.59;Opelika 12.53;Columbus 2.35/2.40;Americus 4.07;Albany 4.47
+10 D p The Seminole: Birmingham 4.30;Leeds 5.03;Vandiver 5.20;Sterrett 5.23;Vincent 5.33;Childersburg 5.45;Sylacauga 5.58;Hollins 6.18;Goodwater 6.34;Kellyton 6.41;Alexander City 6.48;Jackson's Gap 7.07;North Dadeville 7.13;Camp Hill 7.22;Waverly 7.31;Gold Ridge 7.36;Opelika 7.58;Salem 8.14;Bleecker 8.20;Phenix City 8.36;Columbus 9.55/10.30;Buena Vista 11.27;Putnam 11.35;Ellaville 11.48;Americus 12.12
+2-w D a: Birmingham 8.10;Weems 8.30;McCombs 8.36;Leeds 8.46;Vandiver 9.05;Sterrett 9.10;Vincent 9.23;Childersburg 9.36;Lipsy 9.44;Sylacauga 9.50;Trammells 10.13;Hollins 10.18;Parkdale 10.23;Goodwater 10.38;Kellyton 10.45;Alexander City 10.53;Jackson's Gap 11.16;Dadeville 11.28;Camp Hill 11.50;Waverly 12.01;Gold Ridge 12.08;North Auburn 12.17;Opelika 12.39;Chewacla 12.46;Salem 12.56;Bleecker 1.04;Smith's 1.11;Phenix City 1.23;Columbus 2.40
+> t03n up
+53 Mon,Thu,Sun a City of Miami: Albany 4.08;Americus 4.48;Columbus 6.10/6.15;Opelika 5.55;Alexander City 6.45;Sylacauga 7.22;Birmingham 8.48
+9 D a The Seminole: Americus 5.05;Ellaville 5.22;Putnam 5.33;Buena Vista 5.40;Ochillee 6.31;Columbus 6.55/7.50;Phenix City 6.59;Smith's 7.09;Bleecker 7.17;Salem 7.23;Opelika 7.50;Gold Ridge 8.04;Waverly 8.09;Camp Hill 8.17;North Dadeville 8.26;Jackson's Gap 8.31;Alexander City 8.43;Kellyton 8.54;Goodwater 9.08;Hollins 9.17;Sylacauga 9.34;Childersburg 9.50;Vincent 10.05;Sterrett 10.17;Vandiver 10.20;Leeds 10.37;Birmingham 11.25
+1-w D p: Columbus 3.35;Phenix City 2.44;Smith's 2.53;Bleecker 3.00;Salem 3.07;Chewacla 3.16;Opelika 3.35;North Auburn 3.42;Gold Ridge 3.49;Waverly 3.54;Camp Hill 4.03;Dadeville 4.17;Jackson's Gap 4.32;Alexander City 4.44;Kellyton 4.55;Goodwater 5.08;Parkdale 5.15;Hollins 5.18;Trammells 5.23;Sylacauga 5.38;Lipsy 5.52;Childersburg 6.00;Vincent 6.19;Sterrett 6.31;Vandiver 6.36;Leeds 6.59;McCombs 7.09;Weems 7.17;Birmingham 7.50
+= T4 Columbus - Fort Valley - Macon
+151.4 Columbus;153.8 Muscogee;160.5 Schatulga;169.0 Upatoi;173.9 Box Springs;177.4 Juniper;181.1 Geneva;187.3 Junction City;191.9 Howard;196.7 Mizell;201.1 Butler;209.5 Reynolds;215.4 Nakomis;222.9 Fort Valley;230.3 Powersville;234.4 Byron;238.7 Echeconnee;244.6 Rutland;251.5 Macon (Terminal Station)
+> t04s
+10-m D p The Seminole: Columbus 11.00;Upatoi 11.28;Box Springs 11.34;Juniper 11.40;Geneva 11.46;Junction City 11.55;Howard 12.05;Butler 12.22;Reynolds 12.35;Fort Valley 12.56/1.05;Macon (Terminal Station) 1.55
+2-w D p: Columbus 2.50;Muscogee 2.56;Schatulga 3.05;Upatoi 3.16;Box Springs 3.22;Juniper 3.29;Geneva 3.36;Junction City 3.44;Howard 3.52;Mizell 3.59;Butler 4.09;Reynolds 4.20;Nakomis 4.30;Fort Valley 4.50;Powersville 4.59;Byron 5.05;Echeconnee 5.10;Rutland 5.16;Macon (Terminal Station) 5.40
+> t04n up
+9-m D a The Seminole: Macon (Terminal Station) 4.15;Byron 4.37;Fort Valley 4.53;Reynolds 5.22;Butler 5.36;Mizell 5.43;Howard 5.53;Junction City 6.03;Geneva 6.15;Juniper 6.21;Box Springs 6.27;Upatoi 6.37;Schatulga 6.51;Muscogee 7.00;Columbus 7.20
+1-w D p: Macon (Terminal Station) 12.10;Rutland 12.21;Echeconnee 12.27;Byron 12.33;Powersville 12.38;Fort Valley 12.47/12.50;Nakomis 12.59;Reynolds 1.09;Butler 1.22;Mizell 1.28;Howard 1.36;Junction City 1.46;Geneva 1.55;Juniper 2.00;Box Springs 2.06;Upatoi 2.12;Schatulga 2.25;Muscogee 2.35;Columbus 3.05
+= T5 Smithville - Montgomery
+0 Smithville;8.2 Bronwood;14.2 Dawson;18.2 Graves;24.3 Shellman;34.8 Cuthbert;42.0 Springvale;45.4 Morris;50.0 Hatcher;57.9 Georgetown;60.2 Eufaula!C;67.2 Lugo;73.9 Batesville;78.4 Comer;87.1 Midway;91.4 Three-Notch;99.9 Union Springs;107.5 Thompson;112.0 Fitzpatrick;115.2 Mitchell;119.4 Mathews;125.3 Pike Road;128.7 Perry's Mill;130.8 Barachias;140.5 Montgomery
+> t05s
+15 D a: @Smithville 5.45 5.57 6.13 6.20 6.30 6.55 7.08 7.15 7.23 7.35 6.55 7.06 7.16 7.25 7.39 7.48 8.15 8.29 8.38 8.44 8.52 9.01 9.07 9.11 9.45
+M49 A a: @Cuthbert 10.00 10.15 10.26 10.36 10.52 10.00
+> t05n up
+16 D p: @Smithville 11.20 10.58 10.48 10.41 10.32 10.18 9.57 9.52 9.45 9.34 8.30 8.15 8.06 7.59 7.49 7.42 7.30 7.01 6.54 6.49 6.43 6.35 6.30 6.26 6.10
+M50 B a: @Cuthbert 1.30 12.45 12.35 12.25 12.06 10.59
+= T6 Columbus - Union Springs - Andalusia
+0 Columbus;1.1 Columbus (Broad Street Station);1.5 Girard!C;6.1 Brick Yard;10.1 Fort Mitchell;14.9 Lato;19.8 Seale;26.5 Hatchechubbee;34.9 Hurtsboro;40.2 Guerryton;45.4 Suspension;48.8 Peachburg;54.7 Union Springs;63.7 Inverness;67.5 Boswell;73.3 Ezel;84.5 Troy;87.4 Alred;93.8 Hallsville;96.9 Goshen;101.9 Glenwood;107.3 Maricopa;110.3 Brantley;119.3 Dozier;121.6 Searight;129.1 Gantt;138.3 Andalusia
+> t06s
+7 D a: @Columbus 7.25 7.30 6.34 6.43 6.50 6.58 7.07 7.18 7.36 7.45 7.54 8.00 8.15 8.45 8.53 9.03 9.28 - 9.50 9.56 10.06 - 10.25 10.44 10.50 11.05 11.25
+> t06n up
+8 D p: @Columbus 10.20 10.12 9.10 9.03 8.56 8.47 8.37 8.25 8.09 7.59 7.50 7.42 7.30 6.41 6.33 6.23 5.55 - 5.30 5.25 5.15 - 4.59 4.41 4.35 4.21 4.00
+= T7 Griffin - Chattanooga
+0 Griffin;1.4 Experiment;7.8 Rio;8.3 Vaughn;12.3 Brooks;18.6 Senoia;24.0 Turin;25.4 Sharpsboro;29.4 Raymond;35.1 Newnan;41.3 Sargent;45.6 Whitesburg;48.0 Banning;53.7 Clem;59.3 Carrollton;66.6 Mandeville;67.6 Bowdon Junction;72.3 Bremen;80.1 Buchanan;87.4 Felton;101.0 Cedartown;105.4 Lake;114.3 Silver Creek;115.7 Lindale;120.2 Rome;125.2 Morrison;130.8 Lavender;140.0 Holland;143.6 Taliaferro;145.8 Lyerly;149.5 Berryton;152.8 Summerville;157.9 Trion;170.9 La Fayette;174.2 Martindale;179.6 Rock Springs;184.5 Chickamauga;190.0 Missionary Ridge;193.4 Rossville;197.9 Chattanooga!C
+> t07n
+1-c D p: @Griffin 1.01 - 1.14 - 1.22 1.32 1.40 1.43 1.53 2.05 2.14 2.23 - 2.35 2.50 - 3.04 3.16 3.28 3.40 4.15 - 4.37 4.40 4.52 - 5.09 5.24 - 5.34 5.41 5.49 6.03 6.32 - 6.47 6.55 - 7.08 6.40
+> t07s up
+2-c D a: @Griffin 1.15 - 12.40 - 12.31 12.20 12.11 12.08 12.01 11.48 11.36 11.29 - 11.18 11.08 - 10.50 10.43 10.30 10.18 9.55 - 9.20 9.18 9.10 - 8.47 8.33 - 8.23 8.16 8.10 8.00 7.36 - 7.22 7.15 - 7.03 5.45
+= T8 Columbus - Newnan - Atlanta
+0 Columbus;16.0 Cataula;23.9 Hamilton;32.6 Chipley;39.6 Durand;49.1 Greenville;62.8 Luthersville;72.5 Raymond;78.4 Newnan;113.5 Fort McPherson;117.0 Atlanta (Terminal Station)
+> t08n
+19 D p Man O'War: @Columbus 3.20 3.42 3.56 4.11 4.21 4.34 4.55 5.09 5.25 - 6.15
+17 D a Man O'War: @Columbus 7.30 7.55 8.06 8.20 8.30 8.43 9.02 9.15 9.25 - 10.20
+> t08s up
+20 D a Man O'War: @Columbus 2.05 1.37 1.25 1.10 1.00 12.47 12.28 12.15 12.05 - 11.10
+18 D p Man O'War: @Columbus 10.05 9.37 9.25 9.10 9.00 8.47 8.28 8.15 8.05 - 7.10
+# State Sanitarium is printed at 16.5 miles, before Allen's Sanitarium at 15.7: put here in the order of the times
+= T9 Gordon - Machen - Porterdale
+0 Gordon;4.1 Ivey;8.4 Stevens Pottery;9.4 Coopers;15.5 State Sanitarium;15.7 Allen's Sanitarium;17.2 Milledgeville;25.1 Meriwether;29.7 Dennis;34.8 Meda;38.3 Eatonton;47.2 Willard;51.5 Apollo;53.0 Aikenton;56.3 Machen;60.1 Kelly;61.7 Farrar;64.9 Broughton;67.4 Newborn;69.8 Mansfield;71.8 Hayston;75.6 Starrsville;81.0 Covington;85.5 Porterdale
+> t09n
+M73 D a: @Gordon 6.25 6.38 6.50 6.53 7.10 7.13 7.35 7.55 8.08 8.22 8.50 9.15 9.26 9.30 9.55 10.10 10.14 10.25 10.35 10.47 10.54 11.06 12.08 12.30
+> t09s up
+M72 D p: @Gordon 9.16 9.06 8.55 8.51 8.32 8.26 8.22 8.01 7.50 7.37 7.28 7.02 6.52 6.49 6.40 6.12 6.07 5.59 5.53 5.47 5.41 5.31 5.18 5.00
+= T10 Eufaula - Ozark
+!C
+0 Eufaula;13.4 White Oak;21.0 Clayton;31.2 Louisville;37.8 Clio;42.0 Elamville;48.2 Ariton;59.8 Ozark
+> t10s
+M75 A a: @Eufaula 11.30 12.05 12.23 12.47 1.12 1.25 1.40 2.30
+> t10n up
+M76 B a: @Eufaula 10.00 8.53 8.35 8.10 7.53 7.42 7.27 7.00
+= T12 Macon - Athens
+0 Macon (Terminal Station);4.2 Mogul;17.4 Gray;20.9 Bradley;27.7 Round Oak;33.5 Hillsboro;45.2 Monticello;53.1 Machen;53.9 Shady Dale;60.9 Godfrey;72.5 Madison;81.9 Apalachee;89.1 Farmington;92.2 Bishop;95.8 Watkinsville;100.9 Whitehall;105.4 Athens
+> t12n
+M77 D a: @Macon (Terminal Station) 7.00 - 7.55 8.05 8.24 8.42 9.20 9.50 9.55 10.12 10.50 11.18 11.36 11.45 11.53 12.08 12.35
+> t12s up
+M78 D p: @Macon (Terminal Station) 9.00 - 8.04 7.56 7.38 7.25 6.57 6.40 6.20 6.06 5.40 5.12 4.57 4.48 4.40 4.27 4.15
+= T13 Opelika - Roanoke
+!C
+0 Opelika;2.6 Roanoke Junction;8.3 Danway;12.6 Boyd's;18.4 La Fayette;21.8 Buffalo;28.1 Five Points;31.5 Stroud's;33.7 Welch;38.8 Roanoke
+> t13n
+M73-r S a: @Opelika 8.00 8.12 8.27 8.43 9.04 9.13 9.29 9.38 9.44 10.00
+> t13s up
+M74-r S a: @Opelika 12.20 12.05 11.50 11.39 11.25 11.15 10.59 10.50 10.44 10.30
+= T16 Cuthbert - Fort Gaines
+0 Cuthbert;10.1 Coleman;15.5 Jones;16.7 Pecan;20.0 Killen;21.6 Fort Gaines
+> t16s
+M73-g B p: @Cuthbert 2.25 2.55 3.03 3.10 3.20 3.30
+> t16n up
+M74-g A a: @Cuthbert 9.00 8.30 8.23 8.14 8.05 8.00

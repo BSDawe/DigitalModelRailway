@@ -1,0 +1,29 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 28 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=7 dir=down days="daily" kind=passenger
+#train col=c1 num=8 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Columbus, Ga.|SOU_COLUMBUS_GA",1,E,7.25a,10.20p
+1.1,"Columbus (Broad Street Station), Ga.|CGA_COLUMBUS_BROAD_STREET_STATION_GA",1,E,7.30a,10.12p
+1.5,"Girard, Ala.|CGA_GIRARD_AL",0,E,7.34a,10.10p
+6.1,"Brick Yard, Ala.|CGA_BRICK_YARD_AL",0,E,7.43a,10.03p
+10.1,"Fort Mitchell, Ala.|CGA_FORT_MITCHELL_AL",0,E,7.50a,9.56p
+14.9,"Lato, Ala.|CGA_LATO_AL",0,E,7.58a,9.47p
+19.8,"Seale, Ala.|CGA_SEALE_AL",0,E,8.07a,9.37p
+26.5,"Hatchechubbee, Ala.|CGA_HATCHECHUBBEE_AL",0,E,8.18a,9.25p
+34.9,"Hurtsboro, Ala.|CGA_HURTSBORO_AL",0,E,8.36a,9.09p
+40.2,"Guerryton, Ala.|CGA_GUERRYTON_AL",0,E,8.45a,8.59p
+45.4,"Suspension, Ala.|CGA_SUSPENSION_AL",0,E,8.54a,8.50p
+48.8,"Peachburg, Ala.|CGA_PEACHBURG_AL",0,E,9.00a,8.42p
+54.7,"Union Springs, Ala.|CGA_UNION_SPRINGS_AL",1,E,9.15a,8.30p
+63.7,"Inverness, Ala.|CGA_INVERNESS_AL",0,E,9.45a,7.41p
+67.5,"Boswell, Ala.|CGA_BOSWELL_AL",0,E,9.53a,7.33p
+73.3,"Ezel, Ala.|CGA_EZEL_AL",0,E,10.03a,7.23p
+84.5,"Troy, Ala.|CGA_TROY_AL",1,E,10.28a,6.55p
+93.8,"Hallsville, Ala.|CGA_HALLSVILLE_AL",0,E,10.50a,6.30p
+96.9,"Goshen, Ala.|CGA_GOSHEN_AL",0,E,10.56a,6.25p
+101.9,"Glenwood, Ala.|CGA_GLENWOOD_AL",0,E,11.06a,6.15p
+110.3,"Brantley, Ala.|CGA_BRANTLEY_AL",0,E,11.25a,5.59p
+119.3,"Dozier, Ala.|CGA_DOZIER_AL",0,E,11.44a,5.41p
+121.6,"Searight, Ala.|CGA_SEARIGHT_AL",0,E,11.50a,5.35p
+129.1,"Gantt, Ala.|CGA_GANTT_AL",0,E,12.05p,5.21p
+138.3,"Andalusia, Ala.|CGA_ANDALUSIA_AL",1,E,12.25p,5.00p

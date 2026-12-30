@@ -1,6 +1,6 @@
 """The Southern Railway System (Brendan, 27 Dec 2026), Official Guide, May 1948 (his images, pages 513 - 526; private repo scans/og1948_southern/), Tables 1 - 98, with the subsidiaries of page 526, the Danville & Western and the Blue Ridge, under their own labels. The Alabama Great Southern,
 the Cincinnati, New Orleans & Texas Pacific, the New Orleans & Northeastern and the Georgia Southern & Florida, named beside the tables of page 519 - 521, run through trains with the rest and bear the Southern's name. Transcribed by train in tools/sou_gen/tables*.txt, laid on lines by
-tools/sou_lines.py (timetables_sou/sou_*.csv, specs.json): tools/sou_gen/gen.py, make_lines.py, then tools/sou_lines.py. Track: sou_track.py. Run after co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build, cofg_build (shared stations)."""
+tools/sou_lines.py (timetables_sou/sou_*.csv, specs.json): tools/sou_gen/gen.py, make_lines.py, then tools/sou_lines.py. Track: sou_track.py. Run after co_build, nw_build, prr_build, bo_build, ic_build, ssw_build, ri_build (shared stations)."""
 import csv, json, os, re
 import ab_lines, prr_build as P, sou_track
 from ab_lines import build, trace, report

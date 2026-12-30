@@ -5904,3 +5904,16 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Correction: the G. M. & O.'s Nos. 505 and 524 run on Sundays only (the section sign); Version 576 had them Monday to Friday.
 - Montreal & Southern Counties No. 431's four Sunday signal stops have no printed times: still left out.
 - The journey planner and the page follow a train on to whichever of several later pieces runs that day (no change of trains shown at Hamlet).
+
+## Version 578
+
+30 December 2026.
+- The Central of Georgia (Brendan's images, Official Guide, May 1948, pages 666 - 670; Mississippi Rails' two KMZs; cga_build, in place of cofg_build): Atlanta - Macon - Savannah (the Nancy Hanks II), Macon - Albany - Dothan - Hartford, Birmingham - Columbus - Albany and Macon, Smithville - Montgomery, Columbus - Andalusia, Griffin - Chattanooga, Columbus - Newnan - Atlanta (the Man O'War, over the Atlanta & West Point north of Newnan), Millen - Augusta, Gordon - Porterdale, Macon - Athens, Eufaula - Ozark, Opelika - Roanoke, Cuthbert - Fort Gaines.
+- Its own short lines, in its colour: Sylvania Central, Louisville & Wadley, Wadley Southern, Wrightsville & Tennille (tables of January 1945 but the first).
+- The Georgia & Florida, Augusta - Valdosta - Madison, Midville - Statesboro, Nashville - Moultrie (tables of May 4, 1947; Georgia and Florida state maps); the Columbus & Greenville (January 1, 1948). Augusta - Greenwood and Douglas - Relee were freight only.
+- Through trains: the City of Miami and the Seminole, Chicago - Birmingham - Albany - Jacksonville (Illinois Central, Central of Georgia, Atlantic Coast Line); the Flamingo and Dixie Limited, the Dixie Flyer and the Southland, Atlanta - Albany - Florida. They change numbers at Macon or Americus, as the double column heads say. The Seminole's Savannah cars are a second train from Columbus. At Atlanta the trains from the north use Union Station and these the Terminal Station: not joined.
+- Printed oddity: No. 1 at Marlow, 6.37 between 6.44 and 7.00, is taken as 6.57. State Sanitarium (16.5 miles) goes before Allen's Sanitarium (15.7), in the order of the times.
+- The Central of Georgia is burnt orange (Claude): the purple was the Coast Line's, near enough. Georgia & Florida teal, Columbus & Greenville blue.
+- Charleston, S.C. (Brendan): the Southern at Line Street Station, used after the fire of 1947 at Union Station; the Seaboard at Grove Street Station; the Coast Line's through trains stay at North Charleston. The dashed link to Union Station is gone.
+- East St. Louis (Brendan's trace): the Baltimore & Ohio reaches the Relay Depot by its own connection.
+- Merchants Bridge (Brendan, with his trace): the trains of the old Alton and of the Wabash use the Terminal Railroad from Union Station by the levee and the bridge to Hoyt and join their own lines near Granite City. The turn drawn at the east end of the bridge could not be made, and the Alton trains no longer run on the Burlington's track along the levee.

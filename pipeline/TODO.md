@@ -26,14 +26,12 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 - [ ] Traces wanted (dashed): Grimes - Headland - Abbeville, Ala. (23 miles, not in the A. C. L. file or the Alabama map); Havelock - Cherry Point, N. C. (2.6 miles, the spur to the air station).
 - [ ] Florida East Coast: the Havana Special is two trains at Jacksonville (Tampa and Miami): the planner changes there.
-- [ ] When the Central of Georgia comes in: join at Albany the Southland and Dixie Flyer (95, 33 / 94, 32), Dixie Limited (17 / 18), Seminole (93 / 90) and City of Miami (15 / 14); page 574 has its times.
 - [ ] Through cars Wilmington / Florence - Augusta - Atlanta and Macon with the Georgia Railroad (A. C. L. 51, 55, 54, 50 with Ga. 1, 3, 4, 2): one train or a change at Augusta? Shown as separate trains now.
 - [ ] Mixed No. 433 / 447 (Sanford - Umatilla - Leesburg) is printed daily, its return except Sunday: as printed.
-- [ ] Station points to check (Claude's): Charleston (A. C. L., in North Charleston), Petersburg main line, Wilmington, Naples, Tampa Union Station, Cordele (one with the Albany & Northern). Shared with the Southern or not: Emporia, Palatka, Valdosta, Denmark, Orangeburg, Barnwell, Allendale, Tifton, Bessemer, Talladega; Perry with the L. O. P. & G.; Dothan with the A. & St. A. B.
+- [ ] Station points to check (Claude's): Petersburg main line, Wilmington, Naples, Tampa Union Station, Cordele (one with the Albany & Northern). Shared with the Southern or not: Emporia, Palatka, Valdosta, Denmark, Orangeburg, Barnwell, Allendale, Tifton, Bessemer, Talladega; Perry with the L. O. P. & G.; Dothan with the A. & St. A. B.
 
 ## V565 (Nashville, Chattanooga & St. Louis; West Point Route; Georgia Railroad)
 
-- [ ] Central of Georgia Nos. 17 - 20, Atlanta - Newnan - Columbus over the A. & W. P. (page 565): build with the Central of Georgia. C. of Ga. and Southern East Point - Atlanta now on real track.
 - [ ] Station points to check (Claude's): Jackson and Paris, Tenn. (N. C. & St. L.), Paducah (with the I. C.), Milledgeville. Hickman, Ky., is put at the end of the track. One station with the Southern or not: Dalton, Chase, Huntsville, Athens, Ga.
 - [ ] Sunday trains: page 565 has the Southern's No. 36 in two forms (except Sunday, Sunday only) north of Washington.
 
@@ -73,10 +71,11 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Montreal suburban trains against the CN Montreal employee timetable of 20 June 1948.
 
 ## Wanted from Brendan: the next railways
+- [ ] Central of Georgia and neighbours (V578), to look at when convenient: colours; the Georgia & Florida into Augusta (1,250 m dashed); its Statesboro end is 2 miles short of the printed; Opelika, Athens, Covington, Milledgeville, Madison, Swainsboro, Sylvania, Vidalia, Valdosta, Columbus (Miss.) and others drawn as separate stations of each railway.
 - [ ] Gulf, Mobile & Ohio (V576), to look at when convenient: Mexico, Mo. as one station with the Wabash; its own station at Jackson, Miss. and Jackson, Tenn. (way through Jackson, Tenn. over the N. C. & St. L., Claude's); the stop "Washington Avenue" of trains over the Merchants Bridge.
 - [ ] Seaboard (V574), to look at when convenient: Wilmington, Plant City, Ocala, Montgomery as shared stations; the St. Petersburg trace, about 2 miles shorter than the timetable; the straight 0.4 mile at Tallahassee between the Cuthbert line and the main line.
 - [ ] The Guide's railways after the B.&O. in order.
-- [ ] Southern: traces for the dashed links (Savannah and Charleston stations, Cochran - Hawkinsville, Jellico - Holton, Elberton; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
+- [ ] Southern: traces for the dashed links (Savannah station, Cochran - Hawkinsville, Jellico - Holton, Elberton; the Frisco into Birmingham). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now). When the Frisco comes in: the Illinois Central Jasper - Birmingham is on its track (trackage rights).
 - [ ] Names (V542), suggested to Brendan, not done: landings with no name of their own beside a railway station of the town (Albany, Kingston, Toledo and some 35 more) still show the town; the Bronx stations' two names (Fordham (190th Street)); the union stations named by Claude (list in CHANGELOG, V542) to be checked.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Gulf Coast Lines on
   from the I.C. to Houston. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).

@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=4 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Tennille, Ga.|CGA_TENNILLE_GA",1,E,6.45a,7.10p
+5.8,"Peacocks, Ga.|CGA_PEACOCKS_GA",0,E,7.01a,6.54p
+9.5,"Harrison, Ga.|CGA_HARRISON_GA",0,E,7.10a,6.45p
+13.3,"Donovan, Ga.|CGA_DONOVAN_GA",0,E,7.20a,6.24p
+16.5,"Wrightsville, Ga.|CGA_WRIGHTSVILLE_GA",1,E,7.30a,6.15p
+21.4,"Meadows, Ga.|CGA_MEADOWS_GA",0,E,7.45a,5.55p
+23.8,"Lovett, Ga.|CGA_LOVETT_GA",0,E,7.53a,5.49p
+25.5,"Manning, Ga.|CGA_MANNING_GA",0,E,7.57a,5.46p
+27.9,"Brewton, Ga.|CGA_BREWTON_GA",0,E,8.04a,5.40p
+32.3,"Condor, Ga.|CGA_CONDOR_GA",0,E,8.15a,5.27p
+36.3,"Dublin, Ga.|CGA_DUBLIN_GA",1,E,8.35a,5.10p

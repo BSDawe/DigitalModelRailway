@@ -1599,21 +1599,6 @@
       ]
     },
     {
-      "name": "cofg_build",
-      "script": "cofg_build.py",
-      "needs": [
-        "asab_build"
-      ],
-      "inputs": [
-        "timetables_cofg/cofg_t001.csv",
-        "traces/cofg/cofg.geojson",
-        "traces/asab/asab.geojson",
-        "ab_lines.py",
-        "ab_table.py",
-        "traces/wpr/eastpoint_atlanta.json"
-      ]
-    },
-    {
       "name": "bm_build",
       "script": "bm_build.py",
       "needs": [
@@ -1744,7 +1729,8 @@
         "traces/wab/brendan_toledo_union_station.geojson",
         "traces/kct/kct.geojson",
         "ab_lines.py",
-        "ab_table.py"
+        "ab_table.py",
+        "traces/nyc/trra_hoyt_brendan.geojson"
       ],
       "input_globs": [
         "timetables_wab/wab_*.csv",
@@ -2193,8 +2179,8 @@
         "ic_build",
         "ssw_build",
         "ri_build",
-        "cofg_build",
-        "drg_build"
+        "drg_build",
+        "asab_build"
       ],
       "inputs": [
         "timetables_sou/specs.json",
@@ -2293,7 +2279,6 @@
       "name": "wpr_build",
       "script": "wpr_build.py",
       "needs": [
-        "cofg_build",
         "ln_build",
         "sou_build"
       ],
@@ -2373,7 +2358,6 @@
         "wpr_build",
         "nw_build",
         "co_build",
-        "cofg_build",
         "sou_build"
       ],
       "inputs": [
@@ -2422,7 +2406,6 @@
         "wpr_build",
         "nw_build",
         "co_build",
-        "cofg_build",
         "sou_build",
         "acl_build",
         "ln_build"
@@ -2448,7 +2431,6 @@
         "atsf_build",
         "cbq_build",
         "co_build",
-        "cofg_build",
         "ln_build",
         "nc_build",
         "nw_build",
@@ -2470,6 +2452,32 @@
       ],
       "input_globs": [
         "timetables_gmo/gmo_*.csv"
+      ]
+    },
+    {
+      "name": "cga_build",
+      "script": "cga_build.py",
+      "needs": [
+        "asab_build",
+        "sou_build",
+        "ln_build",
+        "wpr_build",
+        "acl_build",
+        "sal_build",
+        "gmo_build",
+        "ic_build"
+      ],
+      "inputs": [
+        "timetables_cga/specs.json",
+        "traces/cga/cga.geojson",
+        "traces/cga/cga_links.geojson",
+        "cga_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_cga/cga_*.csv"
       ]
     }
   ]

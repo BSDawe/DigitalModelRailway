@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=73 dir=down days="daily" kind=mixed
+#train col=c1 num=72 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Gordon, Ga.|CGA_GORDON_GA",1,E,6.25a,9.16p
+4.1,"Ivey, Ga.|CGA_IVEY_GA",0,E,6.38a,9.06p
+8.4,"Stevens Pottery, Ga.|CGA_STEVENS_POTTERY_GA",0,E,6.50a,8.55p
+9.4,"Coopers, Ga.|CGA_COOPERS_GA",0,E,6.53a,8.51p
+15.5,"State Sanitarium, Ga.|CGA_STATE_SANITARIUM_GA",0,E,7.10a,8.32p
+15.7,"Allen's Sanitarium, Ga.|CGA_ALLENS_SANITARIUM_GA",0,E,7.13a,8.26p
+17.2,"Milledgeville, Ga.|CGA_MILLEDGEVILLE_GA",1,E,7.35a,8.22p
+25.1,"Meriwether, Ga.|CGA_MERIWETHER_GA",0,E,7.55a,8.01p
+29.7,"Dennis, Ga.|CGA_DENNIS_GA",0,E,8.08a,7.50p
+34.8,"Meda, Ga.|CGA_MEDA_GA",0,E,8.22a,7.37p
+38.3,"Eatonton, Ga.|CGA_EATONTON_GA",1,E,8.50a,7.28p
+47.2,"Willard, Ga.|CGA_WILLARD_GA",0,E,9.15a,7.02p
+51.5,"Apollo, Ga.|CGA_APOLLO_GA",0,E,9.26a,6.52p
+53.0,"Aikenton, Ga.|CGA_AIKENTON_GA",0,E,9.30a,6.49p
+56.3,"Machen, Ga.|CGA_MACHEN_GA",0,E,9.55a,6.40p
+60.1,"Kelly, Ga.|CGA_KELLY_GA",0,E,10.10a,6.12p
+61.7,"Farrar, Ga.|CGA_FARRAR_GA",0,E,10.14a,6.07p
+64.9,"Broughton, Ga.|CGA_BROUGHTON_GA",0,E,10.25a,5.59p
+67.4,"Newborn, Ga.|CGA_NEWBORN_GA",0,E,10.35a,5.53p
+69.8,"Mansfield, Ga.|CGA_MANSFIELD_GA",0,E,10.47a,5.47p
+71.8,"Hayston, Ga.|CGA_HAYSTON_GA",0,E,10.54a,5.41p
+75.6,"Starrsville, Ga.|CGA_STARRSVILLE_GA",0,E,11.06a,5.31p
+81.0,"Covington, Ga.|CGA_COVINGTON_GA",1,E,12.08p,5.18p
+85.5,"Porterdale, Ga.|CGA_PORTERDALE_GA",1,E,12.30p,5.00p

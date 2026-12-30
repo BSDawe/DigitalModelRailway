@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 12 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=77 dir=down days="daily" kind=mixed
+#train col=c1 num=78 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Macon (Terminal Station), Ga.|CGA_MACON_GA",1,E,7.00a,9.00p
+17.4,"Gray, Ga.|CGA_GRAY_GA",1,E,7.55a,8.04p
+20.9,"Bradley, Ga.|CGA_BRADLEY_GA",0,E,8.05a,7.56p
+27.7,"Round Oak, Ga.|CGA_ROUND_OAK_GA",0,E,8.24a,7.38p
+33.5,"Hillsboro, Ga.|CGA_HILLSBORO_GA",0,E,8.42a,7.25p
+45.2,"Monticello, Ga.|CGA_MONTICELLO_GA",1,E,9.20a,6.57p
+53.1,"Machen, Ga.|CGA_MACHEN_GA",0,E,9.50a,6.40p
+53.9,"Shady Dale, Ga.|CGA_SHADY_DALE_GA",0,E,9.55a,6.20p
+60.9,"Godfrey, Ga.|CGA_GODFREY_GA",0,E,10.12a,6.06p
+72.5,"Madison, Ga.|CGA_MADISON_GA",1,E,10.50a,5.40p
+81.9,"Apalachee, Ga.|CGA_APALACHEE_GA",0,E,11.18a,5.12p
+89.1,"Farmington, Ga.|CGA_FARMINGTON_GA",0,E,11.36a,4.57p
+92.2,"Bishop, Ga.|CGA_BISHOP_GA",0,E,11.45a,4.48p
+95.8,"Watkinsville, Ga.|CGA_WATKINSVILLE_GA",1,E,11.53a,4.40p
+100.9,"Whitehall, Ga.|CGA_WHITEHALL_GA",0,E,12.08p,4.27p
+105.4,"Athens, Ga.|CGA_ATHENS_GA",1,E,12.35p,4.15p

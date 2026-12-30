@@ -19,7 +19,6 @@ if __name__ == '__main__':
     F += cut('Memphis Union Station', 'sswt001m', (-90.055597, 35.132453), (-90.0585, 35.1271)) + link('Memphis, Union Station - the Southern', (-90.0585, 35.1271), S[1791][-1], est=False)
     L91 = next(f['geometry']['coordinates'] for f in json.load(open(os.path.join(H, 'traces', 'acl', 'acl.geojson')))['features'] if f['properties']['name'].endswith('#A91'))      # the Coast Line's lead into Union Station (V566)
     F += link('Savannah Union Station', *L91, own='acl', est=False) + link('Savannah', S[2275][-1], min(L91, key=lambda q: N.D(q, S[2275][-1])), own='acl', est=False) + cut('Savannah, round to the Hardeeville line', 'acl_001', tuple(S[2275][-1]), tuple(S[2245][0]))
-    F += link('Charleston Union Station', (-79.9330, 32.7945), S[2239][0])
     F += link('New Albany - Louisville by the Kentucky & Indiana bridge and its line round the city (as the Monon; printed 8.8 miles to Central Station)', S[2161][0], (-85.8035, 38.2815), (-85.8015, 38.2722), (-85.799, 38.266), (-85.799, 38.237), (-85.795, 38.2325), S[2156][-1])      # Central Station: Buechel is 6.8 miles printed, 7.0 by the Illinois Central's track (V544)
     F += cut('Louisville Central Station - the Southern', 'ict028', (-85.76182, 38.258446), (-85.77804, 38.2302)) + link('Louisville', (-85.77804, 38.2302), S[2156][-1])
     F += cut('St. Louis Union Station - East St. Louis', 'bo_001', (-90.20796, 38.629009), (-90.164282, 38.627801)) + link('East St. Louis', (-90.164282, 38.627801), S[2175][0], est=False)

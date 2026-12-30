@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=75 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=76 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Eufaula, Ala.|CGA_EUFAULA_AL",1,E,12.30p,11.00a
+13.4,"White Oak, Ala.|CGA_WHITE_OAK_AL",0,E,1.05p,9.53a
+21.0,"Clayton, Ala.|CGA_CLAYTON_AL",1,E,1.23p,9.35a
+31.2,"Louisville, Ala.|CGA_LOUISVILLE_AL",1,E,1.47p,9.10a
+37.8,"Clio, Ala.|CGA_CLIO_AL",0,E,2.12p,8.53a
+42.0,"Elamville, Ala.|CGA_ELAMVILLE_AL",0,E,2.25p,8.42a
+48.2,"Ariton, Ala.|CGA_ARITON_AL",0,E,2.40p,8.27a
+59.8,"Ozark, Ala.|CGA_OZARK_AL",1,E,3.30p,8.00a

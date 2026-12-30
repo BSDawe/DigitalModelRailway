@@ -1,0 +1,65 @@
+# The Central of Georgia's own short lines (pages 669 and 670), the Georgia & Florida (page 673, tables of May 4, 1947) and the Columbus & Greenville (January 1, 1948)
+= T60 Sylvania Central: Rocky Ford - Sylvania
+0 Rocky Ford;14.7 Sylvania
+> t60n
+X1 S a: Rocky Ford 9.45;Sylvania 11.00
+> t60s up
+X2 S a: Sylvania 8.00;Rocky Ford 8.45
+= T61 Wrightsville & Tennille: Tennille - Dublin
+0 Tennille;5.8 Peacocks;9.5 Harrison;13.3 Donovan;16.5 Wrightsville;21.4 Meadows;23.8 Lovett;25.5 Manning;27.9 Brewton;32.3 Condor;36.3 Dublin
+> t61s
+1 S a: @Tennille 6.45 7.01 7.10 7.20 7.30 7.45 7.53 7.57 8.04 8.15 8.35
+> t61n up
+4 S p: @Tennille 7.10 6.54 6.45 6.24 6.15 5.55 5.49 5.46 5.40 5.27 5.10
+= T62 Wadley Southern: Wadley - Swainsboro
+0 Wadley;4.6 Greenway;8.3 Blundale;14.2 Dellwood;19.8 Swainsboro
+> t62s
+1 S a: @Wadley 9.30 9.42 9.55 10.13 10.30
+> t62n up
+2 S a: @Wadley 12.40 12.22 12.10 11.50 11.30
+= T63 Louisville & Wadley: Wadley - Louisville
+0 Wadley;4.7 Moxley;6.7 Aldreds;10.0 Louisville
+> t63n
+5 S p: @Wadley 2.10 2.25 2.30 2.45
+> t63s up
+6 S p: @Wadley 4.00 3.42 3.37 3.30
+= T70 Georgia & Florida: Augusta - Valdosta - Madison
+58 Augusta;61 South Augusta;66 Gracewood;68 De Bruce;73 Hephzibah;79 Blythe;85 Keysville;91 St. Clair;92 Torbit;95 Gough;99 Vidette;103 Rosier;107 Magruder;114 Midville (Georgia & Florida);118 Stevens Crossing;120 Summertown;126 Modoc;131 Swainsboro (Georgia & Florida);139 Wesley;143 Lombard;150 Pendleton;152 Normantown;159 Vidalia;165 Petross;170 Alston;174 Uvalda;176 Charlotteville;180 Orico;187 Hazlehurst;192 Roper;197 Brooker;199 Denton;207 West Green;218 Douglas;228 Mora;230 Oberry;235 Willacoochee;240 Bannockburn;246 Weber;253 Nashville;259 Allenville;262 Ray City;267 Barretts;270 Moody Field;273 Bemiss;281 Valdosta;283 South Valdosta;291 Clyatteville;298 Pinetta;309 Madison (Fla.)
+> t70s
+5 D a: @Augusta 7.40 - 8.07 8.12 8.22 8.35 8.48 - 9.03 9.08 9.17 9.25 9.32 9.51 9.58 10.03 10.16 10.27 10.42 10.50 11.06 11.10 11.25/11.30 11.41 11.51 11.59 12.03 12.15 12.30 12.40 12.50 12.54 1.08 1.30/1.35 1.52 1.57 2.07 2.15 2.25 2.40 2.50 2.58 3.07 3.12 3.17 3.40
+M17 S p: @Valdosta 5.15 5.20 5.45 6.05 6.35
+> t70n up
+4 D a: @Augusta 6.15 - 5.40 5.37 5.31 5.18 5.02 - 4.45 4.34 4.26 4.18 4.11 3.55 3.37 3.33 3.19 3.10 2.51 2.44 2.31 2.24 2.05/2.10 1.54 1.46 1.39 1.35 1.23 1.10 1.00 12.50 12.45 12.31 12.05/12.10 11.47 11.42 11.33 11.22 11.13 11.00 10.42 10.36 10.27 10.23 10.17 10.00
+M18 S a: @Valdosta 12.20 12.15 11.50 11.30 11.00
+# No. 43 runs Garfield - Summit-Graymont and back; Nos. 25 and 26 run Sparks - Adel and back: each in two pieces, joined
+= T71 Statesboro Northern (Georgia & Florida): Midville - Garfield - Summit-Graymont
+0 Midville (Georgia & Florida);3 Stevens Crossing;11 Canoochee;17 Garfield;24 Summit-Graymont
+> t71s
+M43 S a: @Midville (Georgia & Florida) 10.01 10.10 10.35 10.55 11.10
+= T71b Statesboro Northern (Georgia & Florida): Summit-Graymont - Garfield - Statesboro
+0 Summit-Graymont;7 Garfield;15 Aaron;19 Portal;33 Statesboro
+> t71bs
+M43-b S a: @Summit-Graymont 11.10 11.25 11.45 11.52 12.40
+= T71c Statesboro Northern (Georgia & Florida): Midville - Garfield - Statesboro
+0 Midville (Georgia & Florida);3 Stevens Crossing;11 Canoochee;17 Garfield;25 Aaron;29 Portal;43 Statesboro
+> t71cn up
+M44 S p: @Midville (Georgia & Florida) 3.30 3.15 2.50 2.30 2.01 1.50 1.00
+= T72 Georgia & Florida: Nashville - Sparks - Adel
+0 Nashville;7 Massee;12 Sparks;14 Adel
+> t72s
+M25 S p: @Nashville 3.30 3.55 4.15 4.30
+> t72n up
+M26 S p: @Nashville 2.50 2.22 2.05 1.55
+= T72b Georgia & Florida: Adel - Sparks - Moultrie
+0 Adel;2 Sparks;12 Ellenton;22 Kingwood;24 Moultrie
+> t72bs
+M25-b S p: @Adel 4.30 4.45 5.15 5.45 6.00
+> t72bn up
+M26-b S p: @Adel 1.55 1.40 1.10 12.35 12.25
+= T73 Columbus & Greenville: Columbus - Greenville
+!C
+0 Columbus (Miss.);10 Stephens;18 West Point;29 Cedar Bluff;36 Pheba;44 Maben;47 Mathiston;55 Eupora;62 Tomnolen;67 Stewart;75 Kilmichael;85 Winona;93 McCarley;97 Carrollton;113 Greenwood;121 Itta Bena;125 Berclair;133 Moorhead;138 Baird;142 Indianola;147 Heathman;149 Holly Ridge;153 Dunleith;156 Elizabeth;168 Greenville
+> t73s
+M15 D a: @Columbus (Miss.) 7.15 7.34 8.30 8.48 9.00 9.20 9.40 10.10 10.22 10.32 10.47 11.35 11.51 12.05 12.55 1.20 1.25 1.45 1.54 2.15 2.23 2.28 2.33 2.55 3.30
+> t73n up
+M16 D a: @Columbus (Miss.) 4.20 3.50 3.35 2.51 2.40 2.27 2.20 1.55 1.34 1.25 1.10 12.45 11.51 11.35 10.55 10.15 10.06 9.50 9.34 9.25 8.57 8.51 8.46 8.40 8.00

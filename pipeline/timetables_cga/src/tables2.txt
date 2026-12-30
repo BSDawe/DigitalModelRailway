@@ -1,0 +1,348 @@
+# written by tools/cga_gen/gen.py
+
+@table t60n T60 Sylvania Central: Rocky Ford - Sylvania
+@cols t60n_1x
+@days exSun
+@start 9.45a
+@section A E
+0.0 | Rocky Ford | 9.45
+14.7 | Sylvania | 11.00
+
+@table t60s T60 Sylvania Central: Rocky Ford - Sylvania
+@cols t60s_2x
+@days exSun
+@start 8.00a
+@section A E
+0.0 | Sylvania | 8.00
+14.7 | Rocky Ford | 8.45
+
+@table t61s T61 Wrightsville & Tennille: Tennille - Dublin
+@cols 1
+@days exSun
+@start 6.45a
+@section A E
+0.0 | Tennille | 6.45
+5.8 | Peacocks | 7.01
+9.5 | Harrison | 7.10
+13.3 | Donovan | 7.20
+16.5 | Wrightsville | 7.30
+21.4 | Meadows | 7.45
+23.8 | Lovett | 7.53
+25.5 | Manning | 7.57
+27.9 | Brewton | 8.04
+32.3 | Condor | 8.15
+36.3 | Dublin | 8.35
+
+@table t61n T61 Wrightsville & Tennille: Tennille - Dublin
+@cols 4
+@days exSun
+@start 5.10p
+@section A E
+0.0 | Dublin | 5.10
+4.0 | Condor | 5.27
+8.4 | Brewton | 5.40
+10.8 | Manning | 5.46
+12.5 | Lovett | 5.49
+14.9 | Meadows | 5.55
+19.8 | Wrightsville | 6.15
+23.0 | Donovan | 6.24
+26.8 | Harrison | 6.45
+30.5 | Peacocks | 6.54
+36.3 | Tennille | 7.10
+
+@table t62s T62 Wadley Southern: Wadley - Swainsboro
+@cols 1
+@days exSun
+@start 9.30a
+@section A E
+0.0 | Wadley | 9.30
+4.6 | Greenway | 9.42
+8.3 | Blundale | 9.55
+14.2 | Dellwood | 10.13
+19.8 | Swainsboro | 10.30
+
+@table t62n T62 Wadley Southern: Wadley - Swainsboro
+@cols 2
+@days exSun
+@start 11.30a
+@section A E
+0.0 | Swainsboro | 11.30
+5.6 | Dellwood | 11.50
+11.5 | Blundale | 12.10
+15.2 | Greenway | 12.22
+19.8 | Wadley | 12.40
+
+@table t63n T63 Louisville & Wadley: Wadley - Louisville
+@cols 5
+@days exSun
+@start 2.10p
+@section A E
+0.0 | Wadley | 2.10
+4.7 | Moxley | 2.25
+6.7 | Aldreds | 2.30
+10.0 | Louisville | 2.45
+
+@table t63s T63 Louisville & Wadley: Wadley - Louisville
+@cols 6
+@days exSun
+@start 3.30p
+@section A E
+0.0 | Louisville | 3.30
+3.3 | Aldreds | 3.37
+5.3 | Moxley | 3.42
+10.0 | Wadley | 4.00
+
+@table t70s T70 Georgia & Florida: Augusta - Valdosta - Madison
+@cols 5 M17
+@days daily exSun
+@start 7.40a 5.15p
+@section A E
+0.0 | Augusta | 7.40 .
+3.0 | South Augusta | - .
+8.0 | Gracewood | 8.07 .
+10.0 | De Bruce | 8.12 .
+15.0 | Hephzibah | 8.22 .
+21.0 | Blythe | 8.35 .
+27.0 | Keysville | 8.48 .
+33.0 | St. Clair | - .
+34.0 | Torbit | 9.03 .
+37.0 | Gough | 9.08 .
+41.0 | Vidette | 9.17 .
+45.0 | Rosier | 9.25 .
+49.0 | Magruder | 9.32 .
+56.0 | Midville (Georgia & Florida) | 9.51 .
+60.0 | Stevens Crossing | 9.58 .
+62.0 | Summertown | 10.03 .
+68.0 | Modoc | 10.16 .
+73.0 | Swainsboro (Georgia & Florida) | 10.27 .
+81.0 | Wesley | 10.42 .
+85.0 | Lombard | 10.50 .
+92.0 | Pendleton | 11.06 .
+94.0 | Normantown | 11.10 .
+101.0 | Vidalia ar | 11.25 .
+101.0 | Vidalia lv | 11.30 .
+107.0 | Petross | 11.41 .
+112.0 | Alston | 11.51 .
+116.0 | Uvalda | 11.59 .
+118.0 | Charlotteville | 12.03 .
+122.0 | Orico | 12.15 .
+129.0 | Hazlehurst | 12.30 .
+134.0 | Roper | 12.40 .
+139.0 | Brooker | 12.50 .
+141.0 | Denton | 12.54 .
+149.0 | West Green | 1.08 .
+160.0 | Douglas ar | 1.30 .
+160.0 | Douglas lv | 1.35 .
+170.0 | Mora | 1.52 .
+172.0 | Oberry | 1.57 .
+177.0 | Willacoochee | 2.07 .
+182.0 | Bannockburn | 2.15 .
+188.0 | Weber | 2.25 .
+195.0 | Nashville | 2.40 .
+201.0 | Allenville | 2.50 .
+204.0 | Ray City | 2.58 .
+209.0 | Barretts | 3.07 .
+212.0 | Moody Field | 3.12 .
+215.0 | Bemiss | 3.17 .
+223.0 | Valdosta | 3.40 5.15
+225.0 | South Valdosta | . 5.20
+233.0 | Clyatteville | . 5.45
+240.0 | Pinetta | . 6.05
+251.0 | Madison (Fla.) | . 6.35
+
+@table t70n T70 Georgia & Florida: Augusta - Valdosta - Madison
+@cols 4 M18
+@days daily exSun
+@start 10.00a 11.00a
+@section A E
+0.0 | Madison (Fla.) | . 11.00
+11.0 | Pinetta | . 11.30
+18.0 | Clyatteville | . 11.50
+26.0 | South Valdosta | . 12.15
+28.0 | Valdosta | 10.00 12.20
+36.0 | Bemiss | 10.17 .
+39.0 | Moody Field | 10.23 .
+42.0 | Barretts | 10.27 .
+47.0 | Ray City | 10.36 .
+50.0 | Allenville | 10.42 .
+56.0 | Nashville | 11.00 .
+63.0 | Weber | 11.13 .
+69.0 | Bannockburn | 11.22 .
+74.0 | Willacoochee | 11.33 .
+79.0 | Oberry | 11.42 .
+81.0 | Mora | 11.47 .
+91.0 | Douglas ar | 12.05 .
+91.0 | Douglas lv | 12.10 .
+102.0 | West Green | 12.31 .
+110.0 | Denton | 12.45 .
+112.0 | Brooker | 12.50 .
+117.0 | Roper | 1.00 .
+122.0 | Hazlehurst | 1.10 .
+129.0 | Orico | 1.23 .
+133.0 | Charlotteville | 1.35 .
+135.0 | Uvalda | 1.39 .
+139.0 | Alston | 1.46 .
+144.0 | Petross | 1.54 .
+150.0 | Vidalia ar | 2.05 .
+150.0 | Vidalia lv | 2.10 .
+157.0 | Normantown | 2.24 .
+159.0 | Pendleton | 2.31 .
+166.0 | Lombard | 2.44 .
+170.0 | Wesley | 2.51 .
+178.0 | Swainsboro (Georgia & Florida) | 3.10 .
+183.0 | Modoc | 3.19 .
+189.0 | Summertown | 3.33 .
+191.0 | Stevens Crossing | 3.37 .
+195.0 | Midville (Georgia & Florida) | 3.55 .
+202.0 | Magruder | 4.11 .
+206.0 | Rosier | 4.18 .
+210.0 | Vidette | 4.26 .
+214.0 | Gough | 4.34 .
+217.0 | Torbit | 4.45 .
+218.0 | St. Clair | - .
+224.0 | Keysville | 5.02 .
+230.0 | Blythe | 5.18 .
+236.0 | Hephzibah | 5.31 .
+241.0 | De Bruce | 5.37 .
+243.0 | Gracewood | 5.40 .
+248.0 | South Augusta | - .
+251.0 | Augusta | 6.15 .
+
+@table t71s T71 Statesboro Northern (Georgia & Florida): Midville - Garfield - Summit-Graymont
+@cols M43
+@days exSun
+@start 10.01a
+@section A E
+0.0 | Midville (Georgia & Florida) | 10.01
+3.0 | Stevens Crossing | 10.10
+11.0 | Canoochee | 10.35
+17.0 | Garfield | 10.55
+24.0 | Summit-Graymont | 11.10
+
+@table t71bs T71b Statesboro Northern (Georgia & Florida): Summit-Graymont - Garfield - Statesboro
+@cols M43-b
+@days exSun
+@start 11.10a
+@section A E
+0.0 | Summit-Graymont | 11.10
+7.0 | Garfield | 11.25
+15.0 | Aaron | 11.45
+19.0 | Portal | 11.52
+33.0 | Statesboro | 12.40
+
+@table t71cn T71c Statesboro Northern (Georgia & Florida): Midville - Garfield - Statesboro
+@cols M44
+@days exSun
+@start 1.00p
+@section A E
+0.0 | Statesboro | 1.00
+14.0 | Portal | 1.50
+18.0 | Aaron | 2.01
+26.0 | Garfield | 2.30
+32.0 | Canoochee | 2.50
+40.0 | Stevens Crossing | 3.15
+43.0 | Midville (Georgia & Florida) | 3.30
+
+@table t72s T72 Georgia & Florida: Nashville - Sparks - Adel
+@cols M25
+@days exSun
+@start 3.30p
+@section A E
+0.0 | Nashville | 3.30
+7.0 | Massee | 3.55
+12.0 | Sparks | 4.15
+14.0 | Adel | 4.30
+
+@table t72n T72 Georgia & Florida: Nashville - Sparks - Adel
+@cols M26
+@days exSun
+@start 1.55p
+@section A E
+0.0 | Adel | 1.55
+2.0 | Sparks | 2.05
+7.0 | Massee | 2.22
+14.0 | Nashville | 2.50
+
+@table t72bs T72b Georgia & Florida: Adel - Sparks - Moultrie
+@cols M25-b
+@days exSun
+@start 4.30p
+@section A E
+0.0 | Adel | 4.30
+2.0 | Sparks | 4.45
+12.0 | Ellenton | 5.15
+22.0 | Kingwood | 5.45
+24.0 | Moultrie | 6.00
+
+@table t72bn T72b Georgia & Florida: Adel - Sparks - Moultrie
+@cols M26-b
+@days exSun
+@start 12.25p
+@section A E
+0.0 | Moultrie | 12.25
+2.0 | Kingwood | 12.35
+12.0 | Ellenton | 1.10
+22.0 | Sparks | 1.40
+24.0 | Adel | 1.55
+
+@table t73s T73 Columbus & Greenville: Columbus - Greenville
+@cols M15
+@days daily
+@start 7.15a
+@section A C
+0.0 | Columbus (Miss.) | 7.15
+10.0 | Stephens | 7.34
+18.0 | West Point | 8.30
+29.0 | Cedar Bluff | 8.48
+36.0 | Pheba | 9.00
+44.0 | Maben | 9.20
+47.0 | Mathiston | 9.40
+55.0 | Eupora | 10.10
+62.0 | Tomnolen | 10.22
+67.0 | Stewart | 10.32
+75.0 | Kilmichael | 10.47
+85.0 | Winona | 11.35
+93.0 | McCarley | 11.51
+97.0 | Carrollton | 12.05
+113.0 | Greenwood | 12.55
+121.0 | Itta Bena | 1.20
+125.0 | Berclair | 1.25
+133.0 | Moorhead | 1.45
+138.0 | Baird | 1.54
+142.0 | Indianola | 2.15
+147.0 | Heathman | 2.23
+149.0 | Holly Ridge | 2.28
+153.0 | Dunleith | 2.33
+156.0 | Elizabeth | 2.55
+168.0 | Greenville | 3.30
+
+@table t73n T73 Columbus & Greenville: Columbus - Greenville
+@cols M16
+@days daily
+@start 8.00a
+@section A C
+0.0 | Greenville | 8.00
+12.0 | Elizabeth | 8.40
+15.0 | Dunleith | 8.46
+19.0 | Holly Ridge | 8.51
+21.0 | Heathman | 8.57
+26.0 | Indianola | 9.25
+30.0 | Baird | 9.34
+35.0 | Moorhead | 9.50
+43.0 | Berclair | 10.06
+47.0 | Itta Bena | 10.15
+55.0 | Greenwood | 10.55
+71.0 | Carrollton | 11.35
+75.0 | McCarley | 11.51
+83.0 | Winona | 12.45
+93.0 | Kilmichael | 1.10
+101.0 | Stewart | 1.25
+106.0 | Tomnolen | 1.34
+113.0 | Eupora | 1.55
+121.0 | Mathiston | 2.20
+124.0 | Maben | 2.27
+132.0 | Pheba | 2.40
+139.0 | Cedar Bluff | 2.51
+150.0 | West Point | 3.35
+158.0 | Stephens | 3.50
+168.0 | Columbus (Miss.) | 4.20

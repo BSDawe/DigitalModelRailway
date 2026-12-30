@@ -1,0 +1,29 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 31 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=15 dir=down days="daily" kind=mixed
+#train col=c1 num=16 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Columbus, Miss.|CGA_COLUMBUS_MS",1,E,8.15a,5.20p
+10.0,"Stephens, Miss.|CGA_STEPHENS_MS",0,E,8.34a,4.50p
+18.0,"West Point, Miss.|CGA_WEST_POINT_MS",1,E,9.30a,4.35p
+29.0,"Cedar Bluff, Miss.|CGA_CEDAR_BLUFF_MS",0,E,9.48a,3.51p
+36.0,"Pheba, Miss.|CGA_PHEBA_MS",0,E,10.00a,3.40p
+44.0,"Maben, Miss.|CGA_MABEN_MS",0,E,10.20a,3.27p
+47.0,"Mathiston, Miss.|CGA_MATHISTON_MS",0,E,10.40a,3.20p
+55.0,"Eupora, Miss.|CGA_EUPORA_MS",0,E,11.10a,2.55p
+62.0,"Tomnolen, Miss.|CGA_TOMNOLEN_MS",0,E,11.22a,2.34p
+67.0,"Stewart, Miss.|CGA_STEWART_MS",0,E,11.32a,2.25p
+75.0,"Kilmichael, Miss.|CGA_KILMICHAEL_MS",0,E,11.47a,2.10p
+85.0,"Winona, Miss.|CGA_WINONA_MS",1,E,12.35p,1.45p
+93.0,"McCarley, Miss.|CGA_MCCARLEY_MS",0,E,12.51p,12.51p
+97.0,"Carrollton, Ga.|CGA_CARROLLTON_GA_2",1,E,1.05p,12.35p
+113.0,"Greenwood, Miss.|CGA_GREENWOOD_MS",1,E,1.55p,11.55a
+121.0,"Itta Bena, Miss.|CGA_ITTA_BENA_MS",0,E,2.20p,11.15a
+125.0,"Berclair, Miss.|CGA_BERCLAIR_MS",0,E,2.25p,11.06a
+133.0,"Moorhead, Miss.|CGA_MOORHEAD_MS",0,E,2.45p,10.50a
+138.0,"Baird, Miss.|CGA_BAIRD_MS",0,E,2.54p,10.34a
+142.0,"Indianola, Miss.|CGA_INDIANOLA_MS",1,E,3.15p,10.25a
+147.0,"Heathman, Miss.|CGA_HEATHMAN_MS",0,E,3.23p,9.57a
+149.0,"Holly Ridge, Miss.|CGA_HOLLY_RIDGE_MS",0,E,3.28p,9.51a
+153.0,"Dunleith, Miss.|CGA_DUNLEITH_MS",0,E,3.33p,9.46a
+156.0,"Elizabeth, Miss.|CGA_ELIZABETH_MS",0,E,3.55p,9.40a
+168.0,"Greenville, Miss.|CGA_GREENVILLE_MS",1,E,4.30p,9.00a

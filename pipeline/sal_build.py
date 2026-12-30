@@ -1,5 +1,5 @@
 """The Seaboard Air Line (Brendan's images, 30 Dec 2026; Official Guide, May 1948, pages 605 - 616) with the Macon, Dublin & Savannah, its own, and short lines: Savannah & Atlanta, Aberdeen & Rockfish (its "rail-bus" a motor train: Brendan, 30 Dec 2026), Cadiz, Smoky Mountain, Fernwood, Columbia & Gulf, Rockdale, Sandow & Southern, Alabama, Tennessee & Northern, Tennessee Railroad. Private repo scans/og1948_sal/.
-Transcribed by train in tools/sal_gen/tables1 - 3.txt, laid on lines by tools/sal_lines.py (timetables_sal/sal_*.csv, specs.json): gen.py, pts.py, make_lines.py, sal_lines.py. Track: sal_track.py (tools/sal_import.py, sal_hosts.py). The Seaboard's trains Washington - Richmond are rfp_build's. Run after rfp_build, acl_build, sou_build, cofg_build, nw_build, co_build, ln_build, ict_build (shared stations)."""
+Transcribed by train in tools/sal_gen/tables1 - 3.txt, laid on lines by tools/sal_lines.py (timetables_sal/sal_*.csv, specs.json): gen.py, pts.py, make_lines.py, sal_lines.py. Track: sal_track.py (tools/sal_import.py, sal_hosts.py). The Seaboard's trains Washington - Richmond are rfp_build's. Run after rfp_build, acl_build, sou_build, nw_build, co_build, ln_build, ict_build (shared stations)."""
 import csv, json, os, re
 import ab_lines, prr_build as P, sal_track
 from ab_lines import build, trace, report

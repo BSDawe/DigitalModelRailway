@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=44 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Statesboro, Ga.|CGA_STATESBORO_GA",1,E,1.00p
+14.0,"Portal, Ga.|CGA_PORTAL_GA",0,E,1.50p
+18.0,"Aaron, Ga.|CGA_AARON_GA",0,E,2.01p
+26.0,"Garfield, Ga.|CGA_GARFIELD_GA",0,E,2.30p
+32.0,"Canoochee, Ga.|CGA_CANOOCHEE_GA",0,E,2.50p
+40.0,"Stevens Crossing, Ga.|CGA_STEVENS_CROSSING_GA",0,E,3.15p
+44.0,"Midville, Ga.|CGA_MIDVILLE_GA",1,E,3.30p

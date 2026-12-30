@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 30 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=19 dir=down days="daily" kind=passenger name="Man O'War"
+#train col=c1 num=17 dir=down days="daily" kind=passenger name="Man O'War"
+#train col=c2 num=20 dir=up days="daily" kind=passenger name="Man O'War"
+#train col=c3 num=18 dir=up days="daily" kind=passenger name="Man O'War"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Columbus, Ga.|SOU_COLUMBUS_GA",1,E,3.20p,7.30a,2.05p,10.05p
+16.0,"Cataula, Ga.|CGA_CATAULA_GA",0,E,3.42p,7.55a,1.37p,9.37p
+23.9,"Hamilton, Ga.|CGA_HAMILTON_GA",0,E,3.56p,8.06a,1.25p,9.25p
+32.6,"Chipley, Ga.|CGA_CHIPLEY_GA",0,E,4.11p,8.20a,1.10p,9.10p
+39.6,"Durand, Ga.|CGA_DURAND_GA",0,E,4.21p,8.30a,1.00p,9.00p
+49.1,"Greenville, Ga.|CGA_GREENVILLE_GA",1,E,4.34p,8.43a,12.47p,8.47p
+62.8,"Luthersville, Ga.|CGA_LUTHERSVILLE_GA",0,E,4.55p,9.02a,12.28p,8.28p
+72.5,"Raymond, Ga.|CGA_RAYMOND_GA",0,E,5.09p,9.15a,12.15p,8.15p
+78.2,"Newnan, Ga.|CGA_NEWNAN_GA",1,E,5.25p,9.25a,12.05p,8.05p
+116.8,"Atlanta (Terminal Station), Ga.|CGA_ATLANTA_GA",1,E,6.15p,10.20a,11.10a,7.10p

@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=43 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Summit-Graymont, Ga.|CGA_SUMMIT_GRAYMONT_GA",1,E,11.10a
+7.0,"Garfield, Ga.|CGA_GARFIELD_GA",0,E,11.25a
+15.0,"Aaron, Ga.|CGA_AARON_GA",0,E,11.45a
+19.0,"Portal, Ga.|CGA_PORTAL_GA",0,E,11.52a
+33.0,"Statesboro, Ga.|CGA_STATESBORO_GA",1,E,12.40p

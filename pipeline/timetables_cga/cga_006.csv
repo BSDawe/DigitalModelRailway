@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=6 dir=down days="daily" kind=passenger
+#train col=c1 num=5 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Augusta, Ga.|SOU_AUGUSTA_GA",1,E,7.50a,11.50p
+20.7,"McBean, Ga.|CGA_MCBEAN_GA",0,E,8.25a,11.10p
+33.1,"Waynesboro, Ga.|CGA_WAYNESBORO_GA",1,E,8.45a,10.50p
+43.2,"Munnerlyn, Ga.|CGA_MUNNERLYN_GA",0,E,8.59a,10.33p
+46.3,"Perkins, Ga.|CGA_PERKINS_GA",0,E,9.04a,10.28p
+53.9,"Millen, Ga.|CGA_MILLEN_GA",1,E,ar 9.15a / lv 9.21a,ar 10.00p / lv 10.15p
+66.3,"Rocky Ford, Ga.|CGA_ROCKY_FORD_GA",1,E,9.46a,9.43p
+71.2,"Ogeechee, Ga.|CGA_OGEECHEE_GA",0,E,9.56a,9.36p
+75.4,"Dover, Ga.|CGA_DOVER_GA",0,E,10.05a,9.30p
+82.7,"Halcyondale, Ga.|CGA_HALCYONDALE_GA",0,E,10.15a,9.18p
+86.8,"Oliver, Ga.|CGA_OLIVER_GA",0,E,10.21a,9.12p
+92.3,"Egypt, Ga.|CGA_EGYPT_GA",0,E,10.28a,9.04p
+102.4,"Guyton, Ga.|CGA_GUYTON_GA",0,E,10.42a,8.48p
+106.6,"Marlow, Ga.|CGA_MARLOW_GA",0,E,10.48a,8.41p
+115.7,"Meldrim, Ga.|CGA_MELDRIM_GA",0,E,10.59a,8.29p
+120.3,"Bloomingdale, Ga.|CGA_BLOOMINGDALE_GA",1,E,11.06a,8.22p
+123.5,"Pooler, Ga.|CGA_POOLER_GA",1,E,11.11a,8.16p
+132.7,"Savannah, Ga.|CGA_SAVANNAH_GA",1,E,11.30a,8.00p

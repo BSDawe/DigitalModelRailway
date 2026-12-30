@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 27 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t60n_1x num= dir=down days="ex Sun" kind=passenger
+#train col=t60s_2x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t60n_1x,t60s_2x
+0.0,"Rocky Ford, Ga.|CGA_ROCKY_FORD_GA",1,E,9.45a,8.45a
+14.7,"Sylvania, Ga.|CGA_SYLVANIA_GA",1,E,11.00a,8.00a

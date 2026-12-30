@@ -1,0 +1,3132 @@
+{
+"lines": [
+{
+"key": "cga_001",
+"road": "cofg",
+"ends": [
+"Atlanta (Terminal Station)",
+"Savannah"
+],
+"src": [
+"t01"
+],
+"n": 14
+},
+{
+"key": "cga_002",
+"road": "cofg",
+"ends": [
+"Birmingham",
+"Macon (Terminal Station)"
+],
+"src": [
+"t03",
+"t04"
+],
+"n": 4
+},
+{
+"key": "cga_003",
+"road": "gaf",
+"ends": [
+"Augusta",
+"Valdosta"
+],
+"src": [
+"t70"
+],
+"n": 2
+},
+{
+"key": "cga_004",
+"road": "cofg",
+"ends": [
+"Birmingham",
+"Albany"
+],
+"src": [
+"t03"
+],
+"n": 4
+},
+{
+"key": "cga_005",
+"road": "cofg",
+"ends": [
+"Griffin",
+"Chattanooga"
+],
+"src": [
+"t07"
+],
+"n": 2
+},
+{
+"key": "cga_006",
+"road": "cofg",
+"ends": [
+"Augusta",
+"Savannah"
+],
+"src": [
+"t01",
+"t14"
+],
+"n": 2
+},
+{
+"key": "cga_028",
+"road": "cofg",
+"ends": [
+"Columbus",
+"Andalusia"
+],
+"src": [
+"t06"
+],
+"n": 2
+},
+{
+"key": "cga_008",
+"road": "cofg",
+"ends": [
+"Macon (Terminal Station)",
+"Dothan"
+],
+"src": [
+"t02"
+],
+"n": 10
+},
+{
+"key": "cga_009",
+"road": "cofg",
+"ends": [
+"Smithville",
+"Montgomery"
+],
+"src": [
+"t05"
+],
+"n": 4
+},
+{
+"key": "cga_031",
+"road": "cgr",
+"ends": [
+"Columbus",
+"Greenville"
+],
+"src": [
+"t73"
+],
+"n": 2
+},
+{
+"key": "cga_011",
+"road": "cofg",
+"ends": [
+"Gordon",
+"Porterdale"
+],
+"src": [
+"t09"
+],
+"n": 2
+},
+{
+"key": "cga_012",
+"road": "cofg",
+"ends": [
+"Macon (Terminal Station)",
+"Athens"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "cga_030",
+"road": "cofg",
+"ends": [
+"Columbus",
+"Atlanta (Terminal Station)"
+],
+"src": [
+"t08"
+],
+"n": 4
+},
+{
+"key": "cga_014",
+"road": "wrt",
+"ends": [
+"Tennille",
+"Dublin"
+],
+"src": [
+"t61"
+],
+"n": 2
+},
+{
+"key": "cga_015",
+"road": "cofg",
+"ends": [
+"Opelika",
+"Roanoke"
+],
+"src": [
+"t13"
+],
+"n": 2
+},
+{
+"key": "cga_016",
+"road": "cofg",
+"ends": [
+"Eufaula",
+"Ozark"
+],
+"src": [
+"t10"
+],
+"n": 2
+},
+{
+"key": "cga_017",
+"road": "gaf",
+"ends": [
+"Statesboro",
+"Midville"
+],
+"src": [
+"t71c"
+],
+"n": 1
+},
+{
+"key": "cga_018",
+"road": "cofg",
+"ends": [
+"Cuthbert",
+"Fort Gaines"
+],
+"src": [
+"t16"
+],
+"n": 2
+},
+{
+"key": "cga_019",
+"road": "cofg",
+"ends": [
+"Dothan",
+"Hartford"
+],
+"src": [
+"t02b"
+],
+"n": 2
+},
+{
+"key": "cga_020",
+"road": "wads",
+"ends": [
+"Wadley",
+"Swainsboro"
+],
+"src": [
+"t62"
+],
+"n": 2
+},
+{
+"key": "cga_021",
+"road": "gaf",
+"ends": [
+"Valdosta",
+"Madison"
+],
+"src": [
+"t70"
+],
+"n": 2
+},
+{
+"key": "cga_022",
+"road": "gaf",
+"ends": [
+"Midville",
+"Summit-Graymont"
+],
+"src": [
+"t71"
+],
+"n": 1
+},
+{
+"key": "cga_023",
+"road": "gaf",
+"ends": [
+"Summit-Graymont",
+"Statesboro"
+],
+"src": [
+"t71b"
+],
+"n": 1
+},
+{
+"key": "cga_024",
+"road": "gaf",
+"ends": [
+"Adel",
+"Moultrie"
+],
+"src": [
+"t72b"
+],
+"n": 2
+},
+{
+"key": "cga_025",
+"road": "lwad",
+"ends": [
+"Wadley",
+"Louisville"
+],
+"src": [
+"t63"
+],
+"n": 2
+},
+{
+"key": "cga_026",
+"road": "gaf",
+"ends": [
+"Nashville",
+"Adel"
+],
+"src": [
+"t72"
+],
+"n": 2
+},
+{
+"key": "cga_027",
+"road": "sylc",
+"ends": [
+"Rocky Ford",
+"Sylvania"
+],
+"src": [
+"t60"
+],
+"n": 2
+}
+],
+"stations": {
+"CGA_ATLANTA_GA": {
+"name": "Atlanta (Terminal Station), Ga.",
+"p": [
+-84.397529,
+33.753066
+]
+},
+"CGA_FORT_MCPHERSON_GA": {
+"name": "Fort McPherson, Ga.",
+"p": [
+-84.426651,
+33.711861
+]
+},
+"CGA_EAST_POINT_GA": {
+"name": "East Point, Ga.",
+"p": [
+-84.439594,
+33.679744
+]
+},
+"CGA_HAPEVILLE_GA": {
+"name": "Hapeville, Ga.",
+"p": [
+-84.412362,
+33.660654
+]
+},
+"CGA_FOREST_PARK_GA": {
+"name": "Forest Park, Ga.",
+"p": [
+-84.369162,
+33.621917
+]
+},
+"CGA_MORROW_GA": {
+"name": "Morrow, Ga.",
+"p": [
+-84.338654,
+33.585078
+]
+},
+"CGA_JONESBORO_GA": {
+"name": "Jonesboro, Ga.",
+"p": [
+-84.3544,
+33.52164
+]
+},
+"CGA_LOVEJOY_GA": {
+"name": "Lovejoy, Ga.",
+"p": [
+-84.314364,
+33.436456
+]
+},
+"CGA_HAMPTON_GA": {
+"name": "Hampton, Ga.",
+"p": [
+-84.283755,
+33.38397
+]
+},
+"CGA_SUNNYSIDE_GA": {
+"name": "Sunnyside, Ga.",
+"p": [
+-84.290927,
+33.342593
+]
+},
+"CGA_EXPERIMENT_GA": {
+"name": "Experiment, Ga.",
+"p": [
+-84.281627,
+33.265353
+]
+},
+"CGA_GRIFFIN_GA": {
+"name": "Griffin, Ga.",
+"p": [
+-84.263819,
+33.250373
+]
+},
+"CGA_ORCHARD_HILL_GA": {
+"name": "Orchard Hill, Ga.",
+"p": [
+-84.211443,
+33.18639
+]
+},
+"CGA_MILNER_GA": {
+"name": "Milner, Ga.",
+"p": [
+-84.196653,
+33.116388
+]
+},
+"CGA_BARNESVILLE_GA": {
+"name": "Barnesville, Ga.",
+"p": [
+-84.156159,
+33.054998
+]
+},
+"CGA_GOGGINS_GA": {
+"name": "Goggins, Ga.",
+"p": [
+-84.094174,
+33.076179
+]
+},
+"CGA_COLLIER_GA": {
+"name": "Collier, Ga.",
+"p": [
+-84.013358,
+33.04716
+]
+},
+"CGA_FORSYTH_GA": {
+"name": "Forsyth, Ga.",
+"p": [
+-83.936677,
+33.037034
+]
+},
+"CGA_SMARR_GA": {
+"name": "Smarr, Ga.",
+"p": [
+-83.880675,
+32.984411
+]
+},
+"CGA_BOLINGBROKE_GA": {
+"name": "Bolingbroke, Ga.",
+"p": [
+-83.803338,
+32.949818
+]
+},
+"CGA_LORANE_GA": {
+"name": "Lorane, Ga.",
+"p": [
+-83.778117,
+32.915629
+]
+},
+"CGA_MACON_GA": {
+"name": "Macon (Terminal Station), Ga.",
+"p": [
+-83.62531,
+32.829917
+]
+},
+"CGA_GRISWOLD_GA": {
+"name": "Griswold, Ga.",
+"p": [
+-83.491615,
+32.871475
+]
+},
+"CGA_LEWISTON_GA": {
+"name": "Lewiston, Ga.",
+"p": [
+-83.403396,
+32.89654
+]
+},
+"CGA_GORDON_GA": {
+"name": "Gordon, Ga.",
+"p": [
+-83.332318,
+32.882058
+]
+},
+"CGA_MCINTYRE_GA": {
+"name": "McIntyre, Ga.",
+"p": [
+-83.190985,
+32.846374
+]
+},
+"CGA_TOOMSBORO_GA": {
+"name": "Toomsboro, Ga.",
+"p": [
+-83.078639,
+32.826489
+]
+},
+"CGA_OCONEE_GA": {
+"name": "Oconee, Ga.",
+"p": [
+-82.953312,
+32.857094
+]
+},
+"CGA_TENNILLE_GA": {
+"name": "Tennille, Ga.",
+"p": [
+-82.811976,
+32.935849
+]
+},
+"CGA_DAVISBORO_GA": {
+"name": "Davisboro, Ga.",
+"p": [
+-82.608753,
+32.978003
+]
+},
+"CGA_BARTOW_GA": {
+"name": "Bartow, Ga.",
+"p": [
+-82.473595,
+32.87796
+]
+},
+"CGA_WADLEY_GA": {
+"name": "Wadley, Ga.",
+"p": [
+-82.408508,
+32.867798
+]
+},
+"CGA_MIDVILLE_GA": {
+"name": "Midville, Ga.",
+"p": [
+-82.235974,
+32.817557
+]
+},
+"CGA_HERNDON_GA": {
+"name": "Herndon, Ga.",
+"p": [
+-82.129324,
+32.820593
+]
+},
+"CGA_ROGERS_GA": {
+"name": "Rogers, Ga.",
+"p": [
+-82.071828,
+32.819548
+]
+},
+"CGA_MILLEN_GA": {
+"name": "Millen, Ga.",
+"p": [
+-81.945577,
+32.804699
+]
+},
+"CGA_PARAMORE_GA": {
+"name": "Paramore, Ga.",
+"p": [
+-81.891715,
+32.760962
+]
+},
+"CGA_SCARBORO_GA": {
+"name": "Scarboro, Ga.",
+"p": [
+-81.875204,
+32.713933
+]
+},
+"CGA_ROCKY_FORD_GA": {
+"name": "Rocky Ford, Ga.",
+"p": [
+-81.830616,
+32.664488
+]
+},
+"CGA_OGEECHEE_GA": {
+"name": "Ogeechee, Ga.",
+"p": [
+-81.766397,
+32.620334
+]
+},
+"CGA_DOVER_GA": {
+"name": "Dover, Ga.",
+"p": [
+-81.715895,
+32.577848
+]
+},
+"CGA_HALCYONDALE_GA": {
+"name": "Halcyondale, Ga.",
+"p": [
+-81.601262,
+32.53938
+]
+},
+"CGA_OLIVER_GA": {
+"name": "Oliver, Ga.",
+"p": [
+-81.535137,
+32.522309
+]
+},
+"CGA_EGYPT_GA": {
+"name": "Egypt, Ga.",
+"p": [
+-81.475635,
+32.463848
+]
+},
+"CGA_TUSCULUM_GA": {
+"name": "Tusculum, Ga.",
+"p": [
+-81.433155,
+32.396718
+]
+},
+"CGA_GUYTON_GA": {
+"name": "Guyton, Ga.",
+"p": [
+-81.394934,
+32.335527
+]
+},
+"CGA_PINEORA_GA": {
+"name": "Pineora, Ga.",
+"p": [
+-81.391564,
+32.294707
+]
+},
+"CGA_MARLOW_GA": {
+"name": "Marlow, Ga.",
+"p": [
+-81.391229,
+32.273693
+]
+},
+"CGA_MELDRIM_GA": {
+"name": "Meldrim, Ga.",
+"p": [
+-81.378239,
+32.143507
+]
+},
+"CGA_BLOOMINGDALE_GA": {
+"name": "Bloomingdale, Ga.",
+"p": [
+-81.300017,
+32.128388
+]
+},
+"CGA_POOLER_GA": {
+"name": "Pooler, Ga.",
+"p": [
+-81.248389,
+32.114945
+]
+},
+"CGA_CENTRAL_JUNCTION_GA": {
+"name": "Central Junction, Ga.",
+"p": [
+-81.154819,
+32.090644
+]
+},
+"CGA_SAVANNAH_GA": {
+"name": "Savannah, Ga.",
+"p": [
+-81.099408,
+32.076125
+]
+},
+"CGA_LAWTON_GA": {
+"name": "Lawton, Ga.",
+"p": [
+-81.946778,
+32.878386
+]
+},
+"CGA_PERKINS_GA": {
+"name": "Perkins, Ga.",
+"p": [
+-81.953737,
+32.911851
+]
+},
+"CGA_MUNNERLYN_GA": {
+"name": "Munnerlyn, Ga.",
+"p": [
+-81.962727,
+32.954546
+]
+},
+"CGA_IDLEWOOD_GA": {
+"name": "Idlewood, Ga.",
+"p": [
+-81.975935,
+33.015707
+]
+},
+"CGA_WAYNESBORO_GA": {
+"name": "Waynesboro, Ga.",
+"p": [
+-82.011065,
+33.090748
+]
+},
+"CGA_GREENS_CUT_GA": {
+"name": "Green's Cut, Ga.",
+"p": [
+-81.980699,
+33.173151
+]
+},
+"CGA_MCBEAN_GA": {
+"name": "McBean, Ga.",
+"p": [
+-81.951405,
+33.243055
+]
+},
+"CGA_NIXON_GA": {
+"name": "Nixon, Ga.",
+"p": [
+-81.954902,
+33.335816
+]
+},
+"SOU_AUGUSTA_GA": {
+"name": "Augusta, Ga.",
+"p": [
+-81.962661,
+33.472
+]
+},
+"CGA_WALDEN_GA": {
+"name": "Walden, Ga.",
+"p": [
+-83.666835,
+32.706584
+]
+},
+"CGA_BYRON_GA": {
+"name": "Byron, Ga.",
+"p": [
+-83.759212,
+32.653966
+]
+},
+"CGA_FORT_VALLEY_GA": {
+"name": "Fort Valley, Ga.",
+"p": [
+-83.886153,
+32.551968
+]
+},
+"CGA_MARSHALLVILLE_GA": {
+"name": "Marshallville, Ga.",
+"p": [
+-83.940597,
+32.456699
+]
+},
+"CGA_WINCHESTER_GA": {
+"name": "Winchester, Ga.",
+"p": [
+-83.956994,
+32.421181
+]
+},
+"CGA_MONTEZUMA_GA": {
+"name": "Montezuma, Ga.",
+"p": [
+-84.025096,
+32.303326
+]
+},
+"CGA_OGLETHORPE_GA": {
+"name": "Oglethorpe, Ga.",
+"p": [
+-84.052255,
+32.295573
+]
+},
+"CGA_ANDERSONVILLE_GA": {
+"name": "Andersonville, Ga.",
+"p": [
+-84.139012,
+32.195448
+]
+},
+"CGA_AMERICUS_GA": {
+"name": "Americus, Ga.",
+"p": [
+-84.2373,
+32.076286
+]
+},
+"CGA_SMITHVILLE_GA": {
+"name": "Smithville, Ga.",
+"p": [
+-84.251654,
+31.900203
+]
+},
+"CGA_NEYAMI_GA": {
+"name": "Neyami, Ga.",
+"p": [
+-84.213897,
+31.82096
+]
+},
+"CGA_LEESBURG_GA": {
+"name": "Leesburg, Ga.",
+"p": [
+-84.171634,
+31.731751
+]
+},
+"CGA_FORRESTER_GA": {
+"name": "Forrester, Ga.",
+"p": [
+-84.163184,
+31.652856
+]
+},
+"CGA_ALBANY_GA": {
+"name": "Albany, Ga.",
+"p": [
+-84.152424,
+31.58151
+]
+},
+"CGA_WALKER_GA": {
+"name": "Walker, Ga.",
+"p": [
+-84.322956,
+31.538283
+]
+},
+"CGA_HOLT_GA": {
+"name": "Holt, Ga.",
+"p": [
+-84.451346,
+31.502101
+]
+},
+"CGA_LEARY_GA": {
+"name": "Leary, Ga.",
+"p": [
+-84.513898,
+31.484475
+]
+},
+"CGA_ARLINGTON_GA": {
+"name": "Arlington, Ga.",
+"p": [
+-84.724962,
+31.438126
+]
+},
+"CGA_BANCROFT_GA": {
+"name": "Bancroft, Ga.",
+"p": [
+-84.837251,
+31.415557
+]
+},
+"CGA_BLAKELY_GA": {
+"name": "Blakely, Ga.",
+"p": [
+-84.935864,
+31.381653
+]
+},
+"CGA_HILTON_GA": {
+"name": "Hilton, Ga.",
+"p": [
+-85.069077,
+31.286259
+]
+},
+"CGA_COLUMBIA_AL": {
+"name": "Columbia, Ala.",
+"p": [
+-85.107747,
+31.287362
+]
+},
+"CGA_WEBB_AL": {
+"name": "Webb, Ala.",
+"p": [
+-85.272706,
+31.260394
+]
+},
+"ASAB_DOTHAN_ALA": {
+"name": "Dothan, Ala.",
+"p": [
+-85.37411,
+31.231398
+]
+},
+"CGA_DOTHAN_AL": {
+"name": "Dothan, Ala.",
+"p": [
+-85.39007,
+31.223074
+]
+},
+"CGA_TAYLOR_AL": {
+"name": "Taylor, Ala.",
+"p": [
+-85.467047,
+31.163982
+]
+},
+"CGA_MALVERN_AL": {
+"name": "Malvern, Ala.",
+"p": [
+-85.518163,
+31.137403
+]
+},
+"CGA_SLOCOMB_AL": {
+"name": "Slocomb, Ala.",
+"p": [
+-85.592941,
+31.105638
+]
+},
+"CGA_HARTFORD_AL": {
+"name": "Hartford, Ala.",
+"p": [
+-85.693836,
+31.104751
+]
+},
+"SOU_BIRMINGHAM_AL": {
+"name": "Birmingham, Ala.",
+"p": [
+-86.798216,
+33.5222
+]
+},
+"CGA_IRONDALE_AL": {
+"name": "Irondale, Ala.",
+"p": [
+-86.707699,
+33.538311
+]
+},
+"CGA_WEEMS_AL": {
+"name": "Weems, Ala.",
+"p": [
+-86.664251,
+33.556394
+]
+},
+"CGA_MCCOMBS_AL": {
+"name": "McCombs, Ala.",
+"p": [
+-86.617993,
+33.562749
+]
+},
+"CGA_LEEDS_AL": {
+"name": "Leeds, Ala.",
+"p": [
+-86.543831,
+33.548399
+]
+},
+"CGA_VANDIVER_AL": {
+"name": "Vandiver, Ala.",
+"p": [
+-86.513139,
+33.469983
+]
+},
+"CGA_STERRETT_AL": {
+"name": "Sterrett, Ala.",
+"p": [
+-86.479997,
+33.447567
+]
+},
+"CGA_CALCIS_AL": {
+"name": "Calcis, Ala.",
+"p": [
+-86.434705,
+33.42649
+]
+},
+"CGA_VINCENT_AL": {
+"name": "Vincent, Ala.",
+"p": [
+-86.411951,
+33.384656
+]
+},
+"CGA_CHILDERSBURG_AL": {
+"name": "Childersburg, Ala.",
+"p": [
+-86.35366,
+33.279583
+]
+},
+"CGA_LIPSY_AL": {
+"name": "Lipsy, Ala.",
+"p": [
+-86.289778,
+33.220604
+]
+},
+"CGA_SYLACAUGA_AL": {
+"name": "Sylacauga, Ala.",
+"p": [
+-86.251061,
+33.174062
+]
+},
+"CGA_TRAMMELLS_AL": {
+"name": "Trammells, Ala.",
+"p": [
+-86.199246,
+33.123174
+]
+},
+"CGA_HOLLINS_AL": {
+"name": "Hollins, Ala.",
+"p": [
+-86.144178,
+33.11786
+]
+},
+"CGA_PARKDALE_AL": {
+"name": "Parkdale, Ala.",
+"p": [
+-86.111555,
+33.096985
+]
+},
+"CGA_GOODWATER_AL": {
+"name": "Goodwater, Ala.",
+"p": [
+-86.052707,
+33.065409
+]
+},
+"CGA_SOLEO_AL": {
+"name": "Soleo, Ala.",
+"p": [
+-86.034705,
+33.015851
+]
+},
+"CGA_KELLYTON_AL": {
+"name": "Kellyton, Ala.",
+"p": [
+-86.032111,
+32.980173
+]
+},
+"CGA_ALEXANDER_CITY_AL": {
+"name": "Alexander City, Ala.",
+"p": [
+-85.954217,
+32.944458
+]
+},
+"CGA_JACKSONS_GAP_AL": {
+"name": "Jackson's Gap, Ala.",
+"p": [
+-85.816221,
+32.881252
+]
+},
+"CGA_NORTH_DADEVILLE_AL": {
+"name": "North Dadeville, Ala.",
+"p": [
+-85.757003,
+32.844687
+]
+},
+"CGA_DADEVILLE_AL": {
+"name": "Dadeville, Ala.",
+"p": [
+-85.757359,
+32.835452
+]
+},
+"CGA_CAMP_HILL_AL": {
+"name": "Camp Hill, Ala.",
+"p": [
+-85.66038,
+32.812823
+]
+},
+"CGA_WAVERLY_AL": {
+"name": "Waverly, Ala.",
+"p": [
+-85.578174,
+32.74786
+]
+},
+"CGA_GOLD_RIDGE_AL": {
+"name": "Gold Ridge, Ala.",
+"p": [
+-85.516303,
+32.727203
+]
+},
+"CGA_NORTH_AUBURN_AL": {
+"name": "North Auburn, Ala.",
+"p": [
+-85.456495,
+32.670481
+]
+},
+"CGA_OPELIKA_AL": {
+"name": "Opelika, Ala.",
+"p": [
+-85.382385,
+32.645026
+]
+},
+"CGA_CHEWACLA_AL": {
+"name": "Chewacla, Ala.",
+"p": [
+-85.288388,
+32.622956
+]
+},
+"CGA_SALEM_AL": {
+"name": "Salem, Ala.",
+"p": [
+-85.2389,
+32.597246
+]
+},
+"CGA_BLEECKER_AL": {
+"name": "Bleecker, Ala.",
+"p": [
+-85.166532,
+32.579996
+]
+},
+"CGA_SMITHS_AL": {
+"name": "Smith's, Ala.",
+"p": [
+-85.095145,
+32.537348
+]
+},
+"CGA_PHENIX_CITY_AL": {
+"name": "Phenix City, Ala.",
+"p": [
+-85.011495,
+32.478081
+]
+},
+"SOU_COLUMBUS_GA": {
+"name": "Columbus, Ga.",
+"p": [
+-84.984056,
+32.469507
+]
+},
+"CGA_FT_BENNING_JUNCTION_GA": {
+"name": "Ft. Benning Junction, Ga.",
+"p": [
+-84.934949,
+32.437555
+]
+},
+"CGA_SAND_HILL_GA": {
+"name": "Sand Hill, Ga.",
+"p": [
+-84.892481,
+32.409627
+]
+},
+"CGA_OCHILLEE_GA": {
+"name": "Ochillee, Ga.",
+"p": [
+-84.844991,
+32.396026
+]
+},
+"CGA_CENTRAL_SPRINGS_GA": {
+"name": "Central Springs, Ga.",
+"p": [
+-84.813728,
+32.364096
+]
+},
+"CGA_BUENA_VISTA_GA": {
+"name": "Buena Vista, Ga.",
+"p": [
+-84.516044,
+32.315867
+]
+},
+"CGA_PUTNAM_GA": {
+"name": "Putnam, Ga.",
+"p": [
+-84.421321,
+32.260199
+]
+},
+"CGA_ELLAVILLE_GA": {
+"name": "Ellaville, Ga.",
+"p": [
+-84.306084,
+32.237842
+]
+},
+"CGA_MUSCOGEE_GA": {
+"name": "Muscogee, Ga.",
+"p": [
+-84.95158,
+32.451725
+]
+},
+"CGA_SCHATULGA_GA": {
+"name": "Schatulga, Ga.",
+"p": [
+-84.86886,
+32.515731
+]
+},
+"CGA_UPATOI_GA": {
+"name": "Upatoi, Ga.",
+"p": [
+-84.741471,
+32.547537
+]
+},
+"CGA_BOX_SPRINGS_GA": {
+"name": "Box Springs, Ga.",
+"p": [
+-84.66281,
+32.531835
+]
+},
+"CGA_JUNIPER_GA": {
+"name": "Juniper, Ga.",
+"p": [
+-84.606375,
+32.547647
+]
+},
+"CGA_GENEVA_GA": {
+"name": "Geneva, Ga.",
+"p": [
+-84.553908,
+32.577557
+]
+},
+"CGA_JUNCTION_CITY_GA": {
+"name": "Junction City, Ga.",
+"p": [
+-84.463042,
+32.606402
+]
+},
+"CGA_HOWARD_GA": {
+"name": "Howard, Ga.",
+"p": [
+-84.386706,
+32.59755
+]
+},
+"CGA_MIZELL_GA": {
+"name": "Mizell, Ga.",
+"p": [
+-84.309292,
+32.577333
+]
+},
+"CGA_BUTLER_GA": {
+"name": "Butler, Ga.",
+"p": [
+-84.237391,
+32.55857
+]
+},
+"CGA_REYNOLDS_GA": {
+"name": "Reynolds, Ga.",
+"p": [
+-84.095553,
+32.560388
+]
+},
+"CGA_NAKOMIS_GA": {
+"name": "Nakomis, Ga.",
+"p": [
+-83.999859,
+32.549907
+]
+},
+"CGA_POWERSVILLE_GA": {
+"name": "Powersville, Ga.",
+"p": [
+-83.794172,
+32.603151
+]
+},
+"CGA_ECHECONNEE_GA": {
+"name": "Echeconnee, Ga.",
+"p": [
+-83.714406,
+32.685779
+]
+},
+"CGA_RUTLAND_GA": {
+"name": "Rutland, Ga.",
+"p": [
+-83.658992,
+32.740955
+]
+},
+"CGA_BRONWOOD_GA": {
+"name": "Bronwood, Ga.",
+"p": [
+-84.365365,
+31.831369
+]
+},
+"CGA_DAWSON_GA": {
+"name": "Dawson, Ga.",
+"p": [
+-84.450517,
+31.778806
+]
+},
+"CGA_GRAVES_GA": {
+"name": "Graves, Ga.",
+"p": [
+-84.515869,
+31.769307
+]
+},
+"CGA_SHELLMAN_GA": {
+"name": "Shellman, Ga.",
+"p": [
+-84.614886,
+31.757019
+]
+},
+"CGA_CUTHBERT_GA": {
+"name": "Cuthbert, Ga.",
+"p": [
+-84.791126,
+31.767692
+]
+},
+"CGA_SPRINGVALE_GA": {
+"name": "Springvale, Ga.",
+"p": [
+-84.893496,
+31.801764
+]
+},
+"CGA_MORRIS_GA": {
+"name": "Morris, Ga.",
+"p": [
+-84.949125,
+31.793329
+]
+},
+"CGA_HATCHER_GA": {
+"name": "Hatcher, Ga.",
+"p": [
+-85.014025,
+31.814839
+]
+},
+"CGA_GEORGETOWN_GA": {
+"name": "Georgetown, Ga.",
+"p": [
+-85.110112,
+31.881003
+]
+},
+"CGA_EUFAULA_AL": {
+"name": "Eufaula, Ala.",
+"p": [
+-85.14519,
+31.89013
+]
+},
+"CGA_LUGO_AL": {
+"name": "Lugo, Ala.",
+"p": [
+-85.208612,
+31.96084
+]
+},
+"CGA_BATESVILLE_AL": {
+"name": "Batesville, Ala.",
+"p": [
+-85.307168,
+32.009539
+]
+},
+"CGA_COMER_AL": {
+"name": "Comer, Ala.",
+"p": [
+-85.380081,
+32.029963
+]
+},
+"CGA_MIDWAY_AL": {
+"name": "Midway, Ala.",
+"p": [
+-85.521782,
+32.070188
+]
+},
+"CGA_THREE_NOTCH_AL": {
+"name": "Three-Notch, Ala.",
+"p": [
+-85.580893,
+32.105501
+]
+},
+"CGA_UNION_SPRINGS_AL": {
+"name": "Union Springs, Ala.",
+"p": [
+-85.716902,
+32.140361
+]
+},
+"CGA_THOMPSON_AL": {
+"name": "Thompson, Ala.",
+"p": [
+-85.825894,
+32.192287
+]
+},
+"CGA_FITZPATRICK_AL": {
+"name": "Fitzpatrick, Ala.",
+"p": [
+-85.89094,
+32.223729
+]
+},
+"CGA_MITCHELL_AL": {
+"name": "Mitchell, Ala.",
+"p": [
+-85.937291,
+32.245888
+]
+},
+"CGA_MATHEWS_AL": {
+"name": "Mathews, Ala.",
+"p": [
+-86.00386,
+32.265478
+]
+},
+"CGA_PIKE_ROAD_AL": {
+"name": "Pike Road, Ala.",
+"p": [
+-86.102509,
+32.28198
+]
+},
+"CGA_PERRYS_MILL_AL": {
+"name": "Perry's Mill, Ala.",
+"p": [
+-86.159718,
+32.291512
+]
+},
+"CGA_BARACHIAS_AL": {
+"name": "Barachias, Ala.",
+"p": [
+-86.194643,
+32.297408
+]
+},
+"LN_MONTGOMERY_AL": {
+"name": "Montgomery, Ala.",
+"p": [
+-86.314283,
+32.380886
+]
+},
+"CGA_COLUMBUS_BROAD_STREET_STATION_GA": {
+"name": "Columbus (Broad Street Station), Ga.",
+"p": [
+-84.993496,
+32.462928
+]
+},
+"CGA_GIRARD_AL": {
+"name": "Girard, Ala.",
+"p": [
+-84.999437,
+32.460798
+]
+},
+"CGA_BRICK_YARD_AL": {
+"name": "Brick Yard, Ala.",
+"p": [
+-85.009344,
+32.398034
+]
+},
+"CGA_FORT_MITCHELL_AL": {
+"name": "Fort Mitchell, Ala.",
+"p": [
+-85.019172,
+32.342935
+]
+},
+"CGA_LATO_AL": {
+"name": "Lato, Ala.",
+"p": [
+-85.094912,
+32.323186
+]
+},
+"CGA_SEALE_AL": {
+"name": "Seale, Ala.",
+"p": [
+-85.166528,
+32.29814
+]
+},
+"CGA_HATCHECHUBBEE_AL": {
+"name": "Hatchechubbee, Ala.",
+"p": [
+-85.275571,
+32.270196
+]
+},
+"CGA_HURTSBORO_AL": {
+"name": "Hurtsboro, Ala.",
+"p": [
+-85.415201,
+32.240013
+]
+},
+"CGA_GUERRYTON_AL": {
+"name": "Guerryton, Ala.",
+"p": [
+-85.504574,
+32.220225
+]
+},
+"CGA_SUSPENSION_AL": {
+"name": "Suspension, Ala.",
+"p": [
+-85.590029,
+32.19534
+]
+},
+"CGA_PEACHBURG_AL": {
+"name": "Peachburg, Ala.",
+"p": [
+-85.625806,
+32.160247
+]
+},
+"CGA_INVERNESS_AL": {
+"name": "Inverness, Ala.",
+"p": [
+-85.74457,
+32.014437
+]
+},
+"CGA_BOSWELL_AL": {
+"name": "Boswell, Ala.",
+"p": [
+-85.785876,
+31.976068
+]
+},
+"CGA_EZEL_AL": {
+"name": "Ezel, Ala.",
+"p": [
+-85.865512,
+31.926804
+]
+},
+"CGA_TROY_AL": {
+"name": "Troy, Ala.",
+"p": [
+-85.969827,
+31.80841
+]
+},
+"CGA_ALRED_AL": {
+"name": "Alred, Ala.",
+"p": [
+-85.99595,
+31.779241
+]
+},
+"CGA_HALLSVILLE_AL": {
+"name": "Hallsville, Ala.",
+"p": [
+-86.094428,
+31.757222
+]
+},
+"CGA_GOSHEN_AL": {
+"name": "Goshen, Ala.",
+"p": [
+-86.121397,
+31.720118
+]
+},
+"CGA_GLENWOOD_AL": {
+"name": "Glenwood, Ala.",
+"p": [
+-86.171268,
+31.664356
+]
+},
+"CGA_MARICOPA_AL": {
+"name": "Maricopa, Ala.",
+"p": [
+-86.210811,
+31.595661
+]
+},
+"CGA_BRANTLEY_AL": {
+"name": "Brantley, Ala.",
+"p": [
+-86.256227,
+31.581337
+]
+},
+"CGA_DOZIER_AL": {
+"name": "Dozier, Ala.",
+"p": [
+-86.36476,
+31.491251
+]
+},
+"CGA_SEARIGHT_AL": {
+"name": "Searight, Ala.",
+"p": [
+-86.392965,
+31.470275
+]
+},
+"CGA_GANTT_AL": {
+"name": "Gantt, Ala.",
+"p": [
+-86.484841,
+31.407035
+]
+},
+"CGA_ANDALUSIA_AL": {
+"name": "Andalusia, Ala.",
+"p": [
+-86.481002,
+31.306945
+]
+},
+"CGA_RIO_GA": {
+"name": "Rio, Ga.",
+"p": [
+-84.38288,
+33.28072
+]
+},
+"CGA_VAUGHN_GA": {
+"name": "Vaughn, Ga.",
+"p": [
+-84.391789,
+33.282006
+]
+},
+"CGA_BROOKS_GA": {
+"name": "Brooks, Ga.",
+"p": [
+-84.459169,
+33.290915
+]
+},
+"CGA_SENOIA_GA": {
+"name": "Senoia, Ga.",
+"p": [
+-84.55506,
+33.299875
+]
+},
+"CGA_TURIN_GA": {
+"name": "Turin, Ga.",
+"p": [
+-84.63495,
+33.325925
+]
+},
+"CGA_SHARPSBORO_GA": {
+"name": "Sharpsboro, Ga.",
+"p": [
+-84.652827,
+33.339238
+]
+},
+"CGA_RAYMOND_GA": {
+"name": "Raymond, Ga.",
+"p": [
+-84.714303,
+33.338292
+]
+},
+"CGA_NEWNAN_GA": {
+"name": "Newnan, Ga.",
+"p": [
+-84.794937,
+33.380173
+]
+},
+"CGA_SARGENT_GA": {
+"name": "Sargent, Ga.",
+"p": [
+-84.863604,
+33.428715
+]
+},
+"CGA_WHITESBURG_GA": {
+"name": "Whitesburg, Ga.",
+"p": [
+-84.909623,
+33.477727
+]
+},
+"CGA_BANNING_GA": {
+"name": "Banning, Ga.",
+"p": [
+-84.926171,
+33.509198
+]
+},
+"CGA_CLEM_GA": {
+"name": "Clem, Ga.",
+"p": [
+-85.012099,
+33.52916
+]
+},
+"CGA_CARROLLTON_GA": {
+"name": "Carrollton, Ga.",
+"p": [
+-85.077371,
+33.57604
+]
+},
+"CGA_MANDEVILLE_GA": {
+"name": "Mandeville, Ga.",
+"p": [
+-85.136581,
+33.653635
+]
+},
+"CGA_BOWDON_JUNCTION_GA": {
+"name": "Bowdon Junction, Ga.",
+"p": [
+-85.148139,
+33.664065
+]
+},
+"CGA_BREMEN_GA": {
+"name": "Bremen, Ga.",
+"p": [
+-85.14542,
+33.721741
+]
+},
+"CGA_BUCHANAN_GA": {
+"name": "Buchanan, Ga.",
+"p": [
+-85.188462,
+33.802088
+]
+},
+"CGA_FELTON_GA": {
+"name": "Felton, Ga.",
+"p": [
+-85.222131,
+33.885289
+]
+},
+"CGA_CEDARTOWN_GA": {
+"name": "Cedartown, Ga.",
+"p": [
+-85.248909,
+34.010743
+]
+},
+"CGA_LAKE_GA": {
+"name": "Lake, Ga.",
+"p": [
+-85.219074,
+34.068886
+]
+},
+"CGA_SILVER_CREEK_GA": {
+"name": "Silver Creek, Ga.",
+"p": [
+-85.162853,
+34.17552
+]
+},
+"CGA_LINDALE_GA": {
+"name": "Lindale, Ga.",
+"p": [
+-85.173289,
+34.190447
+]
+},
+"CGA_ROME_GA": {
+"name": "Rome, Ga.",
+"p": [
+-85.175844,
+34.252169
+]
+},
+"CGA_MORRISON_GA": {
+"name": "Morrison, Ga.",
+"p": [
+-85.246192,
+34.288888
+]
+},
+"CGA_LAVENDER_GA": {
+"name": "Lavender, Ga.",
+"p": [
+-85.339928,
+34.292555
+]
+},
+"CGA_HOLLAND_GA": {
+"name": "Holland, Ga.",
+"p": [
+-85.372601,
+34.353151
+]
+},
+"CGA_TALIAFERRO_GA": {
+"name": "Taliaferro, Ga.",
+"p": [
+-85.394898,
+34.380889
+]
+},
+"CGA_LYERLY_GA": {
+"name": "Lyerly, Ga.",
+"p": [
+-85.403247,
+34.404217
+]
+},
+"CGA_BERRYTON_GA": {
+"name": "Berryton, Ga.",
+"p": [
+-85.384187,
+34.450156
+]
+},
+"CGA_SUMMERVILLE_GA": {
+"name": "Summerville, Ga.",
+"p": [
+-85.345829,
+34.479968
+]
+},
+"CGA_TRION_GA": {
+"name": "Trion, Ga.",
+"p": [
+-85.309815,
+34.546295
+]
+},
+"CGA_LA_FAYETTE_GA": {
+"name": "La Fayette, Ga.",
+"p": [
+-85.287447,
+34.704357
+]
+},
+"CGA_MARTINDALE_GA": {
+"name": "Martindale, Ga.",
+"p": [
+-85.268936,
+34.748918
+]
+},
+"CGA_ROCK_SPRINGS_GA": {
+"name": "Rock Springs, Ga.",
+"p": [
+-85.242491,
+34.823651
+]
+},
+"CGA_CHICKAMAUGA_GA": {
+"name": "Chickamauga, Ga.",
+"p": [
+-85.290491,
+34.871641
+]
+},
+"CGA_MISSIONARY_RIDGE_GA": {
+"name": "Missionary Ridge, Ga.",
+"p": [
+-85.297909,
+34.938294
+]
+},
+"CGA_ROSSVILLE_GA": {
+"name": "Rossville, Ga.",
+"p": [
+-85.288106,
+34.983996
+]
+},
+"SOU_CHATTANOOGA_TN": {
+"name": "Chattanooga, Tenn.",
+"p": [
+-85.306271,
+35.037696
+]
+},
+"CGA_CATAULA_GA": {
+"name": "Cataula, Ga.",
+"p": [
+-84.87077,
+32.653888
+]
+},
+"CGA_HAMILTON_GA": {
+"name": "Hamilton, Ga.",
+"p": [
+-84.875855,
+32.757544
+]
+},
+"CGA_CHIPLEY_GA": {
+"name": "Chipley, Ga.",
+"p": [
+-84.853372,
+32.863557
+]
+},
+"CGA_DURAND_GA": {
+"name": "Durand, Ga.",
+"p": [
+-84.768658,
+32.921561
+]
+},
+"CGA_GREENVILLE_GA": {
+"name": "Greenville, Ga.",
+"p": [
+-84.71627,
+33.028345
+]
+},
+"CGA_LUTHERSVILLE_GA": {
+"name": "Luthersville, Ga.",
+"p": [
+-84.743922,
+33.209752
+]
+},
+"CGA_IVEY_GA": {
+"name": "Ivey, Ga.",
+"p": [
+-83.286138,
+32.914095
+]
+},
+"CGA_STEVENS_POTTERY_GA": {
+"name": "Stevens Pottery, Ga.",
+"p": [
+-83.295345,
+32.969023
+]
+},
+"CGA_COOPERS_GA": {
+"name": "Coopers, Ga.",
+"p": [
+-83.284545,
+32.979784
+]
+},
+"CGA_STATE_SANITARIUM_GA": {
+"name": "State Sanitarium, Ga.",
+"p": [
+-83.238396,
+33.055098
+]
+},
+"CGA_ALLENS_SANITARIUM_GA": {
+"name": "Allen's Sanitarium, Ga.",
+"p": [
+-83.237627,
+33.057937
+]
+},
+"CGA_MILLEDGEVILLE_GA": {
+"name": "Milledgeville, Ga.",
+"p": [
+-83.236479,
+33.079036
+]
+},
+"CGA_MERIWETHER_GA": {
+"name": "Meriwether, Ga.",
+"p": [
+-83.322229,
+33.157759
+]
+},
+"CGA_DENNIS_GA": {
+"name": "Dennis, Ga.",
+"p": [
+-83.344856,
+33.218744
+]
+},
+"CGA_MEDA_GA": {
+"name": "Meda, Ga.",
+"p": [
+-83.368829,
+33.283886
+]
+},
+"CGA_EATONTON_GA": {
+"name": "Eatonton, Ga.",
+"p": [
+-83.387113,
+33.326959
+]
+},
+"CGA_WILLARD_GA": {
+"name": "Willard, Ga.",
+"p": [
+-83.493871,
+33.316717
+]
+},
+"CGA_APOLLO_GA": {
+"name": "Apollo, Ga.",
+"p": [
+-83.531501,
+33.366701
+]
+},
+"CGA_AIKENTON_GA": {
+"name": "Aikenton, Ga.",
+"p": [
+-83.550692,
+33.371732
+]
+},
+"CGA_MACHEN_GA": {
+"name": "Machen, Ga.",
+"p": [
+-83.594235,
+33.393157
+]
+},
+"CGA_KELLY_GA": {
+"name": "Kelly, Ga.",
+"p": [
+-83.622063,
+33.442429
+]
+},
+"CGA_FARRAR_GA": {
+"name": "Farrar, Ga.",
+"p": [
+-83.633984,
+33.46316
+]
+},
+"CGA_BROUGHTON_GA": {
+"name": "Broughton, Ga.",
+"p": [
+-83.655497,
+33.506771
+]
+},
+"CGA_NEWBORN_GA": {
+"name": "Newborn, Ga.",
+"p": [
+-83.695913,
+33.517917
+]
+},
+"CGA_MANSFIELD_GA": {
+"name": "Mansfield, Ga.",
+"p": [
+-83.735482,
+33.517697
+]
+},
+"CGA_HAYSTON_GA": {
+"name": "Hayston, Ga.",
+"p": [
+-83.767992,
+33.518758
+]
+},
+"CGA_STARRSVILLE_GA": {
+"name": "Starrsville, Ga.",
+"p": [
+-83.819914,
+33.539708
+]
+},
+"CGA_COVINGTON_GA": {
+"name": "Covington, Ga.",
+"p": [
+-83.85878,
+33.59879
+]
+},
+"CGA_PORTERDALE_GA": {
+"name": "Porterdale, Ga.",
+"p": [
+-83.893958,
+33.576779
+]
+},
+"CGA_WHITE_OAK_AL": {
+"name": "White Oak, Ala.",
+"p": [
+-85.335554,
+31.900636
+]
+},
+"CGA_CLAYTON_AL": {
+"name": "Clayton, Ala.",
+"p": [
+-85.449182,
+31.876524
+]
+},
+"CGA_LOUISVILLE_AL": {
+"name": "Louisville, Ala.",
+"p": [
+-85.557002,
+31.782423
+]
+},
+"CGA_CLIO_AL": {
+"name": "Clio, Ala.",
+"p": [
+-85.611407,
+31.708657
+]
+},
+"CGA_ELAMVILLE_AL": {
+"name": "Elamville, Ala.",
+"p": [
+-85.6566,
+31.668005
+]
+},
+"CGA_ARITON_AL": {
+"name": "Ariton, Ala.",
+"p": [
+-85.702686,
+31.597554
+]
+},
+"CGA_OZARK_AL": {
+"name": "Ozark, Ala.",
+"p": [
+-85.641984,
+31.459276
+]
+},
+"CGA_MOGUL_GA": {
+"name": "Mogul, Ga.",
+"p": [
+-83.566176,
+32.84684
+]
+},
+"CGA_GRAY_GA": {
+"name": "Gray, Ga.",
+"p": [
+-83.5339,
+33.010024
+]
+},
+"CGA_BRADLEY_GA": {
+"name": "Bradley, Ga.",
+"p": [
+-83.558251,
+33.05337
+]
+},
+"CGA_ROUND_OAK_GA": {
+"name": "Round Oak, Ga.",
+"p": [
+-83.615002,
+33.108805
+]
+},
+"CGA_HILLSBORO_GA": {
+"name": "Hillsboro, Ga.",
+"p": [
+-83.638369,
+33.175241
+]
+},
+"CGA_MONTICELLO_GA": {
+"name": "Monticello, Ga.",
+"p": [
+-83.682577,
+33.303548
+]
+},
+"CGA_SHADY_DALE_GA": {
+"name": "Shady Dale, Ga.",
+"p": [
+-83.585478,
+33.402119
+]
+},
+"CGA_GODFREY_GA": {
+"name": "Godfrey, Ga.",
+"p": [
+-83.504598,
+33.453658
+]
+},
+"CGA_MADISON_GA": {
+"name": "Madison, Ga.",
+"p": [
+-83.469968,
+33.598518
+]
+},
+"CGA_APALACHEE_GA": {
+"name": "Apalachee, Ga.",
+"p": [
+-83.430965,
+33.686012
+]
+},
+"CGA_FARMINGTON_GA": {
+"name": "Farmington, Ga.",
+"p": [
+-83.425366,
+33.776887
+]
+},
+"CGA_BISHOP_GA": {
+"name": "Bishop, Ga.",
+"p": [
+-83.436973,
+33.81705
+]
+},
+"CGA_WATKINSVILLE_GA": {
+"name": "Watkinsville, Ga.",
+"p": [
+-83.40394,
+33.857593
+]
+},
+"CGA_WHITEHALL_GA": {
+"name": "Whitehall, Ga.",
+"p": [
+-83.368253,
+33.900471
+]
+},
+"CGA_ATHENS_GA": {
+"name": "Athens, Ga.",
+"p": [
+-83.37292,
+33.963582
+]
+},
+"CGA_ROANOKE_JUNCTION_AL": {
+"name": "Roanoke Junction, Ala.",
+"p": [
+-85.368957,
+32.6788
+]
+},
+"CGA_DANWAY_AL": {
+"name": "Danway, Ala.",
+"p": [
+-85.377159,
+32.757782
+]
+},
+"CGA_BOYDS_AL": {
+"name": "Boyd's, Ala.",
+"p": [
+-85.392195,
+32.818422
+]
+},
+"CGA_LA_FAYETTE_GA_2": {
+"name": "La Fayette, Ga.",
+"p": [
+-85.404378,
+32.899695
+]
+},
+"CGA_BUFFALO_AL": {
+"name": "Buffalo, Ala.",
+"p": [
+-85.400256,
+32.94608
+]
+},
+"CGA_FIVE_POINTS_AL": {
+"name": "Five Points, Ala.",
+"p": [
+-85.350102,
+33.018636
+]
+},
+"CGA_STROUDS_AL": {
+"name": "Stroud's, Ala.",
+"p": [
+-85.33172,
+33.05779
+]
+},
+"CGA_WELCH_AL": {
+"name": "Welch, Ala.",
+"p": [
+-85.3389,
+33.088827
+]
+},
+"CGA_ROANOKE_AL": {
+"name": "Roanoke, Ala.",
+"p": [
+-85.368832,
+33.150375
+]
+},
+"CGA_COLEMAN_GA": {
+"name": "Coleman, Ga.",
+"p": [
+-84.89403,
+31.669492
+]
+},
+"CGA_JONES_GA": {
+"name": "Jones, Ga.",
+"p": [
+-84.975155,
+31.6411
+]
+},
+"CGA_PECAN_GA": {
+"name": "Pecan, Ga.",
+"p": [
+-84.995776,
+31.640031
+]
+},
+"CGA_KILLEN_GA": {
+"name": "Killen, Ga.",
+"p": [
+-85.047787,
+31.62646
+]
+},
+"CGA_FORT_GAINES_GA": {
+"name": "Fort Gaines, Ga.",
+"p": [
+-85.0552,
+31.609459
+]
+},
+"CGA_SYLVANIA_GA": {
+"name": "Sylvania, Ga.",
+"p": [
+-81.638912,
+32.751431
+]
+},
+"CGA_PEACOCKS_GA": {
+"name": "Peacocks, Ga.",
+"p": [
+-82.755659,
+32.870428
+]
+},
+"CGA_HARRISON_GA": {
+"name": "Harrison, Ga.",
+"p": [
+-82.725013,
+32.825119
+]
+},
+"CGA_DONOVAN_GA": {
+"name": "Donovan, Ga.",
+"p": [
+-82.712054,
+32.772495
+]
+},
+"CGA_WRIGHTSVILLE_GA": {
+"name": "Wrightsville, Ga.",
+"p": [
+-82.717066,
+32.727457
+]
+},
+"CGA_MEADOWS_GA": {
+"name": "Meadows, Ga.",
+"p": [
+-82.747705,
+32.667981
+]
+},
+"CGA_LOVETT_GA": {
+"name": "Lovett, Ga.",
+"p": [
+-82.765959,
+32.641946
+]
+},
+"CGA_MANNING_GA": {
+"name": "Manning, Ga.",
+"p": [
+-82.768484,
+32.619212
+]
+},
+"CGA_BREWTON_GA": {
+"name": "Brewton, Ga.",
+"p": [
+-82.793123,
+32.595707
+]
+},
+"CGA_CONDOR_GA": {
+"name": "Condor, Ga.",
+"p": [
+-82.830437,
+32.547183
+]
+},
+"CGA_DUBLIN_GA": {
+"name": "Dublin, Ga.",
+"p": [
+-82.89128,
+32.543394
+]
+},
+"CGA_GREENWAY_GA": {
+"name": "Greenway, Ga.",
+"p": [
+-82.385286,
+32.808199
+]
+},
+"CGA_BLUNDALE_GA": {
+"name": "Blundale, Ga.",
+"p": [
+-82.38843,
+32.754908
+]
+},
+"CGA_DELLWOOD_GA": {
+"name": "Dellwood, Ga.",
+"p": [
+-82.367379,
+32.672305
+]
+},
+"CGA_SWAINSBORO_GA": {
+"name": "Swainsboro, Ga.",
+"p": [
+-82.331728,
+32.596834
+]
+},
+"CGA_MOXLEY_GA": {
+"name": "Moxley, Ga.",
+"p": [
+-82.392569,
+32.92749
+]
+},
+"CGA_ALDREDS_GA": {
+"name": "Aldreds, Ga.",
+"p": [
+-82.393935,
+32.954516
+]
+},
+"CGA_LOUISVILLE_GA": {
+"name": "Louisville, Ga.",
+"p": [
+-82.409302,
+32.995605
+]
+},
+"CGA_SOUTH_AUGUSTA_GA": {
+"name": "South Augusta, Ga.",
+"p": [
+-81.993823,
+33.440947
+]
+},
+"CGA_GRACEWOOD_GA": {
+"name": "Gracewood, Ga.",
+"p": [
+-82.02361,
+33.37704
+]
+},
+"CGA_DE_BRUCE_GA": {
+"name": "De Bruce, Ga.",
+"p": [
+-82.039129,
+33.35776
+]
+},
+"CGA_HEPHZIBAH_GA": {
+"name": "Hephzibah, Ga.",
+"p": [
+-82.100822,
+33.317999
+]
+},
+"CGA_BLYTHE_GA": {
+"name": "Blythe, Ga.",
+"p": [
+-82.201019,
+33.292997
+]
+},
+"CGA_KEYSVILLE_GA": {
+"name": "Keysville, Ga.",
+"p": [
+-82.230425,
+33.225535
+]
+},
+"CGA_ST_CLAIR_GA": {
+"name": "St. Clair, Ga.",
+"p": [
+-82.219417,
+33.142679
+]
+},
+"CGA_TORBIT_GA": {
+"name": "Torbit, Ga.",
+"p": [
+-82.22126,
+33.128315
+]
+},
+"CGA_GOUGH_GA": {
+"name": "Gough, Ga.",
+"p": [
+-82.225958,
+33.086086
+]
+},
+"CGA_VIDETTE_GA": {
+"name": "Vidette, Ga.",
+"p": [
+-82.247453,
+33.032854
+]
+},
+"CGA_ROSIER_GA": {
+"name": "Rosier, Ga.",
+"p": [
+-82.241429,
+32.974501
+]
+},
+"CGA_MAGRUDER_GA": {
+"name": "Magruder, Ga.",
+"p": [
+-82.242208,
+32.917249
+]
+},
+"CGA_STEVENS_CROSSING_GA": {
+"name": "Stevens Crossing, Ga.",
+"p": [
+-82.254387,
+32.773971
+]
+},
+"CGA_SUMMERTOWN_GA": {
+"name": "Summertown, Ga.",
+"p": [
+-82.273628,
+32.750356
+]
+},
+"CGA_MODOC_GA": {
+"name": "Modoc, Ga.",
+"p": [
+-82.307773,
+32.667068
+]
+},
+"CGA_WESLEY_GA": {
+"name": "Wesley, Ga.",
+"p": [
+-82.331301,
+32.480796
+]
+},
+"CGA_LOMBARD_GA": {
+"name": "Lombard, Ga.",
+"p": [
+-82.326065,
+32.421236
+]
+},
+"CGA_PENDLETON_GA": {
+"name": "Pendleton, Ga.",
+"p": [
+-82.361234,
+32.327548
+]
+},
+"CGA_NORMANTOWN_GA": {
+"name": "Normantown, Ga.",
+"p": [
+-82.375314,
+32.301387
+]
+},
+"CGA_VIDALIA_GA": {
+"name": "Vidalia, Ga.",
+"p": [
+-82.414664,
+32.21826
+]
+},
+"CGA_PETROSS_GA": {
+"name": "Petross, Ga.",
+"p": [
+-82.454099,
+32.147997
+]
+},
+"CGA_ALSTON_GA": {
+"name": "Alston, Ga.",
+"p": [
+-82.47792,
+32.083746
+]
+},
+"CGA_UVALDA_GA": {
+"name": "Uvalda, Ga.",
+"p": [
+-82.508672,
+32.035746
+]
+},
+"CGA_CHARLOTTEVILLE_GA": {
+"name": "Charlotteville, Ga.",
+"p": [
+-82.522822,
+32.00935
+]
+},
+"CGA_ORICO_GA": {
+"name": "Orico, Ga.",
+"p": [
+-82.526827,
+31.952915
+]
+},
+"CGA_HAZLEHURST_GA": {
+"name": "Hazlehurst, Ga.",
+"p": [
+-82.591076,
+31.867894
+]
+},
+"CGA_ROPER_GA": {
+"name": "Roper, Ga.",
+"p": [
+-82.64729,
+31.815224
+]
+},
+"CGA_BROOKER_GA": {
+"name": "Brooker, Ga.",
+"p": [
+-82.683597,
+31.753118
+]
+},
+"CGA_DENTON_GA": {
+"name": "Denton, Ga.",
+"p": [
+-82.694341,
+31.726423
+]
+},
+"CGA_WEST_GREEN_GA": {
+"name": "West Green, Ga.",
+"p": [
+-82.730865,
+31.616568
+]
+},
+"CGA_DOUGLAS_GA": {
+"name": "Douglas, Ga.",
+"p": [
+-82.852722,
+31.508551
+]
+},
+"CGA_MORA_GA": {
+"name": "Mora, Ga.",
+"p": [
+-82.958322,
+31.409851
+]
+},
+"CGA_OBERRY_GA": {
+"name": "Oberry, Ga.",
+"p": [
+-82.978914,
+31.386635
+]
+},
+"CGA_WILLACOOCHEE_GA": {
+"name": "Willacoochee, Ga.",
+"p": [
+-83.04132,
+31.33975
+]
+},
+"CGA_BANNOCKBURN_GA": {
+"name": "Bannockburn, Ga.",
+"p": [
+-83.061436,
+31.283844
+]
+},
+"CGA_WEBER_GA": {
+"name": "Weber, Ga.",
+"p": [
+-83.145143,
+31.23959
+]
+},
+"CGA_NASHVILLE_GA": {
+"name": "Nashville, Ga.",
+"p": [
+-83.250334,
+31.207608
+]
+},
+"CGA_ALLENVILLE_GA": {
+"name": "Allenville, Ga.",
+"p": [
+-83.212274,
+31.121317
+]
+},
+"CGA_RAY_CITY_GA": {
+"name": "Ray City, Ga.",
+"p": [
+-83.198477,
+31.074182
+]
+},
+"CGA_BARRETTS_GA": {
+"name": "Barretts, Ga.",
+"p": [
+-83.196602,
+31.003736
+]
+},
+"CGA_MOODY_FIELD_GA": {
+"name": "Moody Field, Ga.",
+"p": [
+-83.218153,
+30.965912
+]
+},
+"CGA_BEMISS_GA": {
+"name": "Bemiss, Ga.",
+"p": [
+-83.240886,
+30.929578
+]
+},
+"CGA_VALDOSTA_GA": {
+"name": "Valdosta, Ga.",
+"p": [
+-83.277127,
+30.827959
+]
+},
+"CGA_SOUTH_VALDOSTA_GA": {
+"name": "South Valdosta, Ga.",
+"p": [
+-83.279297,
+30.805475
+]
+},
+"CGA_CLYATTEVILLE_GA": {
+"name": "Clyatteville, Ga.",
+"p": [
+-83.313332,
+30.697918
+]
+},
+"CGA_PINETTA_FL": {
+"name": "Pinetta, Fla.",
+"p": [
+-83.355006,
+30.607494
+]
+},
+"CGA_MADISON_FL": {
+"name": "Madison, Fla.",
+"p": [
+-83.41014,
+30.466493
+]
+},
+"CGA_CANOOCHEE_GA": {
+"name": "Canoochee, Ga.",
+"p": [
+-82.184124,
+32.678745
+]
+},
+"CGA_GARFIELD_GA": {
+"name": "Garfield, Ga.",
+"p": [
+-82.096416,
+32.644555
+]
+},
+"CGA_SUMMIT_GRAYMONT_GA": {
+"name": "Summit-Graymont, Ga.",
+"p": [
+-82.155061,
+32.58293
+]
+},
+"CGA_AARON_GA": {
+"name": "Aaron, Ga.",
+"p": [
+-81.994185,
+32.568223
+]
+},
+"CGA_PORTAL_GA": {
+"name": "Portal, Ga.",
+"p": [
+-81.93269,
+32.538292
+]
+},
+"CGA_STATESBORO_GA": {
+"name": "Statesboro, Ga.",
+"p": [
+-81.781833,
+32.438052
+]
+},
+"CGA_MASSEE_GA": {
+"name": "Massee, Ga.",
+"p": [
+-83.36325,
+31.187474
+]
+},
+"CGA_SPARKS_GA": {
+"name": "Sparks, Ga.",
+"p": [
+-83.435922,
+31.16763
+]
+},
+"CGA_ADEL_GA": {
+"name": "Adel, Ga.",
+"p": [
+-83.425852,
+31.138198
+]
+},
+"CGA_ELLENTON_GA": {
+"name": "Ellenton, Ga.",
+"p": [
+-83.587324,
+31.175189
+]
+},
+"CGA_KINGWOOD_GA": {
+"name": "Kingwood, Ga.",
+"p": [
+-83.750994,
+31.179665
+]
+},
+"CGA_MOULTRIE_GA": {
+"name": "Moultrie, Ga.",
+"p": [
+-83.783384,
+31.183285
+]
+},
+"CGA_COLUMBUS_MS": {
+"name": "Columbus, Miss.",
+"p": [
+-88.414871,
+33.502413
+]
+},
+"CGA_STEPHENS_MS": {
+"name": "Stephens, Miss.",
+"p": [
+-88.541494,
+33.563258
+]
+},
+"CGA_WEST_POINT_MS": {
+"name": "West Point, Miss.",
+"p": [
+-88.650746,
+33.608102
+]
+},
+"CGA_CEDAR_BLUFF_MS": {
+"name": "Cedar Bluff, Miss.",
+"p": [
+-88.832634,
+33.583331
+]
+},
+"CGA_PHEBA_MS": {
+"name": "Pheba, Miss.",
+"p": [
+-88.953795,
+33.580443
+]
+},
+"CGA_MABEN_MS": {
+"name": "Maben, Miss.",
+"p": [
+-89.084274,
+33.554128
+]
+},
+"CGA_MATHISTON_MS": {
+"name": "Mathiston, Miss.",
+"p": [
+-89.128519,
+33.53639
+]
+},
+"CGA_EUPORA_MS": {
+"name": "Eupora, Miss.",
+"p": [
+-89.266576,
+33.540091
+]
+},
+"CGA_TOMNOLEN_MS": {
+"name": "Tomnolen, Miss.",
+"p": [
+-89.3644,
+33.481706
+]
+},
+"CGA_STEWART_MS": {
+"name": "Stewart, Miss.",
+"p": [
+-89.439907,
+33.449345
+]
+},
+"CGA_KILMICHAEL_MS": {
+"name": "Kilmichael, Miss.",
+"p": [
+-89.57178,
+33.443414
+]
+},
+"CGA_WINONA_MS": {
+"name": "Winona, Miss.",
+"p": [
+-89.726927,
+33.486378
+]
+},
+"CGA_MCCARLEY_MS": {
+"name": "McCarley, Miss.",
+"p": [
+-89.850657,
+33.523132
+]
+},
+"CGA_CARROLLTON_GA_2": {
+"name": "Carrollton, Ga.",
+"p": [
+-89.92203,
+33.517952
+]
+},
+"CGA_GREENWOOD_MS": {
+"name": "Greenwood, Miss.",
+"p": [
+-90.179083,
+33.517082
+]
+},
+"CGA_ITTA_BENA_MS": {
+"name": "Itta Bena, Miss.",
+"p": [
+-90.31935,
+33.494976
+]
+},
+"CGA_BERCLAIR_MS": {
+"name": "Berclair, Miss.",
+"p": [
+-90.375192,
+33.465766
+]
+},
+"CGA_MOORHEAD_MS": {
+"name": "Moorhead, Miss.",
+"p": [
+-90.505784,
+33.449184
+]
+},
+"CGA_BAIRD_MS": {
+"name": "Baird, Miss.",
+"p": [
+-90.5906,
+33.424697
+]
+},
+"CGA_INDIANOLA_MS": {
+"name": "Indianola, Miss.",
+"p": [
+-90.654925,
+33.450983
+]
+},
+"CGA_HEATHMAN_MS": {
+"name": "Heathman, Miss.",
+"p": [
+-90.735528,
+33.443689
+]
+},
+"CGA_HOLLY_RIDGE_MS": {
+"name": "Holly Ridge, Miss.",
+"p": [
+-90.768202,
+33.444482
+]
+},
+"CGA_DUNLEITH_MS": {
+"name": "Dunleith, Miss.",
+"p": [
+-90.833169,
+33.435147
+]
+},
+"CGA_ELIZABETH_MS": {
+"name": "Elizabeth, Miss.",
+"p": [
+-90.880652,
+33.426853
+]
+},
+"CGA_GREENVILLE_MS": {
+"name": "Greenville, Miss.",
+"p": [
+-91.066274,
+33.410083
+]
+}
+}
+}

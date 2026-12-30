@@ -1,0 +1,65 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4 dir=down days="daily" kind=passenger
+#train col=c1 num=108 dir=down days="daily" kind=passenger name="Nancy Hanks II"
+#train col=c2 num=2 dir=down days="daily" kind=passenger
+#train col=c3 num=107 dir=up days="daily" kind=passenger name="Nancy Hanks II"
+#train col=c4 num=1 dir=up days="daily" kind=passenger
+#train col=c5 num=3 dir=up days="daily" kind=passenger
+#train col=c6 num=94 dir=down days="daily" kind=passenger name="Dixie Flyer"
+#train col=c7 num=32 dir=down days="daily" kind=passenger name="The Southland"
+#train col=c8 num=92 dir=down days="daily" kind=passenger name="The Flamingo - Dixie Limited"
+#train col=c9 num=95 dir=up days="daily" kind=passenger name="Dixie Flyer"
+#train col=c10 num=33 dir=up days="daily" kind=passenger name="The Southland"
+#train col=c11 num=93 dir=up days="daily" kind=passenger name="Dixie Limited - The Flamingo"
+#train col=c12 num=70 dir=down days="daily" kind=mixed
+#train col=c13 num=71 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13
+0.0,"Atlanta (Terminal Station), Ga.|CGA_ATLANTA_GA",1,E,10.45p,6.00p,9.00a,1.40p,5.45p,7.00a,9.05p,8.00p,10.45a,8.00a,9.00a,6.20p,,
+8.4,"Hapeville, Ga.|CGA_HAPEVILLE_GA",1,E,11.05p,,9.20a,,4.50p,,,,,,,,,
+12.7,"Forest Park, Ga.|CGA_FOREST_PARK_GA",1,E,11.10p,,9.25a,,4.45p,,,,,,,,,
+16.4,"Morrow, Ga.|CGA_MORROW_GA",1,E,11.14p,,9.30a,,4.41p,,,,,,,,,
+20.8,"Jonesboro, Ga.|CGA_JONESBORO_GA",1,E,11.19p,,9.36a,,4.36p,,,,,,,,,
+27.3,"Lovejoy, Ga.|CGA_LOVEJOY_GA",1,E,,,9.43a,,4.27p,,,,,,,,,
+32.3,"Hampton, Ga.|CGA_HAMPTON_GA",1,E,11.32p,,9.49a,,4.22p,5.45a,,,,,,,,
+35.6,"Sunnyside, Ga.|CGA_SUNNYSIDE_GA",0,E,,,9.53a,,4.16p,5.40a,,,,,,,,
+41.2,"Experiment, Ga.|CGA_EXPERIMENT_GA",1,E,,,9.59a,,4.07p,,,,,,,,,
+42.6,"Griffin, Ga.|CGA_GRIFFIN_GA",1,E,11.55p,6.56p,10.09a,12.43p,4.05p,5.30a,10.05p,,11.46a,6.30a,,4.59p,,
+48.7,"Orchard Hill, Ga.|CGA_ORCHARD_HILL_GA",0,E,,,10.17a,,3.56p,,,,,,,,,
+54.1,"Milner, Ga.|CGA_MILNER_GA",0,E,12.09a,,10.23a,,3.50p,5.10a,,,,,,,,
+60.6,"Barnesville, Ga.|CGA_BARNESVILLE_GA",1,E,12.19a,7.17p,10.30a,12.22p,3.42p,5.03a,,,12.10p,,,4.37p,,
+65.3,"Goggins, Ga.|CGA_GOGGINS_GA",0,E,,,10.35a,,3.35p,,,,,,,,,
+71.0,"Collier, Ga.|CGA_COLLIER_GA",0,E,,,10.42a,,3.29p,,,,,,,,,
+76.8,"Forsyth, Ga.|CGA_FORSYTH_GA",1,E,12.38a,,10.51a,,3.23p,4.42a,,,12.30p,,,4.18p,,
+81.8,"Smarr, Ga.|CGA_SMARR_GA",0,E,,,10.57a,,3.15p,,,,,,,,,
+88.0,"Bolingbroke, Ga.|CGA_BOLINGBROKE_GA",0,E,,,11.04a,,3.08p,4.27a,,,,,,,,
+90.9,"Lorane, Ga.|CGA_LORANE_GA",0,E,,,11.08a,,3.04p,,,,,,,,,
+102.8,"Macon (Terminal Station), Ga.|CGA_MACON_GA",1,E,ar 2.00a / lv 2.35a,ar 8.05p / lv 8.10p,ar 12.10p / lv 12.25p,ar 11.30a / lv 11.35a,ar 12.15p / lv 2.45p,ar 3.40a / lv 4.05a,11.30p,10.15p,1.05p,5.03a,6.20a,3.45p,5.30a,10.20p
+112.2,"Griswold, Ga.|CGA_GRISWOLD_GA",0,E,,,,,,,,,,,,,5.55a,10.01p
+118.8,"Lewiston, Ga.|CGA_LEWISTON_GA",0,E,,,12.49p,,11.43a,,,,,,,,6.07a,9.45p
+123.1,"Gordon, Ga.|CGA_GORDON_GA",1,E,3.05a,8.34p,1.00p,11.00a,11.35a,3.05a,,,,,,,6.18a,9.35p
+132.0,"McIntyre, Ga.|CGA_MCINTYRE_GA",0,E,3.22a,,1.12p,,11.16a,2.44a,,,,,,,,
+138.8,"Toomsboro, Ga.|CGA_TOOMSBORO_GA",0,E,3.33a,,1.22p,,11.05a,2.33a,,,,,,,,
+147.2,"Oconee, Ga.|CGA_OCONEE_GA",0,E,3.46a,,1.35p,,10.50a,2.20a,,,,,,,,
+158.5,"Tennille, Ga.|CGA_TENNILLE_GA",1,E,4.20a,9.15p,2.00p,10.22a,10.32a,2.05a,,,,,,,,
+171.5,"Davisboro, Ga.|CGA_DAVISBORO_GA",0,E,4.38a,,2.17p,,9.41a,1.37a,,,,,,,,
+182.4,"Bartow, Ga.|CGA_BARTOW_GA",0,E,4.54a,,2.31p,,9.25a,1.21a,,,,,,,,
+186.8,"Wadley, Ga.|CGA_WADLEY_GA",1,E,5.07a,9.45p,2.40p,9.51a,9.18a,1.13a,,,,,,,,
+197.4,"Midville, Ga.|CGA_MIDVILLE_GA",0,E,5.25a,,2.55p,,9.00a,12.54a,,,,,,,,
+203.6,"Herndon, Ga.|CGA_HERNDON_GA",0,E,5.35a,,3.04p,,8.50a,12.44a,,,,,,,,
+206.9,"Rogers, Ga.|CGA_ROGERS_GA",0,E,,,3.09p,,8.45a,,,,,,,,,
+214.9,"Millen, Ga.|CGA_MILLEN_GA",1,E,6.01a,10.15p,3.25p,9.21a,8.35a,12.30a,,,,,,,,
+223.0,"Scarboro, Ga.|CGA_SCARBORO_GA",0,E,,,3.37p,,8.13a,,,,,,,,,
+227.3,"Rocky Ford, Ga.|CGA_ROCKY_FORD_GA",1,E,6.20a,,3.44p,,8.07a,12.03a,,,,,,,,
+232.2,"Ogeechee, Ga.|CGA_OGEECHEE_GA",0,E,,,3.51p,,7.58a,,,,,,,,,
+236.4,"Dover, Ga.|CGA_DOVER_GA",0,E,6.43a,10.38p,4.00p,8.57a,7.52a,11.51p,,,,,,,,
+243.7,"Halcyondale, Ga.|CGA_HALCYONDALE_GA",0,E,,,4.10p,,7.36a,,,,,,,,,
+247.8,"Oliver, Ga.|CGA_OLIVER_GA",0,E,6.59a,,4.16p,,7.30a,11.35p,,,,,,,,
+253.3,"Egypt, Ga.|CGA_EGYPT_GA",0,E,7.06a,,4.24p,,7.21a,11.28p,,,,,,,,
+258.6,"Tusculum, Ga.|CGA_TUSCULUM_GA",0,E,,,4.31p,,7.13a,,,,,,,,,
+263.4,"Guyton, Ga.|CGA_GUYTON_GA",0,E,7.20a,,4.40p,,7.04a,11.15p,,,,,,,,
+266.2,"Pineora, Ga.|CGA_PINEORA_GA",0,E,,,4.44p,,7.00a,,,,,,,,,
+267.6,"Marlow, Ga.|CGA_MARLOW_GA",0,E,,,4.47p,,6.57a,,,,,,,,,
+276.7,"Meldrim, Ga.|CGA_MELDRIM_GA",0,E,7.37a,,5.00p,,6.44a,10.57p,,,,,,,,
+281.3,"Bloomingdale, Ga.|CGA_BLOOMINGDALE_GA",1,E,,,5.07p,,6.36a,,,,,,,,,
+284.5,"Pooler, Ga.|CGA_POOLER_GA",1,E,7.50a,,5.12p,,6.31a,,,,,,,,,
+293.7,"Savannah, Ga.|CGA_SAVANNAH_GA",1,E,8.15a,11.40p,5.30p,8.00a,6.15a,10.30p,,,,,,,,

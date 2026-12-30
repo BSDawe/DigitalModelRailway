@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=77 dir=down days="daily" kind=mixed
+#train col=c1 num=78 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Dothan, Ala.|CGA_DOTHAN_AL",1,E,12.30p,6.30p
+10.6,"Malvern, Ala.|CGA_MALVERN_AL",0,E,1.00p,5.40p
+15.4,"Slocomb, Ala.|CGA_SLOCOMB_AL",0,E,1.18p,5.20p
+22.1,"Hartford, Ala.|CGA_HARTFORD_AL",1,E,1.45p,5.00p

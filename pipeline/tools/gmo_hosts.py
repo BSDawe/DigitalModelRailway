@@ -20,8 +20,14 @@ for k, c in S.items():
         if 30 < b[0] < 1500: print('join', k, i, b[1], round(b[0]), 'm', [round(x, 4) for x in p]); F += link(f'join #{k} - #{b[1]}', p, to(p, b[1]), own=O[k]) if b[0] < 400 else []
 if __name__ == '__main__':
     US, RL, CH = (-90.207959, 38.629009), (-90.164281, 38.627802), (-87.638976, 41.8787)
-    _w = on('cbq_013', (-90.186, 38.6745)); _w = max((q[:2] for q in N.L['cbq_013']['route'] if abs(q[0] + 90.19) < .02 and 38.63 < q[1] < 38.7 and N.D(on('wab_t011', q), q) < 25), key=lambda q: q[1]); _v = on('wab_t011', _w); print('Merchants - levee', round(N.D(_w, _v)), 'm', _w)
-    F += N.cut('Merchants Bridge', 'wab_t011', (-90.153161, 38.705488), tuple(_v)) + link('Merchants Bridge, west end', _v, _w, own='wab') + N.cut('The levee', 'cbq_013', tuple(_w), US)
+    # over the Merchants Bridge: the Terminal Railroad all the way, Union Station - the levee - the bridge - Hoyt - near Granite City, as the turn from the bridge straight on to the Alton cannot be made (Brendan, 30 Dec 2026, with his trace); 'side' merchants: gmo_track.graph
+    T = [f for g in ('trra_stlouis', 'trra_hoyt_brendan') for f in json.load(open(os.path.join(H, 'traces', 'nyc', g + '.geojson')))['features']]
+    for f in T:
+        if f['properties']['name'] in ('McArthur Bridge to Union Station to Rankin Ave', 'Gratiot St to Merchants Bridge', 'GC Cutoff Jct to Merchants Bridge', 'Madison Yard to Hoyt', 'St. Louis Union Station / NYC bridge side access (Brendan)', 'Hoyt to Granite City (Brendan)'):
+            F += link('Terminal R.R. of St. Louis, ' + f['properties']['name'], *f['geometry']['coordinates'], own='union'); F[-1]['properties']['side'] = 'merchants'
+    _l = N.cut('The levee', 'cbq_013', tuple(on('cbq_013', (-90.19038, 38.673659))), US)      # St. Louis - Mexico over the Burlington
+    for f in _l: f['properties']['side'] = 'other'
+    F += _l
     F += N.cut('Eads Bridge', 'ict018', RL, US) + way('Relay Depot', 'cbq_007', S['G0'][0], RL) + way('Chicago Union Station', 'prr_005', S['G16'][-1], CH)
     F += way('Kansas City Union Station', 'milwmw8', (-94.499745, 39.116996), (-94.585725, 39.085712)) + way('Cairo Bridge', 'ict001', S['G109'][-1], (-89.191268, 37.034344))
     F += way('Montgomery Union Station', 'wpr_004', S['G102'][-1], (-86.314279, 32.38089)) + way('Meridian Union Station', 'sou_047', S['G97'][-1], (-88.69962, 32.361391)) + way('New Orleans Terminal Station', 'sou_047', S['G22'][0], (-90.072774, 29.956877))

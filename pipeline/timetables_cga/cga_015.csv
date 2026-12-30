@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=73 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=74 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Opelika, Ala.|CGA_OPELIKA_AL",1,E,9.00a,1.20p
+2.6,"Roanoke Junction, Ala.|CGA_ROANOKE_JUNCTION_AL",0,E,9.12a,1.05p
+8.3,"Danway, Ala.|CGA_DANWAY_AL",0,E,9.27a,12.50p
+12.6,"Boyd's, Ala.|CGA_BOYDS_AL",0,E,9.43a,12.39p
+18.4,"La Fayette, Ga.|CGA_LA_FAYETTE_GA_2",0,E,10.04a,12.25p
+21.8,"Buffalo, Ala.|CGA_BUFFALO_AL",0,E,10.13a,12.15p
+28.1,"Five Points, Ala.|CGA_FIVE_POINTS_AL",0,E,10.29a,11.59a
+31.5,"Stroud's, Ala.|CGA_STROUDS_AL",0,E,10.38a,11.50a
+33.7,"Welch, Ala.|CGA_WELCH_AL",0,E,10.44a,11.44a
+38.8,"Roanoke, Ala.|CGA_ROANOKE_AL",1,E,11.00a,11.30a

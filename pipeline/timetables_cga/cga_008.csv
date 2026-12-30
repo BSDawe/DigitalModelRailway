@@ -1,0 +1,36 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=7 dir=down days="daily" kind=passenger
+#train col=c1 num=8 dir=up days="daily" kind=passenger
+#train col=c2 num=94 dir=up days="daily" kind=passenger name="Dixie Flyer"
+#train col=c3 num=32 dir=up days="daily" kind=passenger name="The Southland"
+#train col=c4 num=92 dir=up days="daily" kind=passenger name="Dixie Limited - The Flamingo"
+#train col=c5 num=95 dir=down days="daily" kind=passenger name="Dixie Flyer"
+#train col=c6 num=33 dir=down days="daily" kind=passenger name="The Southland"
+#train col=c7 num=93 dir=down days="daily" kind=passenger name="The Flamingo - Dixie Limited"
+#train col=c8 num=9 dir=down days="daily" kind=passenger name="The Seminole"
+#train col=c9 num=10 dir=up days="daily" kind=passenger name="The Seminole"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Macon (Terminal Station), Ga.|CGA_MACON_GA",1,E,2.30a,2.15a,4.53a,6.10a,3.35p,11.45p,10.30p,1.15p,,
+17.1,"Byron, Ga.|CGA_BYRON_GA",1,E,2.51a,,,,,,,,,
+28.6,"Fort Valley, Ga.|CGA_FORT_VALLEY_GA",1,E,3.09a,1.09a,3.55a,,2.48p,12.25a,,1.50p,,
+36.3,"Marshallville, Ga.|CGA_MARSHALLVILLE_GA",0,E,3.21a,12.58a,,,2.36p,,,2.01p,,
+39.0,"Winchester, Ga.|CGA_WINCHESTER_GA",0,E,3.25a,12.53a,,,,,,,,
+48.8,"Montezuma, Ga.|CGA_MONTEZUMA_GA",1,E,3.42a,12.39a,,,2.20p,12.56a,,2.20p,,
+50.5,"Oglethorpe, Ga.|CGA_OGLETHORPE_GA",0,E,3.48a,12.34a,3.25a,,2.13p,1.01a,,2.25p,,
+60.0,"Andersonville, Ga.|CGA_ANDERSONVILLE_GA",0,E,3.59a,12.22a,,,1.57p,,,2.36p,,
+70.4,"Americus, Ga.|CGA_AMERICUS_GA",1,E,4.18a,12.06a,3.00a,4.35a,1.42p,1.32a,12.01a,2.55p,12.12a,5.05a
+82.8,"Smithville, Ga.|CGA_SMITHVILLE_GA",1,E,ar 4.35a / lv 5.00a,ar 11.30p / lv 11.50p,,,1.23p,,,3.11p,12.29a,4.40a
+88.8,"Neyami, Ga.|CGA_NEYAMI_GA",0,E,5.09a,11.24p,,,,,,,,
+95.5,"Leesburg, Ga.|CGA_LEESBURG_GA",1,E,5.19a,11.17p,,,1.08p,,,3.26p,12.43a,4.22a
+101.0,"Forrester, Ga.|CGA_FORRESTER_GA",0,E,5.27a,11.11p,,,,,,,,
+106.1,"Albany, Ga.|CGA_ALBANY_GA",1,E,ar 6.20a / lv 7.00a,ar 10.55p / lv 11.05p,2.10a,3.55a,12.55p,2.35a,1.00a,4.10p,1.10a,4.10a
+116.7,"Walker, Ga.|CGA_WALKER_GA",0,E,7.17a,10.24p,,,,,,,,
+124.7,"Holt, Ga.|CGA_HOLT_GA",1,E,7.29a,10.11p,,,,,,,,
+128.6,"Leary, Ga.|CGA_LEARY_GA",0,E,7.36a,10.05p,,,,,,,,
+141.5,"Arlington, Ga.|CGA_ARLINGTON_GA",0,E,8.01a,9.42p,,,,,,,,
+148.3,"Bancroft, Ga.|CGA_BANCROFT_GA",0,E,8.13a,9.30p,,,,,,,,
+154.6,"Blakely, Ga.|CGA_BLAKELY_GA",1,E,8.26a,9.20p,,,,,,,,
+164.9,"Hilton, Ga.|CGA_HILTON_GA",0,E,8.46a,9.01p,,,,,,,,
+167.6,"Columbia, Ala.|CGA_COLUMBIA_AL",0,E,8.52a,8.57p,,,,,,,,
+180.8,"Webb, Ala.|CGA_WEBB_AL",0,E,9.17a,8.37p,,,,,,,,
+188.4,"Dothan, Ala.|ASAB_DOTHAN_ALA",1,E,9.40a,8.25p,,,,,,,,

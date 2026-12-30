@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 21 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=17 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=18 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Valdosta, Ga.|CGA_VALDOSTA_GA",1,E,5.15p,12.20p
+2.0,"South Valdosta, Ga.|CGA_SOUTH_VALDOSTA_GA",0,E,5.20p,12.15p
+10.0,"Clyatteville, Ga.|CGA_CLYATTEVILLE_GA",0,E,5.45p,11.50a
+17.0,"Pinetta, Fla.|CGA_PINETTA_FL",0,E,6.05p,11.30a
+28.0,"Madison, Fla.|CGA_MADISON_FL",1,E,6.35p,11.00a

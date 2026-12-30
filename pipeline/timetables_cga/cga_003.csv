@@ -1,0 +1,48 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=5 dir=down days="daily" kind=passenger
+#train col=c1 num=4 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Augusta, Ga.|SOU_AUGUSTA_GA",1,E,7.40a,6.15p
+8.0,"Gracewood, Ga.|CGA_GRACEWOOD_GA",0,E,8.07a,5.40p
+10.0,"De Bruce, Ga.|CGA_DE_BRUCE_GA",0,E,8.12a,5.37p
+15.0,"Hephzibah, Ga.|CGA_HEPHZIBAH_GA",1,E,8.22a,5.31p
+21.0,"Blythe, Ga.|CGA_BLYTHE_GA",0,E,8.35a,5.18p
+27.0,"Keysville, Ga.|CGA_KEYSVILLE_GA",0,E,8.48a,5.02p
+34.0,"Torbit, Ga.|CGA_TORBIT_GA",0,E,9.03a,4.45p
+37.0,"Gough, Ga.|CGA_GOUGH_GA",0,E,9.08a,4.34p
+41.0,"Vidette, Ga.|CGA_VIDETTE_GA",0,E,9.17a,4.26p
+45.0,"Rosier, Ga.|CGA_ROSIER_GA",0,E,9.25a,4.18p
+49.0,"Magruder, Ga.|CGA_MAGRUDER_GA",0,E,9.32a,4.11p
+56.0,"Midville, Ga.|CGA_MIDVILLE_GA",0,E,9.51a,3.55p
+60.0,"Stevens Crossing, Ga.|CGA_STEVENS_CROSSING_GA",0,E,9.58a,3.37p
+62.0,"Summertown, Ga.|CGA_SUMMERTOWN_GA",0,E,10.03a,3.33p
+68.0,"Modoc, Ga.|CGA_MODOC_GA",0,E,10.16a,3.19p
+73.0,"Swainsboro, Ga.|CGA_SWAINSBORO_GA",1,E,10.27a,3.10p
+81.0,"Wesley, Ga.|CGA_WESLEY_GA",0,E,10.42a,2.51p
+85.0,"Lombard, Ga.|CGA_LOMBARD_GA",0,E,10.50a,2.44p
+92.0,"Pendleton, Ga.|CGA_PENDLETON_GA",0,E,11.06a,2.31p
+94.0,"Normantown, Ga.|CGA_NORMANTOWN_GA",0,E,11.10a,2.24p
+101.0,"Vidalia, Ga.|CGA_VIDALIA_GA",1,E,ar 11.25a / lv 11.30a,ar 2.05p / lv 2.10p
+107.0,"Petross, Ga.|CGA_PETROSS_GA",0,E,11.41a,1.54p
+112.0,"Alston, Ga.|CGA_ALSTON_GA",0,E,11.51a,1.46p
+116.0,"Uvalda, Ga.|CGA_UVALDA_GA",0,E,11.59a,1.39p
+118.0,"Charlotteville, Ga.|CGA_CHARLOTTEVILLE_GA",0,E,12.03p,1.35p
+122.0,"Orico, Ga.|CGA_ORICO_GA",0,E,12.15p,1.23p
+129.0,"Hazlehurst, Ga.|CGA_HAZLEHURST_GA",1,E,12.30p,1.10p
+134.0,"Roper, Ga.|CGA_ROPER_GA",0,E,12.40p,1.00p
+139.0,"Brooker, Ga.|CGA_BROOKER_GA",0,E,12.50p,12.50p
+141.0,"Denton, Ga.|CGA_DENTON_GA",0,E,12.54p,12.45p
+149.0,"West Green, Ga.|CGA_WEST_GREEN_GA",0,E,1.08p,12.31p
+160.0,"Douglas, Ga.|CGA_DOUGLAS_GA",1,E,ar 1.30p / lv 1.35p,ar 12.05p / lv 12.10p
+170.0,"Mora, Ga.|CGA_MORA_GA",0,E,1.52p,11.47a
+172.0,"Oberry, Ga.|CGA_OBERRY_GA",0,E,1.57p,11.42a
+177.0,"Willacoochee, Ga.|CGA_WILLACOOCHEE_GA",0,E,2.07p,11.33a
+182.0,"Bannockburn, Ga.|CGA_BANNOCKBURN_GA",0,E,2.15p,11.22a
+188.0,"Weber, Ga.|CGA_WEBER_GA",0,E,2.25p,11.13a
+195.0,"Nashville, Ga.|CGA_NASHVILLE_GA",1,E,2.40p,11.00a
+201.0,"Allenville, Ga.|CGA_ALLENVILLE_GA",0,E,2.50p,10.42a
+204.0,"Ray City, Ga.|CGA_RAY_CITY_GA",0,E,2.58p,10.36a
+209.0,"Barretts, Ga.|CGA_BARRETTS_GA",0,E,3.07p,10.27a
+212.0,"Moody Field, Ga.|CGA_MOODY_FIELD_GA",0,E,3.12p,10.23a
+215.0,"Bemiss, Ga.|CGA_BEMISS_GA",0,E,3.17p,10.17a
+223.0,"Valdosta, Ga.|CGA_VALDOSTA_GA",1,E,3.40p,10.00a

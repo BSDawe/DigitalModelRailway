@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 24 of tools/cga_lines.py (the notes are with the transcriptions, timetables_cga/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=25 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=26 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Adel, Ga.|CGA_ADEL_GA",1,E,4.30p,1.55p
+2.0,"Sparks, Ga.|CGA_SPARKS_GA",0,E,4.45p,1.40p
+12.0,"Ellenton, Ga.|CGA_ELLENTON_GA",0,E,5.15p,1.10p
+22.0,"Kingwood, Ga.|CGA_KINGWOOD_GA",0,E,5.45p,12.35p
+24.0,"Moultrie, Ga.|CGA_MOULTRIE_GA",1,E,6.00p,12.25p

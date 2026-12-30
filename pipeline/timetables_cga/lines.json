@@ -1,0 +1,872 @@
+{
+"_pt": {
+"Columbus": [
+-84.98412,
+32.46915
+],
+"Atlanta (Terminal Station)": [
+-84.397529,
+33.753066
+],
+"Macon (Terminal Station)": [
+-83.62531,
+32.829917
+],
+"Albany": [
+-84.152424,
+31.58151
+],
+"Birmingham": [
+-86.798216,
+33.5222
+],
+"Montgomery": [
+-86.314283,
+32.380886
+],
+"Augusta": [
+-81.96266,
+33.472
+],
+"Chattanooga": [
+-85.30627,
+35.0377
+],
+"Dothan": [
+-85.37411,
+31.231398
+],
+"Savannah": [
+-81.0995,
+32.0762
+]
+},
+"_gid": {
+"Columbus": "SOU_COLUMBUS_GA",
+"Atlanta (Terminal Station)": "CGA_ATLANTA_GA",
+"Macon (Terminal Station)": "CGA_MACON_GA",
+"Albany": "CGA_ALBANY_GA",
+"Birmingham": "SOU_BIRMINGHAM_AL",
+"Montgomery": "LN_MONTGOMERY_AL",
+"Augusta": "SOU_AUGUSTA_GA",
+"Chattanooga": "SOU_CHATTANOOGA_TN",
+"Dothan": "ASAB_DOTHAN_ALA"
+},
+"_names": {
+"Dothan (Central of Georgia)": "Dothan",
+"Midville (Georgia & Florida)": "Midville",
+"Swainsboro (Georgia & Florida)": "Swainsboro",
+"Columbus (Broad Street Station)": "Columbus (Broad Street Station)",
+"Madison (Fla.)": "Madison",
+"Columbus (Miss.)": "Columbus"
+},
+"_st": {
+"Dothan (Central of Georgia)": "AL",
+"Midville (Georgia & Florida)": "GA",
+"Swainsboro (Georgia & Florida)": "GA",
+"Madison (Fla.)": "FL",
+"Dothan": "AL",
+"Columbus (Miss.)": "MS",
+"Columbia": "AL",
+"Webb": "AL",
+"Birmingham": "AL",
+"Irondale": "AL",
+"Weems": "AL",
+"McCombs": "AL",
+"Leeds": "AL",
+"Vandiver": "AL",
+"Sterrett": "AL",
+"Calcis": "AL",
+"Vincent": "AL",
+"Childersburg": "AL",
+"Lipsy": "AL",
+"Sylacauga": "AL",
+"Trammells": "AL",
+"Hollins": "AL",
+"Parkdale": "AL",
+"Goodwater": "AL",
+"Soleo": "AL",
+"Kellyton": "AL",
+"Alexander City": "AL",
+"Jackson's Gap": "AL",
+"North Dadeville": "AL",
+"Dadeville": "AL",
+"Camp Hill": "AL",
+"Waverly": "AL",
+"Gold Ridge": "AL",
+"North Auburn": "AL",
+"Opelika": "AL",
+"Chewacla": "AL",
+"Salem": "AL",
+"Bleecker": "AL",
+"Smith's": "AL",
+"Phenix City": "AL",
+"Columbus": "GA",
+"Ft. Benning Junction": "GA",
+"Sand Hill": "GA",
+"Ochillee": "GA",
+"Central Springs": "GA",
+"Buena Vista": "GA",
+"Putnam": "GA",
+"Ellaville": "GA",
+"Americus": "GA",
+"Smithville": "GA",
+"Albany": "GA",
+"Bronwood": "GA",
+"Dawson": "GA",
+"Graves": "GA",
+"Shellman": "GA",
+"Cuthbert": "GA",
+"Springvale": "GA",
+"Morris": "GA",
+"Hatcher": "GA",
+"Georgetown": "GA",
+"Eufaula": "AL",
+"Lugo": "AL",
+"Batesville": "AL",
+"Comer": "AL",
+"Midway": "AL",
+"Three-Notch": "AL",
+"Union Springs": "AL",
+"Thompson": "AL",
+"Fitzpatrick": "AL",
+"Mitchell": "AL",
+"Mathews": "AL",
+"Pike Road": "AL",
+"Perry's Mill": "AL",
+"Barachias": "AL",
+"Montgomery": "AL",
+"Columbus (Broad Street Station)": "GA",
+"Girard": "AL",
+"Brick Yard": "AL",
+"Fort Mitchell": "AL",
+"Lato": "AL",
+"Seale": "AL",
+"Hatchechubbee": "AL",
+"Hurtsboro": "AL",
+"Guerryton": "AL",
+"Suspension": "AL",
+"Peachburg": "AL",
+"Inverness": "AL",
+"Boswell": "AL",
+"Ezel": "AL",
+"Troy": "AL",
+"Alred": "AL",
+"Hallsville": "AL",
+"Goshen": "AL",
+"Glenwood": "AL",
+"Maricopa": "AL",
+"Brantley": "AL",
+"Dozier": "AL",
+"Searight": "AL",
+"Gantt": "AL",
+"Andalusia": "AL",
+"Macon (Terminal Station)": "GA",
+"Walden": "GA",
+"Byron": "GA",
+"Fort Valley": "GA",
+"Marshallville": "GA",
+"Winchester": "GA",
+"Montezuma": "GA",
+"Oglethorpe": "GA",
+"Andersonville": "GA",
+"Neyami": "GA",
+"Leesburg": "GA",
+"Forrester": "GA",
+"Walker": "GA",
+"Holt": "GA",
+"Leary": "GA",
+"Arlington": "GA",
+"Bancroft": "GA",
+"Blakely": "GA",
+"Hilton": "GA",
+"Griffin": "GA",
+"Experiment": "GA",
+"Rio": "GA",
+"Vaughn": "GA",
+"Brooks": "GA",
+"Senoia": "GA",
+"Turin": "GA",
+"Sharpsboro": "GA",
+"Raymond": "GA",
+"Newnan": "GA",
+"Sargent": "GA",
+"Whitesburg": "GA",
+"Banning": "GA",
+"Clem": "GA",
+"Carrollton": "GA",
+"Mandeville": "GA",
+"Bowdon Junction": "GA",
+"Bremen": "GA",
+"Buchanan": "GA",
+"Felton": "GA",
+"Cedartown": "GA",
+"Lake": "GA",
+"Silver Creek": "GA",
+"Lindale": "GA",
+"Rome": "GA",
+"Morrison": "GA",
+"Lavender": "GA",
+"Holland": "GA",
+"Taliaferro": "GA",
+"Lyerly": "GA",
+"Berryton": "GA",
+"Summerville": "GA",
+"Trion": "GA",
+"La Fayette": "GA",
+"Martindale": "GA",
+"Rock Springs": "GA",
+"Chickamauga": "GA",
+"Missionary Ridge": "GA",
+"Rossville": "GA",
+"Chattanooga": "TN",
+"Atlanta (Terminal Station)": "GA",
+"Fort McPherson": "GA",
+"East Point": "GA",
+"Hapeville": "GA",
+"Forest Park": "GA",
+"Morrow": "GA",
+"Jonesboro": "GA",
+"Lovejoy": "GA",
+"Hampton": "GA",
+"Sunnyside": "GA",
+"Orchard Hill": "GA",
+"Milner": "GA",
+"Barnesville": "GA",
+"Goggins": "GA",
+"Collier": "GA",
+"Forsyth": "GA",
+"Smarr": "GA",
+"Bolingbroke": "GA",
+"Lorane": "GA",
+"Griswold": "GA",
+"Lewiston": "GA",
+"Gordon": "GA",
+"McIntyre": "GA",
+"Toomsboro": "GA",
+"Oconee": "GA",
+"Tennille": "GA",
+"Davisboro": "GA",
+"Bartow": "GA",
+"Wadley": "GA",
+"Midville": "GA",
+"Herndon": "GA",
+"Rogers": "GA",
+"Millen": "GA",
+"Paramore": "GA",
+"Scarboro": "GA",
+"Rocky Ford": "GA",
+"Ogeechee": "GA",
+"Dover": "GA",
+"Halcyondale": "GA",
+"Oliver": "GA",
+"Egypt": "GA",
+"Tusculum": "GA",
+"Guyton": "GA",
+"Pineora": "GA",
+"Marlow": "GA",
+"Meldrim": "GA",
+"Bloomingdale": "GA",
+"Pooler": "GA",
+"Central Junction": "GA",
+"Savannah": "GA",
+"Ivey": "GA",
+"Stevens Pottery": "GA",
+"Coopers": "GA",
+"State Sanitarium": "GA",
+"Allen's Sanitarium": "GA",
+"Milledgeville": "GA",
+"Meriwether": "GA",
+"Dennis": "GA",
+"Meda": "GA",
+"Eatonton": "GA",
+"Willard": "GA",
+"Apollo": "GA",
+"Aikenton": "GA",
+"Machen": "GA",
+"Kelly": "GA",
+"Farrar": "GA",
+"Broughton": "GA",
+"Newborn": "GA",
+"Mansfield": "GA",
+"Hayston": "GA",
+"Starrsville": "GA",
+"Covington": "GA",
+"Porterdale": "GA",
+"Mogul": "GA",
+"Gray": "GA",
+"Bradley": "GA",
+"Round Oak": "GA",
+"Hillsboro": "GA",
+"Monticello": "GA",
+"Shady Dale": "GA",
+"Godfrey": "GA",
+"Madison": "GA",
+"Apalachee": "GA",
+"Farmington": "GA",
+"Bishop": "GA",
+"Watkinsville": "GA",
+"Whitehall": "GA",
+"Athens": "GA",
+"Pinetta": "FL"
+},
+"t01": {
+"tables": [
+"t01s",
+"t01n"
+],
+"states": "GA",
+"pt": {
+"Experiment": [
+-84.281627,
+33.265353
+],
+"Griffin": [
+-84.263819,
+33.250373
+],
+"Gordon": [
+-83.332318,
+32.882058
+],
+"Tennille": [
+-82.811976,
+32.935849
+],
+"Wadley": [
+-82.408508,
+32.867798
+],
+"Midville": [
+-82.2357,
+32.8199
+],
+"Millen": [
+-81.945577,
+32.804699
+],
+"Rocky Ford": [
+-81.831,
+32.664
+]
+}
+},
+"t14": {
+"tables": [
+"t14n",
+"t14s"
+],
+"states": "GA",
+"pt": {
+"Millen": [
+-81.945577,
+32.804699
+]
+}
+},
+"t02": {
+"tables": [
+"t02s",
+"t02n"
+],
+"states": "GA AL",
+"pt": {
+"Byron": [
+-83.759212,
+32.653966
+],
+"Fort Valley": [
+-83.886153,
+32.551968
+],
+"Americus": [
+-84.2373,
+32.076286
+],
+"Smithville": [
+-84.251654,
+31.900203
+]
+}
+},
+"t02b": {
+"tables": [
+"t02bs",
+"t02bn"
+],
+"states": "AL",
+"pt": {
+"Dothan (Central of Georgia)": [
+-85.39007,
+31.223074
+],
+"Hartford": [
+-85.693836,
+31.104751
+]
+}
+},
+"t03": {
+"tables": [
+"t03s",
+"t03n"
+],
+"states": "AL GA",
+"pt": {
+"Opelika": [
+-85.383,
+32.644
+],
+"Americus": [
+-84.2373,
+32.076286
+],
+"Smithville": [
+-84.251654,
+31.900203
+]
+}
+},
+"t04": {
+"tables": [
+"t04s",
+"t04n"
+],
+"states": "GA",
+"pt": {
+"Fort Valley": [
+-83.886153,
+32.551968
+],
+"Byron": [
+-83.759212,
+32.653966
+]
+}
+},
+"t05": {
+"tables": [
+"t05s",
+"t05n"
+],
+"states": "GA AL",
+"pt": {
+"Smithville": [
+-84.251654,
+31.900203
+],
+"Cuthbert": [
+-84.791126,
+31.767692
+],
+"Eufaula": [
+-85.14519,
+31.89013
+],
+"Union Springs": [
+-85.716902,
+32.140361
+]
+}
+},
+"t06": {
+"tables": [
+"t06s",
+"t06n"
+],
+"states": "GA AL",
+"pt": {
+"Union Springs": [
+-85.716902,
+32.140361
+],
+"Andalusia": [
+-86.481002,
+31.306945
+]
+}
+},
+"t07": {
+"tables": [
+"t07n",
+"t07s"
+],
+"states": "GA TN",
+"pt": {
+"Griffin": [
+-84.263819,
+33.250373
+],
+"Experiment": [
+-84.281627,
+33.265353
+],
+"Raymond": [
+-84.714303,
+33.338292
+],
+"Newnan": [
+-84.794937,
+33.380173
+],
+"Carrollton": [
+-85.077371,
+33.57604
+],
+"La Fayette": [
+-85.28746,
+34.704555
+]
+}
+},
+"t08": {
+"tables": [
+"t08n",
+"t08s"
+],
+"states": "GA",
+"pt": {
+"Greenville": [
+-84.71627,
+33.028345
+],
+"Raymond": [
+-84.714303,
+33.338292
+],
+"Newnan": [
+-84.794937,
+33.380173
+]
+}
+},
+"t09": {
+"tables": [
+"t09n",
+"t09s"
+],
+"states": "GA",
+"pt": {
+"Gordon": [
+-83.332318,
+32.882058
+],
+"Machen": [
+-83.594235,
+33.393157
+],
+"Porterdale": [
+-83.893958,
+33.576779
+]
+}
+},
+"t10": {
+"tables": [
+"t10s",
+"t10n"
+],
+"states": "AL",
+"pt": {
+"Eufaula": [
+-85.14519,
+31.89013
+],
+"Ozark": [
+-85.641984,
+31.459276
+]
+}
+},
+"t12": {
+"tables": [
+"t12n",
+"t12s"
+],
+"states": "GA",
+"pt": {
+"Machen": [
+-83.594235,
+33.393157
+],
+"Athens": [
+-83.37292,
+33.963582
+]
+}
+},
+"t13": {
+"tables": [
+"t13n",
+"t13s"
+],
+"states": "AL",
+"pt": {
+"Opelika": [
+-85.383,
+32.644
+],
+"La Fayette": [
+-85.404376,
+32.899663
+],
+"Roanoke": [
+-85.368832,
+33.150375
+]
+}
+},
+"t16": {
+"tables": [
+"t16s",
+"t16n"
+],
+"states": "GA",
+"pt": {
+"Cuthbert": [
+-84.791126,
+31.767692
+],
+"Fort Gaines": [
+-85.0552,
+31.609459
+]
+}
+},
+"t60": {
+"tables": [
+"t60n",
+"t60s"
+],
+"states": "GA",
+"pt": {
+"Rocky Ford": [
+-81.831,
+32.664
+],
+"Sylvania": [
+-81.638912,
+32.751431
+]
+}
+},
+"t61": {
+"tables": [
+"t61s",
+"t61n"
+],
+"states": "GA",
+"pt": {
+"Tennille": [
+-82.811976,
+32.935849
+],
+"Dublin": [
+-82.89128,
+32.543394
+]
+}
+},
+"t62": {
+"tables": [
+"t62s",
+"t62n"
+],
+"states": "GA",
+"pt": {
+"Wadley": [
+-82.408508,
+32.867798
+],
+"Swainsboro": [
+-82.3317,
+32.5968
+]
+}
+},
+"t63": {
+"tables": [
+"t63n",
+"t63s"
+],
+"states": "GA",
+"pt": {
+"Wadley": [
+-82.408508,
+32.867798
+],
+"Louisville": [
+-82.409302,
+32.995605
+]
+}
+},
+"t70": {
+"tables": [
+"t70s",
+"t70n"
+],
+"states": "GA FL",
+"pt": {
+"Midville (Georgia & Florida)": [
+-82.2375,
+32.8178
+],
+"Stevens Crossing": [
+-82.254,
+32.774
+],
+"Swainsboro (Georgia & Florida)": [
+-82.3318,
+32.5966
+],
+"Nashville": [
+-83.250334,
+31.207608
+],
+"Madison (Fla.)": [
+-83.41014,
+30.466493
+]
+}
+},
+"t71": {
+"tables": [
+"t71s"
+],
+"states": "GA",
+"pt": {
+"Midville (Georgia & Florida)": [
+-82.2375,
+32.8178
+],
+"Stevens Crossing": [
+-82.254,
+32.774
+],
+"Garfield": [
+-82.096,
+32.6445
+],
+"Summit-Graymont": [
+-82.155,
+32.583
+]
+}
+},
+"t71b": {
+"tables": [
+"t71bs"
+],
+"states": "GA",
+"pt": {
+"Summit-Graymont": [
+-82.155,
+32.583
+],
+"Garfield": [
+-82.096,
+32.6445
+],
+"Portal": [
+-81.93269,
+32.538292
+],
+"Statesboro": [
+-81.7815,
+32.44
+]
+}
+},
+"t71c": {
+"tables": [
+"t71cn"
+],
+"states": "GA",
+"pt": {
+"Statesboro": [
+-81.7815,
+32.44
+],
+"Portal": [
+-81.93269,
+32.538292
+],
+"Garfield": [
+-82.096,
+32.6445
+],
+"Stevens Crossing": [
+-82.254,
+32.774
+],
+"Midville (Georgia & Florida)": [
+-82.2375,
+32.8178
+]
+}
+},
+"t72": {
+"tables": [
+"t72s",
+"t72n"
+],
+"states": "GA",
+"pt": {
+"Nashville": [
+-83.250334,
+31.207608
+],
+"Sparks": [
+-83.436,
+31.1675
+],
+"Adel": [
+-83.425852,
+31.138198
+]
+}
+},
+"t72b": {
+"tables": [
+"t72bs",
+"t72bn"
+],
+"states": "GA",
+"pt": {
+"Adel": [
+-83.425852,
+31.138198
+],
+"Sparks": [
+-83.436,
+31.1675
+],
+"Moultrie": [
+-83.783384,
+31.183285
+]
+}
+},
+"t73": {
+"tables": [
+"t73s",
+"t73n"
+],
+"states": "MS",
+"pt": {
+"Columbus (Miss.)": [
+-88.414871,
+33.502413
+],
+"Carrollton": [
+-89.92203,
+33.517952
+],
+"Greenville": [
+-91.066274,
+33.410083
+]
+}
+}
+}
