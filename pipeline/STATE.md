@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 29 December 2026 (Version 566). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 29 December 2026 (Version 567). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -505,6 +505,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 567: Broad Street Station, Richmond: Brendan's loop, and his wye toward the James River bridge; through trains run on without backing.
 - 566: the Atlantic Coast Line (acl_build, 31 lines, 128 trains) with the Charleston & Western Carolina and the Columbia, Newberry & Laurens; the Clinchfield; the Georgia Northern group, Atlantic & East Carolina, Apalachicola Northern, St. Marys, Mississippi & Alabama; "Arrive by" in the planner stays chosen.
 - 565: the Nashville, Chattanooga & St. Louis (nc_build, 10 lines, 34 trains), the West Point Route and the Georgia Railroad (wpr_build, 6 lines, 26 trains); the Crescent and the Piedmont Limited whole, New York / Washington - New Orleans.
 - 564: the L. & N. backs into Memphis Union Station.

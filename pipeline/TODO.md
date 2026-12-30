@@ -28,10 +28,8 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] When the Florida East Coast comes in: join Nos. 1 / 2, 7 / 8, 75 / 76, 375 / 376 and the every-third-day streamliners (5 / 6) at Jacksonville (pages 572 - 575).
 - [ ] When the Central of Georgia comes in: join at Albany the Southland and Dixie Flyer (95, 33 / 94, 32), Dixie Limited (17 / 18), Seminole (93 / 90) and City of Miami (15 / 14); page 574 has its times.
 - [ ] Through cars Wilmington / Florence - Augusta - Atlanta and Macon with the Georgia Railroad (A. C. L. 51, 55, 54, 50 with Ga. 1, 3, 4, 2): one train or a change at Augusta? Shown as separate trains now.
-- [ ] Every-third-day trains: the July dates are carried on from the Guide's lists for May and June; page 578 (equipment and dates) would confirm them.
 - [ ] Mixed No. 433 / 447 (Sanford - Umatilla - Leesburg) is printed daily, its return except Sunday: as printed.
 - [ ] Station points to check (Claude's): Charleston (A. C. L., in North Charleston), Petersburg main line, Wilmington, Naples, Tampa Union Station, Cordele (one with the Albany & Northern). Shared with the Southern or not: Emporia, Palatka, Valdosta, Denmark, Orangeburg, Barnwell, Allendale, Tifton, Bessemer, Talladega; Perry with the L. O. P. & G.; Dothan with the A. & St. A. B.
-- [ ] Colours are Claude's: Clinchfield olive, the Georgia Northern's three railways one burnt orange, Atlantic & East Carolina blue, Apalachicola Northern wine red, St. Marys green, Mississippi & Alabama violet.
 
 ## V565 (Nashville, Chattanooga & St. Louis; West Point Route; Georgia Railroad)
 
@@ -46,7 +44,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## V561 (Richmond, Fredericksburg & Potomac)
 
-- [ ] Richmond: the loop and station point of Broad Street Station (Claude's; dashed). The Seaboard south to Centralia is on file (traces/rfp/sal_richmond_brendan.geojson) for when the Seaboard comes in.
+- [ ] The Seaboard south from Richmond to Centralia is on file (traces/rfp/sal_richmond_brendan.geojson) for when the Seaboard comes in.
 - [ ] Seaboard: join its trains at Richmond (Main Street) when it comes in; the Norfolk connections likewise.
 - [ ] Wharves to confirm (Claude's points): Old Bay Line at Baltimore and Norfolk, Municipal Pier No. 2 at Miami, the Arsenal at Havana. R.F. & P. blue is Claude's pick.
 

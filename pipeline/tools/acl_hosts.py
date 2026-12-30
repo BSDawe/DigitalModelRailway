@@ -10,8 +10,11 @@ def to(p, k):
 F = []
 HB = N.put(next(f['geometry']['coordinates'] for f in json.load(open(os.path.join(H, 'traces', 'wpr', 'wpr.geojson')))['features'] if f['properties']['name'].endswith('#S170')), (-81.962659, 33.472004)); AUG = link('Augusta Union Station', *HB[:N.near(HB, (-81.962659, 33.472004)) + 1], own='sou')
 RF = json.load(open(os.path.join(H, 'traces', 'rfp', 'rfp.geojson')))['features']
-for i in (5, 6, 7):
-    c = RF[i]['geometry']['coordinates']; c = [p for p in c if p[1] < 37.60]; F += link('Richmond, Broad Street Station', *c, est=bool(RF[i]['properties'].get('est')), own='rfp')
+for i in (5, 6):
+    c = [p for p in RF[i]['geometry']['coordinates'] if p[1] < 37.60]; F += link('Richmond', *c, own='rfp')
+# Broad Street Station (Brendan, 29 Dec 2026): a loop, by which through trains run on without backing. The R. F. & P.'s trains come in by its west side (traces/rfp/rfp.geojson), the Coast Line's leave by the east side and the wye toward the James River bridge
+LP, WY = (f['geometry']['coordinates'] for f in json.load(open(os.path.join(H, 'traces', 'rfp', 'broad_street_brendan.geojson')))['features']); BS = (-77.465287, 37.561566); LP = N.put(LP, BS); k = N.near(LP, BS)
+F += link('Richmond, Broad Street Station loop, east side', *LP[k:], LP[1], LP[0], RF[6]['geometry']['coordinates'][-1], own='rfp') + link('Richmond, wye', RF[6]['geometry']['coordinates'][0], *WY, own='rfp')
 F += link('Fayetteville, Wilmington line', S['A13'][0], to(S['A13'][0], 'A10')) + link('Bartow', S['A39'][0], to(S['A39'][0], 'A104')) + link('Waycross, Albany line', S['A47'][0], to(S['A47'][0], 'A62'))
 F += link('Fort Myers', S['A94'][0], to(S['A94'][0], 'A95')) + link('Albany, the Georgia Northern and the Albany & Northern', S['G282'][0], to(S['G282'][0], 'G65'), own='cofg')
 F += N.cut('Montgomery Union Station', 'ln_001', tuple(S['A60'][-1]), (-86.314283, 32.380886)) + N.cut('Columbia Union Station', 'sou_006', tuple(S['A146'][-1]), (-81.03256, 33.989271)) + N.cut('Atlanta Union Station', 'nc_001', tuple(S['A189'][-1]), (-84.392525, 33.75488))

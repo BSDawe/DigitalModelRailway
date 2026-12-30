@@ -5811,3 +5811,9 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Dashed: Grimes - Abbeville, Ala.; Havelock - Cherry Point, N. C.
 - Savannah Union Station moved to the end of the Coast Line's lead; the Southern's trains reach it on real track.
 - Journey planner: "Arrive by" jumped back to "Leave after" when only a starting place was filled in; now it stays, and the page asks for the destination.
+
+## Version 567
+
+29 December 2026.
+- Richmond, Broad Street Station, on Brendan's traces (traces/rfp/broad_street_brendan.geojson): the station on its loop track, no longer dashed. The Coast Line's through trains come in by the west side and go out by the east (northbound the other way about), without backing; trains that end there use the west side both ways. Which way round the trains really ran is not known here.
+- The missing wye track from the station lead to the James River bridge line: the Coast Line's trains no longer reverse at Acca.

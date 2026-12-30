@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V567, 29 Dec 2026
+- [x] Richmond, Broad Street Station: loop, station point and wye (Brendan's traces). Page 578 has only the May and June dates of the every-third-day trains, so July stays carried on. The colours of V566 are all right (Brendan).
+
 ## V566, 29 Dec 2026
 - [x] The Atlantic Coast Line, joined at Richmond to its trains from New York and Washington; the Southern into Savannah Union Station on real track.
 

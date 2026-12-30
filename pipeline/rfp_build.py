@@ -9,8 +9,8 @@ FE = json.load(open(os.path.join(HERE, 'traces', 'rfp', 'rfp.geojson')))['featur
 R = dict(rfp=('RP', 'Richmond, Fredericksburg & Potomac', 'RFP', '27527A', 'Richmond, Fredericksburg & Potomac Railroad', 'https://en.wikipedia.org/wiki/Richmond,_Fredericksburg_and_Potomac_Railroad'),      # blue: Claude's pick
          acl=('AC', 'Atlantic Coast Line', 'ACL', '7D2FA6', 'Atlantic Coast Line Railroad', 'https://en.wikipedia.org/wiki/Atlantic_Coast_Line_Railroad'), sal=('SL', 'Seaboard Air Line', 'SAL', '7F9A14', 'Seaboard Air Line Railroad', 'https://en.wikipedia.org/wiki/Seaboard_Air_Line_Railroad'))
 SHARED = {'Washington (Union Station), D. C.': ('CN_WASHINGTON_UNION_D_C', (-77.006271, 38.897568)), 'Alexandria, Va.': ('CO_ALEXANDRIA_VA', (-77.0622, 38.8063)), 'Doswell, Va.': ('CO_DOSWELL_VA', (-77.45823, 37.859316)), 'Richmond (Main Street Station), Va.': ('CO_RICHMOND_MAIN_STREET_STATION_VA', (-77.429108, 37.534256))}
-# the ends of the trace's pieces (Potomac Yard, Quantico, Fredericksburg); Broad Street Station and Ashland by Claude
-ENDS = {'Potomac Yard, Va.': (-77.047882, 38.822955), 'Quantico, Va.': (-77.292748, 38.522382), 'Fredericksburg, Va.': (-77.456056, 38.298609), 'Ashland, Va.': (-77.4820, 37.7592), 'Richmond (Broad Street Station), Va.': (-77.4655, 37.5632)}
+# the ends of the trace's pieces (Potomac Yard, Quantico, Fredericksburg); Broad Street Station by Brendan's point and trace of its loop; Ashland by Claude
+ENDS = {'Potomac Yard, Va.': (-77.047882, 38.822955), 'Quantico, Va.': (-77.292748, 38.522382), 'Fredericksburg, Va.': (-77.456056, 38.298609), 'Ashland, Va.': (-77.4820, 37.7592), 'Richmond (Broad Street Station), Va.': (-77.465287, 37.561566)}
 GID = {n: g for n, (g, _) in SHARED.items()} | {'Richmond (Broad Street Station), Va.': 'RFP_RICHMOND_BROAD_STREET_STATION_VA'}
 _g0 = ab_lines.EXT_GID.get
 class _G(dict):
