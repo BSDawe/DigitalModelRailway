@@ -25,7 +25,7 @@
 "n": 2
 },
 {
-"key": "slr_003",
+"key": "slr_018",
 "road": "ris",
 "ends": [
 "Rock Island",
@@ -37,7 +37,7 @@
 "n": 2
 },
 {
-"key": "slr_004",
+"key": "slr_019",
 "road": "ris",
 "ends": [
 "Monmouth",
@@ -374,25 +374,25 @@
 48.1746
 ]
 },
-"CBQ_ROCK_ISLAND_IL": {
+"RI_ROCK_ISLAND_IL": {
 "name": "Rock Island, Ill.",
 "p": [
--90.57476,
-41.5123
+-90.55858,
+41.50902
 ]
 },
 "SLR_MILAN_IL": {
 "name": "Milan, Ill.",
 "p": [
--90.5721,
-41.4531
+-90.574149,
+41.452422
 ]
 },
 "SLR_BLACKHAWK_IL": {
 "name": "Blackhawk, Ill.",
 "p": [
--90.61675,
-41.419722
+-90.618437,
+41.418915
 ]
 },
 "SLR_TAYLOR_RIDGE_IL": {
@@ -412,85 +412,85 @@
 "SLR_SOUTHERN_JUNCTION_IL": {
 "name": "Southern Junction, Ill.",
 "p": [
--90.647985,
-41.305005
+-90.61705,
+41.308609
 ]
 },
 "SLR_MATHERVILLE_IL": {
 "name": "Matherville, Ill.",
 "p": [
--90.608,
-41.26
+-90.610308,
+41.259081
 ]
 },
-"CBQ_GILCHRIST_IL": {
+"SLR_GILCHRIST_IL": {
 "name": "Gilchrist, Ill.",
 "p": [
--90.62681,
-41.20352
+-90.624834,
+41.204028
 ]
 },
-"CBQ_ALEDO_IL": {
+"SLR_ALEDO_IL": {
 "name": "Aledo, Ill.",
 "p": [
--90.74946,
-41.20067
+-90.74467,
+41.200995
 ]
 },
-"CBQ_MONMOUTH_IL": {
+"SLR_MONMOUTH_IL": {
 "name": "Monmouth, Ill.",
 "p": [
--90.6479,
-40.90649
+-90.647476,
+40.906922
 ]
 },
 "SLR_BRICK_CITY_IL": {
 "name": "Brick City, Ill.",
 "p": [
--90.632136,
-40.904331
+-90.633688,
+40.900805
 ]
 },
 "SLR_SULLIVAN_IL": {
 "name": "Sullivan, Ill.",
 "p": [
--90.570837,
-40.895914
+-90.573159,
+40.890247
 ]
 },
 "SLR_BUTLER_IL": {
 "name": "Butler, Ill.",
 "p": [
--90.555077,
-40.893745
+-90.555857,
+40.889909
 ]
 },
-"CBQ_CAMERON_IL": {
+"SLR_CAMERON_IL": {
 "name": "Cameron, Ill.",
 "p": [
--90.52356,
-40.8894
+-90.523233,
+40.889597
 ]
 },
 "SLR_CONES_IL": {
 "name": "Cones, Ill.",
 "p": [
--90.466613,
-40.90887
+-90.458505,
+40.893695
 ]
 },
 "SLR_GALES_IL": {
 "name": "Gales, Ill.",
 "p": [
--90.463358,
-40.909982
+-90.453615,
+40.896192
 ]
 },
-"CBQ_GALESBURG_IL": {
+"SLR_GALESBURG_IL": {
 "name": "Galesburg, Ill.",
 "p": [
--90.36403,
-40.94385
+-90.368009,
+40.947325
 ]
 },
 "CBQ_WICHITA_FALLS_TX": {

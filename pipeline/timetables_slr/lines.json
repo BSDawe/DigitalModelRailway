@@ -1,5 +1,9 @@
 {
 "_pt": {
+"Milan": [
+-90.5741,
+41.4524
+],
 "Wells": [
 -87.063853,
 45.773194
@@ -21,12 +25,8 @@
 48.1746
 ],
 "Rock Island": [
--90.57476,
-41.5123
-],
-"Milan": [
--90.5721,
-41.4531
+-90.55858,
+41.50902
 ],
 "Taylor Ridge": [
 -90.669,
@@ -36,29 +36,33 @@
 -90.672,
 41.332
 ],
+"Southern Junction": [
+-90.61658,
+41.3088
+],
 "Matherville": [
 -90.608,
 41.26
 ],
 "Gilchrist": [
--90.62681,
-41.20352
+-90.6249,
+41.204
 ],
 "Aledo": [
--90.74946,
-41.20067
+-90.745,
+41.2011
 ],
 "Monmouth": [
--90.6479,
-40.90649
+-90.6472,
+40.9067
 ],
 "Cameron": [
 -90.52356,
-40.8894
+40.8903
 ],
 "Galesburg": [
--90.36403,
-40.94385
+-90.3684,
+40.947
 ],
 "Wichita Falls": [
 -98.49073,
@@ -167,12 +171,7 @@
 },
 "_gid": {
 "Conrad": "GN_CONRAD_MT",
-"Rock Island": "CBQ_ROCK_ISLAND_IL",
-"Gilchrist": "CBQ_GILCHRIST_IL",
-"Aledo": "CBQ_ALEDO_IL",
-"Monmouth": "CBQ_MONMOUTH_IL",
-"Cameron": "CBQ_CAMERON_IL",
-"Galesburg": "CBQ_GALESBURG_IL",
+"Rock Island": "RI_ROCK_ISLAND_IL",
 "Wichita Falls": "CBQ_WICHITA_FALLS_TX",
 "Dublin": "MKT_DUBLIN_TX",
 "Roscoe": "TP_ROSCOE_TX",

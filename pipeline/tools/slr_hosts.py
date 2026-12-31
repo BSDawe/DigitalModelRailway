@@ -26,8 +26,9 @@ if __name__ == '__main__':
     F += link('De Queen', S['R1091'][0], DQ, own='dqe', est=True) + link('De Queen', S['R1095'][0], DQ, own='dqe', est=True) + link('Dublin', S['X1415'][-1], DU, own='wfs')
     # no track on file: straight, dashed
     F += link('Valier - Conrad', (-112.2498, 48.3078), (-111.94145, 48.1746), own='mtw', est=True)
-    F += link('Rock Island Southern, north', (-90.57476, 41.5123), (-90.5721, 41.4531), (-90.6690, 41.3806), (-90.6720, 41.3320), (-90.6080, 41.2600), (-90.62681, 41.20352), (-90.74946, 41.20067), own='ris', est=True)
-    F += link('Rock Island Southern, Monmouth - Galesburg', (-90.6479, 40.90649), (-90.52356, 40.8894), (-90.36403, 40.94385), own='ris', est=True)
+    # Rock Island - Milan over the Rock Island; Milan - Southern Junction, the Rock Island's branch, is on no file: town to town, dashed
+    MI = to((-90.5721, 41.4531), 'I7114'); print('Milan', round(N.D(MI, (-90.5721, 41.4531))))
+    F += link('Milan - Southern Junction', MI, (-90.6690, 41.3806), (-90.6720, 41.3320), S['S0'][-1], own='rock', est=True) + link('Rock Island', S['I7114'][-1], (-90.55858, 41.50902), own='rock')
     F = [f for f in F if len({tuple(q[:2]) for q in f['geometry']['coordinates']}) > 1]
     json.dump(dict(type='FeatureCollection', source='links; cut from lines on the map', features=F), open(os.path.join(H, 'traces', 'slr', 'slr_links.geojson'), 'w')); print(len(F), 'pieces')
     for f in F: print(f['properties'], [round(x, 4) for x in f['geometry']['coordinates'][0]], [round(x, 4) for x in f['geometry']['coordinates'][-1]], round(sum(N.D(a, b) for a, b in zip(f['geometry']['coordinates'], f['geometry']['coordinates'][1:]))))

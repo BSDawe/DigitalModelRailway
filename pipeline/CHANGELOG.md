@@ -5980,3 +5980,7 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Fifteen short lines (Brendan's images; slr_build), track from Mississippi Rails' state maps and MexList: Escanaba & Lake Superior; Montana Western; Rock Island Southern (freight trains with passengers in the caboose: mixed; Monmouth - Galesburg electric, Brendan); Wichita Falls & Southern; Roscoe, Snyder & Pacific; Dardanelle & Russellville; El Dorado & Wesson; Moscow, Camden & San Augustine; Apache; Paris & Mt. Pleasant; Texas, Oklahoma & Eastern and De Queen & Eastern; Nezperce; Waco, Beaumont, Trinity & Sabine; Western Railway of Mexico (Culiacan - Limoncito).
 - Dashed, no track on file: the Montana Western and the Rock Island Southern, straight from town to town.
 - No times printed: Milwaukee Electric, Salt Lake, Garfield & Western, Pacific Railway of Costa Rica, Pacific Railways of Nicaragua (TODO).
+
+## Version 587 (31 December 2026)
+- The Rock Island Southern on its own track (Brendan's KMZ, Mississippi Rails, the streetcars and interurbans table): Southern Junction - Matherville - Gilchrist - Aledo and Monmouth - Cameron - Galesburg, with its own stations at Aledo, Monmouth, Cameron and Galesburg. Electric only on the eastern division, Monmouth - Galesburg (Brendan).
+- Rock Island - Milan is on the Rock Island's track, from its station. Milan - Reynolds - Southern Junction, taken as the Rock Island's branch (Claude), is on no file and stays dashed.

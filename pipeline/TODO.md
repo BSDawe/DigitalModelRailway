@@ -98,7 +98,7 @@ Claude's proposal, not built:
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track
-- [ ] V586: the Montana Western (Valier - Conrad) and the Rock Island Southern (Rock Island - Milan - Reynolds - Aledo, Monmouth - Galesburg) are straight dashed lines: neither is on the state maps.
+- [ ] The Montana Western (Valier - Conrad), straight and dashed: not on the state maps. The Rock Island's branch Milan - Taylor Ridge - Reynolds - Southern Junction, Ill. (18 miles, used by the Rock Island Southern): dashed town to town, not in the Rock Island's file or on the Illinois map.
 - [ ] Northern Railway of Costa Rica (Brendan's image, 30 Dec 2026, private scans/og1948_slr/costa_rica_nicaragua.png): times in hand (Limon - San Jose), no track.
 - [ ] Toluca & Zitacuaro: Zitacuaro - Los Cedros, 15 miles, except Sunday 7.00 - 9.40 a.m., back 4.00 - 6.20 p.m. Potosi & Rio Verde: San Luis Potosi - Canon Verde, 36 miles, Wednesday 6.00 - 9.15 a.m., back 9.45 a.m. - 1.00 p.m. Times in hand, no track, places not found.
 - [ ] Junctions with a curve probably missing: tools/junctions_v558.kml (sent 28 Dec 2026; the same numbers as the Version 524 list, whose copies are still good), 757 pins J007 - J848 in four folders by how sure it is: 1 trains go round the corner without a stop (220); 2 the printed miles leave no room for the

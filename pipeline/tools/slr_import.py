@@ -19,5 +19,6 @@ add('Michigan_State_Map.kmz', 'G', {702: 'els', 703: 'els', 706: 'els'}); add('I
 add('Arkansas_State_Map_with_Logging.kml', 'R', {1090: 'dnr', 1091: 'dqe', 1092: 'dqe', 1093: 'dqe', 1094: 'dqe', 1095: 'dqe', 1097: 'edw', 1098: 'edw'})
 add('Texas_State_Map.kmz', 'X', {1321: 'mcs', 1329: 'pmt', 1330: 'pmt', 1379: 'rsp', 1409: 'wbt', 1411: 'wfs', 1412: 'wfs', 1413: 'wfs', 1414: 'wfs', 1415: 'wfs'})
 add('Mexico_shortlines.kmz', 'M', {i: 'fom' for i in (86, 90, 91)})
+add('Rock_Island_Southern_Railway.kmz', 'S', {0: 'ris', 1: 'ris', 2: 'ris'}); add('Illinois_State_Map.kmz', 'I', {7114: 'rock'})      # the Rock Island Southern from Brendan, 30 Dec 2026 (Mississippi Rails, streetcars and interurbans)
 json.dump(dict(type='FeatureCollection', source='Mississippi Rails (Tony Howe and David Price); MexList', features=F), open(os.path.join(H, 'traces', 'slr', 'slr.geojson'), 'w')); print(len(F), 'pieces')
 for f in F: print(f['properties'], f['geometry']['coordinates'][0], f['geometry']['coordinates'][-1])
