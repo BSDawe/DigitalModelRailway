@@ -713,6 +713,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Export: trains per week (12 November 2026)
 - tools/export_frequency.py (Brendan): a GeoJSON line file of trains per week on Canadian track, in total and by railway (CP with E&N / QC /
+- `tools/export_frequency_all.py OUT.kml` (31 Dec 2026): the same for the whole map, as a KML - a folder for railways and one for interurbans and rapid transit, each by class of trains per day, each line with trains per day, per week and by railway. Short dead ends dropped, crossings shared out, pieces joined. Boats out.
   DAR as "On the line"). Interurbans, boats and US track are left out, except CN through northern Minnesota (skcn155) and CP across Maine
   (oncp010, Vanceboro). tools/border.py: Canada / US side from Natural Earth 1:10m, with named exceptions near the rivers.
 - Same track in two files: a piece between two stations takes another file's track when that file runs between the same stations at about the
