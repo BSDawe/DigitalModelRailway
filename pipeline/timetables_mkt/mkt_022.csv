@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 22 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4 dir=down days="daily" kind=motor
+#train col=c1 num=2 dir=down days="daily" kind=motor
+#train col=c2 num=1 dir=up days="daily" kind=motor
+#train col=c3 num=3 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Bruce Junction, Miss.|MKT_BRUCE_JUNCTION_MS",1,E,2.00p,7.30a,11.05a,6.07p
+4.0,"Gums, Miss.|MKT_GUMS_MS",0,E,2.15p,7.45a,10.53a,5.47p
+7.0,"Spearman, Miss.|MKT_SPEARMAN_MS",0,E,2.25p,7.53a,10.43a,5.42p
+9.0,"Hyde, Miss.|MKT_HYDE_MS",0,E,2.32p,8.02a,10.37a,5.35p
+10.0,"Tyson, Miss.|MKT_TYSON_MS",0,E,2.35p,8.05a,10.33a,5.27p
+13.0,"Pittman, Miss.|MKT_PITTMAN_MS",0,E,2.47p,8.17a,10.24a,5.15p
+14.0,"Partee, Miss.|MKT_PARTEE_MS",0,E,2.51p,8.21a,10.22a,5.11p
+15.0,"Skuna, Miss.|MKT_SKUNA_MS",0,E,2.55p,8.25a,10.18a,5.07p
+18.0,"Shepherd, Miss.|MKT_SHEPHERD_MS",0,E,3.09p,8.37a,10.09a,4.56p
+21.0,"Bruce, Miss.|MKT_BRUCE_MS",1,E,3.21p,8.49a,10.00a,4.45p

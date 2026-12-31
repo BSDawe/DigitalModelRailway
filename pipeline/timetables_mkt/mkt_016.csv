@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=54 dir=down days="daily" kind=mixed
+#train col=c1 num=57 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Muskogee, Okla.|MKT_MUSKOGEE_OK",1,E,9.00a,8.10p
+5.0,"Chase, Okla.|MKT_CHASE_OK",0,E,9.15a,7.55p
+16.5,"Porter, Okla.|MKT_PORTER_OK",0,E,9.41a,7.29p
+26.2,"Coweta, Okla.|MKT_COWETA_OK",1,E,10.02a,7.05p
+37.5,"Broken Arrow, Okla.|MKT_BROKEN_ARROW_OK",1,E,10.28a,6.45p
+42.8,"Trovillion, Okla.|MKT_TROVILLION_OK",0,E,10.40a,6.35p
+51.4,"Tulsa, Okla.|ATSF_TULSA_OK",1,E,ar 11.10a / lv 1.01p,ar 6.10p / lv 6.15p
+59.4,"Sand Springs, Okla.|MKT_SAND_SPRINGS_OK",1,E,1.30p,5.42p
+63.2,"Wekiwa, Okla.|MKT_WEKIWA_OK",0,E,1.40p,5.32p
+77.5,"Prue, Okla.|MKT_PRUE_OK",0,E,2.10p,5.05p
+85.0,"Osage, Okla.|MKT_OSAGE_OK",1,E,2.25p,4.50p

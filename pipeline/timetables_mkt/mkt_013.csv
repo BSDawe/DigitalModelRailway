@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=32 dir=down days="daily" kind=passenger
+#train col=c1 num=31 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Wichita Falls, Tex.|CBQ_WICHITA_FALLS_TX",1,E,8.30p,11.45a
+8.7,"Jolly, Tex.|MKT_JOLLY_TX",0,E,8.45p,11.27a
+18.5,"Henrietta, Tex.|MKT_HENRIETTA_TX",1,E,9.02p,11.13a
+25.0,"Moore, Tex.|MKT_MOORE_TX",0,E,9.11p,11.00a
+34.0,"Ringgold, Tex.|MKT_RINGGOLD_TX",0,E,9.24p,10.48a
+41.0,"Belcherville, Tex.|MKT_BELCHERVILLE_TX",0,E,9.34p,10.36a
+48.0,"Nocona, Tex.|MKT_NOCONA_TX",1,E,9.47p,10.26a
+56.4,"Bonita, Tex.|MKT_BONITA_TX",0,E,9.59p,10.11a
+63.9,"St. Jo, Tex.|MKT_ST_JO_TX",0,E,10.13p,10.00a
+73.9,"Muenster, Tex.|MKT_MUENSTER_TX",0,E,10.26p,9.44a
+77.8,"Myra, Tex.|MKT_MYRA_TX",0,E,10.33p,9.35a
+83.8,"Lindsay, Tex.|MKT_LINDSAY_TX",0,E,10.42p,9.26a
+89.1,"Gainesville, Tex.|MKT_GAINESVILLE_TX",1,E,10.57p,9.15a
+97.1,"Woodbine, Tex.|MKT_WOODBINE_TX",0,E,,8.56a
+104.5,"Whitesboro, Tex.|MKT_WHITESBORO_TX",1,E,11.25p,8.45a
+129.3,"Denison, Tex.|MKT_DENISON_TX",1,E,12.10a,8.00a

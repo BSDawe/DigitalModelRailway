@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=96 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=97 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Joplin, Mo.|KCS_JOPLIN_UNION_DEPOT_MO",1,E,6.00p,8.30a
+4.6,"Fall City, Kan.|MKT_FALL_CITY_KS",0,E,6.25p,8.01a
+8.5,"Galena, Kan.|MKT_GALENA_KS",1,E,6.48p,7.30a
+11.3,"Military, Kan.|MKT_MILITARY_KS",0,E,7.01p,7.00a
+21.6,"Columbus, Kan.|MKT_COLUMBUS_KS",1,E,8.20p,5.15a
+30.6,"West Mineral, Kan.|MKT_WEST_MINERAL_KS",0,E,10.15p,3.29a
+38.5,"Sherman City, Kan.|MKT_SHERMAN_CITY_KS",0,E,10.50p,2.55a
+54.0,"Parsons, Kan.|MKT_PARSONS_KS",1,E,11.30p,2.30a

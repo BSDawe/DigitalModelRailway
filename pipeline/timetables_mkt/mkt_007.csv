@@ -1,0 +1,25 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=9 dir=down days="ex Sun" kind=motor
+#train col=c1 num=10 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Muskogee, Okla.|KOG_MUSKOGEE_OK",1,E,10.20a,4.20p
+9.4,"Wainwright, Okla.|MKT_WAINWRIGHT_OK",0,E,10.59a,3.44p
+15.8,"Council Hill, Okla.|MKT_COUNCIL_HILL_OK",0,E,11.12a,3.29p
+22.0,"Hitchita, Okla.|MKT_HITCHITA_OK",0,E,11.25a,3.15p
+28.2,"Hoffman, Okla.|MKT_HOFFMAN_OK",0,E,11.38a,3.02p
+37.6,"Henryetta, Okla.|MKT_HENRYETTA_OK",1,E,11.55a,2.43p
+50.4,"Dustin, Okla.|MKT_DUSTIN_OK",0,E,12.20p,2.15p
+63.6,"Lamar, Okla.|MKT_LAMAR_OK",0,E,12.45p,1.48p
+79.8,"Calvin, Okla.|MKT_CALVIN_OK",0,E,1.15p,1.15p
+93.5,"Allen, Okla.|MKT_ALLEN_OK",1,E,2.09p,12.50p
+108.6,"Lula, Okla.|MKT_LULA_OK",0,E,2.37p,12.03p
+116.0,"Tupelo, Okla.|MKT_TUPELO_OK",0,E,2.55p,11.49a
+125.1,"Clarita, Okla.|MKT_CLARITA_OK",0,E,3.15p,11.29a
+130.9,"Bromide Junction, Okla.|MKT_BROMIDE_JUNCTION_OK",0,E,3.25p,11.19a
+133.0,"Wapanucka, Okla.|MKT_WAPANUCKA_OK",0,E,3.30p,11.14a
+140.9,"Coleman, Okla.|MKT_COLEMAN_OK",1,E,3.50p,10.57a
+150.3,"Kenefick, Okla.|MKT_KENEFICK_OK",0,E,4.08p,10.39a
+161.8,"Durant, Okla.|KOG_DURANT_OK",1,E,4.35p,10.15a
+172.9,"Achille, Okla.|MKT_ACHILLE_OK",0,E,5.01p,9.58a
+180.7,"Gover, Okla.|MKT_GOVER_OK",0,E,5.15p,9.40a
+188.1,"Denison, Tex.|KOG_DENISON_TX",1,E,5.30p,9.25a

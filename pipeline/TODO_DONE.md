@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V581, 30 Dec 2026
+- [x] The Katy, the Kansas City Southern and Louisiana & Arkansas, and four small railways (Brendan's images). The Texas Special beyond Vinita.
+
 ## V580, 30 Dec 2026
 - [x] The Frisco, with the Quanah, Acme & Pacific (Brendan's images). The Illinois Central, Jasper - Birmingham, in the Frisco's colour.
 - [x] The Southland: Fort Wayne - Richmond, Ind. both ways; Nos. 200 and 201 Philadelphia - New York are not the Southland.

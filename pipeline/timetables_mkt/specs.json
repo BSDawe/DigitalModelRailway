@@ -1,0 +1,4291 @@
+{
+"lines": [
+{
+"key": "mkt_001",
+"road": "mkt",
+"ends": [
+"St. Louis",
+"San Antonio"
+],
+"src": [
+"t01",
+"t03",
+"t03b",
+"t04"
+],
+"n": 8
+},
+{
+"key": "mkt_002",
+"road": "kcs",
+"ends": [
+"Kansas City",
+"Port Arthur"
+],
+"src": [
+"t71"
+],
+"n": 4
+},
+{
+"key": "mkt_005",
+"road": "mkt",
+"ends": [
+"Denison",
+"Houston"
+],
+"src": [
+"t03c"
+],
+"n": 6
+},
+{
+"key": "mkt_006",
+"road": "mkt",
+"ends": [
+"Waco",
+"Stamford"
+],
+"src": [
+"t14"
+],
+"n": 2
+},
+{
+"key": "mkt_007",
+"road": "kog",
+"ends": [
+"Muskogee",
+"Denison"
+],
+"src": [
+"t83"
+],
+"n": 2
+},
+{
+"key": "mkt_008",
+"road": "mkt",
+"ends": [
+"Woodward",
+"Wichita Falls"
+],
+"src": [
+"t15"
+],
+"n": 2
+},
+{
+"key": "mkt_009",
+"road": "mkt",
+"ends": [
+"Parsons",
+"Oklahoma City"
+],
+"src": [
+"t05"
+],
+"n": 4
+},
+{
+"key": "mkt_010",
+"road": "mkt",
+"ends": [
+"Parsons",
+"Junction City"
+],
+"src": [
+"t11"
+],
+"n": 2
+},
+{
+"key": "mkt_011",
+"road": "lna",
+"ends": [
+"Shreveport",
+"New Orleans"
+],
+"src": [
+"t73"
+],
+"n": 2
+},
+{
+"key": "mkt_012",
+"road": "mkt",
+"ends": [
+"Kansas City",
+"Parsons"
+],
+"src": [
+"t02"
+],
+"n": 6
+},
+{
+"key": "mkt_013",
+"road": "mkt",
+"ends": [
+"Wichita Falls",
+"Denison"
+],
+"src": [
+"t16"
+],
+"n": 2
+},
+{
+"key": "mkt_031",
+"road": "lna",
+"ends": [
+"Shreveport",
+"New Orleans"
+],
+"src": [
+"t72"
+],
+"n": 2
+},
+{
+"key": "mkt_014",
+"road": "mkt",
+"ends": [
+"Bryson",
+"Paola"
+],
+"src": [
+"t10"
+],
+"n": 2
+},
+{
+"key": "mkt_015",
+"road": "lna",
+"ends": [
+"Hope",
+"Shreveport"
+],
+"src": [
+"t76"
+],
+"n": 4
+},
+{
+"key": "mkt_016",
+"road": "mkt",
+"ends": [
+"Muskogee",
+"Osage"
+],
+"src": [
+"t09"
+],
+"n": 2
+},
+{
+"key": "mkt_017",
+"road": "mkt",
+"ends": [
+"Smithville",
+"San Antonio"
+],
+"src": [
+"t19"
+],
+"n": 2
+},
+{
+"key": "mkt_018",
+"road": "nse",
+"ends": [
+"Nacogdoches",
+"Calgary"
+],
+"src": [
+"t80"
+],
+"n": 2
+},
+{
+"key": "mkt_019",
+"road": "mkt",
+"ends": [
+"Joplin",
+"Parsons"
+],
+"src": [
+"t21"
+],
+"n": 2
+},
+{
+"key": "mkt_020",
+"road": "mkt",
+"ends": [
+"Forgan",
+"Woodward"
+],
+"src": [
+"t15"
+],
+"n": 2
+},
+{
+"key": "mkt_021",
+"road": "lnw",
+"ends": [
+"Gibsland",
+"Chestnut"
+],
+"src": [
+"t81"
+],
+"n": 2
+},
+{
+"key": "mkt_022",
+"road": "msv",
+"ends": [
+"Bruce Junction",
+"Bruce"
+],
+"src": [
+"t82"
+],
+"n": 4
+},
+{
+"key": "mkt_023",
+"road": "mkt",
+"ends": [
+"Greenville",
+"Mineola"
+],
+"src": [
+"t18"
+],
+"n": 2
+},
+{
+"key": "mkt_024",
+"road": "mkt",
+"ends": [
+"Altus",
+"Wellington"
+],
+"src": [
+"t17"
+],
+"n": 2
+},
+{
+"key": "mkt_025",
+"road": "mkt",
+"ends": [
+"Moberly",
+"New Franklin"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "mkt_026",
+"road": "mkt",
+"ends": [
+"North McAlester",
+"Wilburton"
+],
+"src": [
+"t13"
+],
+"n": 2
+},
+{
+"key": "mkt_027",
+"road": "mkt",
+"ends": [
+"Stamford",
+"Rotan"
+],
+"src": [
+"t14"
+],
+"n": 2
+},
+{
+"key": "mkt_028",
+"road": "mkt",
+"ends": [
+"Columbia",
+"McBaine"
+],
+"src": [
+"t06"
+],
+"n": 2
+},
+{
+"key": "mkt_029",
+"road": "mkt",
+"ends": [
+"Moran",
+"Iola"
+],
+"src": [
+"t08"
+],
+"n": 2
+},
+{
+"key": "mkt_030",
+"road": "mkt",
+"ends": [
+"Temple",
+"Belton"
+],
+"src": [
+"t24"
+],
+"n": 2
+}
+],
+"stations": {
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis, Mo.",
+"p": [
+-90.207959,
+38.629009
+]
+},
+"NYC_WASHINGTON_AVENUE_MO": {
+"name": "Washington Avenue, Mo.",
+"p": [
+-90.184448,
+38.629427
+]
+},
+"MKT_MACHENS_MO": {
+"name": "Machens, Mo.",
+"p": [
+-90.328148,
+38.904361
+]
+},
+"MKT_ST_CHARLES_MO": {
+"name": "St. Charles, Mo.",
+"p": [
+-90.479068,
+38.784165
+]
+},
+"MKT_WELDON_SPRING_MO": {
+"name": "Weldon Spring, Mo.",
+"p": [
+-90.716767,
+38.674553
+]
+},
+"MKT_MATSON_MO": {
+"name": "Matson, Mo.",
+"p": [
+-90.791787,
+38.612283
+]
+},
+"MKT_AUGUSTA_MO": {
+"name": "Augusta, Mo.",
+"p": [
+-90.876785,
+38.570137
+]
+},
+"MKT_DUTZOW_MO": {
+"name": "Dutzow, Mo.",
+"p": [
+-90.997539,
+38.600731
+]
+},
+"MKT_MARTHASVILLE_MO": {
+"name": "Marthasville, Mo.",
+"p": [
+-91.058916,
+38.626726
+]
+},
+"MKT_TRELOAR_MO": {
+"name": "Treloar, Mo.",
+"p": [
+-91.186559,
+38.642985
+]
+},
+"MKT_CASE_MO": {
+"name": "Case, Mo.",
+"p": [
+-91.373105,
+38.734676
+]
+},
+"MKT_MCKITTRICK_MO": {
+"name": "McKittrick, Mo.",
+"p": [
+-91.442394,
+38.734217
+]
+},
+"MKT_RHINELAND_MO": {
+"name": "Rhineland, Mo.",
+"p": [
+-91.51565,
+38.718726
+]
+},
+"MKT_BLUFFTON_MO": {
+"name": "Bluffton, Mo.",
+"p": [
+-91.620783,
+38.705445
+]
+},
+"MKT_PORTLAND_MO": {
+"name": "Portland, Mo.",
+"p": [
+-91.715768,
+38.709571
+]
+},
+"MKT_STEEDMAN_MO": {
+"name": "Steedman, Mo.",
+"p": [
+-91.816959,
+38.703796
+]
+},
+"MKT_MOKANE_MO": {
+"name": "Mokane, Mo.",
+"p": [
+-91.873487,
+38.673163
+]
+},
+"MKT_TEBBETTS_MO": {
+"name": "Tebbetts, Mo.",
+"p": [
+-91.961807,
+38.619128
+]
+},
+"MKT_NORTH_JEFFERSON_MO": {
+"name": "North Jefferson, Mo.",
+"p": [
+-92.165726,
+38.608122
+]
+},
+"MKT_HARTSBURG_MO": {
+"name": "Hartsburg, Mo.",
+"p": [
+-92.313303,
+38.696173
+]
+},
+"MKT_EASLEY_MO": {
+"name": "Easley, Mo.",
+"p": [
+-92.378509,
+38.805748
+]
+},
+"MKT_MCBAINE_MO": {
+"name": "McBaine, Mo.",
+"p": [
+-92.450273,
+38.890564
+]
+},
+"MKT_HUNTSDALE_MO": {
+"name": "Huntsdale, Mo.",
+"p": [
+-92.477486,
+38.91327
+]
+},
+"MKT_ROCHEPORT_MO": {
+"name": "Rocheport, Mo.",
+"p": [
+-92.56526,
+38.97796
+]
+},
+"MKT_NEW_FRANKLIN_MO": {
+"name": "New Franklin, Mo.",
+"p": [
+-92.73839,
+39.012512
+]
+},
+"MKT_FRANKLIN_MO": {
+"name": "Franklin, Mo.",
+"p": [
+-92.751198,
+39.009962
+]
+},
+"MKT_BOONVILLE_MO": {
+"name": "Boonville, Mo.",
+"p": [
+-92.74949,
+38.974554
+]
+},
+"MKT_PILOT_GROVE_MO": {
+"name": "Pilot Grove, Mo.",
+"p": [
+-92.912838,
+38.875397
+]
+},
+"MKT_PLEASANT_GREEN_MO": {
+"name": "Pleasant Green, Mo.",
+"p": [
+-92.965165,
+38.805739
+]
+},
+"MKT_CLIFTON_CITY_MO": {
+"name": "Clifton City, Mo.",
+"p": [
+-93.045024,
+38.763833
+]
+},
+"MKT_BEAMAN_MO": {
+"name": "Beaman, Mo.",
+"p": [
+-93.137543,
+38.751457
+]
+},
+"MKT_SEDALIA_MO": {
+"name": "Sedalia, Mo.",
+"p": [
+-93.224337,
+38.702708
+]
+},
+"MKT_GREEN_RIDGE_MO": {
+"name": "Green Ridge, Mo.",
+"p": [
+-93.411191,
+38.61885
+]
+},
+"MKT_BRYSON_MO": {
+"name": "Bryson, Mo.",
+"p": [
+-93.478649,
+38.58175
+]
+},
+"MKT_WINDSOR_MO": {
+"name": "Windsor, Mo.",
+"p": [
+-93.523794,
+38.536734
+]
+},
+"MKT_CALHOUN_MO": {
+"name": "Calhoun, Mo.",
+"p": [
+-93.626163,
+38.468394
+]
+},
+"MKT_CLINTON_MO": {
+"name": "Clinton, Mo.",
+"p": [
+-93.776511,
+38.368002
+]
+},
+"MKT_LADUE_MO": {
+"name": "Ladue, Mo.",
+"p": [
+-93.873683,
+38.312429
+]
+},
+"MKT_MONTROSE_MO": {
+"name": "Montrose, Mo.",
+"p": [
+-93.979508,
+38.25968
+]
+},
+"MKT_APPLETON_CITY_MO": {
+"name": "Appleton City, Mo.",
+"p": [
+-94.029568,
+38.190753
+]
+},
+"MKT_LINDALE_MO": {
+"name": "Lindale, Mo.",
+"p": [
+-94.04322,
+38.155829
+]
+},
+"MKT_ROCKVILLE_MO": {
+"name": "Rockville, Mo.",
+"p": [
+-94.080152,
+38.071267
+]
+},
+"MKT_SCHELL_CITY_MO": {
+"name": "Schell City, Mo.",
+"p": [
+-94.112195,
+38.021575
+]
+},
+"MKT_HARWOOD_MO": {
+"name": "Harwood, Mo.",
+"p": [
+-94.153819,
+37.956121
+]
+},
+"MKT_WALKER_MO": {
+"name": "Walker, Mo.",
+"p": [
+-94.229858,
+37.899833
+]
+},
+"MKT_NEVADA_MO": {
+"name": "Nevada, Mo.",
+"p": [
+-94.348119,
+37.838945
+]
+},
+"MKT_EVE_MO": {
+"name": "Eve, Mo.",
+"p": [
+-94.583048,
+37.839676
+]
+},
+"MKT_FORT_SCOTT_KS": {
+"name": "Fort Scott, Kan.",
+"p": [
+-94.708927,
+37.845443
+]
+},
+"MKT_HIATTVILLE_KS": {
+"name": "Hiattville, Kan.",
+"p": [
+-94.871421,
+37.720938
+]
+},
+"MKT_HEPLER_KS": {
+"name": "Hepler, Kan.",
+"p": [
+-94.971503,
+37.662554
+]
+},
+"MKT_WALNUT_KS": {
+"name": "Walnut, Kan.",
+"p": [
+-95.073774,
+37.599976
+]
+},
+"MKT_ST_PAUL_KS": {
+"name": "St. Paul, Kan.",
+"p": [
+-95.178045,
+37.521605
+]
+},
+"MKT_SOUTH_MOUND_KS": {
+"name": "South Mound, Kan.",
+"p": [
+-95.230688,
+37.432385
+]
+},
+"MKT_PARSONS_KS": {
+"name": "Parsons, Kan.",
+"p": [
+-95.265286,
+37.33853
+]
+},
+"MILW_KANSAS_CITY_MO": {
+"name": "Kansas City, Mo.",
+"p": [
+-94.585725,
+39.085712
+]
+},
+"SLSF_PAOLA_KS": {
+"name": "Paola, Kan.",
+"p": [
+-94.887292,
+38.574597
+]
+},
+"MKT_BANGOR_KS": {
+"name": "Bangor, Kan.",
+"p": [
+-94.932629,
+38.47083
+]
+},
+"MKT_BEAGLE_KS": {
+"name": "Beagle, Kan.",
+"p": [
+-94.956636,
+38.418214
+]
+},
+"MKT_PARKER_KS": {
+"name": "Parker, Kan.",
+"p": [
+-94.986328,
+38.330389
+]
+},
+"MKT_CENTERVILLE_KS": {
+"name": "Centerville, Kan.",
+"p": [
+-95.015706,
+38.215572
+]
+},
+"MKT_JOHNSON_KS": {
+"name": "Johnson, Kan.",
+"p": [
+-95.077811,
+38.158637
+]
+},
+"MKT_SELMA_KS": {
+"name": "Selma, Kan.",
+"p": [
+-95.12587,
+38.133935
+]
+},
+"MKT_KINCAID_KS": {
+"name": "Kincaid, Kan.",
+"p": [
+-95.152592,
+38.078156
+]
+},
+"MKT_MILDRED_KS": {
+"name": "Mildred, Kan.",
+"p": [
+-95.170434,
+38.020442
+]
+},
+"MKT_BAYARD_KS": {
+"name": "Bayard, Kan.",
+"p": [
+-95.16292,
+37.992453
+]
+},
+"MKT_MORAN_KS": {
+"name": "Moran, Kan.",
+"p": [
+-95.169485,
+37.91452
+]
+},
+"MKT_ELSMORE_KS": {
+"name": "Elsmore, Kan.",
+"p": [
+-95.152175,
+37.793533
+]
+},
+"MKT_SAVONBURG_KS": {
+"name": "Savonburg, Kan.",
+"p": [
+-95.144184,
+37.750812
+]
+},
+"MKT_STARK_KS": {
+"name": "Stark, Kan.",
+"p": [
+-95.14591,
+37.693419
+]
+},
+"MKT_KIMBALL_KS": {
+"name": "Kimball, Kan.",
+"p": [
+-95.159885,
+37.662915
+]
+},
+"MKT_ERIE_KS": {
+"name": "Erie, Kan.",
+"p": [
+-95.236489,
+37.568185
+]
+},
+"MKT_HERTHA_KS": {
+"name": "Hertha, Kan.",
+"p": [
+-95.242217,
+37.485162
+]
+},
+"SLSF_VINITA_OK": {
+"name": "Vinita, Okla.",
+"p": [
+-95.152472,
+36.638532
+]
+},
+"MKT_BIG_CABIN_OK": {
+"name": "Big Cabin, Okla.",
+"p": [
+-95.222562,
+36.540015
+]
+},
+"MKT_ADAIR_OK": {
+"name": "Adair, Okla.",
+"p": [
+-95.270836,
+36.437121
+]
+},
+"MKT_PRYOR_OK": {
+"name": "Pryor, Okla.",
+"p": [
+-95.318675,
+36.309255
+]
+},
+"MKT_CHOUTEAU_OK": {
+"name": "Chouteau, Okla.",
+"p": [
+-95.343597,
+36.185457
+]
+},
+"MKT_MAZIE_OK": {
+"name": "Mazie, Okla.",
+"p": [
+-95.361568,
+36.10767
+]
+},
+"MKT_WAGONER_OK": {
+"name": "Wagoner, Okla.",
+"p": [
+-95.377947,
+35.959126
+]
+},
+"MKT_MUSKOGEE_OK": {
+"name": "Muskogee, Okla.",
+"p": [
+-95.36845,
+35.746935
+]
+},
+"MKT_OKTAHA_OK": {
+"name": "Oktaha, Okla.",
+"p": [
+-95.48125,
+35.57511
+]
+},
+"MKT_RENTIESVILLE_OK": {
+"name": "Rentiesville, Okla.",
+"p": [
+-95.498463,
+35.523241
+]
+},
+"MKT_CHECOTAH_OK": {
+"name": "Checotah, Okla.",
+"p": [
+-95.521275,
+35.469403
+]
+},
+"MKT_EUFAULA_OK": {
+"name": "Eufaula, Okla.",
+"p": [
+-95.580792,
+35.287368
+]
+},
+"MKT_CANADIAN_OK": {
+"name": "Canadian, Okla.",
+"p": [
+-95.657013,
+35.176958
+]
+},
+"MKT_NORTH_MCALESTER_OK": {
+"name": "North McAlester, Okla.",
+"p": [
+-95.763896,
+34.952033
+]
+},
+"MKT_MCALESTER_OK": {
+"name": "McAlester, Okla.",
+"p": [
+-95.771148,
+34.92763
+]
+},
+"MKT_KIOWA_OK": {
+"name": "Kiowa, Okla.",
+"p": [
+-95.905884,
+34.722554
+]
+},
+"MKT_BRAIN_OK": {
+"name": "Brain, Okla.",
+"p": [
+-96.033062,
+34.523778
+]
+},
+"MKT_STRINGTOWN_OK": {
+"name": "Stringtown, Okla.",
+"p": [
+-96.056594,
+34.466592
+]
+},
+"MKT_ATOKA_OK": {
+"name": "Atoka, Okla.",
+"p": [
+-96.123576,
+34.383583
+]
+},
+"MKT_TUSHKA_OK": {
+"name": "Tushka, Okla.",
+"p": [
+-96.161548,
+34.31686
+]
+},
+"MKT_CANEY_OK": {
+"name": "Caney, Okla.",
+"p": [
+-96.209688,
+34.235582
+]
+},
+"MKT_CADDO_OK": {
+"name": "Caddo, Okla.",
+"p": [
+-96.257995,
+34.124352
+]
+},
+"MKT_DURANT_OK": {
+"name": "Durant, Okla.",
+"p": [
+-96.370657,
+33.993694
+]
+},
+"MKT_COLBERT_OK": {
+"name": "Colbert, Okla.",
+"p": [
+-96.500482,
+33.852522
+]
+},
+"MKT_DENISON_TX": {
+"name": "Denison, Tex.",
+"p": [
+-96.534305,
+33.75471
+]
+},
+"MKT_LABETTE_KS": {
+"name": "Labette, Kan.",
+"p": [
+-95.182588,
+37.230058
+]
+},
+"MKT_OSWEGO_KS": {
+"name": "Oswego, Kan.",
+"p": [
+-95.128318,
+37.166965
+]
+},
+"MKT_CHETOPA_KS": {
+"name": "Chetopa, Kan.",
+"p": [
+-95.102126,
+37.035681
+]
+},
+"MKT_WELCH_OK": {
+"name": "Welch, Okla.",
+"p": [
+-95.09358,
+36.874599
+]
+},
+"MKT_BLUE_JACKET_OK": {
+"name": "Blue Jacket, Okla.",
+"p": [
+-95.075053,
+36.801612
+]
+},
+"MKT_MONTGOMERY_OK": {
+"name": "Montgomery, Okla.",
+"p": [
+-95.110758,
+36.704041
+]
+},
+"MKT_BELLS_TX": {
+"name": "Bells, Tex.",
+"p": [
+-96.407969,
+33.609981
+]
+},
+"MKT_WHITEWRIGHT_TX": {
+"name": "Whitewright, Tex.",
+"p": [
+-96.390751,
+33.512162
+]
+},
+"MKT_TRENTON_TX": {
+"name": "Trenton, Tex.",
+"p": [
+-96.338985,
+33.429624
+]
+},
+"MKT_LEONARD_TX": {
+"name": "Leonard, Tex.",
+"p": [
+-96.248633,
+33.378183
+]
+},
+"MKT_CELESTE_TX": {
+"name": "Celeste, Tex.",
+"p": [
+-96.193552,
+33.295282
+]
+},
+"MKT_GREENVILLE_TX": {
+"name": "Greenville, Tex.",
+"p": [
+-96.112605,
+33.138459
+]
+},
+"MKT_CADDO_MILLS_TX": {
+"name": "Caddo Mills, Tex.",
+"p": [
+-96.22647,
+33.065404
+]
+},
+"MKT_ROYSE_CITY_TX": {
+"name": "Royse City, Tex.",
+"p": [
+-96.332488,
+32.974422
+]
+},
+"MKT_FATE_TX": {
+"name": "Fate, Tex.",
+"p": [
+-96.385434,
+32.939657
+]
+},
+"MKT_ROCKWALL_TX": {
+"name": "Rockwall, Tex.",
+"p": [
+-96.458281,
+32.917605
+]
+},
+"MKT_ROWLETT_TX": {
+"name": "Rowlett, Tex.",
+"p": [
+-96.564187,
+32.904044
+]
+},
+"MKT_GARLAND_TX": {
+"name": "Garland, Tex.",
+"p": [
+-96.635714,
+32.916183
+]
+},
+"MKT_HIGHLAND_PARK_TX": {
+"name": "Highland Park, Tex.",
+"p": [
+-96.790656,
+32.824447
+]
+},
+"SP_DALLAS_UNION_STATION_TX": {
+"name": "Dallas, Tex.",
+"p": [
+-96.808489,
+32.77604
+]
+},
+"MKT_LANCASTER_TX": {
+"name": "Lancaster, Tex.",
+"p": [
+-96.753528,
+32.591365
+]
+},
+"MKT_RED_OAK_TX": {
+"name": "Red Oak, Tex.",
+"p": [
+-96.801621,
+32.516521
+]
+},
+"MKT_STERRETT_TX": {
+"name": "Sterrett, Tex.",
+"p": [
+-96.831548,
+32.477637
+]
+},
+"MKT_WAXAHACHIE_TX": {
+"name": "Waxahachie, Tex.",
+"p": [
+-96.851713,
+32.383773
+]
+},
+"MKT_FORRESTON_TX": {
+"name": "Forreston, Tex.",
+"p": [
+-96.864537,
+32.25876
+]
+},
+"MKT_ITALY_TX": {
+"name": "Italy, Tex.",
+"p": [
+-96.887697,
+32.186467
+]
+},
+"MKT_MILFORD_TX": {
+"name": "Milford, Tex.",
+"p": [
+-96.939851,
+32.126552
+]
+},
+"MKT_HILLSBORO_TX": {
+"name": "Hillsboro, Tex.",
+"p": [
+-97.13339,
+32.011283
+]
+},
+"MKT_ABBOTT_TX": {
+"name": "Abbott, Tex.",
+"p": [
+-97.073005,
+31.885944
+]
+},
+"MKT_WEST_TX": {
+"name": "West, Tex.",
+"p": [
+-97.092482,
+31.802339
+]
+},
+"MKT_WACO_TX": {
+"name": "Waco, Tex.",
+"p": [
+-97.14036,
+31.544212
+]
+},
+"MKT_POTTSBORO_TX": {
+"name": "Pottsboro, Tex.",
+"p": [
+-96.669135,
+33.758281
+]
+},
+"MKT_HANGER_TX": {
+"name": "Hanger, Tex.",
+"p": [
+-96.756336,
+33.740666
+]
+},
+"MKT_SADLER_TX": {
+"name": "Sadler, Tex.",
+"p": [
+-96.854404,
+33.682495
+]
+},
+"MKT_WHITESBORO_TX": {
+"name": "Whitesboro, Tex.",
+"p": [
+-96.907729,
+33.651758
+]
+},
+"MKT_COLLINSVILLE_TX": {
+"name": "Collinsville, Tex.",
+"p": [
+-96.912826,
+33.561748
+]
+},
+"MKT_TIOGA_TX": {
+"name": "Tioga, Tex.",
+"p": [
+-96.9197,
+33.466913
+]
+},
+"MKT_PILOT_POINT_TX": {
+"name": "Pilot Point, Tex.",
+"p": [
+-96.962881,
+33.401794
+]
+},
+"MKT_AUBREY_TX": {
+"name": "Aubrey, Tex.",
+"p": [
+-96.984227,
+33.303868
+]
+},
+"MKT_DENTON_TX": {
+"name": "Denton, Tex.",
+"p": [
+-97.12754,
+33.212907
+]
+},
+"MKT_ROANOKE_TX": {
+"name": "Roanoke, Tex.",
+"p": [
+-97.227764,
+33.004444
+]
+},
+"MKT_KELLER_TX": {
+"name": "Keller, Tex.",
+"p": [
+-97.25474,
+32.937764
+]
+},
+"RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX": {
+"name": "Fort Worth, Tex.",
+"p": [
+-97.3262,
+32.7462
+]
+},
+"MKT_BURLESON_TX": {
+"name": "Burleson, Tex.",
+"p": [
+-97.320479,
+32.541454
+]
+},
+"MKT_EGAN_TX": {
+"name": "Egan, Tex.",
+"p": [
+-97.299406,
+32.452427
+]
+},
+"MKT_ALVARADO_TX": {
+"name": "Alvarado, Tex.",
+"p": [
+-97.215089,
+32.395057
+]
+},
+"MKT_GRAND_VIEW_TX": {
+"name": "Grand View, Tex.",
+"p": [
+-97.181246,
+32.269623
+]
+},
+"MKT_ITASCA_TX": {
+"name": "Itasca, Tex.",
+"p": [
+-97.151679,
+32.159015
+]
+},
+"MKT_HEWITT_TX": {
+"name": "Hewitt, Tex.",
+"p": [
+-97.197512,
+31.462288
+]
+},
+"MKT_BRUCEVILLE_TX": {
+"name": "Bruceville, Tex.",
+"p": [
+-97.235335,
+31.323025
+]
+},
+"MKT_EDDY_TX": {
+"name": "Eddy, Tex.",
+"p": [
+-97.250992,
+31.296454
+]
+},
+"MKT_TROY_TX": {
+"name": "Troy, Tex.",
+"p": [
+-97.301255,
+31.206942
+]
+},
+"MKT_TEMPLE_TX": {
+"name": "Temple, Tex.",
+"p": [
+-97.333831,
+31.095511
+]
+},
+"MKT_LITTLE_RIVER_TX": {
+"name": "Little River, Tex.",
+"p": [
+-97.366582,
+30.990785
+]
+},
+"MKT_ROTHMEYER_TX": {
+"name": "Rothmeyer, Tex.",
+"p": [
+-97.359312,
+30.932637
+]
+},
+"MKT_HOLLAND_TX": {
+"name": "Holland, Tex.",
+"p": [
+-97.402996,
+30.879229
+]
+},
+"MKT_BARTLETT_TX": {
+"name": "Bartlett, Tex.",
+"p": [
+-97.428444,
+30.795662
+]
+},
+"MKT_GRANGER_TX": {
+"name": "Granger, Tex.",
+"p": [
+-97.443361,
+30.717869
+]
+},
+"MKT_TAYLOR_TX": {
+"name": "Taylor, Tex.",
+"p": [
+-97.408973,
+30.567416
+]
+},
+"MKT_COUPLAND_TX": {
+"name": "Coupland, Tex.",
+"p": [
+-97.389277,
+30.461683
+]
+},
+"MKT_ELGIN_TX": {
+"name": "Elgin, Tex.",
+"p": [
+-97.370549,
+30.350084
+]
+},
+"MKT_SAYERS_TX": {
+"name": "Sayers, Tex.",
+"p": [
+-97.328498,
+30.231526
+]
+},
+"MKT_DUNSTAN_TX": {
+"name": "Dunstan, Tex.",
+"p": [
+-97.316458,
+30.184605
+]
+},
+"MKT_BASTROP_TX": {
+"name": "Bastrop, Tex.",
+"p": [
+-97.312629,
+30.110387
+]
+},
+"MKT_LITTLE_TX": {
+"name": "Little, Tex.",
+"p": [
+-97.303199,
+30.052318
+]
+},
+"MKT_UPTON_TX": {
+"name": "Upton, Tex.",
+"p": [
+-97.264003,
+30.012249
+]
+},
+"MKT_SMITHVILLE_TX": {
+"name": "Smithville, Tex.",
+"p": [
+-97.160961,
+30.00638
+]
+},
+"MKT_KIRTLEY_TX": {
+"name": "Kirtley, Tex.",
+"p": [
+-97.098707,
+29.968215
+]
+},
+"MKT_WEST_POINT_TX": {
+"name": "West Point, Tex.",
+"p": [
+-97.03256,
+29.954325
+]
+},
+"MKT_PLUM_TX": {
+"name": "Plum, Tex.",
+"p": [
+-96.967743,
+29.935426
+]
+},
+"MKT_LA_GRANGE_TX": {
+"name": "La Grange, Tex.",
+"p": [
+-96.877553,
+29.907614
+]
+},
+"MKT_HALSTED_TX": {
+"name": "Halsted, Tex.",
+"p": [
+-96.781541,
+29.908058
+]
+},
+"MKT_FAYETTEVILLE_TX": {
+"name": "Fayetteville, Tex.",
+"p": [
+-96.673324,
+29.903836
+]
+},
+"MKT_NICHOLS_TX": {
+"name": "Nichols, Tex.",
+"p": [
+-96.595036,
+29.921741
+]
+},
+"MKT_NEW_ULM_TX": {
+"name": "New Ulm, Tex.",
+"p": [
+-96.488767,
+29.888859
+]
+},
+"MKT_CAT_SPRING_TX": {
+"name": "Cat Spring, Tex.",
+"p": [
+-96.328304,
+29.847243
+]
+},
+"MKT_SEALY_TX": {
+"name": "Sealy, Tex.",
+"p": [
+-96.158157,
+29.783043
+]
+},
+"MKT_BROOKSHIRE_TX": {
+"name": "Brookshire, Tex.",
+"p": [
+-95.951419,
+29.786538
+]
+},
+"MKT_KATY_TX": {
+"name": "Katy, Tex.",
+"p": [
+-95.824789,
+29.786052
+]
+},
+"MKT_ADDICKS_TX": {
+"name": "Addicks, Tex.",
+"p": [
+-95.64353,
+29.785251
+]
+},
+"MKT_HOUSTON_HEIGHTS_TX": {
+"name": "Houston Heights, Tex.",
+"p": [
+-95.39576,
+29.783398
+]
+},
+"MKT_HOUSTON_TX": {
+"name": "Houston, Tex.",
+"p": [
+-95.357132,
+29.765068
+]
+},
+"MKT_WEIR_TX": {
+"name": "Weir, Tex.",
+"p": [
+-97.589849,
+30.673806
+]
+},
+"MKT_GEORGETOWN_TX": {
+"name": "Georgetown, Tex.",
+"p": [
+-97.66899,
+30.633069
+]
+},
+"MKT_PFLUGERVILLE_TX": {
+"name": "Pflugerville, Tex.",
+"p": [
+-97.6186,
+30.43937
+]
+},
+"MKT_SPRINKLE_TX": {
+"name": "Sprinkle, Tex.",
+"p": [
+-97.64606,
+30.34989
+]
+},
+"MKT_AUSTIN_TX": {
+"name": "Austin, Tex.",
+"p": [
+-97.74324,
+30.266842
+]
+},
+"MKT_SAN_MARCOS_TX": {
+"name": "San Marcos, Tex.",
+"p": [
+-97.93859,
+29.880595
+]
+},
+"MKT_NEW_BRAUNFELS_TX": {
+"name": "New Braunfels, Tex.",
+"p": [
+-98.126208,
+29.700744
+]
+},
+"MKT_SAN_ANTONIO_TX": {
+"name": "San Antonio, Tex.",
+"p": [
+-98.497722,
+29.419322
+]
+},
+"MKT_MOUND_VALLEY_KS": {
+"name": "Mound Valley, Kan.",
+"p": [
+-95.403346,
+37.209091
+]
+},
+"MKT_COFFEYVILLE_KS": {
+"name": "Coffeyville, Kan.",
+"p": [
+-95.613936,
+37.036475
+]
+},
+"MKT_SOUTH_COFFEYVILLE_OK": {
+"name": "South Coffeyville, Okla.",
+"p": [
+-95.627599,
+36.991586
+]
+},
+"MKT_WANN_OK": {
+"name": "Wann, Okla.",
+"p": [
+-95.805756,
+36.912105
+]
+},
+"MKT_DEWEY_OK": {
+"name": "Dewey, Okla.",
+"p": [
+-95.935895,
+36.795741
+]
+},
+"ATSF_BARTLESVILLE_OK": {
+"name": "Bartlesville, Okla.",
+"p": [
+-95.980561,
+36.750993
+]
+},
+"MKT_NELAGONY_OK": {
+"name": "Nelagony, Okla.",
+"p": [
+-96.249436,
+36.628893
+]
+},
+"MKT_PERSHING_OK": {
+"name": "Pershing, Okla.",
+"p": [
+-96.279325,
+36.589439
+]
+},
+"MKT_WYNONA_OK": {
+"name": "Wynona, Okla.",
+"p": [
+-96.334123,
+36.544139
+]
+},
+"MKT_HOMINY_OK": {
+"name": "Hominy, Okla.",
+"p": [
+-96.396382,
+36.413533
+]
+},
+"MKT_OSAGE_OK": {
+"name": "Osage, Okla.",
+"p": [
+-96.419546,
+36.303433
+]
+},
+"MKT_CLEVELAND_OK": {
+"name": "Cleveland, Okla.",
+"p": [
+-96.464128,
+36.30092
+]
+},
+"MKT_HALLETT_OK": {
+"name": "Hallett, Okla.",
+"p": [
+-96.564299,
+36.231748
+]
+},
+"MKT_JENNINGS_OK": {
+"name": "Jennings, Okla.",
+"p": [
+-96.574598,
+36.183426
+]
+},
+"MKT_YALE_OK": {
+"name": "Yale, Okla.",
+"p": [
+-96.700153,
+36.114322
+]
+},
+"MKT_CUSHING_OK": {
+"name": "Cushing, Okla.",
+"p": [
+-96.767872,
+35.98672
+]
+},
+"MKT_AGRA_OK": {
+"name": "Agra, Okla.",
+"p": [
+-96.867531,
+35.895092
+]
+},
+"MKT_TRYON_OK": {
+"name": "Tryon, Okla.",
+"p": [
+-96.962781,
+35.866639
+]
+},
+"MKT_CARNEY_OK": {
+"name": "Carney, Okla.",
+"p": [
+-97.01151,
+35.813818
+]
+},
+"MKT_FALLIS_OK": {
+"name": "Fallis, Okla.",
+"p": [
+-97.131831,
+35.747923
+]
+},
+"MKT_LUTHER_OK": {
+"name": "Luther, Okla.",
+"p": [
+-97.200562,
+35.668629
+]
+},
+"MKT_ARCADIA_OK": {
+"name": "Arcadia, Okla.",
+"p": [
+-97.323776,
+35.661876
+]
+},
+"MKT_OKLAHOMA_CITY_OK": {
+"name": "Oklahoma City, Okla.",
+"p": [
+-97.498521,
+35.466189
+]
+},
+"MKT_COLUMBIA_MO": {
+"name": "Columbia, Mo.",
+"p": [
+-92.333032,
+38.950932
+]
+},
+"MKT_BRUNKHORST_MO": {
+"name": "Brunkhorst, Mo.",
+"p": [
+-92.39591,
+38.917168
+]
+},
+"MKT_LA_HARPE_KS": {
+"name": "La Harpe, Kan.",
+"p": [
+-95.298392,
+37.916908
+]
+},
+"MKT_IOLA_KS": {
+"name": "Iola, Kan.",
+"p": [
+-95.400106,
+37.925863
+]
+},
+"MKT_CHASE_OK": {
+"name": "Chase, Okla.",
+"p": [
+-95.332891,
+35.812137
+]
+},
+"MKT_TULLAHASSEE_OK": {
+"name": "Tullahassee, Okla.",
+"p": [
+-95.439669,
+35.839975
+]
+},
+"MKT_PORTER_OK": {
+"name": "Porter, Okla.",
+"p": [
+-95.524469,
+35.86387
+]
+},
+"MKT_COWETA_OK": {
+"name": "Coweta, Okla.",
+"p": [
+-95.647807,
+35.952392
+]
+},
+"MKT_BROKEN_ARROW_OK": {
+"name": "Broken Arrow, Okla.",
+"p": [
+-95.793074,
+36.04951
+]
+},
+"MKT_TROVILLION_OK": {
+"name": "Trovillion, Okla.",
+"p": [
+-95.868121,
+36.095743
+]
+},
+"ATSF_TULSA_OK": {
+"name": "Tulsa, Okla.",
+"p": [
+-95.990954,
+36.157001
+]
+},
+"MKT_SAND_SPRINGS_OK": {
+"name": "Sand Springs, Okla.",
+"p": [
+-96.106511,
+36.135444
+]
+},
+"MKT_WEKIWA_OK": {
+"name": "Wekiwa, Okla.",
+"p": [
+-96.170496,
+36.152768
+]
+},
+"MKT_PRUE_OK": {
+"name": "Prue, Okla.",
+"p": [
+-96.326744,
+36.235449
+]
+},
+"MKT_SUTHERLAND_MO": {
+"name": "Sutherland, Mo.",
+"p": [
+-93.591891,
+38.583533
+]
+},
+"MKT_LEETON_MO": {
+"name": "Leeton, Mo.",
+"p": [
+-93.695034,
+38.58059
+]
+},
+"MKT_POST_OAK_MO": {
+"name": "Post Oak, Mo.",
+"p": [
+-93.749762,
+38.570758
+]
+},
+"MKT_CHILHOWEE_MO": {
+"name": "Chilhowee, Mo.",
+"p": [
+-93.855773,
+38.587716
+]
+},
+"MKT_MAGNOLIA_MO": {
+"name": "Magnolia, Mo.",
+"p": [
+-93.913575,
+38.638101
+]
+},
+"MKT_HOLDEN_MO": {
+"name": "Holden, Mo.",
+"p": [
+-93.989043,
+38.717918
+]
+},
+"MKT_GUNN_CITY_MO": {
+"name": "Gunn City, Mo.",
+"p": [
+-94.17155,
+38.665363
+]
+},
+"MKT_EAST_LYNNE_MO": {
+"name": "East Lynne, Mo.",
+"p": [
+-94.241672,
+38.668964
+]
+},
+"MKT_HARRISONVILLE_MO": {
+"name": "Harrisonville, Mo.",
+"p": [
+-94.357832,
+38.653452
+]
+},
+"MKT_FREEMAN_MO": {
+"name": "Freeman, Mo.",
+"p": [
+-94.510243,
+38.616928
+]
+},
+"MKT_WEST_LINE_MO": {
+"name": "West Line, Mo.",
+"p": [
+-94.585795,
+38.634398
+]
+},
+"MKT_LOUISBURG_KS": {
+"name": "Louisburg, Kan.",
+"p": [
+-94.680062,
+38.623551
+]
+},
+"MKT_GALESBURG_KS": {
+"name": "Galesburg, Kan.",
+"p": [
+-95.357605,
+37.47063
+]
+},
+"MKT_URBANA_KS": {
+"name": "Urbana, Kan.",
+"p": [
+-95.393355,
+37.558621
+]
+},
+"MKT_CHANUTE_KS": {
+"name": "Chanute, Kan.",
+"p": [
+-95.443939,
+37.683352
+]
+},
+"MKT_PETROLIA_KS": {
+"name": "Petrolia, Kan.",
+"p": [
+-95.46732,
+37.747561
+]
+},
+"MKT_HUMBOLDT_KS": {
+"name": "Humboldt, Kan.",
+"p": [
+-95.451172,
+37.812877
+]
+},
+"MKT_PIQUA_KS": {
+"name": "Piqua, Kan.",
+"p": [
+-95.537293,
+37.922977
+]
+},
+"MKT_NEOSHO_FALLS_KS": {
+"name": "Neosho Falls, Kan.",
+"p": [
+-95.561894,
+38.00071
+]
+},
+"MKT_MOODY_KS": {
+"name": "Moody, Kan.",
+"p": [
+-95.641281,
+38.049988
+]
+},
+"MKT_RICHEY_KS": {
+"name": "Richey, Kan.",
+"p": [
+-95.686853,
+38.080864
+]
+},
+"MKT_BURLINGTON_KS": {
+"name": "Burlington, Kan.",
+"p": [
+-95.749293,
+38.19191
+]
+},
+"MKT_STRAWN_KS": {
+"name": "Strawn, Kan.",
+"p": [
+-95.864007,
+38.267101
+]
+},
+"MKT_HARTFORD_KS": {
+"name": "Hartford, Kan.",
+"p": [
+-95.963325,
+38.309262
+]
+},
+"MKT_EMPORIA_KS": {
+"name": "Emporia, Kan.",
+"p": [
+-96.170028,
+38.408244
+]
+},
+"MKT_AMERICUS_KS": {
+"name": "Americus, Kan.",
+"p": [
+-96.263492,
+38.50554
+]
+},
+"MKT_DUNLAP_KS": {
+"name": "Dunlap, Kan.",
+"p": [
+-96.366538,
+38.576672
+]
+},
+"MKT_COUNCIL_GROVE_KS": {
+"name": "Council Grove, Kan.",
+"p": [
+-96.480444,
+38.662857
+]
+},
+"MKT_DOWNING_KS": {
+"name": "Downing, Kan.",
+"p": [
+-96.569294,
+38.733496
+]
+},
+"MKT_PARKERVILLE_KS": {
+"name": "Parkerville, Kan.",
+"p": [
+-96.66254,
+38.762442
+]
+},
+"MKT_WHITE_CITY_KS": {
+"name": "White City, Kan.",
+"p": [
+-96.734071,
+38.795382
+]
+},
+"MKT_JUNCTION_CITY_KS": {
+"name": "Junction City, Kan.",
+"p": [
+-96.824289,
+39.028889
+]
+},
+"WAB_MOBERLY_MO": {
+"name": "Moberly, Mo.",
+"p": [
+-92.436169,
+39.419131
+]
+},
+"MKT_HIGBEE_MO": {
+"name": "Higbee, Mo.",
+"p": [
+-92.514758,
+39.304536
+]
+},
+"MKT_BURTON_MO": {
+"name": "Burton, Mo.",
+"p": [
+-92.611688,
+39.21523
+]
+},
+"MKT_FAYETTE_MO": {
+"name": "Fayette, Mo.",
+"p": [
+-92.679136,
+39.142497
+]
+},
+"MKT_ESTILL_MO": {
+"name": "Estill, Mo.",
+"p": [
+-92.746244,
+39.04596
+]
+},
+"MKT_KREBS_OK": {
+"name": "Krebs, Okla.",
+"p": [
+-95.706264,
+34.933641
+]
+},
+"MKT_CARBON_OK": {
+"name": "Carbon, Okla.",
+"p": [
+-95.67133,
+34.92858
+]
+},
+"MKT_DRUMB_OK": {
+"name": "Drumb, Okla.",
+"p": [
+-95.478108,
+34.934032
+]
+},
+"MKT_DEGNAN_OK": {
+"name": "Degnan, Okla.",
+"p": [
+-95.353355,
+34.938927
+]
+},
+"MKT_WILBURTON_OK": {
+"name": "Wilburton, Okla.",
+"p": [
+-95.310342,
+34.917955
+]
+},
+"MKT_ROSS_TX": {
+"name": "Ross, Tex.",
+"p": [
+-97.116921,
+31.714142
+]
+},
+"MKT_WIGGINS_TX": {
+"name": "Wiggins, Tex.",
+"p": [
+-97.151472,
+31.754698
+]
+},
+"MKT_AQUILLA_TX": {
+"name": "Aquilla, Tex.",
+"p": [
+-97.217212,
+31.84669
+]
+},
+"MKT_WHITNEY_TX": {
+"name": "Whitney, Tex.",
+"p": [
+-97.321837,
+31.94975
+]
+},
+"MKT_SCHMIDT_TX": {
+"name": "Schmidt, Tex.",
+"p": [
+-97.412822,
+31.967726
+]
+},
+"MKT_STEINER_TX": {
+"name": "Steiner, Tex.",
+"p": [
+-97.482753,
+32.005138
+]
+},
+"MKT_MORGAN_TX": {
+"name": "Morgan, Tex.",
+"p": [
+-97.62029,
+32.015074
+]
+},
+"MKT_WALNUT_SPRINGS_TX": {
+"name": "Walnut Springs, Tex.",
+"p": [
+-97.762837,
+32.053127
+]
+},
+"MKT_IREDELL_TX": {
+"name": "Iredell, Tex.",
+"p": [
+-97.882797,
+31.986556
+]
+},
+"MKT_HICO_TX": {
+"name": "Hico, Tex.",
+"p": [
+-98.033521,
+31.980772
+]
+},
+"MKT_CLAIRETTE_TX": {
+"name": "Clairette, Tex.",
+"p": [
+-98.125587,
+32.039623
+]
+},
+"MKT_ALEXANDER_TX": {
+"name": "Alexander, Tex.",
+"p": [
+-98.209217,
+32.056608
+]
+},
+"MKT_DUBLIN_TX": {
+"name": "Dublin, Tex.",
+"p": [
+-98.343251,
+32.08334
+]
+},
+"MKT_DEAVERS_TX": {
+"name": "Deavers, Tex.",
+"p": [
+-98.408387,
+32.089178
+]
+},
+"MKT_COMYN_TX": {
+"name": "Comyn, Tex.",
+"p": [
+-98.47029,
+32.070709
+]
+},
+"MKT_DE_LEON_TX": {
+"name": "De Leon, Tex.",
+"p": [
+-98.535978,
+32.110933
+]
+},
+"MKT_RUCKER_TX": {
+"name": "Rucker, Tex.",
+"p": [
+-98.603125,
+32.164952
+]
+},
+"MKT_GORMAN_TX": {
+"name": "Gorman, Tex.",
+"p": [
+-98.671788,
+32.212848
+]
+},
+"MKT_CARBON_TX": {
+"name": "Carbon, Tex.",
+"p": [
+-98.826007,
+32.270378
+]
+},
+"MKT_MANGUM_TX": {
+"name": "Mangum, Tex.",
+"p": [
+-98.859371,
+32.318556
+]
+},
+"MKT_CISCO_TX": {
+"name": "Cisco, Tex.",
+"p": [
+-98.977839,
+32.388298
+]
+},
+"MKT_RUFUS_TX": {
+"name": "Rufus, Tex.",
+"p": [
+-99.025164,
+32.446353
+]
+},
+"MKT_PUEBLO_TX": {
+"name": "Pueblo, Tex.",
+"p": [
+-99.114829,
+32.481088
+]
+},
+"MKT_MORAN_TX": {
+"name": "Moran, Tex.",
+"p": [
+-99.162622,
+32.543962
+]
+},
+"MKT_SEDWICK_TX": {
+"name": "Sedwick, Tex.",
+"p": [
+-99.202204,
+32.601283
+]
+},
+"MKT_ALBANY_TX": {
+"name": "Albany, Tex.",
+"p": [
+-99.296143,
+32.724682
+]
+},
+"MKT_ACAMPO_TX": {
+"name": "Acampo, Tex.",
+"p": [
+-99.434445,
+32.722188
+]
+},
+"MKT_BUD_MATTHEWS_TX": {
+"name": "Bud Matthews, Tex.",
+"p": [
+-99.512351,
+32.733359
+]
+},
+"MKT_LUEDERS_TX": {
+"name": "Lueders, Tex.",
+"p": [
+-99.63369,
+32.803201
+]
+},
+"MKT_AVOCA_TX": {
+"name": "Avoca, Tex.",
+"p": [
+-99.719406,
+32.871489
+]
+},
+"MKT_STAMFORD_TX": {
+"name": "Stamford, Tex.",
+"p": [
+-99.804401,
+32.94339
+]
+},
+"MKT_TUXEDO_TX": {
+"name": "Tuxedo, Tex.",
+"p": [
+-99.951097,
+32.930462
+]
+},
+"MKT_HAMLIN_TX": {
+"name": "Hamlin, Tex.",
+"p": [
+-100.129216,
+32.892184
+]
+},
+"MKT_NORTH_ROBY_TX": {
+"name": "North Roby, Tex.",
+"p": [
+-100.388326,
+32.806691
+]
+},
+"MKT_ROTAN_TX": {
+"name": "Rotan, Tex.",
+"p": [
+-100.468043,
+32.850048
+]
+},
+"MKT_FORGAN_OK": {
+"name": "Forgan, Okla.",
+"p": [
+-100.534225,
+36.904842
+]
+},
+"MKT_MOCANE_OK": {
+"name": "Mocane, Okla.",
+"p": [
+-100.374994,
+36.898757
+]
+},
+"MKT_KNOWLES_OK": {
+"name": "Knowles, Okla.",
+"p": [
+-100.194276,
+36.876167
+]
+},
+"MKT_GATE_OK": {
+"name": "Gate, Okla.",
+"p": [
+-100.052262,
+36.854175
+]
+},
+"MKT_ROSSTON_OK": {
+"name": "Rosston, Okla.",
+"p": [
+-99.937635,
+36.811959
+]
+},
+"MKT_LAVERNE_OK": {
+"name": "Laverne, Okla.",
+"p": [
+-99.890904,
+36.710296
+]
+},
+"MKT_MAY_OK": {
+"name": "May, Okla.",
+"p": [
+-99.753437,
+36.617547
+]
+},
+"MKT_DUNLAP_OK": {
+"name": "Dunlap, Okla.",
+"p": [
+-99.670866,
+36.603758
+]
+},
+"MKT_SUPPLY_OK": {
+"name": "Supply, Okla.",
+"p": [
+-99.570307,
+36.574649
+]
+},
+"MKT_WOODWARD_OK": {
+"name": "Woodward, Okla.",
+"p": [
+-99.394163,
+36.432828
+]
+},
+"MKT_SHARON_OK": {
+"name": "Sharon, Okla.",
+"p": [
+-99.340681,
+36.27782
+]
+},
+"MKT_VICI_OK": {
+"name": "Vici, Okla.",
+"p": [
+-99.297695,
+36.151713
+]
+},
+"MKT_CAMARGO_OK": {
+"name": "Camargo, Okla.",
+"p": [
+-99.292337,
+36.018977
+]
+},
+"MKT_TRAIL_OK": {
+"name": "Trail, Okla.",
+"p": [
+-99.297158,
+35.968005
+]
+},
+"MKT_LEEDEY_OK": {
+"name": "Leedey, Okla.",
+"p": [
+-99.349463,
+35.868776
+]
+},
+"MKT_MOOREWOOD_OK": {
+"name": "Moorewood, Okla.",
+"p": [
+-99.356464,
+35.741107
+]
+},
+"MKT_HAMMON_OK": {
+"name": "Hammon, Okla.",
+"p": [
+-99.385073,
+35.634364
+]
+},
+"MKT_CARPENTER_OK": {
+"name": "Carpenter, Okla.",
+"p": [
+-99.376474,
+35.530992
+]
+},
+"MKT_ELK_CITY_OK": {
+"name": "Elk City, Okla.",
+"p": [
+-99.402056,
+35.407389
+]
+},
+"MKT_HOCKER_OK": {
+"name": "Hocker, Okla.",
+"p": [
+-99.463892,
+35.346655
+]
+},
+"MKT_CARTER_OK": {
+"name": "Carter, Okla.",
+"p": [
+-99.508311,
+35.220597
+]
+},
+"MKT_MORAVIA_OK": {
+"name": "Moravia, Okla.",
+"p": [
+-99.509755,
+35.121069
+]
+},
+"MKT_WILLOW_OK": {
+"name": "Willow, Okla.",
+"p": [
+-99.509866,
+35.052204
+]
+},
+"MKT_BRINKMAN_OK": {
+"name": "Brinkman, Okla.",
+"p": [
+-99.520198,
+35.011001
+]
+},
+"MKT_MANGUM_OK": {
+"name": "Mangum, Okla.",
+"p": [
+-99.498103,
+34.873902
+]
+},
+"MKT_MELTON_OK": {
+"name": "Melton, Okla.",
+"p": [
+-99.43331,
+34.804606
+]
+},
+"MKT_MARTHA_OK": {
+"name": "Martha, Okla.",
+"p": [
+-99.386325,
+34.730048
+]
+},
+"MKT_ALTUS_OK": {
+"name": "Altus, Okla.",
+"p": [
+-99.33427,
+34.632516
+]
+},
+"MKT_HUMPHREYS_OK": {
+"name": "Humphreys, Okla.",
+"p": [
+-99.235342,
+34.555324
+]
+},
+"MKT_TIPTON_OK": {
+"name": "Tipton, Okla.",
+"p": [
+-99.143032,
+34.501058
+]
+},
+"MKT_FREDERICK_OK": {
+"name": "Frederick, Okla.",
+"p": [
+-99.016528,
+34.375026
+]
+},
+"MKT_HOLLISTER_OK": {
+"name": "Hollister, Okla.",
+"p": [
+-98.859615,
+34.341916
+]
+},
+"MKT_LOVELAND_OK": {
+"name": "Loveland, Okla.",
+"p": [
+-98.763324,
+34.299441
+]
+},
+"MKT_GRANDFIELD_OK": {
+"name": "Grandfield, Okla.",
+"p": [
+-98.68121,
+34.233647
+]
+},
+"MKT_DEVOL_OK": {
+"name": "Devol, Okla.",
+"p": [
+-98.590026,
+34.188833
+]
+},
+"MKT_BURKBURNETT_TX": {
+"name": "Burkburnett, Tex.",
+"p": [
+-98.574807,
+34.096913
+]
+},
+"MKT_BACON_TX": {
+"name": "Bacon, Tex.",
+"p": [
+-98.546346,
+33.995766
+]
+},
+"MKT_OILDOM_TX": {
+"name": "Oildom, Tex.",
+"p": [
+-98.529437,
+33.967478
+]
+},
+"CBQ_WICHITA_FALLS_TX": {
+"name": "Wichita Falls, Tex.",
+"p": [
+-98.490379,
+33.915575
+]
+},
+"MKT_JOLLY_TX": {
+"name": "Jolly, Tex.",
+"p": [
+-98.348584,
+33.866923
+]
+},
+"MKT_HENRIETTA_TX": {
+"name": "Henrietta, Tex.",
+"p": [
+-98.192178,
+33.810542
+]
+},
+"MKT_MOORE_TX": {
+"name": "Moore, Tex.",
+"p": [
+-98.091313,
+33.835019
+]
+},
+"MKT_RINGGOLD_TX": {
+"name": "Ringgold, Tex.",
+"p": [
+-97.942176,
+33.817614
+]
+},
+"MKT_BELCHERVILLE_TX": {
+"name": "Belcherville, Tex.",
+"p": [
+-97.833828,
+33.797996
+]
+},
+"MKT_NOCONA_TX": {
+"name": "Nocona, Tex.",
+"p": [
+-97.725945,
+33.787452
+]
+},
+"MKT_BONITA_TX": {
+"name": "Bonita, Tex.",
+"p": [
+-97.600712,
+33.758821
+]
+},
+"MKT_ST_JO_TX": {
+"name": "St. Jo, Tex.",
+"p": [
+-97.522116,
+33.696661
+]
+},
+"MKT_MUENSTER_TX": {
+"name": "Muenster, Tex.",
+"p": [
+-97.379065,
+33.648196
+]
+},
+"MKT_MYRA_TX": {
+"name": "Myra, Tex.",
+"p": [
+-97.31615,
+33.629278
+]
+},
+"MKT_LINDSAY_TX": {
+"name": "Lindsay, Tex.",
+"p": [
+-97.221457,
+33.633715
+]
+},
+"MKT_GAINESVILLE_TX": {
+"name": "Gainesville, Tex.",
+"p": [
+-97.140807,
+33.626112
+]
+},
+"MKT_WOODBINE_TX": {
+"name": "Woodbine, Tex.",
+"p": [
+-97.018934,
+33.610048
+]
+},
+"MKT_WELON_OK": {
+"name": "Welon, Okla.",
+"p": [
+-99.345256,
+34.648439
+]
+},
+"MKT_DUKE_OK": {
+"name": "Duke, Okla.",
+"p": [
+-99.569455,
+34.659115
+]
+},
+"MKT_MCQUEEN_OK": {
+"name": "McQueen, Okla.",
+"p": [
+-99.698833,
+34.659499
+]
+},
+"MKT_GOULD_OK": {
+"name": "Gould, Okla.",
+"p": [
+-99.770873,
+34.673948
+]
+},
+"MKT_HOLLIS_OK": {
+"name": "Hollis, Okla.",
+"p": [
+-99.913178,
+34.679381
+]
+},
+"MKT_DODSON_TX": {
+"name": "Dodson, Tex.",
+"p": [
+-100.0221,
+34.763432
+]
+},
+"MKT_WELLINGTON_TX": {
+"name": "Wellington, Tex.",
+"p": [
+-100.209554,
+34.859143
+]
+},
+"MKT_DIXON_TX": {
+"name": "Dixon, Tex.",
+"p": [
+-96.024256,
+33.067992
+]
+},
+"MKT_LONE_OAK_TX": {
+"name": "Lone Oak, Tex.",
+"p": [
+-95.939579,
+32.996647
+]
+},
+"MKT_POINT_TX": {
+"name": "Point, Tex.",
+"p": [
+-95.872096,
+32.93153
+]
+},
+"MKT_EMORY_TX": {
+"name": "Emory, Tex.",
+"p": [
+-95.766124,
+32.873561
+]
+},
+"MKT_ALBA_TX": {
+"name": "Alba, Tex.",
+"p": [
+-95.636772,
+32.791
+]
+},
+"MKT_HOYT_TX": {
+"name": "Hoyt, Tex.",
+"p": [
+-95.631344,
+32.78652
+]
+},
+"MKT_GOLDEN_TX": {
+"name": "Golden, Tex.",
+"p": [
+-95.567091,
+32.733576
+]
+},
+"MKT_MINEOLA_TX": {
+"name": "Mineola, Tex.",
+"p": [
+-95.50213,
+32.665066
+]
+},
+"MKT_REEDVILLE_TX": {
+"name": "Reedville, Tex.",
+"p": [
+-97.847061,
+29.879605
+]
+},
+"MKT_MAXWELL_TX": {
+"name": "Maxwell, Tex.",
+"p": [
+-97.789845,
+29.881093
+]
+},
+"MKT_LOCKHART_TX": {
+"name": "Lockhart, Tex.",
+"p": [
+-97.668447,
+29.88652
+]
+},
+"MKT_DALE_TX": {
+"name": "Dale, Tex.",
+"p": [
+-97.554209,
+29.927531
+]
+},
+"MKT_RED_ROCK_TX": {
+"name": "Red Rock, Tex.",
+"p": [
+-97.439795,
+29.954449
+]
+},
+"MKT_JORDAN_TX": {
+"name": "Jordan, Tex.",
+"p": [
+-97.348828,
+29.941401
+]
+},
+"MKT_ROSANKY_TX": {
+"name": "Rosanky, Tex.",
+"p": [
+-97.289891,
+29.931046
+]
+},
+"MKT_LIETZKE_TX": {
+"name": "Lietzke, Tex.",
+"p": [
+-97.217688,
+29.952721
+]
+},
+"KCS_JOPLIN_UNION_DEPOT_MO": {
+"name": "Joplin, Mo.",
+"p": [
+-94.50735,
+37.085344
+]
+},
+"MKT_FALL_CITY_KS": {
+"name": "Fall City, Kan.",
+"p": [
+-94.574642,
+37.09609
+]
+},
+"MKT_GALENA_KS": {
+"name": "Galena, Kan.",
+"p": [
+-94.63988,
+37.082126
+]
+},
+"MKT_MILITARY_KS": {
+"name": "Military, Kan.",
+"p": [
+-94.683503,
+37.100266
+]
+},
+"MKT_QUAKER_KS": {
+"name": "Quaker, Kan.",
+"p": [
+-94.75855,
+37.131488
+]
+},
+"MKT_COLUMBUS_KS": {
+"name": "Columbus, Kan.",
+"p": [
+-94.837713,
+37.169491
+]
+},
+"MKT_WEST_MINERAL_KS": {
+"name": "West Mineral, Kan.",
+"p": [
+-94.920957,
+37.279857
+]
+},
+"MKT_STAR_VALLEY_KS": {
+"name": "Star Valley, Kan.",
+"p": [
+-95.014244,
+37.255804
+]
+},
+"MKT_SHERMAN_CITY_KS": {
+"name": "Sherman City, Kan.",
+"p": [
+-95.057511,
+37.244845
+]
+},
+"MKT_GARVIN_KS": {
+"name": "Garvin, Kan.",
+"p": [
+-95.194604,
+37.242415
+]
+},
+"MKT_SMITH_TX": {
+"name": "Smith, Tex.",
+"p": [
+-97.352141,
+31.05398
+]
+},
+"MKT_BELTON_TX": {
+"name": "Belton, Tex.",
+"p": [
+-97.449636,
+31.054819
+]
+},
+"MKT_GRANDVIEW_MO": {
+"name": "Grandview, Mo.",
+"p": [
+-94.510218,
+38.928288
+]
+},
+"MKT_CLEVELAND_MO": {
+"name": "Cleveland, Mo.",
+"p": [
+-94.591339,
+38.717228
+]
+},
+"MKT_LISLE_MO": {
+"name": "Lisle, Mo.",
+"p": [
+-94.596787,
+38.585099
+]
+},
+"MKT_DREXEL_MO": {
+"name": "Drexel, Mo.",
+"p": [
+-94.604902,
+38.511223
+]
+},
+"MKT_MERWIN_MO": {
+"name": "Merwin, Mo.",
+"p": [
+-94.605188,
+38.43345
+]
+},
+"MKT_AMSTERDAM_MO": {
+"name": "Amsterdam, Mo.",
+"p": [
+-94.582498,
+38.37864
+]
+},
+"MKT_AMORET_MO": {
+"name": "Amoret, Mo.",
+"p": [
+-94.591728,
+38.280134
+]
+},
+"MKT_TIGER_MO": {
+"name": "Tiger, Mo.",
+"p": [
+-94.581661,
+38.194886
+]
+},
+"MKT_HUME_MO": {
+"name": "Hume, Mo.",
+"p": [
+-94.591124,
+38.10977
+]
+},
+"MKT_STOTESBURY_MO": {
+"name": "Stotesbury, Mo.",
+"p": [
+-94.569987,
+37.987155
+]
+},
+"MKT_RICHARDS_MO": {
+"name": "Richards, Mo.",
+"p": [
+-94.556677,
+37.920234
+]
+},
+"MKT_MULBERRY_KS": {
+"name": "Mulberry, Kan.",
+"p": [
+-94.614996,
+37.5563
+]
+},
+"MKT_PITTSBURG_KS": {
+"name": "Pittsburg, Kan.",
+"p": [
+-94.696187,
+37.410787
+]
+},
+"MKT_NEOSHO_MO": {
+"name": "Neosho, Mo.",
+"p": [
+-94.364796,
+36.870259
+]
+},
+"MKT_MCELHANY_MO": {
+"name": "McElhany, Mo.",
+"p": [
+-94.396917,
+36.790781
+]
+},
+"MKT_GOODMAN_MO": {
+"name": "Goodman, Mo.",
+"p": [
+-94.400578,
+36.742731
+]
+},
+"MKT_ANDERSON_MO": {
+"name": "Anderson, Mo.",
+"p": [
+-94.444515,
+36.651306
+]
+},
+"MKT_LANAGAN_MO": {
+"name": "Lanagan, Mo.",
+"p": [
+-94.446518,
+36.609863
+]
+},
+"MKT_NOEL_MO": {
+"name": "Noel, Mo.",
+"p": [
+-94.485217,
+36.545919
+]
+},
+"MKT_SULPHUR_SPRINGS_AR": {
+"name": "Sulphur Springs, Ark.",
+"p": [
+-94.463232,
+36.483246
+]
+},
+"MKT_GRAVETTE_AR": {
+"name": "Gravette, Ark.",
+"p": [
+-94.453772,
+36.421955
+]
+},
+"MKT_DECATUR_AR": {
+"name": "Decatur, Ark.",
+"p": [
+-94.461403,
+36.335702
+]
+},
+"MKT_GENTRY_AR": {
+"name": "Gentry, Ark.",
+"p": [
+-94.48075,
+36.267297
+]
+},
+"MKT_SILOAM_SPRINGS_AR": {
+"name": "Siloam Springs, Ark.",
+"p": [
+-94.532045,
+36.181751
+]
+},
+"MKT_WATTS_OK": {
+"name": "Watts, Okla.",
+"p": [
+-94.57333,
+36.10528
+]
+},
+"MKT_WESTVILLE_OK": {
+"name": "Westville, Okla.",
+"p": [
+-94.569213,
+35.992145
+]
+},
+"MKT_STILWELL_OK": {
+"name": "Stilwell, Okla.",
+"p": [
+-94.625681,
+35.813827
+]
+},
+"MKT_BUNCH_OK": {
+"name": "Bunch, Okla.",
+"p": [
+-94.761184,
+35.684149
+]
+},
+"MKT_MARBLE_CITY_OK": {
+"name": "Marble City, Okla.",
+"p": [
+-94.822857,
+35.58046
+]
+},
+"MKT_SALLISAW_OK": {
+"name": "Sallisaw, Okla.",
+"p": [
+-94.796815,
+35.455692
+]
+},
+"MKT_REDLAND_OK": {
+"name": "Redland, Okla.",
+"p": [
+-94.6153,
+35.291475
+]
+},
+"MKT_SPIRO_OK": {
+"name": "Spiro, Okla.",
+"p": [
+-94.616778,
+35.238887
+]
+},
+"MKT_PANAMA_OK": {
+"name": "Panama, Okla.",
+"p": [
+-94.666896,
+35.168299
+]
+},
+"MKT_POTEAU_OK": {
+"name": "Poteau, Okla.",
+"p": [
+-94.617701,
+35.049015
+]
+},
+"MKT_HOWE_OK": {
+"name": "Howe, Okla.",
+"p": [
+-94.627626,
+34.956454
+]
+},
+"MKT_HEAVENER_OK": {
+"name": "Heavener, Okla.",
+"p": [
+-94.602735,
+34.890035
+]
+},
+"MKT_PAGE_OK": {
+"name": "Page, Okla.",
+"p": [
+-94.549341,
+34.712206
+]
+},
+"MKT_MENA_AR": {
+"name": "Mena, Ark.",
+"p": [
+-94.237041,
+34.582373
+]
+},
+"MKT_HATFIELD_AR": {
+"name": "Hatfield, Ark.",
+"p": [
+-94.378836,
+34.486948
+]
+},
+"MKT_COVE_AR": {
+"name": "Cove, Ark.",
+"p": [
+-94.410547,
+34.434969
+]
+},
+"MKT_VANDERVOORT_AR": {
+"name": "Vandervoort, Ark.",
+"p": [
+-94.367537,
+34.380648
+]
+},
+"MKT_WICKES_AR": {
+"name": "Wickes, Ark.",
+"p": [
+-94.338946,
+34.302942
+]
+},
+"MKT_GILLHAM_AR": {
+"name": "Gillham, Ark.",
+"p": [
+-94.316753,
+34.169031
+]
+},
+"MKT_DE_QUEEN_AR": {
+"name": "De Queen, Ark.",
+"p": [
+-94.336998,
+34.036408
+]
+},
+"MKT_NEAL_SPRINGS_AR": {
+"name": "Neal Springs, Ark.",
+"p": [
+-94.375589,
+33.923292
+]
+},
+"MKT_WINTHROP_AR": {
+"name": "Winthrop, Ark.",
+"p": [
+-94.355738,
+33.837573
+]
+},
+"MKT_ALLENE_AR": {
+"name": "Allene, Ark.",
+"p": [
+-94.265655,
+33.774856
+]
+},
+"MKT_WILTON_AR": {
+"name": "Wilton, Ark.",
+"p": [
+-94.150652,
+33.744242
+]
+},
+"MKT_ASHDOWN_AR": {
+"name": "Ashdown, Ark.",
+"p": [
+-94.131817,
+33.674056
+]
+},
+"SSW_TEXARKANA_UNION_STATION_TX": {
+"name": "Texarkana, Tex.",
+"p": [
+-94.04189,
+33.41829
+]
+},
+"MKT_BLOOMBURG_TX": {
+"name": "Bloomburg, Tex.",
+"p": [
+-94.058,
+33.135592
+]
+},
+"MKT_RODESSA_LA": {
+"name": "Rodessa, La.",
+"p": [
+-93.995521,
+32.972662
+]
+},
+"MKT_VIVIAN_LA": {
+"name": "Vivian, La.",
+"p": [
+-93.985957,
+32.870434
+]
+},
+"MKT_OIL_CITY_LA": {
+"name": "Oil City, La.",
+"p": [
+-93.97105,
+32.7437
+]
+},
+"MKT_MOORINGSPORT_LA": {
+"name": "Mooringsport, La.",
+"p": [
+-93.958331,
+32.694806
+]
+},
+"SP_SHREVEPORT_UNION_STATION_LA": {
+"name": "Shreveport, La.",
+"p": [
+-93.755141,
+32.497117
+]
+},
+"MKT_FRIERSON_LA": {
+"name": "Frierson, La.",
+"p": [
+-93.690472,
+32.245582
+]
+},
+"MKT_KINGSTON_LA": {
+"name": "Kingston, La.",
+"p": [
+-93.692639,
+32.190465
+]
+},
+"MKT_MANSFIELD_LA": {
+"name": "Mansfield, La.",
+"p": [
+-93.699349,
+32.037751
+]
+},
+"MKT_BENSON_LA": {
+"name": "Benson, La.",
+"p": [
+-93.693037,
+31.864456
+]
+},
+"MKT_CONVERSE_LA": {
+"name": "Converse, La.",
+"p": [
+-93.693736,
+31.782318
+]
+},
+"MKT_NOBLE_LA": {
+"name": "Noble, La.",
+"p": [
+-93.683746,
+31.692665
+]
+},
+"MKT_ZWOLLE_LA": {
+"name": "Zwolle, La.",
+"p": [
+-93.643967,
+31.631255
+]
+},
+"MKT_MANY_LA": {
+"name": "Many, La.",
+"p": [
+-93.48569,
+31.563971
+]
+},
+"MKT_FISHER_LA": {
+"name": "Fisher, La.",
+"p": [
+-93.466277,
+31.493035
+]
+},
+"MKT_FLORIEN_LA": {
+"name": "Florien, La.",
+"p": [
+-93.459058,
+31.44397
+]
+},
+"MKT_HORNBECK_LA": {
+"name": "Hornbeck, La.",
+"p": [
+-93.398637,
+31.324245
+]
+},
+"MKT_ANACOCO_LA": {
+"name": "Anacoco, La.",
+"p": [
+-93.342006,
+31.251507
+]
+},
+"MKT_LEESVILLE_LA": {
+"name": "Leesville, La.",
+"p": [
+-93.260421,
+31.143855
+]
+},
+"MKT_ROSE_PINE_LA": {
+"name": "Rose Pine, La.",
+"p": [
+-93.281433,
+30.929011
+]
+},
+"MKT_DE_RIDDER_LA": {
+"name": "De Ridder, La.",
+"p": [
+-93.285406,
+30.851457
+]
+},
+"MKT_SINGER_LA": {
+"name": "Singer, La.",
+"p": [
+-93.411268,
+30.657553
+]
+},
+"MKT_DE_QUINCY_LA": {
+"name": "De Quincy, La.",
+"p": [
+-93.437155,
+30.450624
+]
+},
+"MKT_STARKS_LA": {
+"name": "Starks, La.",
+"p": [
+-93.660371,
+30.313655
+]
+},
+"MKT_RULIFF_TX": {
+"name": "Ruliff, Tex.",
+"p": [
+-93.733339,
+30.274425
+]
+},
+"MKT_MAURICEVILLE_TX": {
+"name": "Mauriceville, Tex.",
+"p": [
+-93.865576,
+30.203675
+]
+},
+"MKT_BEAUMONT_TX": {
+"name": "Beaumont, Tex.",
+"p": [
+-94.093345,
+30.080486
+]
+},
+"MKT_NEDERLAND_TX": {
+"name": "Nederland, Tex.",
+"p": [
+-93.989283,
+29.976619
+]
+},
+"MKT_PORT_ARTHUR_TX": {
+"name": "Port Arthur, Tex.",
+"p": [
+-93.954223,
+29.847281
+]
+},
+"MKT_COUSHATTA_LA": {
+"name": "Coushatta, La.",
+"p": [
+-93.342136,
+32.015252
+]
+},
+"MKT_CLARENCE_LA": {
+"name": "Clarence, La.",
+"p": [
+-93.027137,
+31.81814
+]
+},
+"MKT_COLFAX_LA": {
+"name": "Colfax, La.",
+"p": [
+-92.706433,
+31.519252
+]
+},
+"MKT_ALEXANDRIA_LA": {
+"name": "Alexandria, La.",
+"p": [
+-92.431413,
+31.314207
+]
+},
+"MKT_BIJOU_LA": {
+"name": "Bijou, La.",
+"p": [
+-92.243054,
+31.110973
+]
+},
+"MKT_HESSMER_LA": {
+"name": "Hessmer, La.",
+"p": [
+-92.121127,
+31.059629
+]
+},
+"MKT_MANSURA_LA": {
+"name": "Mansura, La.",
+"p": [
+-92.049298,
+31.05627
+]
+},
+"MKT_MOREAUVILLE_LA": {
+"name": "Moreauville, La.",
+"p": [
+-91.974159,
+31.045374
+]
+},
+"MKT_SIMMESPORT_LA": {
+"name": "Simmesport, La.",
+"p": [
+-91.799434,
+30.983672
+]
+},
+"MKT_BATON_ROUGE_LA": {
+"name": "Baton Rouge, La.",
+"p": [
+-91.175258,
+30.467706
+]
+},
+"MKT_GONZALES_LA": {
+"name": "Gonzales, La.",
+"p": [
+-90.918126,
+30.24024
+]
+},
+"MKT_LA_PLACE_LA": {
+"name": "La Place, La.",
+"p": [
+-90.482304,
+30.065836
+]
+},
+"MKT_CARROLLTON_AVENUE_LA": {
+"name": "Carrollton Avenue, La.",
+"p": [
+-90.10941,
+29.96892
+]
+},
+"LNA_NEW_ORLEANS_RAMPART_STREET_LA": {
+"name": "New Orleans, La.",
+"p": [
+-90.0763,
+29.9496
+]
+},
+"MKT_MINDEN_LA": {
+"name": "Minden, La.",
+"p": [
+-93.29311,
+32.611292
+]
+},
+"MKT_SIBLEY_LA": {
+"name": "Sibley, La.",
+"p": [
+-93.291164,
+32.541289
+]
+},
+"MKT_JAMESTOWN_LA": {
+"name": "Jamestown, La.",
+"p": [
+-93.212608,
+32.345145
+]
+},
+"MKT_CASTOR_LA": {
+"name": "Castor, La.",
+"p": [
+-93.167117,
+32.254536
+]
+},
+"MKT_GOLDONNA_LA": {
+"name": "Goldonna, La.",
+"p": [
+-92.912868,
+32.017656
+]
+},
+"MKT_WINNFIELD_LA": {
+"name": "Winnfield, La.",
+"p": [
+-92.643894,
+31.921906
+]
+},
+"MKT_DRY_PRONG_LA": {
+"name": "Dry Prong, La.",
+"p": [
+-92.540222,
+31.606075
+]
+},
+"SLSF_HOPE_AR": {
+"name": "Hope, Ark.",
+"p": [
+-93.596502,
+33.673939
+]
+},
+"MKT_PATMOS_AR": {
+"name": "Patmos, Ark.",
+"p": [
+-93.568803,
+33.516973
+]
+},
+"MKT_STAMPS_AR": {
+"name": "Stamps, Ark.",
+"p": [
+-93.501222,
+33.365244
+]
+},
+"MKT_MCKAMIE_AR": {
+"name": "McKamie, Ark.",
+"p": [
+-93.498762,
+33.27365
+]
+},
+"MKT_EXPERIMENT_AR": {
+"name": "Experiment, Ark.",
+"p": [
+-93.471673,
+33.213832
+]
+},
+"MKT_TAYLOR_AR": {
+"name": "Taylor, Ark.",
+"p": [
+-93.46156,
+33.10011
+]
+},
+"MKT_SPRING_HILL_LA": {
+"name": "Spring Hill, La.",
+"p": [
+-93.461985,
+33.004191
+]
+},
+"MKT_SAREPTA_LA": {
+"name": "Sarepta, La.",
+"p": [
+-93.44903,
+32.892467
+]
+},
+"MKT_COTTON_VALLEY_LA": {
+"name": "Cotton Valley, La.",
+"p": [
+-93.416938,
+32.818853
+]
+},
+"MKT_DOYLINE_LA": {
+"name": "Doyline, La.",
+"p": [
+-93.354341,
+32.588416
+]
+},
+"SP_NACOGDOCHES_TX": {
+"name": "Nacogdoches, Tex.",
+"p": [
+-94.65905,
+31.603139
+]
+},
+"MKT_HAYWARD_TX": {
+"name": "Hayward, Tex.",
+"p": [
+-94.649749,
+31.593427
+]
+},
+"MKT_HAMPTON_TX": {
+"name": "Hampton, Tex.",
+"p": [
+-94.577204,
+31.537878
+]
+},
+"MKT_MCCLURES_TX": {
+"name": "McClures, Tex.",
+"p": [
+-94.550727,
+31.513021
+]
+},
+"MKT_WODEN_TX": {
+"name": "Woden, Tex.",
+"p": [
+-94.531439,
+31.502063
+]
+},
+"MKT_OIL_SPRINGS_TX": {
+"name": "Oil Springs, Tex.",
+"p": [
+-94.479952,
+31.476467
+]
+},
+"MKT_LITTLES_CHAPPLE_TX": {
+"name": "Littles Chapple, Tex.",
+"p": [
+-94.412267,
+31.504533
+]
+},
+"MKT_PAULS_VALLEY_TX": {
+"name": "Pauls Valley, Tex.",
+"p": [
+-94.390385,
+31.527123
+]
+},
+"MKT_ATTOYAC_TX": {
+"name": "Attoyac, Tex.",
+"p": [
+-94.338454,
+31.547249
+]
+},
+"MKT_CAMP_WORTH_TX": {
+"name": "Camp Worth, Tex.",
+"p": [
+-94.267632,
+31.60431
+]
+},
+"MKT_HARMONY_TX": {
+"name": "Harmony, Tex.",
+"p": [
+-94.178735,
+31.614326
+]
+},
+"ATSF_CALGARY_TX": {
+"name": "Calgary, Tex.",
+"p": [
+-94.121915,
+31.621874
+]
+},
+"IC_GIBSLAND_LA": {
+"name": "Gibsland, La.",
+"p": [
+-93.051528,
+32.546304
+]
+},
+"MKT_PRATT_LA": {
+"name": "Pratt, La.",
+"p": [
+-92.990378,
+32.494499
+]
+},
+"MKT_BRICE_LA": {
+"name": "Brice, La.",
+"p": [
+-92.984771,
+32.453964
+]
+},
+"MKT_BEAR_CREEK_LA": {
+"name": "Bear Creek, La.",
+"p": [
+-92.968281,
+32.417354
+]
+},
+"NLG_BIENVILLE_LA": {
+"name": "Bienville, La.",
+"p": [
+-92.971885,
+32.363237
+]
+},
+"MKT_BLUME_LA": {
+"name": "Blume, La.",
+"p": [
+-92.982571,
+32.282425
+]
+},
+"MKT_LUCKY_LA": {
+"name": "Lucky, La.",
+"p": [
+-92.991696,
+32.261416
+]
+},
+"MKT_SALINE_LA": {
+"name": "Saline, La.",
+"p": [
+-92.975801,
+32.170102
+]
+},
+"MKT_STRANGE_LA": {
+"name": "Strange, La.",
+"p": [
+-92.99197,
+32.113021
+]
+},
+"MKT_CHESTNUT_LA": {
+"name": "Chestnut, La.",
+"p": [
+-93.016878,
+32.063256
+]
+},
+"MKT_BRUCE_JUNCTION_MS": {
+"name": "Bruce Junction, Miss.",
+"p": [
+-89.699075,
+33.93519
+]
+},
+"MKT_GUMS_MS": {
+"name": "Gums, Miss.",
+"p": [
+-89.634561,
+33.924094
+]
+},
+"MKT_SPEARMAN_MS": {
+"name": "Spearman, Miss.",
+"p": [
+-89.580441,
+33.924608
+]
+},
+"MKT_HYDE_MS": {
+"name": "Hyde, Miss.",
+"p": [
+-89.546057,
+33.92926
+]
+},
+"MKT_TYSON_MS": {
+"name": "Tyson, Miss.",
+"p": [
+-89.529922,
+33.93511
+]
+},
+"MKT_PITTMAN_MS": {
+"name": "Pittman, Miss.",
+"p": [
+-89.480401,
+33.952875
+]
+},
+"MKT_PARTEE_MS": {
+"name": "Partee, Miss.",
+"p": [
+-89.463153,
+33.956328
+]
+},
+"MKT_SKUNA_MS": {
+"name": "Skuna, Miss.",
+"p": [
+-89.445033,
+33.959954
+]
+},
+"MKT_SHEPHERD_MS": {
+"name": "Shepherd, Miss.",
+"p": [
+-89.392764,
+33.971499
+]
+},
+"MKT_BRUCE_MS": {
+"name": "Bruce, Miss.",
+"p": [
+-89.343658,
+33.988499
+]
+},
+"KOG_MUSKOGEE_OK": {
+"name": "Muskogee, Okla.",
+"p": [
+-95.350627,
+35.769236
+]
+},
+"MKT_CREEKOLA_OK": {
+"name": "Creekola, Okla.",
+"p": [
+-95.369382,
+35.76427
+]
+},
+"MKT_BELAND_OK": {
+"name": "Beland, Okla.",
+"p": [
+-95.433425,
+35.736525
+]
+},
+"MKT_WAINWRIGHT_OK": {
+"name": "Wainwright, Okla.",
+"p": [
+-95.523629,
+35.69
+]
+},
+"MKT_COUNCIL_HILL_OK": {
+"name": "Council Hill, Okla.",
+"p": [
+-95.58598,
+35.595357
+]
+},
+"MKT_HITCHITA_OK": {
+"name": "Hitchita, Okla.",
+"p": [
+-95.698661,
+35.545202
+]
+},
+"MKT_HOFFMAN_OK": {
+"name": "Hoffman, Okla.",
+"p": [
+-95.814922,
+35.499858
+]
+},
+"MKT_KUSA_OK": {
+"name": "Kusa, Okla.",
+"p": [
+-95.922121,
+35.457977
+]
+},
+"MKT_DEWAR_OK": {
+"name": "Dewar, Okla.",
+"p": [
+-95.94164,
+35.45651
+]
+},
+"MKT_HENRYETTA_OK": {
+"name": "Henryetta, Okla.",
+"p": [
+-95.981785,
+35.439989
+]
+},
+"MKT_PARSLEY_OK": {
+"name": "Parsley, Okla.",
+"p": [
+-96.018228,
+35.351471
+]
+},
+"MKT_DUSTIN_OK": {
+"name": "Dustin, Okla.",
+"p": [
+-96.039217,
+35.271647
+]
+},
+"MKT_CARSON_OK": {
+"name": "Carson, Okla.",
+"p": [
+-96.084441,
+35.177675
+]
+},
+"MKT_LAMAR_OK": {
+"name": "Lamar, Okla.",
+"p": [
+-96.129346,
+35.100828
+]
+},
+"MKT_MINA_OK": {
+"name": "Mina, Okla.",
+"p": [
+-96.131663,
+35.071302
+]
+},
+"MKT_CALVIN_OK": {
+"name": "Calvin, Okla.",
+"p": [
+-96.248436,
+34.969789
+]
+},
+"MKT_ATWOOD_OK": {
+"name": "Atwood, Okla.",
+"p": [
+-96.334294,
+34.953829
+]
+},
+"MKT_ALLEN_OK": {
+"name": "Allen, Okla.",
+"p": [
+-96.413317,
+34.881726
+]
+},
+"MKT_STEEDMAN_OK": {
+"name": "Steedman, Okla.",
+"p": [
+-96.476967,
+34.812588
+]
+},
+"MKT_LULA_OK": {
+"name": "Lula, Okla.",
+"p": [
+-96.43418,
+34.701793
+]
+},
+"MKT_TUPELO_OK": {
+"name": "Tupelo, Okla.",
+"p": [
+-96.430729,
+34.605375
+]
+},
+"MKT_CLARITA_OK": {
+"name": "Clarita, Okla.",
+"p": [
+-96.431654,
+34.484265
+]
+},
+"MKT_BROMIDE_JUNCTION_OK": {
+"name": "Bromide Junction, Okla.",
+"p": [
+-96.434504,
+34.406829
+]
+},
+"MKT_WAPANUCKA_OK": {
+"name": "Wapanucka, Okla.",
+"p": [
+-96.429985,
+34.37742
+]
+},
+"MKT_COLEMAN_OK": {
+"name": "Coleman, Okla.",
+"p": [
+-96.422395,
+34.270271
+]
+},
+"MKT_KENEFICK_OK": {
+"name": "Kenefick, Okla.",
+"p": [
+-96.359002,
+34.153129
+]
+},
+"KOG_DURANT_OK": {
+"name": "Durant, Okla.",
+"p": [
+-96.370657,
+33.993694
+]
+},
+"MKT_ALLISON_OK": {
+"name": "Allison, Okla.",
+"p": [
+-96.377575,
+33.89819
+]
+},
+"MKT_ACHILLE_OK": {
+"name": "Achille, Okla.",
+"p": [
+-96.388517,
+33.833594
+]
+},
+"MKT_CARPENTERS_BLUFF_OK": {
+"name": "Carpenter's Bluff, Okla.",
+"p": [
+-96.4093,
+33.756931
+]
+},
+"MKT_GOVER_OK": {
+"name": "Gover, Okla.",
+"p": [
+-96.427298,
+33.739159
+]
+},
+"KOG_DENISON_TX": {
+"name": "Denison, Tex.",
+"p": [
+-96.533077,
+33.752854
+]
+}
+}
+}

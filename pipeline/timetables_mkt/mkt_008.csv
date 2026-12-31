@@ -1,0 +1,33 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=53 dir=down days="daily" kind=passenger
+#train col=c1 num=54 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Woodward, Okla.|MKT_WOODWARD_OK",1,E,8.40a,3.25p
+13.2,"Sharon, Okla.|MKT_SHARON_OK",0,E,9.04a,3.02p
+24.0,"Vici, Okla.|MKT_VICI_OK",0,E,9.23a,2.41p
+34.4,"Camargo, Okla.|MKT_CAMARGO_OK",0,E,9.40a,2.22p
+38.6,"Trail, Okla.|MKT_TRAIL_OK",0,E,9.52a,2.12p
+48.1,"Leedey, Okla.|MKT_LEEDEY_OK",0,E,10.10a,1.55p
+57.4,"Moorewood, Okla.|MKT_MOOREWOOD_OK",0,E,10.27a,1.39p
+66.9,"Hammon, Okla.|MKT_HAMMON_OK",0,E,10.44a,1.22p
+74.6,"Carpenter, Okla.|MKT_CARPENTER_OK",0,E,10.58a,1.08p
+84.0,"Elk City, Okla.|MKT_ELK_CITY_OK",1,E,11.34a,12.50p
+90.6,"Hocker, Okla.|MKT_HOCKER_OK",0,E,11.46a,12.18p
+99.8,"Carter, Okla.|MKT_CARTER_OK",0,E,12.02p,12.02p
+106.8,"Moravia, Okla.|MKT_MORAVIA_OK",0,E,12.17p,11.41a
+111.5,"Willow, Okla.|MKT_WILLOW_OK",0,E,12.29p,11.32a
+114.4,"Brinkman, Okla.|MKT_BRINKMAN_OK",0,E,12.34p,11.26a
+124.2,"Mangum, Okla.|MKT_MANGUM_OK",1,E,12.51p,11.07a
+130.4,"Melton, Okla.|MKT_MELTON_OK",0,E,1.02p,10.49a
+136.2,"Martha, Okla.|MKT_MARTHA_OK",0,E,1.13p,10.38a
+144.0,"Altus, Okla.|MKT_ALTUS_OK",1,E,1.30p,10.20a
+151.9,"Humphreys, Okla.|MKT_HUMPHREYS_OK",0,E,1.44p,10.00a
+158.5,"Tipton, Okla.|MKT_TIPTON_OK",0,E,2.01p,9.48a
+170.3,"Frederick, Okla.|MKT_FREDERICK_OK",1,E,2.25p,9.22a
+180.0,"Hollister, Okla.|MKT_HOLLISTER_OK",0,E,2.47p,9.00a
+186.6,"Loveland, Okla.|MKT_LOVELAND_OK",0,E,2.59p,8.45a
+193.7,"Grandfield, Okla.|MKT_GRANDFIELD_OK",0,E,3.15p,8.31a
+200.0,"Devol, Okla.|MKT_DEVOL_OK",0,E,3.26p,8.18a
+207.0,"Burkburnett, Tex.|MKT_BURKBURNETT_TX",1,E,3.45p,8.04a
+214.3,"Bacon, Tex.|MKT_BACON_TX",0,E,3.59p,7.45a
+220.9,"Wichita Falls, Tex.|CBQ_WICHITA_FALLS_TX",1,E,4.20p,7.30a

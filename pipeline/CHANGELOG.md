@@ -5932,3 +5932,13 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Tulsa Union Depot is at Boston Avenue on the Frisco; the Santa Fe is carried on to it, the last 700 m.
 - The Southland: Nos. 200 and 201 now run between Fort Wayne and Richmond, Ind. (2.27 - 4.30 a.m., 12.30 - 2.53 a.m. Central), so the train is whole Chicago - Tampa; Nos. 537 and 506 begin and end at Fort Wayne; the Wabash's cars to and from Detroit join there (tools/prr_fix.py). Philadelphia - New York Nos. 200 and 201 have lost the name.
 - real_ends: a train that only gives off or takes on cars keeps its own ends.
+
+## Version 581 (30 December 2026)
+- The Missouri-Kansas-Texas, the Katy (Official Guide, May 1948, pages 704 - 710, tables of May 16; Brendan's images): St. Louis and Kansas City - Parsons - Denison - Dallas / Fort Worth - Waco - San Antonio / Houston, the Oklahoma City line, the Neosho, Stamford, Wichita Falls and Forgan lines and the mixed trains. New step mkt_build. Track: Mississippi Rails' KMZ and the Texas state map (Austin - San Marcos over the International-Great Northern).
+- The Kansas City Southern and its Louisiana & Arkansas (tables of June 22 and December 17, 1947): the Southern Belle (1, 2), the Flying Crow (15, 16 and 5, 6), the Shreveporter (3, 4), names confirmed by Brendan. One colour, two labels.
+- The Nacogdoches & Southeastern, the Louisiana & North West (Gibsland - Chestnut), the Mississippi & Skuna Valley (its old line, before Grenada Lake) and the Kansas, Oklahoma & Gulf (Muskogee - Denison). Track from the state maps.
+- The Texas Special runs through from St. Louis over the Frisco and the Katy. No time is printed at Vinita: Claude's, marked as estimates (No. 2 now 4.08 a.m.).
+- Trains that run as one Parsons - Denison are drawn once there, under the number of the St. Louis - San Antonio train; the others are put on and taken off (SPLIT_OFF, PUT_ON): the condensed table on pages 704 and 705 shows them so.
+- Stations: the Katy's own at Houston (Main Street), Waco, San Antonio, Denison and Oklahoma City; Texas & Pacific Station, Fort Worth; Bartlesville with the Santa Fe; Joplin Union Depot with the Kansas City Southern; Rampart Street Station, New Orleans (chicagorailfan.com, donsdepot.irm.org, nolahistoryguy.com, Wikipedia).
+- Read or judged: No. 32 at Woodbine, 10.40 p.m. after Whitesboro at 10.25, a misprint, left out; Table 21's last times, printed beside Garvin, put at Parsons.
+- Left out: buses, taxis, freight-only and irregular service (Beaver, Meade & Englewood).

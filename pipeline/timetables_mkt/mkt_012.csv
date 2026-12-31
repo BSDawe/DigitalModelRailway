@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 12 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=23 dir=down days="daily" kind=passenger name="The Katy Limited"
+#train col=c1 num=27 dir=down days="daily" kind=passenger name="The Bluebonnet"
+#train col=c2 num=25 dir=down days="daily" kind=passenger name="The Katy Flyer"
+#train col=c3 num=26 dir=up days="daily" kind=passenger name="The Katy Flyer"
+#train col=c4 num=28 dir=up days="daily" kind=passenger name="The Bluebonnet"
+#train col=c5 num=24 dir=up days="daily" kind=passenger name="The Katy Limited"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,11.30p,10.30p,10.20a,9.35p,9.10a,2.40p
+42.3,"Paola, Kan.|SLSF_PAOLA_KS",1,E,12.30a,11.26p,11.16a,8.39p,8.14a,1.40p
+53.8,"Beagle, Kan.|MKT_BEAGLE_KS",0,E,12.49a,,,,,1.20p
+60.7,"Parker, Kan.|MKT_PARKER_KS",0,E,1.01a,,,,,1.08p
+69.2,"Centerville, Kan.|MKT_CENTERVILLE_KS",0,E,1.12a,,,,,12.50p
+82.0,"Kincaid, Kan.|MKT_KINCAID_KS",0,E,1.33a,,,,,12.31p
+86.2,"Mildred, Kan.|MKT_MILDRED_KS",0,E,1.42a,,,,,12.23p
+93.9,"Moran, Kan.|MKT_MORAN_KS",1,E,1.52a,,,7.40p,,12.14p
+102.6,"Elsmore, Kan.|MKT_ELSMORE_KS",0,E,2.11a,,,,,11.52a
+105.6,"Savonburg, Kan.|MKT_SAVONBURG_KS",0,E,2.18a,,,,,11.45a
+109.6,"Stark, Kan.|MKT_STARK_KS",0,E,2.25a,,,,,11.37a
+111.8,"Kimball, Kan.|MKT_KIMBALL_KS",0,E,2.30a,,,,,11.33a
+119.8,"Erie, Kan.|MKT_ERIE_KS",0,E,2.42a,,12.42p,,,11.21a
+136.0,"Parsons, Kan.|MKT_PARSONS_KS",1,E,3.10a,1.10a,1.05p,6.50p,6.30a,10.55a

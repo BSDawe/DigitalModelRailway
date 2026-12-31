@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3 dir=down days="daily" kind=passenger name="The Shreveporter"
+#train col=c1 num=4 dir=up days="daily" kind=passenger name="The Shreveporter"
+#train col=c2 num=205 dir=down days="daily" kind=passenger
+#train col=c3 num=206 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Hope, Ark.|SLSF_HOPE_AR",1,E,5.35a,10.00p,,
+11.4,"Patmos, Ark.|MKT_PATMOS_AR",0,E,5.52a,9.36p,,
+23.1,"Stamps, Ark.|MKT_STAMPS_AR",0,E,6.11a,9.20p,,
+29.3,"McKamie, Ark.|MKT_MCKAMIE_AR",0,E,6.22a,9.02p,,
+33.6,"Experiment, Ark.|MKT_EXPERIMENT_AR",0,E,6.29a,8.55p,,
+41.4,"Taylor, Ark.|MKT_TAYLOR_AR",0,E,6.39a,8.42p,,
+48.0,"Spring Hill, La.|MKT_SPRING_HILL_LA",0,E,6.52a,8.32p,,
+55.7,"Sarepta, La.|MKT_SAREPTA_LA",0,E,7.05a,8.12p,,
+61.2,"Cotton Valley, La.|MKT_COTTON_VALLEY_LA",0,E,7.15a,8.05p,,
+78.5,"Minden, La.|MKT_MINDEN_LA",1,E,7.50a,ar 7.30p / lv 7.35p,4.12p,3.50p
+108.7,"Shreveport, La.|SP_SHREVEPORT_UNION_STATION_LA",1,E,8.50a,6.30p,5.10p,3.00p

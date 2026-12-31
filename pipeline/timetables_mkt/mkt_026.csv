@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 26 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=93 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=92 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"North McAlester, Okla.|MKT_NORTH_MCALESTER_OK",1,E,11.45a,9.00a
+3.9,"Krebs, Okla.|MKT_KREBS_OK",0,E,12.05p,8.45a
+28.4,"Wilburton, Okla.|MKT_WILBURTON_OK",1,E,2.00p,7.00a

@@ -29,5 +29,5 @@ if __name__ == '__main__':
         O = X.split('\n'); N = [re.search(r' num=(\S+)', x)[1] for x in O if x.startswith('#train')]; I = [re.search(r' name="([^"]*)', x) for x in O if x.startswith('#train')]
         for i, l in enumerate(O):
             m = re.match(r'(.*?\|\w*_VINITA_OK",\d,\w,)(.*)', l)
-            if m: O[i] = m[1] + ','.join({'1': '~1.51a', '2': '~4.58a'}[n] if n in '12' and w and w[1] == 'Texas Special' else c for c, n, w in zip(m[2].split(','), N, I))
+            if m: O[i] = m[1] + ','.join({'1': '~1.51a', '2': '~5.08a'}[n] if n in '12' and w and w[1] == 'Texas Special' else c for c, n, w in zip(m[2].split(','), N, I))
         open(fn, 'w').write('\n'.join(O))

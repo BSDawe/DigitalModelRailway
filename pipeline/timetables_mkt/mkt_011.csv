@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=5 dir=down days="daily" kind=passenger name="The Flying Crow"
+#train col=c1 num=6 dir=up days="daily" kind=passenger name="The Flying Crow"
+mile,station,principal,tz,c0,c1
+0.0,"Shreveport, La.|SP_SHREVEPORT_UNION_STATION_LA",1,E,3.00p,5.10p
+30.2,"Minden, La.|MKT_MINDEN_LA",1,E,4.02p,4.12p
+35.1,"Sibley, La.|MKT_SIBLEY_LA",0,E,4.13p,3.45p
+50.0,"Jamestown, La.|MKT_JAMESTOWN_LA",0,E,4.39p,3.20p
+57.0,"Castor, La.|MKT_CASTOR_LA",0,E,4.50p,3.08p
+81.7,"Goldonna, La.|MKT_GOLDONNA_LA",0,E,5.26p,2.31p
+99.8,"Winnfield, La.|MKT_WINNFIELD_LA",1,E,5.58p,2.03p
+125.8,"Dry Prong, La.|MKT_DRY_PRONG_LA",0,E,6.31p,1.27p
+149.8,"Alexandria, La.|MKT_ALEXANDRIA_LA",1,E,7.20p,12.55p
+168.4,"Bijou, La.|MKT_BIJOU_LA",0,E,7.43p,12.20p
+176.5,"Hessmer, La.|MKT_HESSMER_LA",0,E,7.54p,12.10p
+180.8,"Mansura, La.|MKT_MANSURA_LA",0,E,8.01p,12.03p
+185.2,"Moreauville, La.|MKT_MOREAUVILLE_LA",0,E,8.08p,11.57a
+196.0,"Simmesport, La.|MKT_SIMMESPORT_LA",0,E,8.23p,11.42a
+261.1,"Baton Rouge, La.|MKT_BATON_ROUGE_LA",1,E,10.10p,10.09a
+282.5,"Gonzales, La.|MKT_GONZALES_LA",1,E,10.42p,9.32a
+313.1,"La Place, La.|MKT_LA_PLACE_LA",0,E,11.18p,8.52a
+337.7,"Carrollton Avenue, La.|MKT_CARROLLTON_AVENUE_LA",0,E,11.53p,8.12a
+340.1,"New Orleans, La.|LNA_NEW_ORLEANS_RAMPART_STREET_LA",1,E,12.15a,8.00a

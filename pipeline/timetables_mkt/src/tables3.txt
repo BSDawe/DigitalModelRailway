@@ -1,0 +1,501 @@
+# written by tools/mkt_gen/gen.py
+
+@table t71s T71 Kansas City - Shreveport - Port Arthur (Kansas City Southern)
+@cols 15 1
+@days daily daily
+@start 9.20p 9.30a
+@name 15 The Flying Crow
+@name 1 Southern Belle
+@section A C
+0.0 | Kansas City | 9.20 9.30
+22.5 | Grandview | - -
+37.8 | Cleveland (Mo.) | - -
+47.2 | Lisle | - -
+52.3 | Drexel | - -
+57.6 | Merwin | - -
+61.5 | Amsterdam | - -
+68.1 | Amoret | - -
+74.0 | Tiger | - -
+79.8 | Hume | 11.26 -
+88.2 | Stotesbury | - -
+92.8 | Richards | - -
+117.3 | Mulberry | - -
+128.4 | Pittsburg ar | 12.30 11.40
+128.4 | Pittsburg lv | 12.40 11.50
+153.4 | Joplin ar | 1.15 -
+153.4 | Joplin lv | 1.25 12.30
+173.1 | Neosho | 2.10 1.05
+179.8 | McElhany | - -
+183.6 | Goodman | 2.25 -
+190.7 | Anderson | 2.35 -
+194.1 | Lanagan | 2.45 -
+199.6 | Noel | 2.55 1.39
+204.3 | Sulphur Springs (Ark.) | 3.02 -
+208.9 | Gravette | 3.10 -
+216.0 | Decatur (Ark.) | 3.22 -
+221.4 | Gentry | 3.30 -
+228.3 | Siloam Springs | 3.40 2.20
+234.9 | Watts | 4.00 2.33
+243.4 | Westville | 4.12 -
+257.2 | Stilwell | 4.34 -
+270.6 | Bunch | - -
+280.1 | Marble City | - -
+290.2 | Sallisaw | 5.20 3.47
+306.8 | Redland | - -
+310.7 | Spiro | 5.55 4.15
+316.4 | Panama | - -
+325.4 | Poteau | 6.18 4.35
+332.1 | Howe | 6.35 4.45
+337.1 | Heavener | 6.55 4.55
+353.8 | Page | 7.22 -
+378.8 | Mena | 8.06 5.55
+391.3 | Hatfield | 8.23 -
+395.9 | Cove | 8.30 -
+400.8 | Vandervoort | 8.37 -
+407.8 | Wickes | 8.48 -
+420.3 | Gillham | 9.06 -
+432.4 | De Queen | 9.40 7.20
+442.0 | Neal Springs | 9.56 -
+448.4 | Winthrop | 10.05 -
+455.1 | Allene | 10.14 -
+461.9 | Wilton | 10.23 -
+466.9 | Ashdown | 10.34 8.02
+486.9 | Texarkana ar | 11.05 8.35
+486.9 | Texarkana lv | 11.30 8.50
+507.5 | Bloomburg | 12.03 -
+519.6 | Rodessa | 12.20 -
+527.0 | Vivian | 12.32 9.39
+536.0 | Oil City | 12.45 -
+539.6 | Mooringsport | 12.50 -
+560.1 | Shreveport ar | 1.30 10.30
+560.1 | Shreveport lv | 2.00 .
+579.1 | Frierson | 2.35 .
+583.0 | Kingston (La.) | 2.40 .
+594.1 | Mansfield (La.) | 2.55 .
+607.0 | Benson | 3.18 .
+612.9 | Converse | 3.26 .
+619.3 | Noble | 3.34 .
+624.5 | Zwolle | 3.41 .
+636.1 | Many | 4.00 .
+641.8 | Fisher | 4.08 .
+645.2 | Florien | 4.14 .
+654.9 | Hornbeck | 4.31 .
+661.3 | Anacoco | 4.42 .
+671.2 | Leesville | 5.10 .
+686.3 | Rose Pine | 5.31 .
+691.7 | De Ridder | 5.45 .
+707.3 | Singer | 6.07 .
+721.7 | De Quincy | 6.35 .
+737.8 | Starks | 6.58 .
+743.1 | Ruliff | 7.06 .
+752.7 | Mauriceville | 7.18 .
+769.0 | Beaumont | 7.50 .
+778.6 | Nederland | 8.10 .
+788.6 | Port Arthur | 8.30 .
+
+@table t71n T71 Kansas City - Shreveport - Port Arthur (Kansas City Southern)
+@cols 2 16
+@days daily daily
+@start 7.00a 9.15a
+@name 2 Southern Belle
+@name 16 The Flying Crow
+@section A C
+0.0 | Port Arthur | . 9.15
+10.0 | Nederland | . 9.33
+19.6 | Beaumont | . 10.05
+35.9 | Mauriceville | . 10.29
+45.5 | Ruliff | . 10.40
+50.8 | Starks | . 10.50
+66.9 | De Quincy | . 11.25
+81.3 | Singer | . 11.45
+96.9 | De Ridder | . 12.12
+102.3 | Rose Pine | . 12.19
+117.4 | Leesville | . 12.50
+127.3 | Anacoco | . 1.07
+133.7 | Hornbeck | . 1.17
+143.4 | Florien | . 1.31
+146.8 | Fisher | . 1.36
+152.5 | Many | . 1.46
+164.1 | Zwolle | . 2.03
+169.3 | Noble | . 2.11
+175.7 | Converse | . 2.20
+181.6 | Benson | . 2.30
+194.5 | Mansfield (La.) | . 2.55
+205.6 | Kingston (La.) | . 3.10
+209.5 | Frierson | . 3.17
+228.5 | Shreveport ar | . 4.00
+228.5 | Shreveport lv | 7.00 4.40
+249.0 | Mooringsport | - 5.10
+252.6 | Oil City | - 5.15
+261.6 | Vivian | 7.47 5.28
+269.0 | Rodessa | - 5.37
+281.1 | Bloomburg | - 5.52
+301.7 | Texarkana ar | 8.45 6.25
+301.7 | Texarkana lv | 9.00 6.40
+321.7 | Ashdown | 9.27 7.11
+326.7 | Wilton | - 7.19
+333.5 | Allene | - 7.27
+340.2 | Winthrop | - 7.39
+346.6 | Neal Springs | - 7.51
+356.2 | De Queen | 10.20 8.20
+368.3 | Gillham | - 8.41
+380.8 | Wickes | - 9.00
+387.8 | Vandervoort | - 9.10
+392.7 | Cove | - 9.17
+397.3 | Hatfield | - 9.24
+409.8 | Mena | 11.35 9.45
+434.8 | Page | - 10.22
+451.5 | Heavener | 12.35 10.55
+456.5 | Howe | 12.43 11.05
+463.2 | Poteau | 12.53 11.15
+472.2 | Panama | - -
+477.9 | Spiro | 1.16 11.45
+481.8 | Redland | - -
+498.4 | Sallisaw | 1.41 12.12
+508.5 | Marble City | - -
+518.0 | Bunch | - -
+531.4 | Stilwell | - 1.00
+545.2 | Westville | - 1.20
+553.7 | Watts | 2.53 1.40
+560.3 | Siloam Springs | 3.02 1.55
+567.2 | Gentry | - 2.05
+572.6 | Decatur (Ark.) | - 2.13
+579.7 | Gravette | - 2.24
+584.3 | Sulphur Springs (Ark.) | - 2.30
+589.0 | Noel | 3.36 2.36
+594.5 | Lanagan | - 2.45
+597.9 | Anderson | - 2.51
+605.0 | Goodman | - 3.02
+608.8 | McElhany | - -
+615.5 | Neosho | 4.15 3.30
+635.2 | Joplin | 4.50 4.15
+660.2 | Pittsburg ar | 5.20 4.50
+660.2 | Pittsburg lv | 5.30 5.00
+671.3 | Mulberry | - -
+695.8 | Richards | - -
+700.4 | Stotesbury | - -
+708.8 | Hume | - -
+714.6 | Tiger | - -
+720.5 | Amoret | - -
+727.1 | Amsterdam | - -
+731.0 | Merwin | - -
+736.3 | Drexel | - 6.50
+741.4 | Lisle | - -
+750.8 | Cleveland (Mo.) | - -
+766.1 | Grandview | - -
+788.6 | Kansas City | 7.50 8.15
+
+@table t72s T72 Shreveport - Colfax - Alexandria - New Orleans (Louisiana & Arkansas)
+@cols 1
+@days daily
+@start 11.15p
+@name 1 Southern Belle
+@section A C
+0.0 | Shreveport | 11.15
+44.9 | Coushatta | 12.30
+69.1 | Clarence (La.) | 1.03
+97.8 | Colfax | 1.39
+122.4 | Alexandria | 2.25
+141.0 | Bijou | -
+149.1 | Hessmer | -
+153.4 | Mansura | 3.05
+157.8 | Moreauville | -
+168.6 | Simmesport | -
+233.7 | Baton Rouge | 5.00
+255.1 | Gonzales | 5.33
+285.7 | La Place | 6.19
+310.3 | Carrollton Avenue | 7.04
+312.7 | New Orleans | 7.15
+
+@table t72n T72 Shreveport - Colfax - Alexandria - New Orleans (Louisiana & Arkansas)
+@cols 2
+@days daily
+@start 10.45p
+@name 2 Southern Belle
+@section A C
+0.0 | New Orleans | 10.45
+2.4 | Carrollton Avenue | 10.59
+27.0 | La Place | 11.38
+57.6 | Gonzales | 12.09
+79.0 | Baton Rouge | 12.45
+144.1 | Simmesport | -
+154.9 | Moreauville | -
+159.3 | Mansura | 2.35
+163.6 | Hessmer | -
+171.7 | Bijou | -
+190.3 | Alexandria | 3.30
+214.9 | Colfax | 4.05
+243.6 | Clarence (La.) | 4.41
+267.8 | Coushatta | 5.12
+312.7 | Shreveport | 6.30
+
+@table t73s T73 Shreveport - Minden - Winnfield - Alexandria - New Orleans (Louisiana & Arkansas)
+@cols 5
+@days daily
+@start 2.00p
+@name 5 The Flying Crow
+@section A C
+0.0 | Shreveport | 2.00
+30.2 | Minden | 3.02
+35.1 | Sibley | 3.13
+50.0 | Jamestown | 3.39
+57.0 | Castor | 3.50
+81.7 | Goldonna | 4.26
+99.8 | Winnfield | 4.58
+125.8 | Dry Prong | 5.31
+149.8 | Alexandria | 6.20
+168.4 | Bijou | 6.43
+176.5 | Hessmer | 6.54
+180.8 | Mansura | 7.01
+185.2 | Moreauville | 7.08
+196.0 | Simmesport | 7.23
+261.1 | Baton Rouge | 9.10
+282.5 | Gonzales | 9.42
+313.1 | La Place | 10.18
+337.7 | Carrollton Avenue | 10.53
+340.1 | New Orleans | 11.15
+
+@table t73n T73 Shreveport - Minden - Winnfield - Alexandria - New Orleans (Louisiana & Arkansas)
+@cols 6
+@days daily
+@start 7.00a
+@name 6 The Flying Crow
+@section A C
+0.0 | New Orleans | 7.00
+2.4 | Carrollton Avenue | 7.12
+27.0 | La Place | 7.52
+57.6 | Gonzales | 8.32
+79.0 | Baton Rouge | 9.09
+144.1 | Simmesport | 10.42
+154.9 | Moreauville | 10.57
+159.3 | Mansura | 11.03
+163.6 | Hessmer | 11.10
+171.7 | Bijou | 11.20
+190.3 | Alexandria | 11.55
+214.3 | Dry Prong | 12.27
+240.3 | Winnfield | 1.03
+258.4 | Goldonna | 1.31
+283.1 | Castor | 2.08
+290.1 | Jamestown | 2.20
+305.0 | Sibley | 2.45
+309.9 | Minden | 3.12
+340.1 | Shreveport | 4.10
+
+@table t76s T76 Hope - Minden - Shreveport (Louisiana & Arkansas)
+@cols 3 205
+@days daily daily
+@start 4.35a 3.12p
+@name 3 The Shreveporter
+@section A C
+0.0 | Hope | 4.35 .
+11.4 | Patmos | 4.52 .
+23.1 | Stamps | 5.11 .
+29.3 | McKamie | 5.22 .
+33.6 | Experiment | 5.29 .
+41.4 | Taylor (Ark.) | 5.39 .
+48.0 | Spring Hill | 5.52 .
+55.7 | Sarepta | 6.05 .
+61.2 | Cotton Valley | 6.15 .
+78.5 | Minden | 6.50 3.12
+82.9 | Doyline | - -
+108.2 | Shreveport | 7.50 4.10
+
+@table t76n T76 Hope - Minden - Shreveport (Louisiana & Arkansas)
+@cols 4 206
+@days daily daily
+@start 5.30p 2.00p
+@name 4 The Shreveporter
+@section A C
+0.0 | Shreveport | 5.30 2.00
+25.3 | Doyline | - -
+29.7 | Minden ar | 6.30 2.50
+29.7 | Minden lv | 6.35 .
+47.0 | Cotton Valley | 7.05 .
+52.5 | Sarepta | 7.12 .
+60.2 | Spring Hill | 7.32 .
+66.8 | Taylor (Ark.) | 7.42 .
+74.6 | Experiment | 7.55 .
+78.9 | McKamie | 8.02 .
+85.1 | Stamps | 8.20 .
+96.8 | Patmos | 8.36 .
+108.2 | Hope | 9.00 .
+
+@table t80s T80 Nacogdoches - Calgary (Nacogdoches & Southeastern)
+@cols 1
+@days Mon,Wed,Fri
+@start 8.00a
+@section A C
+0.0 | Nacogdoches | 8.00
+1.0 | Hayward | 8.05
+7.3 | Hampton | 8.20
+9.9 | McClures | 8.35
+11.4 | Woden | 8.45
+15.3 | Oil Springs | 9.05
+20.6 | Littles Chapple | 9.25
+22.8 | Pauls Valley | 9.40
+26.3 | Attoyac | 9.55
+32.6 | Camp Worth | 10.30
+38.6 | Harmony | 10.55
+42.3 | Calgary | 11.10
+
+@table t80n T80 Nacogdoches - Calgary (Nacogdoches & Southeastern)
+@cols 2
+@days Mon,Wed,Fri
+@start 11.30a
+@section A C
+0.0 | Calgary | 11.30
+3.7 | Harmony | 11.45
+9.7 | Camp Worth | 12.10
+16.0 | Attoyac | 12.35
+19.5 | Pauls Valley | 12.55
+21.7 | Littles Chapple | 1.05
+27.0 | Oil Springs | 1.25
+30.9 | Woden | 1.40
+32.4 | McClures | 1.50
+35.0 | Hampton | 2.00
+41.3 | Hayward | 2.15
+42.3 | Nacogdoches | 2.30
+
+@table t81s T81 Gibsland - Chestnut (Louisiana & North West)
+@cols M3
+@days Mon,Wed,Fri
+@start 8.00a
+@section A C
+0.0 | Gibsland | 8.00
+5.7 | Pratt | -
+8.6 | Brice | 8.40
+11.5 | Bear Creek | -
+15.5 | Bienville | 9.20
+21.3 | Blume | -
+22.9 | Lucky | -
+29.4 | Saline | 10.20
+33.7 | Strange | -
+37.7 | Chestnut | 10.55
+
+@table t81n T81 Gibsland - Chestnut (Louisiana & North West)
+@cols M4
+@days Mon,Wed,Fri
+@start 11.40a
+@section A C
+0.0 | Chestnut | 11.40
+4.0 | Strange | -
+8.3 | Saline | 12.20
+14.8 | Lucky | -
+16.4 | Blume | -
+22.2 | Bienville | 1.25
+26.2 | Bear Creek | -
+29.1 | Brice | 1.55
+32.0 | Pratt | -
+37.7 | Gibsland | 2.30
+
+@table t82e T82 Bruce Junction - Bruce (Mississippi & Skuna Valley)
+@cols 4 2
+@days daily daily
+@start 1.00p 6.30a
+@note motor 4 2
+@section A C
+0.0 | Bruce Junction | 1.00 6.30
+4.0 | Gums | 1.15 6.45
+7.0 | Spearman | 1.25 6.53
+9.0 | Hyde | 1.32 7.02
+10.0 | Tyson | 1.35 7.05
+13.0 | Pittman | 1.47 7.17
+14.0 | Partee | 1.51 7.21
+15.0 | Skuna | 1.55 7.25
+18.0 | Shepherd | 2.09 7.37
+21.0 | Bruce | 2.21 7.49
+
+@table t82w T82 Bruce Junction - Bruce (Mississippi & Skuna Valley)
+@cols 1 3
+@days daily daily
+@start 9.00a 3.45p
+@note motor 1 3
+@section A C
+0.0 | Bruce | 9.00 3.45
+3.0 | Shepherd | 9.09 3.56
+6.0 | Skuna | 9.18 4.07
+7.0 | Partee | 9.22 4.11
+8.0 | Pittman | 9.24 4.15
+11.0 | Tyson | 9.33 4.27
+12.0 | Hyde | 9.37 4.35
+14.0 | Spearman | 9.43 4.42
+17.0 | Gums | 9.53 4.47
+21.0 | Bruce Junction | 10.05 5.07
+
+@table t83s T83 Muskogee - Denison (Kansas, Oklahoma & Gulf)
+@cols 9
+@days exSun
+@start 9.20a
+@note motor 9
+@section A C
+0.0 | Muskogee (KOG) | 9.20
+0.9 | Creekola | -
+4.5 | Beland | -
+9.4 | Wainwright | 9.59
+15.8 | Council Hill | 10.12
+22.0 | Hitchita | 10.25
+28.2 | Hoffman | 10.38
+34.2 | Kusa | -
+35.1 | Dewar | -
+37.6 | Henryetta | 10.55
+44.5 | Parsley | -
+50.4 | Dustin | 11.20
+57.7 | Carson | -
+63.6 | Lamar | 11.45
+65.7 | Mina | -
+79.8 | Calvin | 12.15
+85.8 | Atwood | -
+93.5 | Allen | 1.09
+100.0 | Steedman (Okla.) | -
+108.6 | Lula | 1.37
+116.0 | Tupelo | 1.55
+125.1 | Clarita | 2.15
+130.9 | Bromide Junction | 2.25
+133.0 | Wapanucka | 2.30
+140.9 | Coleman | 2.50
+150.3 | Kenefick | 3.08
+161.8 | Durant (KOG) | 3.35
+168.3 | Allison | -
+172.9 | Achille | 4.01
+179.0 | Carpenter's Bluff | -
+180.7 | Gover | 4.15
+188.1 | Denison (KOG) | 4.30
+
+@table t83n T83 Muskogee - Denison (Kansas, Oklahoma & Gulf)
+@cols 10
+@days exSun
+@start 8.25a
+@note motor 10
+@section A C
+0.0 | Denison (KOG) | 8.25
+7.4 | Gover | 8.40
+9.1 | Carpenter's Bluff | -
+15.2 | Achille | 8.58
+19.8 | Allison | -
+26.3 | Durant (KOG) | 9.15
+37.8 | Kenefick | 9.39
+47.2 | Coleman | 9.57
+55.1 | Wapanucka | 10.14
+57.2 | Bromide Junction | 10.19
+63.0 | Clarita | 10.29
+72.1 | Tupelo | 10.49
+79.5 | Lula | 11.03
+88.1 | Steedman (Okla.) | -
+94.6 | Allen | 11.50
+102.3 | Atwood | -
+108.3 | Calvin | 12.15
+122.4 | Mina | -
+124.5 | Lamar | 12.48
+130.4 | Carson | -
+137.7 | Dustin | 1.15
+143.6 | Parsley | -
+150.5 | Henryetta | 1.43
+153.0 | Dewar | -
+153.9 | Kusa | -
+159.9 | Hoffman | 2.02
+166.1 | Hitchita | 2.15
+172.3 | Council Hill | 2.29
+178.7 | Wainwright | 2.44
+183.6 | Beland | -
+187.2 | Creekola | -
+188.1 | Muskogee (KOG) | 3.20

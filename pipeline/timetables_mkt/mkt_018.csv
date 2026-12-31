@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="Mon,Wed,Fri" kind=passenger
+#train col=c1 num=2 dir=up days="Mon,Wed,Fri" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Nacogdoches, Tex.|SP_NACOGDOCHES_TX",1,E,9.00a,3.30p
+1.0,"Hayward, Tex.|MKT_HAYWARD_TX",0,E,9.05a,3.15p
+7.3,"Hampton, Tex.|MKT_HAMPTON_TX",0,E,9.20a,3.00p
+9.9,"McClures, Tex.|MKT_MCCLURES_TX",0,E,9.35a,2.50p
+11.4,"Woden, Tex.|MKT_WODEN_TX",0,E,9.45a,2.40p
+15.3,"Oil Springs, Tex.|MKT_OIL_SPRINGS_TX",0,E,10.05a,2.25p
+20.6,"Littles Chapple, Tex.|MKT_LITTLES_CHAPPLE_TX",0,E,10.25a,2.05p
+22.8,"Pauls Valley, Tex.|MKT_PAULS_VALLEY_TX",0,E,10.40a,1.55p
+26.3,"Attoyac, Tex.|MKT_ATTOYAC_TX",0,E,10.55a,1.35p
+32.6,"Camp Worth, Tex.|MKT_CAMP_WORTH_TX",0,E,11.30a,1.10p
+38.6,"Harmony, Tex.|MKT_HARMONY_TX",0,E,11.55a,12.45p
+42.3,"Calgary, Tex.|ATSF_CALGARY_TX",1,E,12.10p,12.30p

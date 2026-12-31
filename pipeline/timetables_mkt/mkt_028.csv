@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 28 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=65 dir=down days="daily" kind=mixed
+#train col=c1 num=66 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Columbia, Mo.|MKT_COLUMBIA_MO",1,E,1.25a,5.55a
+4.7,"Brunkhorst, Mo.|MKT_BRUNKHORST_MO",0,E,1.40a,5.38a
+8.8,"McBaine, Mo.|MKT_MCBAINE_MO",1,E,2.00a,5.25a

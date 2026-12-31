@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=87 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c1 num=88 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Forgan, Okla.|MKT_FORGAN_OK",1,E,8.15a,2.30p
+11.0,"Mocane, Okla.|MKT_MOCANE_OK",0,E,8.43a,1.50p
+21.7,"Knowles, Okla.|MKT_KNOWLES_OK",0,E,9.10a,1.05p
+32.6,"Gate, Okla.|MKT_GATE_OK",0,E,9.39a,12.20p
+40.2,"Rosston, Okla.|MKT_ROSSTON_OK",0,E,9.58a,11.40a
+47.8,"Laverne, Okla.|MKT_LAVERNE_OK",0,E,10.32a,11.00a
+57.9,"May, Okla.|MKT_MAY_OK",0,E,11.02a,9.24a
+62.6,"Dunlap, Okla.|MKT_DUNLAP_OK",0,E,11.14a,8.39a
+68.5,"Supply, Okla.|MKT_SUPPLY_OK",0,E,11.35a,8.19a
+84.0,"Woodward, Okla.|MKT_WOODWARD_OK",1,E,12.25p,7.20a

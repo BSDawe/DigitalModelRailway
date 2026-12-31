@@ -1,0 +1,72 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=15 dir=down days="daily" kind=passenger name="The Flying Crow"
+#train col=c1 num=16 dir=up days="daily" kind=passenger name="The Flying Crow"
+#train col=c2 num=1 dir=down days="daily" kind=passenger name="Southern Belle"
+#train col=c3 num=2 dir=up days="daily" kind=passenger name="Southern Belle"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,10.20p,9.15a,10.30a,8.50p
+52.3,"Drexel, Mo.|MKT_DREXEL_MO",0,E,,7.50a,,
+79.8,"Hume, Mo.|MKT_HUME_MO",0,E,12.26a,,,
+128.4,"Pittsburg, Kan.|MKT_PITTSBURG_KS",1,E,ar 1.30a / lv 1.40a,ar 5.50a / lv 6.00a,ar 12.40p / lv 12.50p,ar 6.20p / lv 6.30p
+153.4,"Joplin, Mo.|KCS_JOPLIN_UNION_DEPOT_MO",1,E,ar 2.15a / lv 2.25a,5.15a,1.30p,5.50p
+173.1,"Neosho, Mo.|MKT_NEOSHO_MO",1,E,3.10a,4.30a,2.05p,5.15p
+183.6,"Goodman, Mo.|MKT_GOODMAN_MO",0,E,3.25a,4.02a,,
+190.7,"Anderson, Mo.|MKT_ANDERSON_MO",0,E,3.35a,3.51a,,
+194.1,"Lanagan, Mo.|MKT_LANAGAN_MO",0,E,3.45a,3.45a,,
+199.6,"Noel, Mo.|MKT_NOEL_MO",0,E,3.55a,3.36a,2.39p,4.36p
+204.3,"Sulphur Springs, Ark.|MKT_SULPHUR_SPRINGS_AR",1,E,4.02a,3.30a,,
+208.9,"Gravette, Ark.|MKT_GRAVETTE_AR",1,E,4.10a,3.24a,,
+216.0,"Decatur, Ark.|MKT_DECATUR_AR",1,E,4.22a,3.13a,,
+221.4,"Gentry, Ark.|MKT_GENTRY_AR",1,E,4.30a,3.05a,,
+228.3,"Siloam Springs, Ark.|MKT_SILOAM_SPRINGS_AR",1,E,4.40a,2.55a,3.20p,4.02p
+234.9,"Watts, Okla.|MKT_WATTS_OK",0,E,5.00a,2.40a,3.33p,3.53p
+243.4,"Westville, Okla.|MKT_WESTVILLE_OK",0,E,5.12a,2.20a,,
+257.2,"Stilwell, Okla.|MKT_STILWELL_OK",1,E,5.34a,2.00a,,
+290.2,"Sallisaw, Okla.|MKT_SALLISAW_OK",1,E,6.20a,1.12a,4.47p,2.41p
+310.7,"Spiro, Okla.|MKT_SPIRO_OK",0,E,6.55a,12.45a,5.15p,2.16p
+325.4,"Poteau, Okla.|MKT_POTEAU_OK",1,E,7.18a,12.15a,5.35p,1.53p
+332.1,"Howe, Okla.|MKT_HOWE_OK",1,E,7.35a,12.05a,5.45p,1.43p
+337.1,"Heavener, Okla.|MKT_HEAVENER_OK",1,E,7.55a,11.55p,5.55p,1.35p
+353.8,"Page, Okla.|MKT_PAGE_OK",0,E,8.22a,11.22p,,
+378.8,"Mena, Ark.|MKT_MENA_AR",1,E,9.06a,10.45p,6.55p,12.35p
+391.3,"Hatfield, Ark.|MKT_HATFIELD_AR",0,E,9.23a,10.24p,,
+395.9,"Cove, Ark.|MKT_COVE_AR",0,E,9.30a,10.17p,,
+400.8,"Vandervoort, Ark.|MKT_VANDERVOORT_AR",0,E,9.37a,10.10p,,
+407.8,"Wickes, Ark.|MKT_WICKES_AR",0,E,9.48a,10.00p,,
+420.3,"Gillham, Ark.|MKT_GILLHAM_AR",0,E,10.06a,9.41p,,
+432.4,"De Queen, Ark.|MKT_DE_QUEEN_AR",1,E,10.40a,9.20p,8.20p,11.20a
+442.0,"Neal Springs, Ark.|MKT_NEAL_SPRINGS_AR",0,E,10.56a,8.51p,,
+448.4,"Winthrop, Ark.|MKT_WINTHROP_AR",0,E,11.05a,8.39p,,
+455.1,"Allene, Ark.|MKT_ALLENE_AR",0,E,11.14a,8.27p,,
+461.9,"Wilton, Ark.|MKT_WILTON_AR",0,E,11.23a,8.19p,,
+466.9,"Ashdown, Ark.|MKT_ASHDOWN_AR",1,E,11.34a,8.11p,9.02p,10.27a
+486.9,"Texarkana, Tex.|SSW_TEXARKANA_UNION_STATION_TX",1,E,ar 12.05p / lv 12.30p,ar 7.25p / lv 7.40p,ar 9.35p / lv 9.50p,ar 9.45a / lv 10.00a
+507.5,"Bloomburg, Tex.|MKT_BLOOMBURG_TX",0,E,1.03p,6.52p,,
+519.6,"Rodessa, La.|MKT_RODESSA_LA",0,E,1.20p,6.37p,,
+527.0,"Vivian, La.|MKT_VIVIAN_LA",1,E,1.32p,6.28p,10.39p,8.47a
+536.0,"Oil City, La.|MKT_OIL_CITY_LA",0,E,1.45p,6.15p,,
+539.6,"Mooringsport, La.|MKT_MOORINGSPORT_LA",0,E,1.50p,6.10p,,
+560.1,"Shreveport, La.|SP_SHREVEPORT_UNION_STATION_LA",1,E,ar 2.30p / lv 3.00p,ar 5.00p / lv 5.40p,11.30p,8.00a
+579.1,"Frierson, La.|MKT_FRIERSON_LA",0,E,3.35p,4.17p,,
+583.0,"Kingston, La.|MKT_KINGSTON_LA",0,E,3.40p,4.10p,,
+594.1,"Mansfield, La.|MKT_MANSFIELD_LA",1,E,3.55p,3.55p,,
+607.0,"Benson, La.|MKT_BENSON_LA",0,E,4.18p,3.30p,,
+612.9,"Converse, La.|MKT_CONVERSE_LA",1,E,4.26p,3.20p,,
+619.3,"Noble, La.|MKT_NOBLE_LA",1,E,4.34p,3.11p,,
+624.5,"Zwolle, La.|MKT_ZWOLLE_LA",0,E,4.41p,3.03p,,
+636.1,"Many, La.|MKT_MANY_LA",1,E,5.00p,2.46p,,
+641.8,"Fisher, La.|MKT_FISHER_LA",0,E,5.08p,2.36p,,
+645.2,"Florien, La.|MKT_FLORIEN_LA",0,E,5.14p,2.31p,,
+654.9,"Hornbeck, La.|MKT_HORNBECK_LA",0,E,5.31p,2.17p,,
+661.3,"Anacoco, La.|MKT_ANACOCO_LA",0,E,5.42p,2.07p,,
+671.2,"Leesville, La.|MKT_LEESVILLE_LA",1,E,6.10p,1.50p,,
+686.3,"Rose Pine, La.|MKT_ROSE_PINE_LA",0,E,6.31p,1.19p,,
+691.7,"De Ridder, La.|MKT_DE_RIDDER_LA",0,E,6.45p,1.12p,,
+707.3,"Singer, La.|MKT_SINGER_LA",0,E,7.07p,12.45p,,
+721.7,"De Quincy, La.|MKT_DE_QUINCY_LA",0,E,7.35p,12.25p,,
+737.8,"Starks, La.|MKT_STARKS_LA",0,E,7.58p,11.50a,,
+743.1,"Ruliff, Tex.|MKT_RULIFF_TX",0,E,8.06p,11.40a,,
+752.7,"Mauriceville, Tex.|MKT_MAURICEVILLE_TX",1,E,8.18p,11.29a,,
+769.0,"Beaumont, Tex.|MKT_BEAUMONT_TX",1,E,8.50p,11.05a,,
+778.6,"Nederland, Tex.|MKT_NEDERLAND_TX",1,E,9.10p,10.33a,,
+788.6,"Port Arthur, Tex.|MKT_PORT_ARTHUR_TX",1,E,9.30p,10.15a,,

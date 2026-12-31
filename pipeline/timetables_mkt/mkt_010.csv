@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=38 dir=down days="daily" kind=motor
+#train col=c1 num=37 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Parsons, Kan.|MKT_PARSONS_KS",1,E,6.35a,7.10p
+10.5,"Galesburg, Kan.|MKT_GALESBURG_KS",0,E,7.02a,6.39p
+16.9,"Urbana, Kan.|MKT_URBANA_KS",0,E,7.16a,6.23p
+25.9,"Chanute, Kan.|MKT_CHANUTE_KS",1,E,7.37a,6.00p
+35.1,"Humboldt, Kan.|MKT_HUMBOLDT_KS",0,E,8.00a,5.33p
+44.2,"Piqua, Kan.|MKT_PIQUA_KS",0,E,8.19a,5.13p
+49.8,"Neosho Falls, Kan.|MKT_NEOSHO_FALLS_KS",0,E,8.32a,5.01p
+55.3,"Moody, Kan.|MKT_MOODY_KS",0,E,8.43a,4.50p
+67.3,"Burlington, Kan.|MKT_BURLINGTON_KS",1,E,9.09a,4.23p
+75.5,"Strawn, Kan.|MKT_STRAWN_KS",0,E,9.25a,4.07p
+81.8,"Hartford, Kan.|MKT_HARTFORD_KS",0,E,9.40a,3.52p
+95.3,"Emporia, Kan.|MKT_EMPORIA_KS",1,E,10.13a,3.23p
+103.9,"Americus, Kan.|MKT_AMERICUS_KS",0,E,10.33a,3.01p
+111.4,"Dunlap, Kan.|MKT_DUNLAP_KS",0,E,10.49a,2.45p
+120.1,"Council Grove, Kan.|MKT_COUNCIL_GROVE_KS",0,E,11.09a,2.25p
+137.6,"White City, Kan.|MKT_WHITE_CITY_KS",0,E,11.47a,1.47p
+156.8,"Junction City, Kan.|MKT_JUNCTION_CITY_KS",1,E,12.35p,1.05p

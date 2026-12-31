@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 24 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=58 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=57 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Altus, Okla.|MKT_ALTUS_OK",1,E,10.30a,5.50p
+1.7,"Welon, Okla.|MKT_WELON_OK",0,E,10.35a,5.40p
+15.0,"Duke, Okla.|MKT_DUKE_OK",0,E,11.15a,5.00p
+22.4,"McQueen, Okla.|MKT_MCQUEEN_OK",0,E,11.40a,4.35p
+26.9,"Gould, Okla.|MKT_GOULD_OK",0,E,11.55a,4.20p
+35.1,"Hollis, Okla.|MKT_HOLLIS_OK",0,E,12.35p,3.50p
+44.0,"Dodson, Tex.|MKT_DODSON_TX",0,E,1.05p,3.10p
+57.2,"Wellington, Tex.|MKT_WELLINGTON_TX",1,E,1.45p,2.30p

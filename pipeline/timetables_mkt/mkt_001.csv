@@ -1,0 +1,128 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=5 dir=down days="daily" kind=passenger name="The Katy Flyer"
+#train col=c1 num=6 dir=up days="daily" kind=passenger name="The Katy Flyer"
+#train col=c2 num=7 dir=down days="daily" kind=passenger name="The Bluebonnet"
+#train col=c3 num=8 dir=up days="daily" kind=passenger name="The Bluebonnet"
+#train col=c4 num=1 dir=down days="daily" kind=passenger name="Texas Special"
+#train col=c5 num=2 dir=up days="daily" kind=passenger name="Texas Special"
+#train col=c6 num=3 dir=down days="daily" kind=passenger name="The Katy Limited"
+#train col=c7 num=4 dir=up days="daily" kind=passenger name="The Katy Limited"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,12.15a,8.00a,,,,,,
+1.5,"Washington Avenue, Mo.|NYC_WASHINGTON_AVENUE_MO",1,E,,7.46a,,,,,,
+26.9,"Machens, Mo.|MKT_MACHENS_MO",0,E,12.59a,6.59a,,,,,,
+39.2,"St. Charles, Mo.|MKT_ST_CHARLES_MO",1,E,1.25a,6.40a,,,,,,
+60.7,"Matson, Mo.|MKT_MATSON_MO",0,E,1.55a,5.58a,,,,,,
+66.4,"Augusta, Mo.|MKT_AUGUSTA_MO",1,E,2.04a,5.47a,,,,,,
+74.0,"Dutzow, Mo.|MKT_DUTZOW_MO",0,E,2.14a,5.35a,,,,,,
+77.8,"Marthasville, Mo.|MKT_MARTHASVILLE_MO",0,E,2.22a,5.28a,,,,,,
+84.8,"Treloar, Mo.|MKT_TRELOAR_MO",0,E,2.32a,5.15a,,,,,,
+97.0,"Case, Mo.|MKT_CASE_MO",0,E,2.49a,4.51a,,,,,,
+100.7,"McKittrick, Mo.|MKT_MCKITTRICK_MO",0,E,3.01a,4.44a,,,,,,
+104.8,"Rhineland, Mo.|MKT_RHINELAND_MO",0,E,3.11a,4.23a,,,,,,
+110.7,"Bluffton, Mo.|MKT_BLUFFTON_MO",0,E,3.21a,4.13a,,,,,,
+115.9,"Portland, Mo.|MKT_PORTLAND_MO",0,E,3.31a,4.04a,,,,,,
+121.4,"Steedman, Mo.|MKT_STEEDMAN_MO",0,E,3.40a,3.55a,,,,,,
+125.1,"Mokane, Mo.|MKT_MOKANE_MO",0,E,3.48a,3.48a,,,,,,
+131.2,"Tebbetts, Mo.|MKT_TEBBETTS_MO",0,E,3.59a,3.33a,,,,,,
+143.3,"North Jefferson, Mo.|MKT_NORTH_JEFFERSON_MO",0,E,4.20a,3.09a,,,,,,
+153.5,"Hartsburg, Mo.|MKT_HARTSBURG_MO",0,E,4.36a,2.49a,,,,,,
+162.4,"Easley, Mo.|MKT_EASLEY_MO",0,E,4.48a,2.36a,,,,,,
+169.5,"McBaine, Mo.|MKT_MCBAINE_MO",1,E,5.13a,2.25a,,,,,,
+171.7,"Huntsdale, Mo.|MKT_HUNTSDALE_MO",0,E,5.18a,2.12a,,,,,,
+178.4,"Rocheport, Mo.|MKT_ROCHEPORT_MO",0,E,5.28a,2.02a,,,,,,
+188.3,"New Franklin, Mo.|MKT_NEW_FRANKLIN_MO",1,E,5.44a,1.46a,,,,,,
+189.1,"Franklin, Mo.|MKT_FRANKLIN_MO",0,E,6.05a,1.40a,,,,,,
+191.7,"Boonville, Mo.|MKT_BOONVILLE_MO",1,E,6.14a,1.25a,,,,,,
+203.4,"Pilot Grove, Mo.|MKT_PILOT_GROVE_MO",0,E,6.33a,1.04a,,,,,,
+209.2,"Pleasant Green, Mo.|MKT_PLEASANT_GREEN_MO",0,E,6.43a,12.45a,,,,,,
+215.5,"Clifton City, Mo.|MKT_CLIFTON_CITY_MO",0,E,6.55a,12.34a,,,,,,
+221.1,"Beaman, Mo.|MKT_BEAMAN_MO",0,E,7.04a,12.24a,,,,,,
+227.1,"Sedalia, Mo.|MKT_SEDALIA_MO",1,E,7.30a,12.10a,,,,,,
+239.2,"Green Ridge, Mo.|MKT_GREEN_RIDGE_MO",0,E,7.47a,11.35p,,,,,,
+247.8,"Windsor, Mo.|MKT_WINDSOR_MO",1,E,8.01a,11.20p,,,,,,
+255.5,"Calhoun, Mo.|MKT_CALHOUN_MO",0,E,8.11a,11.09p,,,,,,
+266.6,"Clinton, Mo.|MKT_CLINTON_MO",1,E,8.40a,10.50p,,,,,,
+273.4,"Ladue, Mo.|MKT_LADUE_MO",1,E,8.49a,10.35p,,,,,,
+280.2,"Montrose, Mo.|MKT_MONTROSE_MO",0,E,8.59a,10.25p,,,,,,
+285.8,"Appleton City, Mo.|MKT_APPLETON_CITY_MO",0,E,9.10a,10.15p,,,,,,
+288.3,"Lindale, Mo.|MKT_LINDALE_MO",0,E,9.20a,10.08p,,,,,,
+294.5,"Rockville, Mo.|MKT_ROCKVILLE_MO",0,E,9.32a,9.55p,,,,,,
+298.4,"Schell City, Mo.|MKT_SCHELL_CITY_MO",0,E,9.40a,9.48p,,,,,,
+303.5,"Harwood, Mo.|MKT_HARWOOD_MO",0,E,9.52a,9.40p,,,,,,
+309.3,"Walker, Mo.|MKT_WALKER_MO",0,E,10.03a,9.31p,,,,,,
+317.1,"Nevada, Mo.|MKT_NEVADA_MO",1,E,10.25a,9.19p,,,,,,
+331.2,"Eve, Mo.|MKT_EVE_MO",0,E,10.47a,8.50p,,,,,,
+338.2,"Fort Scott, Kan.|MKT_FORT_SCOTT_KS",1,E,11.05a,8.32p,,,,,,
+351.1,"Hiattville, Kan.|MKT_HIATTVILLE_KS",0,E,11.30a,8.08p,,,,,,
+357.9,"Hepler, Kan.|MKT_HEPLER_KS",0,E,11.42a,7.58p,,,,,,
+365.0,"Walnut, Kan.|MKT_WALNUT_KS",0,E,11.55a,7.48p,,,,,,
+372.9,"St. Paul, Kan.|MKT_ST_PAUL_KS",0,E,12.06p,7.37p,,,,,,
+379.5,"South Mound, Kan.|MKT_SOUTH_MOUND_KS",0,E,12.17p,7.28p,,,,,,
+386.6,"Parsons, Kan.|MKT_PARSONS_KS",1,E,ar 12.40p / lv 1.35p,ar 6.30p / lv 7.15p,1.15a,6.25a,,,3.35a,10.45a
+395.5,"Labette, Kan.|MKT_LABETTE_KS",0,E,,,,,,,3.47a,10.28a
+400.9,"Oswego, Kan.|MKT_OSWEGO_KS",0,E,1.53p,6.07p,,,,,3.54a,10.17a
+410.2,"Chetopa, Kan.|MKT_CHETOPA_KS",0,E,2.04p,5.52p,,,,,4.06a,10.00a
+421.4,"Welch, Okla.|MKT_WELCH_OK",0,E,,,,,,,4.19a,9.38a
+426.6,"Blue Jacket, Okla.|MKT_BLUE_JACKET_OK",0,E,2.25p,5.29p,,,,,4.26a,9.27a
+439.0,"Vinita, Okla.|SLSF_VINITA_OK",1,E,2.45p,5.10p,2.10a,5.25a,~1.51a,~5.08a,4.50a,9.05a
+446.8,"Big Cabin, Okla.|MKT_BIG_CABIN_OK",0,E,,,,,,,5.16a,8.50a
+454.4,"Adair, Okla.|MKT_ADAIR_OK",0,E,,,,,,,5.26a,8.39a
+463.6,"Pryor, Okla.|MKT_PRYOR_OK",1,E,3.20p,4.39p,2.35a,4.58a,,,5.40a,8.24a
+472.2,"Chouteau, Okla.|MKT_CHOUTEAU_OK",0,E,,,,,,,5.53a,8.07a
+477.7,"Mazie, Okla.|MKT_MAZIE_OK",0,E,,,,,,,6.02a,7.57a
+488.0,"Wagoner, Okla.|MKT_WAGONER_OK",1,E,3.49p,4.02p,,,,,6.20a,7.38a
+503.6,"Muskogee, Okla.|MKT_MUSKOGEE_OK",1,E,ar 4.15p / lv 4.30p,ar 3.30p / lv 3.40p,ar 3.20a / lv 3.25a,ar 4.10a / lv 4.15a,ar 2.51a / lv 2.54a,ar 4.02a / lv 4.05a,ar 6.45a / lv 7.05a,ar 7.05a / lv 7.20a
+517.1,"Oktaha, Okla.|MKT_OKTAHA_OK",0,E,,,,,,,7.23a,6.46a
+524.8,"Checotah, Okla.|MKT_CHECOTAH_OK",1,E,4.59p,3.01p,,,,,7.38a,6.36a
+538.1,"Eufaula, Okla.|MKT_EUFAULA_OK",1,E,5.17p,2.42p,,,,,8.03a,6.12a
+547.2,"Canadian, Okla.|MKT_CANADIAN_OK",1,E,,,,,,,8.17a,5.57a
+566.0,"McAlester, Okla.|MKT_MCALESTER_OK",1,E,6.01p,2.05p,4.45a,2.34a,4.02a,2.59a,8.57a,5.25a
+582.8,"Kiowa, Okla.|MKT_KIOWA_OK",0,E,,,,,,,9.23a,4.46a
+602.6,"Stringtown, Okla.|MKT_STRINGTOWN_OK",0,E,,,,,,,9.50a,4.11a
+609.6,"Atoka, Okla.|MKT_ATOKA_OK",1,E,6.58p,1.04p,,,,,10.05a,4.00a
+615.0,"Tushka, Okla.|MKT_TUSHKA_OK",0,E,,,,,,,10.16a,3.50a
+621.6,"Caney, Okla.|MKT_CANEY_OK",0,E,,,,,,,10.26a,3.41a
+630.2,"Caddo, Okla.|MKT_CADDO_OK",0,E,,,,,,,10.43a,3.30a
+641.4,"Durant, Okla.|MKT_DURANT_OK",1,E,7.43p,12.22p,,,,,11.03a,3.15a
+653.2,"Colbert, Okla.|MKT_COLBERT_OK",0,E,,12.02p,,,,,11.24a,
+660.9,"Denison, Tex.|MKT_DENISON_TX",1,E,ar 8.15p / lv 8.45p,ar 11.30a / lv 11.50a,ar 6.35a / lv 6.45a,ar 12.35a / lv 12.45a,ar 5.32a / lv 5.47a,ar 1.13a / lv 1.28a,ar 11.40a / lv 12.00p,ar 2.30a / lv 2.45a
+674.3,"Bells, Tex.|MKT_BELLS_TX",0,E,9.04p,11.04a,,12.15a,,,12.21p,2.07a
+681.4,"Whitewright, Tex.|MKT_WHITEWRIGHT_TX",0,E,9.13p,10.54a,,,,,12.32p,
+688.1,"Trenton, Tex.|MKT_TRENTON_TX",0,E,9.21p,10.43a,,,,,12.41p,
+694.6,"Leonard, Tex.|MKT_LEONARD_TX",0,E,9.29p,10.32a,,,,,12.54p,
+701.3,"Celeste, Tex.|MKT_CELESTE_TX",0,E,9.37p,10.21a,,,,,1.03p,
+713.0,"Greenville, Tex.|MKT_GREENVILLE_TX",1,E,9.56p,10.03a,7.46a,11.31p,6.45a,12.14a,1.25p,1.20a
+721.6,"Caddo Mills, Tex.|MKT_CADDO_MILLS_TX",0,E,,9.44a,,,,,1.40p,
+730.3,"Royse City, Tex.|MKT_ROYSE_CITY_TX",1,E,10.22p,9.32a,,,,,1.50p,
+734.1,"Fate, Tex.|MKT_FATE_TX",1,E,,9.25a,,,,,1.56p,
+738.8,"Rockwall, Tex.|MKT_ROCKWALL_TX",1,E,10.33p,9.19a,,,,,2.01p,
+746.5,"Rowlett, Tex.|MKT_ROWLETT_TX",1,E,,9.08a,,,,,2.13p,
+751.0,"Garland, Tex.|MKT_GARLAND_TX",1,E,10.57p,9.01a,,,,,2.25p,
+763.3,"Highland Park, Tex.|MKT_HIGHLAND_PARK_TX",1,E,11.25p,8.35a,8.48a,10.28p,7.42a,11.16p,2.44p,12.09a
+767.2,"Dallas, Tex.|SP_DALLAS_UNION_STATION_TX",1,E,ar 11.35p / lv 12.00a,ar 7.55a / lv 8.25a,ar 9.00a / lv 9.50a,ar 9.45p / lv 10.20p,ar 7.52a / lv 8.07a,ar 10.53p / lv 11.08p,2.55p,12.00a
+781.7,"Lancaster, Tex.|MKT_LANCASTER_TX",1,E,,,10.12a,9.21p,,,,
+798.1,"Waxahachie, Tex.|MKT_WAXAHACHIE_TX",1,E,12.52a,7.06a,10.38a,8.54p,,,,
+807.3,"Forreston, Tex.|MKT_FORRESTON_TX",0,E,,,10.54a,8.36p,,,,
+813.1,"Italy, Tex.|MKT_ITALY_TX",0,E,,,11.03a,8.27p,,,,
+818.3,"Milford, Tex.|MKT_MILFORD_TX",0,E,,,11.11a,8.20p,,,,
+833.3,"Hillsboro, Tex.|MKT_HILLSBORO_TX",1,E,,,11.33a,7.56p,,,,
+842.9,"Abbott, Tex.|MKT_ABBOTT_TX",0,E,,,11.46a,,,,,
+848.8,"West, Tex.|MKT_WEST_TX",1,E,,,11.57a,7.34p,,,,
+866.9,"Waco, Tex.|MKT_WACO_TX",1,E,ar 2.40a / lv 3.00a,ar 5.20a / lv 5.35a,ar 12.25p / lv 12.40p,ar 6.55p / lv 7.10p,ar 10.07a / lv 10.14a,ar 8.44p / lv 8.53p,,
+874.5,"Hewitt, Tex.|MKT_HEWITT_TX",1,E,,,12.52p,6.40p,,,,
+886.6,"Eddy, Tex.|MKT_EDDY_TX",0,E,,,1.07p,6.25p,,,,
+893.5,"Troy, Tex.|MKT_TROY_TX",0,E,,,1.16p,6.17p,,,,
+901.4,"Temple, Tex.|MKT_TEMPLE_TX",1,E,4.03a,4.15a,1.30p,6.05p,10.56a,8.04p,,
+909.0,"Little River, Tex.|MKT_LITTLE_RIVER_TX",0,E,,,1.40p,5.43p,,,,
+913.4,"Rothmeyer, Tex.|MKT_ROTHMEYER_TX",0,E,,,,5.37p,,,,
+918.2,"Holland, Tex.|MKT_HOLLAND_TX",0,E,,,1.51p,5.30p,,,,
+924.2,"Bartlett, Tex.|MKT_BARTLETT_TX",1,E,,,2.05p,5.21p,,,,
+929.5,"Granger, Tex.|MKT_GRANGER_TX",0,E,,,2.13p,5.14p,,,,
+938.8,"Weir, Tex.|MKT_WEIR_TX",0,E,,,2.23p,4.59p,,,,
+944.7,"Georgetown, Tex.|MKT_GEORGETOWN_TX",1,E,4.59a,3.14a,2.30p,4.52p,,7.08p,,
+959.3,"Pflugerville, Tex.|MKT_PFLUGERVILLE_TX",1,E,,,2.49p,4.29p,,,,
+976.9,"Austin, Tex.|MKT_AUSTIN_TX",1,E,ar 5.55a / lv 6.15a,ar 2.05a / lv 2.20a,ar 3.18p / lv 3.30p,ar 3.47p / lv 3.59p,12.35p,6.20p,,
+1007.9,"San Marcos, Tex.|MKT_SAN_MARCOS_TX",1,E,7.10a,1.15a,4.27p,2.59p,,5.37p,,
+1024.7,"New Braunfels, Tex.|MKT_NEW_BRAUNFELS_TX",1,E,7.43a,,4.51p,2.36p,,5.17p,,
+1060.0,"San Antonio, Tex.|MKT_SAN_ANTONIO_TX",1,E,8.55a,12.00a,5.55p,1.30p,2.30p,4.30p,,

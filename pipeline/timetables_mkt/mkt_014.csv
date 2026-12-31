@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=57 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=56 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Bryson, Mo.|MKT_BRYSON_MO",1,E,9.05a,12.45p
+11.9,"Leeton, Mo.|MKT_LEETON_MO",0,E,9.42a,11.59a
+15.0,"Post Oak, Mo.|MKT_POST_OAK_MO",0,E,9.53a,11.49a
+20.9,"Chilhowee, Mo.|MKT_CHILHOWEE_MO",0,E,10.15a,11.29a
+25.5,"Magnolia, Mo.|MKT_MAGNOLIA_MO",0,E,10.35a,11.14a
+32.4,"Holden, Mo.|MKT_HOLDEN_MO",0,E,11.00a,10.46a
+43.2,"Gunn City, Mo.|MKT_GUNN_CITY_MO",0,E,11.39a,10.08a
+46.9,"East Lynne, Mo.|MKT_EAST_LYNNE_MO",0,E,11.51a,9.55a
+53.7,"Harrisonville, Mo.|MKT_HARRISONVILLE_MO",1,E,12.20p,9.29a
+63.0,"Freeman, Mo.|MKT_FREEMAN_MO",0,E,12.55p,8.53a
+73.0,"Louisburg, Kan.|MKT_LOUISBURG_KS",1,E,1.26p,8.18a
+86.7,"Paola, Kan.|SLSF_PAOLA_KS",1,E,2.10p,7.30a

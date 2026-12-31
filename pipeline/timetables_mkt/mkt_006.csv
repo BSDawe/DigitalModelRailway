@@ -1,0 +1,33 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=35 dir=down days="daily" kind=motor
+#train col=c1 num=36 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Waco, Tex.|MKT_WACO_TX",1,E,8.00a,11.10p
+13.0,"Ross, Tex.|MKT_ROSS_TX",0,E,8.32a,10.32p
+16.4,"Wiggins, Tex.|MKT_WIGGINS_TX",0,E,8.39a,10.25p
+23.7,"Aquilla, Tex.|MKT_AQUILLA_TX",0,E,8.56a,10.09p
+33.9,"Whitney, Tex.|MKT_WHITNEY_TX",0,E,9.13a,9.53p
+45.2,"Steiner, Tex.|MKT_STEINER_TX",0,E,9.33a,9.34p
+53.9,"Morgan, Tex.|MKT_MORGAN_TX",0,E,9.49a,9.20p
+63.4,"Walnut Springs, Tex.|MKT_WALNUT_SPRINGS_TX",0,E,10.07a,9.03p
+73.4,"Iredell, Tex.|MKT_IREDELL_TX",0,E,10.27a,8.43p
+84.6,"Hico, Tex.|MKT_HICO_TX",0,E,10.47a,8.24p
+91.9,"Clairette, Tex.|MKT_CLAIRETTE_TX",0,E,11.00a,8.09p
+97.1,"Alexander, Tex.|MKT_ALEXANDER_TX",0,E,11.10a,7.59p
+105.9,"Dublin, Tex.|MKT_DUBLIN_TX",1,E,11.30a,7.40p
+114.1,"Comyn, Tex.|MKT_COMYN_TX",0,E,11.45a,7.23p
+119.1,"De Leon, Tex.|MKT_DE_LEON_TX",0,E,11.55a,7.15p
+124.6,"Rucker, Tex.|MKT_RUCKER_TX",0,E,12.10p,6.57p
+130.0,"Gorman, Tex.|MKT_GORMAN_TX",0,E,12.20p,6.48p
+140.3,"Carbon, Tex.|MKT_CARBON_TX",0,E,12.40p,6.28p
+144.3,"Mangum, Tex.|MKT_MANGUM_TX",0,E,12.50p,6.18p
+154.7,"Cisco, Tex.|MKT_CISCO_TX",1,E,1.10p,6.00p
+167.5,"Pueblo, Tex.|MKT_PUEBLO_TX",0,E,1.35p,5.33p
+172.7,"Moran, Tex.|MKT_MORAN_TX",0,E,1.45p,5.23p
+177.4,"Sedwick, Tex.|MKT_SEDWICK_TX",0,E,1.55p,5.13p
+188.0,"Albany, Tex.|MKT_ALBANY_TX",0,E,2.15p,4.53p
+197.5,"Acampo, Tex.|MKT_ACAMPO_TX",0,E,2.36p,4.31p
+203.2,"Bud Matthews, Tex.|MKT_BUD_MATTHEWS_TX",0,E,2.44p,4.23p
+212.3,"Lueders, Tex.|MKT_LUEDERS_TX",0,E,3.02p,4.04p
+219.3,"Avoca, Tex.|MKT_AVOCA_TX",0,E,3.13p,3.52p
+226.3,"Stamford, Tex.|MKT_STAMFORD_TX",1,E,3.30p,3.40p

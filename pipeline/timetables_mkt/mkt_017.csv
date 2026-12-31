@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=271 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=272 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Smithville, Tex.|MKT_SMITHVILLE_TX",1,E,1.05a,9.00a
+5.5,"Lietzke, Tex.|MKT_LIETZKE_TX",0,E,1.17a,8.45a
+10.5,"Rosanky, Tex.|MKT_ROSANKY_TX",0,E,1.29a,8.35a
+20.5,"Red Rock, Tex.|MKT_RED_ROCK_TX",0,E,1.54a,8.15a
+28.7,"Dale, Tex.|MKT_DALE_TX",0,E,2.15a,7.55a
+36.7,"Lockhart, Tex.|MKT_LOCKHART_TX",1,E,2.35a,7.20a
+43.7,"Maxwell, Tex.|MKT_MAXWELL_TX",0,E,2.50a,6.30a
+47.0,"Reedville, Tex.|MKT_REEDVILLE_TX",0,E,2.59a,6.20a
+52.6,"San Marcos, Tex.|MKT_SAN_MARCOS_TX",1,E,ar 3.20a / lv 7.03a,6.00a
+69.4,"New Braunfels, Tex.|MKT_NEW_BRAUNFELS_TX",1,E,,
+104.7,"San Antonio, Tex.|MKT_SAN_ANTONIO_TX",1,E,8.45a,

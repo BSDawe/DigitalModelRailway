@@ -1,0 +1,68 @@
+# The Missouri-Kansas-Texas Lines, the Katy: Official Guide, May 1948, pages 704 - 710 (tables of May 16, 1948). All Central time. Freight-only Tables 7, 20, 22 and 14a, and the taxi to Jefferson City, left out; stops by sign without a time are not shown.
+# Two columns side by side ("5 25", "27-7") are two trains that run as one Parsons - Denison: the St. Louis or San Antonio number is drawn there, the others put on and taken off (real_ends SPLIT_OFF, PUT_ON).
+= T1 St. Louis - Sedalia - Parsons
+!C
+0 St. Louis;1.5 Washington Avenue;26.9 Machens;39.2 St. Charles;54.6 Weldon Spring;60.7 Matson;66.4 Augusta (Mo.);74.0 Dutzow;77.8 Marthasville;84.8 Treloar;97.0 Case;100.7 McKittrick;104.8 Rhineland;110.7 Bluffton;115.9 Portland;121.4 Steedman;125.1 Mokane;131.2 Tebbetts;143.3 North Jefferson;153.5 Hartsburg;162.4 Easley;169.5 McBaine;171.7 Huntsdale;178.4 Rocheport;188.3 New Franklin;189.1 Franklin;191.7 Boonville;203.4 Pilot Grove;209.2 Pleasant Green;215.5 Clifton City;221.1 Beaman;227.1 Sedalia;239.2 Green Ridge;243.8 Bryson;247.8 Windsor;255.5 Calhoun;266.6 Clinton;273.4 Ladue;280.2 Montrose;285.8 Appleton City;288.3 Lindale;294.5 Rockville;298.4 Schell City;303.5 Harwood;309.3 Walker;317.1 Nevada;331.2 Eve;338.2 Fort Scott;351.1 Hiattville;357.9 Hepler;365.0 Walnut;372.9 St. Paul;379.5 South Mound;386.6 Parsons
+> t01s
+5 D p The Katy Flyer: @St. Louis 11.15 - 11.59 12.25 - 12.55 1.04 1.14 1.22 1.32 1.49 2.01 2.11 2.21 2.31 2.40 2.48 2.59 3.20 3.36 3.48 4.13 4.18 4.28 4.44 5.05 5.14 5.33 5.43 5.55 6.04 6.30 6.47 - 7.01 7.11 7.40 7.49 7.59 8.10 8.20 8.32 8.40 8.52 9.03 9.25 9.47 10.05 10.30 10.42 10.55 11.06 11.17 11.40
+> t01n up
+6 D p The Katy Flyer: @St. Louis 7.00 6.46 5.59 5.40 - 4.58 4.47 4.35 4.28 4.15 3.51 3.44 3.23 3.13 3.04 2.55 2.48 2.33 2.09 1.49 1.36 1.25 1.12 1.02 12.46 12.40 12.25 12.04 11.45 11.34 11.24 11.10 10.35 - 10.20 10.09 9.50 9.35 9.25 9.15 9.08 8.55 8.48 8.40 8.31 8.19 7.50 7.32 7.08 6.58 6.48 6.37 6.28 6.15
+= T2 Kansas City - Parsons
+!C
+0 Kansas City;42.3 Paola;49.9 Bangor;53.8 Beagle;60.7 Parker;69.2 Centerville;74.5 Johnson;77.7 Selma;82.0 Kincaid;86.2 Mildred;88.2 Bayard;93.9 Moran;102.6 Elsmore;105.6 Savonburg;109.6 Stark;111.8 Kimball;119.8 Erie;125.5 Hertha;136.0 Parsons
+> t02s
+23 D p The Katy Limited: @Kansas City 10.30 11.30 - 11.49 12.01 12.12 - - 12.33 12.42 - 12.52 1.11 1.18 1.25 1.30 1.42 - 2.10
+27 D p The Bluebonnet: Kansas City 9.30;Paola 10.26;Parsons 12.10
+25 D a The Katy Flyer: Kansas City 9.20;Paola 10.16;Erie 11.42;Parsons 12.05
+> t02n up
+26 D p The Katy Flyer: Kansas City 8.35;Paola 7.39;Moran 6.40;Parsons 5.50
+28 D a The Bluebonnet: Kansas City 8.10;Paola 7.14;Parsons 5.30
+24 D a The Katy Limited: @Kansas City 1.40 12.40 - 12.20 12.08 11.50 - - 11.31 11.23 - 11.14 10.52 10.45 10.37 10.33 10.21 - 9.55
+= T3 Parsons - Vinita - Muskogee - Denison
+!C
+386.6 Parsons;395.5 Labette;400.9 Oswego;410.2 Chetopa;421.4 Welch;426.6 Blue Jacket;433.9 Montgomery;439.0 Vinita;446.8 Big Cabin;454.4 Adair;463.6 Pryor;472.2 Chouteau;477.7 Mazie;488.0 Wagoner;503.6 Muskogee;517.1 Oktaha;520.8 Rentiesville;524.8 Checotah;538.1 Eufaula;547.2 Canadian;564.2 North McAlester;566.0 McAlester;582.8 Kiowa;598.4 Brain;602.6 Stringtown;609.6 Atoka;615.0 Tushka;621.6 Caney;630.2 Caddo;641.4 Durant;653.2 Colbert;660.9 Denison
+> t03s
+1 D a Texas Special: Vinita ~12.51;Muskogee 1.51/1.54;McAlester 3.02;Denison 4.32
+3 D a The Katy Limited: @Parsons 2.35 2.47 2.54 3.06 3.19 3.26 - 3.50 4.16 4.26 4.40 4.53 5.02 5.20 5.45/6.05 6.23 - 6.38 7.03 7.17 - 7.57 8.23 - 8.50 9.05 9.16 9.26 9.43 10.03 10.24 10.40
+7 D a The Bluebonnet: Parsons 12.15;Vinita 1.10;Pryor 1.35;Muskogee 2.20/2.25;McAlester 3.45;Denison 5.35
+5 D p The Katy Flyer: Parsons 12.35;Oswego 12.53;Chetopa 1.04;Blue Jacket 1.25;Vinita 1.45;Pryor 2.20;Wagoner 2.49;Muskogee 3.15/3.30;Checotah 3.59;Eufaula 4.17;McAlester 5.01;Atoka 5.58;Durant 6.43;Denison 7.15
+> t03n up
+6 D a The Katy Flyer: Parsons 5.30;Oswego 5.07;Chetopa 4.52;Blue Jacket 4.29;Vinita 4.10;Pryor 3.39;Wagoner 3.02;Muskogee 2.30/2.40;Checotah 2.01;Eufaula 1.42;McAlester 1.05;Atoka 12.04;Durant 11.22;Colbert 11.02;Denison 10.50
+8 D p The Bluebonnet: Parsons 5.25;Vinita 4.25;Pryor 3.58;Muskogee 3.10/3.15;McAlester 1.34;Denison 11.45
+2 D a Texas Special: Vinita ~4.08;Muskogee 3.02/3.05;McAlester 1.59;Denison 12.28
+4 D a The Katy Limited: @Parsons 9.45 9.28 9.17 9.00 8.38 8.27 - 8.05 7.50 7.39 7.24 7.07 6.57 6.38 6.05/6.20 5.46 - 5.36 5.12 4.57 - 4.25 3.46 - 3.11 3.00 2.50 2.41 2.30 2.15 - 1.45
+= T3b Denison - Dallas - Waco
+!C
+0 Denison;13.4 Bells;20.5 Whitewright;27.2 Trenton;33.7 Leonard;40.4 Celeste;52.1 Greenville;60.7 Caddo Mills;69.4 Royse City;73.2 Fate;77.9 Rockwall;85.6 Rowlett;90.1 Garland;102.4 Highland Park;106.3 Dallas;120.8 Lancaster;127.2 Red Oak;130.4 Sterrett;137.2 Waxahachie;146.4 Forreston;152.2 Italy;157.4 Milford;172.4 Hillsboro;182.0 Abbott;187.9 West;206.0 Waco
+> t03bs
+1 D a Texas Special: Denison 4.47;Greenville 5.45;Highland Park 6.42;Dallas 6.52/7.07;Waco 9.07
+3 D a The Katy Limited: @Denison 11.00 11.21 11.32 11.41 11.54 12.03 12.25 12.40 12.50 12.56 1.01 1.13 1.25 1.44 1.55
+7 D a The Bluebonnet: Denison 5.45;Greenville 6.46;Highland Park 7.48;Dallas 8.00/8.50;Lancaster 9.12;Waxahachie 9.38;Forreston 9.54;Italy 10.03;Milford 10.11;Hillsboro 10.33;Abbott 10.46;West 10.57;Waco 11.25
+5 D p The Katy Flyer: Denison 7.45;Bells 8.04;Whitewright 8.13;Trenton 8.21;Leonard 8.29;Celeste 8.37;Greenville 8.56;Royse City 9.22;Rockwall 9.33;Garland 9.57;Highland Park 10.25;Dallas 10.35/11.00;Waxahachie 11.52;Waco 1.40
+> t03bn up
+6 D a The Katy Flyer: @Denison 10.30 10.04 9.54 9.43 9.32 9.21 9.03 8.44 8.32 8.25 8.19 8.08 8.01 7.35 6.55/7.25 - - - 6.06 - - - - - - 4.35
+8 D p The Bluebonnet: Denison 11.35;Bells 11.15;Greenville 10.31;Highland Park 9.28;Dallas 8.45/9.20;Lancaster 8.21;Waxahachie 7.54;Forreston 7.36;Italy 7.27;Milford 7.20;Hillsboro 6.56;West 6.34;Waco 6.10
+2 D p Texas Special: Denison 12.13;Greenville 11.14;Highland Park 10.16;Dallas 9.53/10.08;Waco 7.53
+4 D p The Katy Limited: Denison 1.30;Bells 1.07;Greenville 12.20;Highland Park 11.09;Dallas 11.00
+= T3c Denison - Fort Worth - Waco - Houston
+!C
+660.9 Denison;669.6 Pottsboro;674.8 Hanger;681.9 Sadler;685.7 Whitesboro;692.0 Collinsville;698.6 Tioga;704.0 Pilot Point;710.9 Aubrey;721.6 Denton;737.9 Roanoke;742.8 Keller;757.4 Fort Worth;771.2 Burleson;777.6 Egan;784.0 Alvarado;793.3 Grand View;801.3 Itasca;811.9 Hillsboro;821.5 Abbott;827.4 West;845.5 Waco;853.1 Hewitt;863.1 Bruceville;865.2 Eddy;872.1 Troy;880.0 Temple;887.6 Little River;892.0 Rothmeyer;896.8 Holland;902.8 Bartlett;908.1 Granger;919.0 Taylor;926.8 Coupland;934.8 Elgin;943.7 Sayers;947.3 Dunstan;954.0 Bastrop;958.4 Little;962.3 Upton;969.4 Smithville;974.0 Kirtley;978.3 West Point;982.4 Plum;988.3 La Grange;994.4 Halsted;1001.6 Fayetteville;1006.6 Nichols;1013.7 New Ulm;1024.1 Cat Spring;1035.5 Sealy;1047.9 Brookshire;1055.8 Katy;1066.6 Addicks;1081.3 Houston Heights;1084.1 Houston
+> t03cs
+11 D a Texas Special: Denison 5.00;Whitesboro 5.45;Denton 6.30;Fort Worth 7.30
+27-h D a The Bluebonnet: Denison 5.50;Whitesboro 6.35;Denton 7.20;Fort Worth 8.15/8.50;Alvarado 9.35;Hillsboro 10.15;Waco 11.05/11.45;Hewitt 11.59;Eddy 12.16;Troy 12.26;Temple 12.40;Little River 12.50;Holland 1.01;Bartlett 1.15;Granger 1.25;Taylor 1.40;Coupland 2.01;Elgin 2.14;Sayers 2.26;Dunstan 2.31;Bastrop 2.52;Little 2.58;Upton 3.03;Smithville 3.15/3.25;West Point 3.39;Plum 3.46;La Grange 3.59;Halsted 4.09;Fayetteville 4.19;New Ulm 4.35;Cat Spring 4.48;Sealy 5.03;Brookshire 5.24;Katy 5.38;Addicks 5.53;Houston Heights 6.20;Houston 6.30
+25-h D p The Katy Flyer: Denison 7.40;Pottsboro 7.56;Hanger 8.06;Sadler 8.14;Whitesboro 8.25;Denton 9.15;Fort Worth 10.25/11.00;Burleson 11.31;Egan 11.42;Alvarado 11.52;Grand View 12.09;Itasca 12.22;Hillsboro 12.40;West 1.05;Waco 1.35/2.05;Temple 3.15;Bartlett 3.49;Taylor 4.09;Elgin 4.34;Bastrop 5.02;Smithville 5.25/5.35;La Grange 6.10;Sealy 7.10;Houston Heights 8.25;Houston 8.35
+> t03cn up
+26-h D p The Katy Flyer: Denison 10.25;Pottsboro 10.06;Sadler 9.46;Whitesboro 9.40;Collinsville 9.30;Tioga 9.20;Pilot Point 9.12;Aubrey 9.02;Denton 8.45;Roanoke 8.21;Keller 8.11;Fort Worth 7.20/7.50;Egan 6.32;Alvarado 6.21;Grand View 6.01;Itasca 5.49;Hillsboro 5.29;West 5.05;Waco 3.50/4.40;Temple 2.36;Bartlett 2.02;Granger 1.55;Taylor 1.40;Elgin 1.15;Dunstan 12.47;Smithville 12.10/12.20;La Grange 11.43;Sealy 10.31;Houston Heights 9.25;Houston 9.15
+28-h D a The Bluebonnet: Denison 11.20;Whitesboro 10.40;Denton 9.50;Fort Worth 8.40/9.00;Burleson 8.07;Hillsboro 7.05;Abbott 6.51;West 6.43;Waco 5.40/6.15;Hewitt 5.22;Eddy 5.03;Troy 4.53;Temple 4.40;Little River 4.22;Holland 4.07;Bartlett 3.55;Granger 3.45;Taylor 3.27;Coupland 3.11;Elgin 3.01;Sayers 2.48;Dunstan 2.43;Bastrop 2.34;Little 2.26;Upton 2.20;Smithville 2.00/2.10;West Point 1.43;Plum 1.34;La Grange 1.26;Halsted 1.14;Fayetteville 1.02;New Ulm 12.46;Cat Spring 12.31;Sealy 12.16;Brookshire 11.57;Katy 11.45;Addicks 11.31;Houston Heights 11.10;Houston 11.00
+12 D p Texas Special: Denison 11.55;Whitesboro 11.10;Denton 10.20;Fort Worth 9.30
+= T4 Waco - Austin - San Antonio
+!C
+845.5 Waco;853.1 Hewitt;863.1 Bruceville;865.2 Eddy;872.1 Troy;880.0 Temple;887.6 Little River;892.0 Rothmeyer;896.8 Holland;902.8 Bartlett;908.1 Granger;917.4 Weir;923.3 Georgetown;937.9 Pflugerville;944.4 Sprinkle;955.5 Austin;986.5 San Marcos;1003.3 New Braunfels;1038.6 San Antonio
+> t04s
+5 D a The Katy Flyer: Waco 2.00;Temple 3.03;Georgetown 3.59;Austin 4.55/5.15;San Marcos 6.10;New Braunfels 6.43;San Antonio 7.55
+7 D a The Bluebonnet: @Waco 11.40 11.52 - 12.07 12.16 12.30 12.40 - 12.51 1.05 1.13 1.23 1.30 1.49 - 2.18/2.30 3.27 3.51 4.55
+1 D a Texas Special: Waco 9.14;Temple 9.56;Austin 11.35;San Antonio 1.30
+> t04n up
+8 D p The Bluebonnet: @Waco 5.55 5.40 - 5.25 5.17 5.05 4.43 4.37 4.30 4.21 4.14 3.59 3.52 3.29 - 2.47/2.59 1.59 1.36 12.30
+2 D p Texas Special: Waco 7.44;Temple 7.04;Georgetown 6.08;Austin 5.20;San Marcos 4.37;New Braunfels 4.17;San Antonio 3.30
+6 D p The Katy Flyer: Waco 4.20;Temple 3.15;Georgetown 2.14;Austin 1.05/1.20;San Marcos 12.15;San Antonio 11.00

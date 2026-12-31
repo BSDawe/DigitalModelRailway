@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 31 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger name="Southern Belle"
+#train col=c1 num=2 dir=up days="daily" kind=passenger name="Southern Belle"
+mile,station,principal,tz,c0,c1
+0.0,"Shreveport, La.|SP_SHREVEPORT_UNION_STATION_LA",1,E,12.15a,7.30a
+44.9,"Coushatta, La.|MKT_COUSHATTA_LA",0,E,1.30a,6.12a
+69.1,"Clarence, La.|MKT_CLARENCE_LA",0,E,2.03a,5.41a
+97.8,"Colfax, La.|MKT_COLFAX_LA",0,E,2.39a,5.05a
+122.4,"Alexandria, La.|MKT_ALEXANDRIA_LA",1,E,3.25a,4.30a
+153.4,"Mansura, La.|MKT_MANSURA_LA",0,E,4.05a,3.35a
+233.7,"Baton Rouge, La.|MKT_BATON_ROUGE_LA",1,E,6.00a,1.45a
+255.1,"Gonzales, La.|MKT_GONZALES_LA",1,E,6.33a,1.09a
+285.7,"La Place, La.|MKT_LA_PLACE_LA",0,E,7.19a,12.38a
+310.3,"Carrollton Avenue, La.|MKT_CARROLLTON_AVENUE_LA",0,E,8.04a,11.59p
+312.7,"New Orleans, La.|LNA_NEW_ORLEANS_RAMPART_STREET_LA",1,E,8.15a,11.45p

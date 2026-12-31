@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 25 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=51 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=50 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Moberly, Mo.|WAB_MOBERLY_MO",1,E,10.30a,9.30a
+9.7,"Higbee, Mo.|MKT_HIGBEE_MO",0,E,10.55a,8.35a
+18.2,"Burton, Mo.|MKT_BURTON_MO",0,E,11.17a,8.05a
+24.8,"Fayette, Mo.|MKT_FAYETTE_MO",1,E,11.40a,7.45a
+35.2,"Franklin, Mo.|MKT_FRANKLIN_MO",0,E,12.10p,7.05a
+36.0,"New Franklin, Mo.|MKT_NEW_FRANKLIN_MO",1,E,12.15p,7.00a

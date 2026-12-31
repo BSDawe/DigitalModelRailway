@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=53 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=54 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Greenville, Tex.|MKT_GREENVILLE_TX",1,E,7.30a,2.35p
+7.3,"Dixon, Tex.|MKT_DIXON_TX",0,E,8.16a,1.47p
+14.5,"Lone Oak, Tex.|MKT_LONE_OAK_TX",0,E,8.55a,1.10p
+20.5,"Point, Tex.|MKT_POINT_TX",0,E,9.30a,12.35p
+27.9,"Emory, Tex.|MKT_EMORY_TX",0,E,10.15a,11.55a
+37.4,"Alba, Tex.|MKT_ALBA_TX",0,E,11.20a,11.00a
+37.9,"Hoyt, Tex.|MKT_HOYT_TX",0,E,11.35a,10.50a
+43.5,"Golden, Tex.|MKT_GOLDEN_TX",0,E,12.05p,10.20a
+50.5,"Mineola, Tex.|MKT_MINEOLA_TX",1,E,12.50p,9.30a

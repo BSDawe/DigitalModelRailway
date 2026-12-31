@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 29 of tools/mkt_lines.py (the notes are with the transcriptions, timetables_mkt/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=59 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=60 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Moran, Kan.|MKT_MORAN_KS",1,E,2.15p,4.45p
+13.2,"Iola, Kan.|MKT_IOLA_KS",1,E,2.59p,3.15p
