@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 31 December 2026 (Version 588). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 31 December 2026 (Version 589). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -421,6 +421,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
 - **Kansas City** (Brendan, 22 Dec 2026): every railway uses Union Station by the Kansas City Terminal (traces/kct/kct.geojson, own union); the U.P. and the Wabash both enter from the west.
 - **"Motor" in a timetable** (Brendan, 24 Dec 2026): a train printed "Motor" (or with the page's motor sign) is drawn as a motor train. "Rail-Bus" too (Brendan, 30 Dec 2026, Aberdeen & Rockfish), unless it is plainly a bus connection.
 - **Stops on some days of the week only** (Brendan, 30 Dec 2026): show them, by a second version of the train for those days. The day is the day at the stop (a train after midnight left the day before).
+- **Through train, through cars, connection** (Brendan, 31 Dec 2026): a train that only hands cars to another railway keeps its own ends and the cars go in its note; a heading alone is a connection. No through-car layer yet: he may supply the Guide's lists.
 - **Several numbers over one column** (Brendan, 24 Dec 2026): generally several trains, each under its own number, cut where the number changes and joined; sometimes one train over two railways. Never one train headed "13-14-113". But a branch train's heading very often only names its connection: join pieces into a through train only on good evidence (equipment list, train name, through cars), not on the heading alone (Brendan, 30 Dec 2026).
 - **Motor trains by wires** (Brendan, 23 Dec 2026): NOT a general rule. His rulings are for the Lackawanna's suburban trains and the Susquehanna's 800 numbers only. Being wholly under the wires does not make a train a motor train: ask, railway by railway. The motor trains already on the map stay as they are for now (Brendan, the same day).
 - **Transcribing by agents** (24 Dec 2026, the Santa Fe): one agent a page or group of small tables, all writing one checked text form (tools/atsf_gen/FORMAT.md), took about five minutes for 38 pages; condensed tables read apart are the check. Only when he asks for agents.
@@ -496,6 +497,7 @@ the occasional base redraw.
     python3 tools/audit.py [viz.json] [place hops slow wait turns miles words]   # the wide look of 24 Dec 2026: stations off their line or at two places, times that do not fit the other trains', sharp corners ...
 
 After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
+    python3 -W ignore tools/check_joins.py [-v]   # trains joined under a change of number on weak evidence; run after building a railway
     python3 tools/check_speeds.py  # impossible speeds between consecutive calls (runs at every assembly)
 
 - One train printed in two tables is drawn once (doubles.py, V463; Brendan, 22 Dec 2026). A shared number is no evidence: the C.N. and the N.Y.C. used the same number for unrelated trains in different parts of their
@@ -517,6 +519,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 589: 24 joins that rested on a heading taken apart (tools/check_joins.py); the Texas & Pacific ends at El Paso, its 21 - 11 one train.
 - 588: slits in side-by-side track closed (parallel.py); the Burlington no longer marked electric beside the Rock Island Southern.
 - 587: the Rock Island Southern on its own track (Brendan's file), electric Monmouth - Galesburg.
 - 586: the Chicago Great Western (cgw_build), the Minneapolis & St. Louis (mstl_build), fifteen short lines (slr_build).

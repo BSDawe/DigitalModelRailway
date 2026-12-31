@@ -5988,3 +5988,10 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 ## Version 588 (31 December 2026)
 - The Rock Island Southern beside the Burlington, Monmouth - Galesburg (Brendan: "rendered kind of funny"): one unbroken line, and only it electric; the Burlington next to it had been marked electric too, and 800 m near Galesburg was missing.
 - The same slits (40 m gaps where a line hidden beside another was drawn again) are closed everywhere: parallel.py. A hidden stretch shorter than 800 m is drawn too where the line's own track is drawn at both its ends.
+
+## Version 589 (31 December 2026)
+- Headings are not through trains (Brendan, 30 and 31 Dec 2026). All 383 joins with a change of number were tested (tools/check_joins.py, new): a name printed on both pieces, or a number that ends just where the other begins and is in no other table. Most pass. Taken apart, 24 joins:
+  - Frisco: 107 - 223 - 207, 208 - 108, 108 - 808 (Memphis, Amory); 3 - 403, 404 - 4 (Oklahoma City); 5 - 705, 704 - 4 (Monett); 117 - 121, 124 - 118, 111 - 103, 104 - 118 (Fort Scott); 805 - 105, 106 - 806 (Memphis). Kept: the Kansas City-Florida Special, the Will Rogers to and from Wichita (named on both), the Oklahoman at Afton (its name).
+  - Rio Grande 115 - 215, 216 - 116 at Alamosa, where the gauge changes. National Railways of Mexico 301 - 6, 9 - 94, 93 - 10, 313 - 334 at Guadalajara and 46 - 48 at Cuernavaca. Canadian National M124 - M263 at New Glasgow.
+  - Texas & Pacific 27 - 7 and 8 - 20 at Marshall.
+- The Texas & Pacific's trains keep their own ends at El Paso (Brendan): only cars go on over the Southern Pacific, said in the trains' notes. Its Nos. 21 and 11 are one train, New Orleans - El Paso: No. 11 starts at Marshall, as No. 21's continuation (Guide pages 759, 762, 763).

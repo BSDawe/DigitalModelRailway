@@ -2,6 +2,10 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V589, 31 Dec 2026
+- [x] The through trains that rested on a column heading, taken apart (Brendan, 30 and 31 Dec 2026).
+- [x] One scheme for through trains, first part: connections, and the Texas & Pacific.
+
 ## V588, 31 Dec 2026
 - [x] The Rock Island Southern's eastern division drawn whole (Brendan).
 

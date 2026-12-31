@@ -16,12 +16,14 @@ for r, (kind, label, ag, col, *_x) in R.items():
     ab_lines.EXT_PLACE[r] = lambda name, own=None: (*ST[name.split('|')[1]]['p'], 'hand', 900)
 ab_lines.EXT_GRAPH['sk:tp'] = tp_track.graph
 def tab(b): return re.sub(r'^t0*(\d+).*', r'\1', b)
+CAR = {'7': 'Through cars for Los Angeles go on from El Paso in the Southern Pacific\'s No. 1.', '11': 'From New Orleans as No. 21. Through cars for Los Angeles go on from El Paso in the Southern Pacific\'s No. 43.', '21': 'Goes on from Marshall to El Paso as No. 11.',
+       '2': 'Brings cars from Los Angeles, by the Southern Pacific\'s No. 44 to El Paso.', '8': 'Brings cars from Los Angeles, by the Southern Pacific\'s No. 2 to El Paso.'}      # Guide pages 759, 762; the trains keep their own ends (Brendan, 31 Dec 2026)
 def spec(L):
     fn = os.path.join('timetables_tp', L['key'] + '.csv'); T = ab_lines.ab_table.load(os.path.join(HERE, fn)); n = [r['station'] for r in T['rows']]; e = L['ends']; kind, label, ag, *_x = R[L['road']]
     short = lambda x: re.sub(r' \((Terminal Station|Main Street Station|Union Station|Union Terminal)\)$', '', x); t = sorted({tab(b) for b in L['src']}, key=int)
     return dict(key=L['key'], rail=L['road'], graph='sk:tp', legs=[dict(csv=fn)], dirs=['to ' + short(e[1]), 'to ' + short(e[0])], short=ag, label=label, long=f'{short(e[0])} – {short(e[1])}',
                 src=f"{R[L['road']][4]}, Official Guide, May 1948" + (f" (Table{'s' if len(t) > 1 else ''} {', '.join(t)})" if L['road'] == 'tp' else ''), cols=None, shift=-10800, tzrows=True, tznote=' Eastern and Central Standard Time as printed, shown in Pacific time.',
-                names={x['col']: x.get('name', '') for x in T['trains']}, notes={}, via=(), noplace=(), force=tuple(x for a, b in zip(n, n[1:]) for x in ((a, b), (b, a))), ends=True, realends=True)
+                names={x['col']: x.get('name', '') for x in T['trains']}, notes={x['col']: (x.get('note', '').strip() + ' ' + CAR[str(x['num'])]).strip() for x in T['trains'] if L['road'] == 'tp' and str(x['num']) in CAR}, via=(), noplace=(), force=tuple(x for a, b in zip(n, n[1:]) for x in ((a, b), (b, a))), ends=True, realends=True)
 if __name__ == '__main__':
     LS = [spec(L) for L in S['lines']]
     if os.environ.get('TP_DRY'):
