@@ -65,11 +65,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 - [ ] Washington & Old Dominion: Nos. 1, 2 and 3 as motor trains; 4, 5 and 8 stay mixed (Brendan, 31 Dec 2026: "all motorcars and mixed trains"; Don's Rail Photos: gas-electric cars from 1943, https://donsdepot.irm.org/dr106.htm).
 
-## Two-colour liveries (Brendan, 31 Dec 2026; tests sent, nothing on the map yet)
-- The second colour fills the dashes of the track and runs as a band along the cars. On electric track it is an unbroken stripe down the middle (Brendan: "we should do the stripe on electric tracks").
-- Tested, first / second colour: S.P. Daylight red / orange; U.P. Armour yellow / grey; Santa Fe blue / yellow or warbonnet red / silver; B.&O. royal blue / blue grey; P.R.R. Tuscan red / buff gold; R.F.&P. deeper blue / brighter grey; W.&O.D. traction orange / black; Southern Virginia green / gold.
-- [ ] Waits for his word on the tests before it goes on the map. Open: Santa Fe version; the P.R.R. in dark mode (the gold stripe turns the red to salmon).
-
 ## Through trains, through cars, connections (Brendan, 30 and 31 Dec 2026)
 - Three grades: a through train (one name, the whole run's ends); through cars (each train keeps its own ends, the cars named in its note); a connection (two trains). Grade 3 was sorted in V589; tools/check_joins.py lists what is weak after every new railway.
 - [ ] The through-car system as a layer of its own, when Brendan has the lists: Guide pages 168 - 176, then the railways' equipment pages (T. & P. 760 - 761, Frisco 686 - 689, Kansas City Southern 715 - 717 not on hand). Cars on the train cards and as routes on the map; the planner's "stay in your car".
@@ -179,8 +174,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Spain, Youngstown & Suburban, Arkansas Valley, San Mateo line.
 
 ## Later
-- [ ] When the railways are all in, reconsider coloured stripes on track (Brendan, 26 Dec 2026), as tried on the Virginian in V531: yellow dashes on black, an unbroken stripe where electric. Easiest next: the railways with a second colour on their cars (Spokane International,
-  White Pass, Fort Dodge, Bamberger). Code: commit "Version 531", page_template.html renderBase, the line for owner 'vgn'.
 - [ ] Milwaukee Table 27: Nos. 182 / 171 start at Reddington on the map (no time printed at Seymour Junction), five miles of track with no train on it. N.Y.C. Augusta - Battle Creek - Marshall, Mich.: two tracks 42 m apart (onmc006, nycusmc028).
 - [ ] Los Angeles harbour ship movements, July 1948 (San Pedro News Pilot): which ships carried passengers. Vancouver Sun ads of 5 July 1948 against the Union Steamships and Harbour Navigation boats.
 - [ ] Licence of the Wikipedia Canadian Government Railways map data (for the credits).
