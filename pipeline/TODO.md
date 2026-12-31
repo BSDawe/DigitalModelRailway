@@ -59,6 +59,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Sonora - Baja California: the track is on file (MexList), no table on the Guide's Mexican pages (1181 - 1186). Look in the May 1948 Guide's index, or use a later timetable. Did it carry passengers in July 1948?
 
 ## Fixes queued
+- [ ] Hold (Brendan, 30 Dec 2026, "wait for more timetables"): the Katy is hidden by the Texas Electric in places (Dallas - Waco side by side?). Do it with the next railway's build: see whether parallel.py leaves out steam railways beside interurbans, and look for other such pairs.
 - [ ] Hold (Brendan, 30 Dec 2026, "this can wait"): take apart the through trains that rest on a column heading alone. His ruling: a branch train is very often headed by several numbers only to show its connection; no through train without good evidence.
   First the Frisco (V580): in real_ends.py the SLSF pairs of SPLIT_OFF and PUT_ON, and in NUM_JOINS 3 / 403, 404 / 4 (Oklahoma City), 107 / 223 (Memphis), 223 / 207 (Amory). Keep the Kansas City-Florida Special (105 - 8, 7 - 106: Brendan) and the Texas Special.
   Then look for evidence (equipment lists, a name, through sleepers or coaches) for the other joins read from headings: Missouri Pacific (V582), Katy (V581), Central of Georgia branches (70 / 73, 72 / 71 Gordon; 7 / 1, 4 / 8 Dothan), Seaboard (Durant, Valrico, Plant City), L. & N. (Anniston, Shelbyville), C. & N. W. (V572), Santa Fe, Mexico (V556), Burlington (V550). The Frisco's equipment list may be on Guide pages 686 - 689, not on hand.
