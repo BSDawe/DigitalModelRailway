@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 24 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=631 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=632 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Enid, Okla.|SLSF_ENID_OK",1,E,6.00a,12.59p
+9.7,"Carrier, Okla.|SLSF_CARRIER_OK",0,E,6.27a,12.15p
+17.9,"Goltry, Okla.|SLSF_GOLTRY_OK",0,E,6.52a,11.55a
+24.4,"Helena, Okla.|SLSF_HELENA_OK",0,E,7.16a,11.40a
+29.2,"McWillie, Okla.|SLSF_MCWILLIE_OK",0,E,7.31a,11.25a
+35.6,"Carmen, Okla.|SLSF_CARMEN_OK",0,E,7.55a,10.59a
+43.7,"Dacoma, Okla.|SLSF_DACOMA_OK",0,E,8.24a,10.35a
+50.0,"Hopeton, Okla.|SLSF_HOPETON_OK",0,E,8.40a,10.20a
+57.5,"Avard, Okla.|SLSF_AVARD_OK",1,E,9.00a,10.00a

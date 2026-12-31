@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=881 dir=down days="daily" kind=motor
+#train col=c1 num=882 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Campbell, Mo.|SLSF_CAMPBELL_MO",1,E,5.39p,8.39a
+4.3,"Gibson, Mo.|SLSF_GIBSON_MO",0,E,5.49p,8.28a
+6.9,"Holcomb, Mo.|SLSF_HOLCOMB_MO",0,E,5.55p,8.20a
+10.8,"Frisbee, Mo.|SLSF_FRISBEE_MO",0,E,6.02p,8.10a
+12.1,"White Oak, Mo.|SLSF_WHITE_OAK_MO",0,E,6.07p,8.07a
+18.8,"Kennett, Mo.|SLSF_KENNETT_MO",1,E,ar 6.20p / lv 6.28p,ar 7.42a / lv 7.51a
+27.3,"Bragg City, Mo.|SLSF_BRAGG_CITY_MO",0,E,6.47p,7.25a
+31.8,"Pascola, Mo.|SLSF_PASCOLA_MO",0,E,6.57p,7.15a
+36.7,"Hayti, Mo.|SLSF_HAYTI_MO",1,E,7.10p,7.05a

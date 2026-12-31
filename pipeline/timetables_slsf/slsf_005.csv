@@ -1,0 +1,48 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=805 dir=down days="daily" kind=passenger name="The Memphian"
+#train col=c1 num=807 dir=down days="daily" kind=passenger
+#train col=c2 num=808 dir=up days="daily" kind=passenger
+#train col=c3 num=806 dir=up days="daily" kind=passenger name="The Memphian"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,12.00a,9.48a,4.40p,8.15a
+3.3,"Tower Grove, Mo.|SLSF_TOWER_GROVE_MO",0,E,12.10a,9.58a,4.25p,8.00a
+28.6,"Barnhart, Mo.|SLSF_BARNHART_MO",1,E,,,3.45p,
+39.0,"Festus, Mo.|SLSF_FESTUS_MO",1,E,,10.53a,3.30p,
+40.0,"Crystal City, Mo.|SLSF_CRYSTAL_CITY_MO",1,E,1.06a,10.57a,3.20p,6.58a
+46.8,"Rush Tower, Mo.|SLSF_RUSH_TOWER_MO",0,E,,11.12a,3.08p,
+53.2,"Brickeys, Mo.|SLSF_BRICKEYS_MO",0,E,,11.20a,3.00p,
+65.1,"Ste. Genevieve, Mo.|SLSF_STE_GENEVIEVE_MO",0,E,1.47a,11.39a,2.45p,6.24a
+74.3,"St. Marys, Mo.|SLSF_ST_MARYS_MO",0,E,2.02a,11.54a,2.31p,6.10a
+80.7,"McBride, Mo.|SLSF_MCBRIDE_MO",0,E,,12.04p,2.21p,
+88.3,"Menfro, Mo.|SLSF_MENFRO_MO",0,E,,12.16p,2.11p,
+95.5,"Seventy-Six, Mo.|SLSF_SEVENTY_SIX_MO",0,E,,12.28p,2.00p,
+103.0,"Wittenberg, Mo.|SLSF_WITTENBERG_MO",0,E,,12.39p,1.49p,
+114.9,"Neelys, Mo.|SLSF_NEELYS_MO",0,E,,12.55p,1.33p,
+131.5,"Cape Girardeau, Mo.|SLSF_CAPE_GIRARDEAU_MO",1,E,3.25a,1.24p,1.01p,4.36a
+143.8,"Chaffee, Mo.|SLSF_CHAFFEE_MO",1,E,4.07a,1.59p,12.41p,4.17a
+150.8,"Oran, Mo.|SLSF_ORAN_MO",0,E,,2.10p,12.19p,
+155.1,"Brooks Junction, Mo.|SLSF_BROOKS_JUNCTION_MO",1,E,,2.22p,12.07p,
+165.7,"Sikeston, Mo.|SLSF_SIKESTON_MO",1,E,4.44a,2.42p,11.48a,3.28a
+173.8,"Matthews, Mo.|SLSF_MATTHEWS_MO",0,E,,2.54p,11.39a,
+179.8,"Kewanee, Mo.|SLSF_KEWANEE_MO",0,E,,3.03p,,
+185.9,"Lilbourn, Mo.|SLSF_LILBOURN_MO",0,E,5.07a,3.11p,11.22a,3.04a
+191.2,"Marston, Mo.|SLSF_MARSTON_MO",0,E,,3.23p,11.12a,
+194.2,"Conran, Mo.|SLSF_CONRAN_MO",0,E,,3.27p,,
+199.1,"Portageville, Mo.|SLSF_PORTAGEVILLE_MO",1,E,5.26a,3.39p,11.01a,2.46a
+208.6,"Netherlands, Mo.|SLSF_NETHERLANDS_MO",0,E,,3.50p,10.49a,
+212.9,"Hayti, Mo.|SLSF_HAYTI_MO",1,E,5.54a,4.06p,10.31a,2.15a
+224.6,"Steele, Mo.|SLSF_STEELE_MO",0,E,6.08a,4.23p,10.13a,2.02a
+227.5,"Holland, Mo.|SLSF_HOLLAND_MO",0,E,,4.28p,10.09a,
+237.3,"Blytheville, Ark.|SLSF_BLYTHEVILLE_AR",1,E,6.35a,4.50p,9.46a,1.34a
+244.6,"Burdette, Ark.|SLSF_BURDETTE_AR",0,E,,5.01p,9.37a,
+249.2,"Luxora, Ark.|SLSF_LUXORA_AR",0,E,,5.08p,9.30a,
+253.7,"Osceola, Ark.|SLSF_OSCEOLA_AR",1,E,6.55a,5.19p,9.24a,1.14a
+260.9,"Driver, Ark.|SLSF_DRIVER_AR",0,E,,5.30p,9.11a,
+264.6,"Wilson, Ark.|SLSF_WILSON_AR",1,E,7.08a,5.42p,9.01a,12.57a
+269.7,"Bassett, Ark.|SLSF_BASSETT_AR",0,E,,5.50p,8.55a,
+272.0,"Joiner, Ark.|SLSF_JOINER_AR",0,E,,5.55p,8.52a,
+275.5,"Frenchman's Bayou, Ark.|SLSF_FRENCHMANS_BAYOU_AR",0,E,,6.02p,8.47a,
+283.3,"Turrell, Ark.|SLSF_TURRELL_AR",0,E,7.35a,6.16p,8.35a,12.35a
+287.6,"Clarkdale, Ark.|SLSF_CLARKDALE_AR",0,E,,6.21p,8.27a,
+294.6,"Marion, Ark.|SLSF_MARION_AR",1,E,,6.29p,8.20a,
+305.4,"Memphis, Tenn.|IC_MEMPHIS_CENTRAL_STATION_TN",1,E,8.15a,6.55p,8.00a,12.00a

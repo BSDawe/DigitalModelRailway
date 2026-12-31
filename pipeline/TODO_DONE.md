@@ -2,6 +2,10 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V580, 30 Dec 2026
+- [x] The Frisco, with the Quanah, Acme & Pacific (Brendan's images). The Illinois Central, Jasper - Birmingham, in the Frisco's colour.
+- [x] The Southland: Fort Wayne - Richmond, Ind. both ways; Nos. 200 and 201 Philadelphia - New York are not the Southland.
+
 ## V579, 30 Dec 2026
 - [x] The Southland, Dixie Flyer, Dixie Limited and Flamingo joined at Atlanta (Brendan).
 

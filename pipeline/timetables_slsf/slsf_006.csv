@@ -1,0 +1,38 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=507 dir=down days="daily" kind=passenger name="The Black Gold"
+#train col=c1 num=508 dir=up days="daily" kind=passenger name="The Black Gold"
+#train col=c2 num=509 dir=down days="daily" kind=passenger
+#train col=c3 num=510 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Tulsa, Okla.|ATSF_TULSA_OK",1,E,12.00a,8.25a,8.50a,7.30p
+7.1,"Oakhurst, Okla.|SLSF_OAKHURST_OK",0,E,,,9.04a,7.11p
+9.0,"Bowden, Okla.|SLSF_BOWDEN_OK",0,E,,,9.08a,7.08p
+13.9,"Sapulpa, Okla.|SLSF_SAPULPA_OK",1,E,12.18a,8.00a,9.14a,7.00p
+18.9,"Kiefer, Okla.|SLSF_KIEFER_OK",0,E,,,9.25a,6.50p
+23.3,"Mounds, Okla.|SLSF_MOUNDS_OK",0,E,,,9.35a,6.41p
+32.8,"Beggs, Okla.|SLSF_BEGGS_OK",0,E,,,9.54a,6.29p
+39.9,"Preston, Okla.|SLSF_PRESTON_OK",0,E,,,10.03a,6.20p
+45.4,"Okmulgee, Okla.|SLSF_OKMULGEE_OK",1,E,1.03a,7.19a,10.17a,6.10p
+52.9,"Schulter, Okla.|SLSF_SCHULTER_OK",0,E,,,10.26a,5.53p
+58.8,"Henryetta, Okla.|SLSF_HENRYETTA_OK",1,E,1.18a,6.55a,10.33a,5.45p
+64.8,"Bryant, Okla.|SLSF_BRYANT_OK",0,E,1.34a,6.43a,10.48a,5.30p
+71.5,"Weleetka, Okla.|SLSF_WELEETKA_OK",0,E,1.46a,6.34a,11.03a,5.20p
+81.1,"Wetumka, Okla.|SLSF_WETUMKA_OK",0,E,1.58a,6.19a,11.17a,5.04p
+89.7,"Yeager, Okla.|SLSF_YEAGER_OK",0,E,,,11.27a,4.50p
+96.4,"Holdenville, Okla.|SLSF_HOLDENVILLE_OK",1,E,2.14a,5.59a,11.35a,4.40p
+101.9,"Spaulding, Okla.|SLSF_SPAULDING_OK",0,E,,,11.48a,4.26p
+109.1,"Sasakwa, Okla.|SLSF_SASAKWA_OK",0,E,,,11.57a,4.18p
+115.8,"Francis, Okla.|SLSF_FRANCIS_OK",0,E,,,12.10p,4.03p
+120.7,"Fords, Okla.|SLSF_FORDS_OK",0,E,,,12.17p,3.53p
+125.0,"Ada, Okla.|SLSF_ADA_OK",1,E,3.18a,5.00a,12.30p,3.45p
+140.1,"Roff, Okla.|SLSF_ROFF_OK",0,E,3.44a,4.36a,,
+156.1,"Mill Creek, Okla.|SLSF_MILL_CREEK_OK",0,E,4.11a,4.11a,,
+168.9,"Ravia, Okla.|SLSF_RAVIA_OK",0,E,4.32a,3.45a,,
+179.8,"Madill, Okla.|SLSF_MADILL_OK",1,E,4.54a,3.28a,,
+187.0,"Kingston, Okla.|SLSF_KINGSTON_OK",0,E,5.11a,3.08a,,
+212.9,"Denison, Tex.|SLSF_DENISON_TX",1,E,6.07a,2.23a,,
+222.1,"Sherman, Tex.|SLSF_SHERMAN_TX",1,E,ar 6.30a / lv 6.40a,ar 1.50a / lv 1.55a,,
+250.0,"Celina, Tex.|SLSF_CELINA_TX",1,E,7.16a,1.11a,,
+261.2,"Frisco, Tex.|SLSF_FRISCO_TX",1,E,7.33a,12.57a,,
+295.9,"Dallas, Tex.|SP_DALLAS_UNION_STATION_TX",1,E,ar 8.25a / lv 8.30a,ar 11.45p / lv 12.00a,,
+328.8,"Fort Worth, Tex.|SP_FORT_WORTH_UNION_STATION_TX",1,E,9.40a,10.35p,,

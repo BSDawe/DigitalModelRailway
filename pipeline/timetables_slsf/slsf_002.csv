@@ -1,0 +1,67 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3 dir=down days="daily" kind=passenger name="The Will Rogers"
+#train col=c1 num=9 dir=down days="daily" kind=passenger name="The Meteor"
+#train col=c2 num=4 dir=up days="daily" kind=passenger name="The Will Rogers"
+#train col=c3 num=10 dir=up days="daily" kind=passenger name="The Meteor"
+#train col=c4 num=5 dir=down days="daily" kind=passenger
+#train col=c5 num=6 dir=up days="daily" kind=passenger
+#train col=c6 num=1 dir=down days="daily" kind=passenger name="Texas Special"
+#train col=c7 num=2 dir=up days="daily" kind=passenger name="Texas Special"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,12.20a,11.45p,8.25a,8.45a,7.17p,1.35p,6.30p,12.30p
+3.3,"Tower Grove, Mo.|SLSF_TOWER_GROVE_MO",0,E,12.31a,11.55p,8.10a,8.30a,7.27p,1.20p,6.40p,12.13p
+10.1,"Webster Groves, Mo.|SLSF_WEBSTER_GROVES_MO",1,E,,,7.55a,8.15a,,1.08p,,12.01p
+24.9,"Crescent, Mo.|SLSF_CRESCENT_MO",0,E,,,,,,12.48p,,
+34.1,"Pacific, Mo.|SLSF_PACIFIC_MO",1,E,,,,,8.05p,12.36p,,
+39.0,"Catawissa, Mo.|SLSF_CATAWISSA_MO",0,E,,,,,,12.28p,,
+40.8,"Robertsville, Mo.|SLSF_ROBERTSVILLE_MO",0,E,,,,,,12.25p,,
+46.2,"Moselle, Mo.|SLSF_MOSELLE_MO",0,E,,,,,,12.17p,,
+52.3,"St. Clair, Mo.|SLSF_ST_CLAIR_MO",1,E,,,,,8.35p,12.08p,,
+57.3,"Anaconda, Mo.|SLSF_ANACONDA_MO",0,E,,,,,,11.58a,,
+62.3,"Stanton, Mo.|SLSF_STANTON_MO",1,E,,,,,,11.49a,,
+68.1,"Sullivan, Mo.|SLSF_SULLIVAN_MO",1,E,,,,,8.57p,11.41a,,
+74.4,"Bourbon, Mo.|SLSF_BOURBON_MO",0,E,,,,,,11.30a,,
+79.6,"Leasburg, Mo.|SLSF_LEASBURG_MO",0,E,,,,,9.11p,11.20a,,
+86.9,"Cuba, Mo.|SLSF_CUBA_MO",1,E,,,6.10a,,9.19p,11.10a,,
+94.9,"Rosati, Mo.|SLSF_ROSATI_MO",0,E,,,,,,10.53a,,
+100.5,"St. James, Mo.|SLSF_ST_JAMES_MO",1,E,,,,,9.41p,10.46a,,
+110.7,"Rolla, Mo.|SLSF_ROLLA_MO",1,E,2.41a,,5.30a,,10.01p,10.29a,,
+119.2,"Newburg, Mo.|SLSF_NEWBURG_MO",0,E,ar 2.56a / lv 3.10a,ar 2.10a / lv 2.14a,ar 5.00a / lv 5.10a,ar 5.59a / lv 6.03a,ar 10.17p / lv 10.30p,ar 9.40a / lv 10.10a,8.59p,ar 9.59a / lv 10.03a
+123.2,"Arlington, Mo.|SLSF_ARLINGTON_MO",1,E,,,,,,9.31a,,
+134.7,"Dixon, Mo.|SLSF_DIXON_MO",0,E,,,,,10.56p,9.12a,,
+146.7,"Crocker, Mo.|SLSF_CROCKER_MO",0,E,,,,,11.18p,8.51a,,
+152.3,"Swedeborg, Mo.|SLSF_SWEDEBORG_MO",0,E,,,,,,8.40a,,
+159.9,"Richland, Mo.|SLSF_RICHLAND_MO",0,E,,,,,11.39p,8.27a,,
+167.6,"Stoutland, Mo.|SLSF_STOUTLAND_MO",0,E,,,,,11.54p,8.12a,,
+181.9,"Lebanon, Mo.|SLSF_LEBANON_MO",1,E,4.38a,,3.20a,,12.25a,7.50a,,
+194.0,"Phillipsburg, Mo.|SLSF_PHILLIPSBURG_MO",0,E,,,,,,7.25a,,
+198.5,"Conway, Mo.|SLSF_CONWAY_MO",0,E,,,,,,7.18a,,
+207.0,"Niangua, Mo.|SLSF_NIANGUA_MO",0,E,,,,,,7.07a,,
+213.5,"Marshfield, Mo.|SLSF_MARSHFIELD_MO",1,E,,,,,1.05a,6.57a,,
+220.1,"Northview, Mo.|SLSF_NORTHVIEW_MO",0,E,,,,,,6.45a,,
+228.0,"Strafford, Mo.|SLSF_STRAFFORD_MO",0,E,,,,,,6.35a,,
+242.1,"Springfield, Mo.|SLSF_SPRINGFIELD_MO",1,E,ar 5.45a / lv 6.00a,ar 4.36a / lv 4.45a,ar 1.25a / lv 1.50a,ar 3.26a / lv 3.35a,ar 1.50a / lv 2.15a,ar 5.50a / lv 6.15a,ar 11.21p / lv 11.35p,ar 7.25a / lv 7.39a
+272.7,"Aurora, Mo.|SLSF_AURORA_MO",1,E,,,12.46a,,2.54a,5.01a,,
+285.8,"Monett, Mo.|SLSF_MONETT_MO",1,E,ar 7.05a / lv 7.15a,ar 5.35a / lv 5.40a,ar 11.55p / lv 12.20a,ar 2.32a / lv 2.37a,ar 3.30a / lv 3.50a,ar 4.15a / lv 4.40a,12.25a,6.35a
+313.6,"Neosho, Mo.|SLSF_NEOSHO_MO",1,E,7.52a,,11.12p,,4.28a,3.33a,,
+329.1,"Seneca, Mo.|SLSF_SENECA_MO",0,E,,,10.42p,,4.48a,,,
+351.9,"Afton, Okla.|SLSF_AFTON_OK",0,E,8.35a,,10.10p,1.10a,ar 5.15a / lv 5.35a,ar 2.20a / lv 2.40a,,
+363.5,"Vinita, Okla.|SLSF_VINITA_OK",1,E,8.55a,,9.54p,12.55a,5.56a,2.01a,~1.51a,~4.58a
+370.5,"White Oak, Okla.|SLSF_WHITE_OAK_OK",1,E,,,,,6.06a,1.42a,,
+383.0,"Chelsea, Okla.|SLSF_CHELSEA_OK",0,E,,,,,6.27a,1.24a,,
+391.4,"Foyil, Okla.|SLSF_FOYIL_OK",0,E,,,,,6.42a,1.05a,,
+401.5,"Claremore, Okla.|SLSF_CLAREMORE_OK",1,E,9.37a,,9.05p,12.12a,6.55a,12.50a,,
+408.3,"Verdigris, Okla.|SLSF_VERDIGRIS_OK",1,E,,,,,7.12a,12.33a,,
+413.1,"Catoosa, Okla.|SLSF_CATOOSA_OK",1,E,,,,,7.20a,12.26a,,
+422.9,"Dawson, Okla.|SLSF_DAWSON_OK",0,E,,,,,7.36a,12.11a,,
+427.4,"Tulsa, Okla.|ATSF_TULSA_OK",1,E,ar 10.15a / lv 10.30a,ar 8.17a / lv 8.32a,ar 8.10p / lv 8.30p,ar 11.25p / lv 11.40p,7.50a,12.00a,,
+441.3,"Sapulpa, Okla.|SLSF_SAPULPA_OK",1,E,10.50a,8.50a,7.46p,11.04p,,,,
+463.0,"Bristow, Okla.|SLSF_BRISTOW_OK",1,E,11.23a,9.15a,7.17p,10.35p,,,,
+481.5,"Stroud, Okla.|SLSF_STROUD_OK",1,E,11.48a,,,,,,,
+497.9,"Chandler, Okla.|SLSF_CHANDLER_OK",1,E,12.13p,,6.28p,,,,,
+506.8,"Warwick, Okla.|SLSF_WARWICK_OK",0,E,12.29p,,,,,,,
+509.5,"Wellston, Okla.|SLSF_WELLSTON_OK",0,E,12.35p,,,,,,,
+518.7,"Luther, Okla.|SLSF_LUTHER_OK",0,E,12.49p,,,,,,,
+528.2,"Jones, Okla.|SLSF_JONES_OK",1,E,1.04p,,,,,,,
+534.7,"Spencer, Okla.|SLSF_SPENCER_OK",1,E,1.16p,,,,,,,
+544.6,"Oklahoma City, Okla.|RI_OKLAHOMA_CITY_UNION_STATION_OK",1,E,1.35p,10.45a,5.30p,9.00p,,,,

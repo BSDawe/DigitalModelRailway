@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 26 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=881 dir=down days="daily" kind=motor
+#train col=c1 num=882 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Malden, Mo.|SLSF_MALDEN_MO",1,E,4.43p,9.34a
+4.2,"McGuires, Mo.|SLSF_MCGUIRES_MO",0,E,5.00p,9.17a
+8.0,"Clarkton, Mo.|SLSF_CLARKTON_MO",0,E,5.14p,9.03a
+11.9,"Gibson, Mo.|SLSF_GIBSON_MO",0,E,5.23p,8.55a
+16.2,"Campbell, Mo.|SLSF_CAMPBELL_MO",1,E,5.39p,8.39a

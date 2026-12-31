@@ -1,0 +1,27 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=403 dir=down days="daily" kind=passenger
+#train col=c1 num=404 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Oklahoma City, Okla.|RI_OKLAHOMA_CITY_UNION_STATION_OK",1,E,1.50p,5.00p
+8.7,"Wheatland, Okla.|SLSF_WHEATLAND_OK",0,E,2.08p,4.37p
+13.4,"Mustang, Okla.|SLSF_MUSTANG_OK",1,E,2.15p,4.31p
+22.2,"Tuttle, Okla.|SLSF_TUTTLE_OK",1,E,2.30p,4.14p
+32.0,"Amber, Okla.|SLSF_AMBER_OK",0,E,2.43p,3.54p
+40.3,"Chickasha, Okla.|SLSF_CHICKASHA_OK",1,E,3.09p,3.37p
+46.4,"Norge, Okla.|SLSF_NORGE_OK",0,E,3.19p,3.19p
+51.9,"Laverty, Okla.|SLSF_LAVERTY_OK",0,E,3.28p,3.06p
+59.0,"Cement, Okla.|SLSF_CEMENT_OK",0,E,3.39p,2.55p
+64.5,"Cyril, Okla.|SLSF_CYRIL_OK",0,E,3.48p,2.44p
+70.1,"Fletcher, Okla.|SLSF_FLETCHER_OK",0,E,3.57p,2.33p
+74.1,"Elgin, Okla.|SLSF_ELGIN_OK",1,E,4.04p,2.26p
+85.0,"Fort Sill, Okla.|SLSF_FORT_SILL_OK",0,E,4.24p,2.10p
+89.7,"Lawton, Okla.|SLSF_LAWTON_OK",1,E,4.48p,1.57p
+103.5,"Cache, Okla.|SLSF_CACHE_OK",1,E,5.10p,1.33p
+111.6,"Indiahoma, Okla.|SLSF_INDIAHOMA_OK",0,E,5.21p,1.21p
+117.8,"Odetta, Okla.|SLSF_ODETTA_OK",0,E,5.29p,1.13p
+124.0,"Snyder, Okla.|SLSF_SNYDER_OK",1,E,5.45p,12.58p
+135.6,"Headrick, Okla.|SLSF_HEADRICK_OK",0,E,6.01p,12.12p
+146.8,"Altus, Okla.|SLSF_ALTUS_OK",1,E,6.33p,11.48a
+155.0,"Olustee, Okla.|SLSF_OLUSTEE_OK",0,E,6.53p,11.25a
+168.9,"Eldorado, Okla.|SLSF_ELDORADO_OK",0,E,7.19p,10.58a
+183.8,"Quanah, Tex.|SLSF_QUANAH_TX",1,E,7.55p,10.15a

@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=637 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=630 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Beaumont, Kan.|SLSF_BEAUMONT_KS",1,E,7.00a,11.00a
+6.8,"Burgess, Kan.|SLSF_BURGESS_KS",0,E,7.15a,10.39a
+12.9,"Latham, Kan.|SLSF_LATHAM_KS",0,E,7.35a,10.26a
+18.1,"Wingate, Kan.|SLSF_WINGATE_KS",0,E,7.45a,10.12a
+22.8,"Atlanta, Kan.|SLSF_ATLANTA_KS",0,E,7.55a,10.02a
+30.3,"Wilmot, Kan.|SLSF_WILMOT_KS",0,E,8.10a,9.42a
+33.6,"Floral, Kan.|SLSF_FLORAL_KS",0,E,8.20a,9.35a
+42.4,"Winfield, Kan.|SLSF_WINFIELD_KS",1,E,8.40a,9.15a
+49.1,"Tresham, Kan.|SLSF_TRESHAM_KS",0,E,8.59a,8.59a
+56.6,"Arkansas City, Kan.|SLSF_ARKANSAS_CITY_KS",1,E,9.18a,8.35a
+62.3,"Erie, Okla.|SLSF_ERIE_OK",0,E,9.40a,8.10a
+65.9,"Middleton, Okla.|SLSF_MIDDLETON_OK",0,E,9.47a,8.03a
+69.3,"Clifford, Okla.|SLSF_CLIFFORD_OK",0,E,9.54a,7.55a
+71.9,"Peckham, Okla.|SLSF_PECKHAM_OK",0,E,9.59a,7.40a
+79.9,"Blackwell, Okla.|SLSF_BLACKWELL_OK",1,E,11.45a,7.20a
+86.1,"Retta, Okla.|SLSF_RETTA_OK",0,E,12.00p,6.20a
+91.4,"Eddy, Okla.|SLSF_EDDY_OK",0,E,12.12p,6.08a
+97.5,"Lamont, Okla.|SLSF_LAMONT_OK",0,E,12.30p,5.54a
+102.3,"Salt Fork, Okla.|SLSF_SALT_FORK_OK",0,E,12.45p,5.39a
+108.9,"Hunter, Okla.|SLSF_HUNTER_OK",0,E,12.59p,5.18a
+119.0,"Breckenridge, Okla.|SLSF_BRECKENRIDGE_OK",0,E,1.23p,4.55a
+127.7,"Enid, Okla.|SLSF_ENID_OK",1,E,2.05p,4.30a

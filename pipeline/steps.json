@@ -2479,6 +2479,34 @@
       "input_globs": [
         "timetables_cga/cga_*.csv"
       ]
+    },
+    {
+      "name": "slsf_build",
+      "script": "slsf_build.py",
+      "needs": [
+        "atsf_build",
+        "ri_build",
+        "ssw_build",
+        "cbq_build",
+        "gmo_build",
+        "sal_build",
+        "ln_build",
+        "sou_build",
+        "ic_build",
+        "cga_build"
+      ],
+      "inputs": [
+        "timetables_slsf/specs.json",
+        "traces/slsf/slsf.geojson",
+        "traces/slsf/slsf_links.geojson",
+        "slsf_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_slsf/slsf_*.csv"
+      ]
     }
   ]
 }

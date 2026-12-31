@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=899 dir=down days="daily" kind=motor
+#train col=c1 num=898 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Blytheville, Ark.|SLSF_BLYTHEVILLE_AR",1,E,12.10p,9.30a
+1.6,"Chickasawba, Ark.|SLSF_CHICKASAWBA_AR",0,E,12.20p,9.16a
+5.1,"Roads, Ark.|SLSF_ROADS_AR",0,E,12.28p,9.06a
+9.9,"Dell, Ark.|SLSF_DELL_AR",0,E,12.36p,8.58a
+15.2,"Big Lake, Ark.|SLSF_BIG_LAKE_AR",0,E,12.48p,8.46a
+18.4,"Manila, Ark.|SLSF_MANILA_AR",1,E,12.56p,8.39a
+24.7,"Leachville, Ark.|SLSF_LEACHVILLE_AR",0,E,1.10p,8.24a
+30.6,"Monette, Ark.|SLSF_MONETTE_AR",0,E,1.23p,8.13a
+34.8,"Black Oak, Ark.|SLSF_BLACK_OAK_AR",0,E,1.33p,8.03a
+38.9,"Lake City, Ark.|SLSF_LAKE_CITY_AR",0,E,1.43p,7.53a
+51.1,"Nettleton, Ark.|SLSF_NETTLETON_EAST_AR",1,E,2.07p,7.26a
+54.9,"Jonesboro, Ark.|SLSF_JONESBORO_AR",1,E,2.15p,7.20a

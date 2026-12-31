@@ -1,0 +1,31 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 12 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=609 dir=down days="daily" kind=motor
+#train col=c1 num=610 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Enid, Okla.|SLSF_ENID_OK",1,E,12.30p,3.40p
+6.6,"Imo, Okla.|SLSF_IMO_OK",0,E,12.43p,3.21p
+11.5,"Drummond, Okla.|SLSF_DRUMMOND_OK",0,E,12.51p,3.12p
+21.0,"Ames, Okla.|SLSF_AMES_OK",0,E,1.09p,2.54p
+32.5,"Okeene, Okla.|SLSF_OKEENE_OK",0,E,1.28p,2.35p
+37.4,"Darrow, Okla.|SLSF_DARROW_OK",0,E,1.37p,2.24p
+43.8,"Southard, Okla.|SLSF_SOUTHARD_OK",0,E,1.51p,2.14p
+47.7,"Carleton, Okla.|SLSF_CARLETON_OK",0,E,2.05p,2.05p
+54.6,"Eagle City, Okla.|SLSF_EAGLE_CITY_OK",0,E,2.20p,1.53p
+64.1,"Fay, Okla.|SLSF_FAY_OK",0,E,2.37p,1.36p
+72.5,"Thomas, Okla.|SLSF_THOMAS_OK",0,E,3.00p,1.21p
+82.7,"Custer City, Okla.|SLSF_CUSTER_CITY_OK",0,E,3.19p,1.02p
+90.0,"Arapaho, Okla.|SLSF_ARAPAHO_OK",0,E,3.30p,12.47p
+95.0,"Clinton, Okla.|SLSF_CLINTON_OK",1,E,3.52p,12.33p
+104.4,"Bessie, Okla.|SLSF_BESSIE_OK",0,E,4.10p,12.13p
+111.2,"Cordell, Okla.|SLSF_CORDELL_OK",1,E,4.25p,12.01p
+121.8,"Rocky, Okla.|SLSF_ROCKY_OK",0,E,4.45p,11.42a
+131.9,"Hobart, Okla.|SLSF_HOBART_OK",1,E,5.02p,11.24a
+137.7,"Babbs, Okla.|SLSF_BABBS_OK",0,E,5.12p,11.12a
+144.9,"Roosevelt, Okla.|SLSF_ROOSEVELT_OK",0,E,5.25p,11.00a
+148.8,"Cold Springs, Okla.|SLSF_COLD_SPRINGS_OK",0,E,5.34p,10.51a
+156.9,"Mountain Park, Okla.|SLSF_MOUNTAIN_PARK_OK",0,E,5.49p,10.38a
+159.8,"Snyder, Okla.|SLSF_SNYDER_OK",1,E,6.08p,10.30a
+171.3,"Manitou, Okla.|SLSF_MANITOU_OK",0,E,6.30p,10.05a
+179.7,"Frederick, Okla.|SLSF_FREDERICK_OK",1,E,6.50p,9.48a
+190.5,"Davidson, Okla.|SLSF_DAVIDSON_OK",0,E,7.10p,9.27a
+205.3,"Vernon, Tex.|SLSF_VERNON_TX",1,E,7.40p,9.00a

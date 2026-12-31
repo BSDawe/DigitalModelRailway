@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 27 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=265 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=264 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Marked Tree, Ark.|SLSF_MARKED_TREE_AR",1,E,10.20a,12.05p
+2.3,"Tyronza Junction, Ark.|SLSF_TYRONZA_JUNCTION_AR",0,E,10.30a,11.55a
+11.2,"Lepanto, Ark.|SLSF_LEPANTO_AR",1,E,11.05a,11.15a

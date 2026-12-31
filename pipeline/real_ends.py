@@ -103,13 +103,15 @@ def apply(viz, gt):
 # names that do not differ (no name matches any), not a turnaround (back to where the first came from), and one partner only on each side.
 HUBS = ('Montreal',)   # Brendan, 11 Nov 2026: Toronto - Montreal the only same-number places; then the Toronto candidates "are all Toronto through trains".
 # Montreal stays held: CN 16 Montreal - Portland, Me. is a different train from No. 16 The Maple Leaf (Detroit - Toronto - Montreal).
-NO_JOINS = {('CO-142-043', 'CO-142-054'), ('CO-144', 'CO-144-054'), ('WAB-3', 'WAB-3-T015'), ('WAB-11', 'WAB-11-T018'),      # St. Louis: Detroit's No. 3 and the City of Kansas City, the Banner Blue and the Omaha train: one number, two trains (Claude, 22 Dec 2026)
+NO_JOINS = {('WAB-201', 'PRR-201'),      # its cars go on to the Southland (PUT_ON, V580)
+            ('CO-142-043', 'CO-142-054'), ('CO-144', 'CO-144-054'), ('WAB-3', 'WAB-3-T015'), ('WAB-11', 'WAB-11-T018'),      # St. Louis: Detroit's No. 3 and the City of Kansas City, the Banner Blue and the Omaha train: one number, two trains (Claude, 22 Dec 2026)
             ('NH-348', 'NH-348-T012O'), ('NH-351-T012I', 'NH-351')}      # one number, two trains: Table 12 prints New York - Norwalk 'by connecting train' (Claude, 21 Dec 2026)
 HUB_JOINS = set()          # (first trip id, next trip id) ruled by Brendan at the hubs
 TURN = {('201', '204', 'Plainview'), ('203', '202', 'Plainview')}      # out and back, the car going on beyond
 # Trains that change number but run through (Brendan, 20 Nov 2026): CN Table 79 prints each pair in one column, the number changing at Hamilton where the
 # subdivision changes direction (Toronto - Hamilton odd south, the Niagara line even south). (first number, next number, station name prefix)
-NUM_JOINS = {*((a, b, p) for p in ('Macon', 'Terminal Station, Macon') for a, b in (('94', '95'), ('32', '33'), ('92', '93'))), *((a, b, p) for p in ('Atlanta', 'Union Station, Atlanta') for a, b in (('33', '32'), ('95', '94'), ('93', '92'))), ('70', '73', 'Gordon'), ('72', '71', 'Gordon'), ('10', '9', 'Americus'), ('7', '1', 'Dothan'), ('4', '8', 'Dothan'),
+NUM_JOINS = {*((a, b, p) for a, b in (('3', '403'), ('404', '4')) for p in ('Oklahoma City', 'Union Station, Oklahoma City')), *((a, b, p) for a, b in (('107', '223'),) for p in ('Memphis', 'Central Station, Memphis')), ('223', '207', 'Amory'),      # the Frisco: The Will Rogers' cars for Lawton and Quanah; the Sunnyland's column 107-223, and on to Pensacola (V580)
+             *((a, b, p) for p in ('Macon', 'Terminal Station, Macon') for a, b in (('94', '95'), ('32', '33'), ('92', '93'))), *((a, b, p) for p in ('Atlanta', 'Union Station, Atlanta') for a, b in (('33', '32'), ('95', '94'), ('93', '92'))), ('70', '73', 'Gordon'), ('72', '71', 'Gordon'), ('10', '9', 'Americus'), ('7', '1', 'Dothan'), ('4', '8', 'Dothan'),
              *((a, b, 'Albany') for a, b in (('95', '95'), ('94', '94'), ('33', '33'), ('32', '32'), ('93', '17'), ('18', '92'), ('9', '93'), ('90', '10'), ('52', '15'), ('14', '53'))), *((a, b, p) for a, b in (('9', '10'), ('53', '52')) for p in ('Birmingham', 'Terminal Station, Birmingham')),      # the Central of Georgia's Florida trains, renumbered at Macon and Americus, with the Atlantic Coast Line and the Illinois Central (Guide page 666; V578)
              *((a, b, p) for a, b in (('95', '5'), ('93', '3'), ('107', '7'), ('6', '96'), ('8', '108'), ('10', '110'), ('4', '94')) for p in ('Richmond', 'Main Street Station, Richmond')), *((a, b, 'Chattahoochee') for a, b in (('37', '62'), ('39', '60'), ('61', '38'), ('63', '36'))), ('28', '427', 'Plant City'), ('428', '27', 'Plant City'),
              ('26', '257', 'Durant'), ('258', '25', 'Durant'), ('30', '321', 'Valrico'), ('322', '29', 'Valrico'),      # the Seaboard: R. F. & P. numbers, L. & N., Cross Florida and Tampa trains (V574)
@@ -155,7 +157,7 @@ NUM_JOINS = {*((a, b, p) for p in ('Macon', 'Terminal Station, Macon') for a, b 
              ('101', '102', 'Hamilton (James St.)'), ('89', '90', 'Hamilton (James St.)'), ('187', '184', 'Hamilton (James St.)'),
              ('93', '94', 'Hamilton (James St.)'), ('91', '92', 'Hamilton (James St.)'), ('107', '108', 'Hamilton (James St.)'),
              ('59', '16', 'Sacramento'), ('1', '4301', 'Concord, N.H.'), ('4308', '24', 'Concord, N.H.'), ('6056', '26', 'Woodsville'),
-             ('14', '4', 'Fort Wayne'), ('200', '44', 'Fort Wayne'), ('201', '63', 'Fort Wayne'),
+             ('14', '4', 'Fort Wayne'), 
              ('586', '585', 'Delaware, N'), *((a, b, 'Mt. Dallas') for a, b in (('2', '776'), ('22', '780'), ('777', '3'), ('779', '23'))),      # Bedford: the Huntingdon & Broad Top's trains under the Pennsylvania's numbers
             
              *((n, n, 'Worcester') for n in ('192', '193', '184', '185', '122', '123')), *((a, b, p) for a, b in (('184', '85'), ('84', '185'), ('84', '123')) for p in ('Portland', 'Union Station, Portland'))}     # Philadelphia - Scranton: the Pennsylvania's Belvidere train is 586 out and 585 on the Lackawanna, and the other way     # SP West Coast: No. 59 Los Angeles - Sacramento, No. 16 on to Portland (Brendan, 3 Dec 2026)
@@ -165,8 +167,10 @@ SPF = {'Southern Pacific', 'Texas & New Orleans', 'Southern Pacific of Mexico', 
 # the SP family runs through between its labels (Brendan, 15 Dec 2026: the Argonaut and the Sunset Limited through El Paso, T&NO east, SP west)
 CBQF = 'Burlington', 'Colorado & Southern', 'Fort Worth & Denver City', 'Great Northern', 'Northern Pacific', 'Rio Grande', 'Rock Island'
 # a part of a train that runs on: (the train, the part cut off it) and (the part put on, the train); the train keeps its own way, the part shows the whole journey
-SPLIT_OFF = (('CBQ-51', 'CBQ-47'), ('CGA-10-004', 'CGA-10'), ('CGA-93', 'LN-18'))      # the Black Hawk's cars, St. Paul - Minneapolis, off and on the train it makes with the North Coast Limited (columns 47-51 and 48-50, Burlington Table 2; Brendan, 27 Dec 2026)
-PUT_ON = (('CBQ-48', 'CBQ-50'), ('CGA-9', 'CGA-9-004'), ('LN-17', 'CGA-92'))      # and the Seminole's cars Columbus - Macon - Savannah (V578); the Flamingo joins the Dixie Limited at Atlanta (V579)
+SPLIT_OFF = (('CBQ-51', 'CBQ-47'), ('CGA-10-004', 'CGA-10'), ('CGA-93', 'LN-18'),
+             ('PRR-200', 'WAB-44'), *((f'SLSF-{a}', f'SLSF-{b}') for a, b in (('111', '103'), ('117', '121'), ('6', '112'), ('3', '303'), ('5', '705'), ('108', '808'), ('106', '806'))))      # the Black Hawk's cars, St. Paul - Minneapolis, off and on the train it makes with the North Coast Limited (columns 47-51 and 48-50, Burlington Table 2; Brendan, 27 Dec 2026)
+PUT_ON = (('CBQ-48', 'CBQ-50'), ('CGA-9', 'CGA-9-004'), ('LN-17', 'CGA-92'), ('WAB-201', 'PRR-201'),
+          *((f'SLSF-{a}', f'SLSF-{b}') for a, b in (('104', '118'), ('124', '118'), ('111', '5'), ('304', '4'), ('704', '4'), ('805', '105'), ('208', '108'))))      # and the Seminole's cars Columbus - Macon - Savannah (V578); the Flamingo joins the Dixie Limited at Atlanta (V579)
 JOINT = (CPF, *CGF, {'Seaboard Air Line', 'Louisville & Nashville'}, {'Chicago & North Western', 'Union Pacific'}, {'Chicago & North Western', 'Canadian Pacific'}, {'Chicago & North Western', 'Soo Line'}, {'Atlantic Coast Line', 'Florida East Coast'}, {'Atlantic Coast Line', 'Louisville & Nashville'}, {'Atlantic Coast Line', 'Nashville, Chattanooga & St. Louis'}, {'Atlantic Coast Line', 'Apalachicola Northern'}, {'Southern', 'West Point Route'}, {'Louisville & Nashville', 'West Point Route'}, {'Louisville & Nashville', 'Nashville, Chattanooga & St. Louis'}, {'Pennsylvania', 'Louisville & Nashville'}, *({CBQF[0], x} for x in CBQF[1:]), {'Colorado & Southern', 'Fort Worth & Denver City'}, {'New York Central', 'Southern'}, {'Southern', 'Norfolk & Western'}, {'Rio Grande', 'Western Pacific'}, {'Rock Island', 'Southern Pacific'}, {'Rock Island', 'Burlington-Rock Island'}, {'Pennsylvania', 'Norfolk & Western'}, {'Pennsylvania', 'Atlantic Coast Line'}, {'Erie', 'Pittsburgh & Lake Erie'}, {'New York Central', 'Pittsburgh & Lake Erie'}, {'Erie', 'Baltimore & Ohio'}, {'Reading', 'Jersey Central'}, {'Pennsylvania', 'Huntingdon & Broad Top Mountain'}, {'Pennsylvania', 'Monongahela Railway'}, {'Atlanta & St. Andrews Bay', 'Central of Georgia'}, {'Union Pacific', 'Southern Pacific'}, {'United Railways of Havana', 'Cuba Railroad'}, SPF, {'New York, New Haven & Hartford', 'Boston & Maine'}, {'Wabash', 'Union Pacific'}, {'Wabash', 'Pennsylvania'}, {'Maine Central', 'Boston & Maine'}, {'Pennsylvania', 'Delaware, Lackawanna & Western'})   # railways whose trains run through each other's pieces (UP - SP at Ogden, Brendan 2 Dec 2026)
 GENERIC = {'', 'local', 'mixed', 'motor train', 'train', 'motor', 'mixed train', 'gas-electric car', 'quebec central', 'dominion atlantic'}
 
@@ -266,7 +270,10 @@ def _spread(viz, extra):
     last = lambda L, t: L['stations'][t['stops'][-1][0]]['name']
     done = set()
     branch = lambda t: t['id'] in {a for a, _ in PUT_ON} or t.get('prev') in byid and byid[t['prev']][1].get('next') != t['id']      # a some-days piece off a train that runs on (42s Saturday)
-    for L, t in sorted(byid.values(), key=lambda Lt: branch(Lt[1])):
+    main = {a for a, _ in SPLIT_OFF} | {b for _, b in PUT_ON}
+    done |= {i for i in main if i in byid and not byid[i][1].get('next') and not byid[i][1].get('prev')}      # a train that only gives off or takes on cars keeps its own ends (V580)
+    putters = {a for a, _ in PUT_ON}
+    for L, t in sorted(byid.values(), key=lambda Lt: 2 * branch(Lt[1]) - (branch(Lt[1]) and Lt[1]['id'] in putters and Lt[1]['id'] in main)):
         if not (t.get('next') or t.get('prev')) or t['id'] in done: continue
         chain = [(L, t)]; seen = {t['id']}
         while chain[0][1].get('prev') in byid and chain[0][1]['prev'] not in seen: chain.insert(0, byid[chain[0][1]['prev']]); seen.add(chain[0][1]['id'])

@@ -1,0 +1,41 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=21 dir=down days="daily" kind=passenger
+#train col=c1 num=20 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,10.30a,6.35p
+6.0,"Centropolis, Mo.|SLSF_CENTROPOLIS_MO",0,E,10.45a,6.19p
+8.7,"Thirty-seventh Street, Mo.|SLSF_THIRTY_SEVENTH_STREET_MO",0,E,10.54a,6.11p
+15.2,"Dodson, Mo.|SLSF_DODSON_MO",0,E,11.05a,5.59p
+17.2,"Holmes, Mo.|SLSF_HOLMES_MO",0,E,11.08a,5.56p
+19.1,"Jeffreys, Mo.|SLSF_JEFFREYS_MO",0,E,11.12a,5.52p
+21.8,"Grandview, Mo.|SLSF_GRANDVIEW_MO",1,E,11.19a,5.47p
+27.3,"Belton, Mo.|SLSF_BELTON_MO",1,E,11.31a,5.35p
+31.9,"Harrelson, Mo.|SLSF_HARRELSON_MO",0,E,11.39a,5.26p
+35.8,"Peculiar, Mo.|SLSF_PECULIAR_MO",1,E,11.45a,5.19p
+44.4,"Harrisonville, Mo.|SLSF_HARRISONVILLE_MO",1,E,12.00p,5.04p
+50.9,"East Lynne, Mo.|SLSF_EAST_LYNNE_MO",0,E,12.17p,4.45p
+54.9,"Gunn City, Mo.|SLSF_GUNN_CITY_MO",0,E,12.24p,4.38p
+58.7,"Latour, Mo.|SLSF_LATOUR_MO",0,E,12.30p,4.33p
+64.4,"Quick City, Mo.|SLSF_QUICK_CITY_MO",0,E,12.38p,4.24p
+68.7,"Blairstown, Mo.|SLSF_BLAIRSTOWN_MO",0,E,12.46p,4.17p
+74.0,"Maurine, Mo.|SLSF_MAURINE_MO",0,E,12.55p,4.06p
+78.6,"Harvey, Mo.|SLSF_HARVEY_MO",0,E,1.02p,3.59p
+85.9,"Clinton, Mo.|SLSF_CLINTON_MO",1,E,ar 1.15p / lv 1.45p,ar 3.15p / lv 3.45p
+96.6,"Brownington, Mo.|SLSF_BROWNINGTON_MO",0,E,2.06p,2.54p
+99.9,"Deepwater, Mo.|SLSF_DEEPWATER_MO",0,E,2.14p,2.46p
+109.0,"Lowry City, Mo.|SLSF_LOWRY_CITY_MO",0,E,2.32p,2.32p
+116.9,"Osceola, Mo.|SLSF_OSCEOLA_MO",0,E,2.52p,2.15p
+121.3,"Vista, Mo.|SLSF_VISTA_MO",0,E,3.01p,1.59p
+128.1,"Gerster, Mo.|SLSF_GERSTER_MO",0,E,3.13p,1.49p
+133.8,"Weaubleau, Mo.|SLSF_WEAUBLEAU_MO",0,E,3.25p,1.39p
+140.0,"Flemington, Mo.|SLSF_FLEMINGTON_MO",0,E,3.38p,1.27p
+148.3,"Cliquot, Mo.|SLSF_CLIQUOT_MO",0,E,3.51p,1.13p
+155.1,"Bolivar, Mo.|SLSF_BOLIVAR_MO",1,E,4.08p,1.02p
+163.5,"Morrisville, Mo.|SLSF_MORRISVILLE_MO",0,E,4.23p,12.39p
+165.4,"Wishart, Mo.|SLSF_WISHART_MO",0,E,4.29p,12.35p
+170.4,"Graydon Springs, Mo.|SLSF_GRAYDON_SPRINGS_MO",0,E,4.37p,12.27p
+174.4,"Walnut Grove, Mo.|SLSF_WALNUT_GROVE_MO",0,E,4.47p,12.21p
+177.0,"Harold, Mo.|SLSF_HAROLD_MO",0,E,4.51p,12.15p
+179.4,"Pearl, Mo.|SLSF_PEARL_MO",0,E,4.55p,12.11p
+184.2,"Willard, Mo.|SLSF_WILLARD_MO",1,E,5.03p,12.04p
+200.0,"Springfield, Mo.|SLSF_SPRINGFIELD_MO",1,E,5.35p,11.35a

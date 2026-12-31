@@ -1,0 +1,34 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=875 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=876 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Chaffee, Mo.|SLSF_CHAFFEE_MO",1,E,9.05a,3.40p
+4.5,"Nash, Mo.|SLSF_NASH_MO",0,E,9.15a,3.25p
+7.0,"Blomeyer, Mo.|SLSF_BLOMEYER_MO",0,E,9.20a,3.20p
+11.5,"Delta, Mo.|SLSF_DELTA_MO",0,E,9.35a,3.10p
+16.2,"Arbor, Mo.|SLSF_ARBOR_MO",0,E,9.46a,2.50p
+18.5,"Green Cox, Mo.|SLSF_GREEN_COX_MO",0,E,9.51a,2.45p
+23.1,"Advance, Mo.|SLSF_ADVANCE_MO",0,E,10.08a,2.35p
+26.3,"Brownwood, Mo.|SLSF_BROWNWOOD_MO",0,E,10.15a,2.14p
+29.8,"Sturdivant, Mo.|SLSF_STURDIVANT_MO",0,E,10.23a,2.04p
+34.2,"Kinder, Mo.|SLSF_KINDER_MO",0,E,10.32a,1.54p
+35.8,"Idlewild, Mo.|SLSF_IDLEWILD_MO",0,E,10.37a,1.50p
+40.7,"Puxico, Mo.|SLSF_PUXICO_MO",0,E,10.57a,1.40p
+43.4,"Mingo, Mo.|SLSF_MINGO_MO",0,E,11.05a,1.22p
+47.8,"Dale, Mo.|SLSF_DALE_MO",0,E,11.15a,1.12p
+51.4,"Rombauer, Mo.|SLSF_ROMBAUER_MO",0,E,11.25a,1.05p
+60.5,"Poplar Bluff, Mo.|SLSF_POPLAR_BLUFF_MO",1,E,12.25p,12.25p
+68.0,"Harviell, Mo.|SLSF_HARVIELL_MO",0,E,12.55p,11.40a
+72.2,"Taft, Mo.|SLSF_TAFT_MO",0,E,1.08p,11.30a
+77.9,"Naylor, Mo.|SLSF_NAYLOR_MO",0,E,1.28p,11.15a
+85.2,"Sinsabaugh, Ark.|SLSF_SINSABAUGH_AR",0,E,1.48p,10.53a
+89.1,"Success, Ark.|SLSF_SUCCESS_AR",0,E,1.58p,10.45a
+93.5,"Datto, Ark.|SLSF_DATTO_AR",0,E,2.10p,10.30a
+96.0,"Reyno, Ark.|SLSF_REYNO_AR",0,E,2.20p,10.20a
+99.6,"Biggers, Ark.|SLSF_BIGGERS_AR",0,E,2.33p,10.10a
+110.0,"Pocahontas, Ark.|SLSF_POCAHONTAS_AR",1,E,3.40p,9.40a
+113.5,"Shannon, Ark.|SLSF_SHANNON_AR",0,E,3.50p,9.07a
+115.0,"Manson, Ark.|SLSF_MANSON_AR",0,E,3.56p,9.03a
+120.6,"Walport, Ark.|SLSF_WALPORT_AR",0,E,4.08p,8.51a
+123.5,"Walnut Ridge, Ark.|SLSF_WALNUT_RIDGE_AR",1,E,4.20p,8.45a
+125.1,"Hoxie, Ark.|SLSF_HOXIE_AR",1,E,4.35p,8.15a

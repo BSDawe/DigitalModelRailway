@@ -144,8 +144,8 @@ def extend(viz):
     return done
 
 # Stations whose earlier point was some hundred metres short of the building: lines that ended there are carried on (V540). Denver: the tracks behind Union Station; Salt Lake City: the Rio Grande depot, 300 South, on the Rio Grande's station track
-STATIONS = {'UP_DENVER_CO': [(-104.994913, 39.757822), (-104.9972, 39.7560), (-105.0005, 39.7535)], 'WP_SALT_LAKE_CITY_UT': [(-111.905513, 40.766894), (-111.90549, 40.76649), (-111.90545, 40.76397), (-111.905443, 40.762647)]}
-STATION_OWN = {'UP_DENVER_CO': 'union', 'WP_SALT_LAKE_CITY_UT': None}          # None: another line draws it (the Rio Grande's)
+STATIONS = {'ATSF_TULSA_OK': [(-95.984322, 36.161189), (-95.98455, 36.16000), (-95.98560, 36.15895), (-95.990954, 36.157001)], 'UP_DENVER_CO': [(-104.994913, 39.757822), (-104.9972, 39.7560), (-105.0005, 39.7535)], 'WP_SALT_LAKE_CITY_UT': [(-111.905513, 40.766894), (-111.90549, 40.76649), (-111.90545, 40.76397), (-111.905443, 40.762647)]}
+STATION_OWN = {'ATSF_TULSA_OK': 'atsf', 'UP_DENVER_CO': 'union', 'WP_SALT_LAKE_CITY_UT': None}          # None: another line draws it (the Rio Grande's)
 def stations(viz):
     done = []; drawn = set()
     for L in viz['lines']:

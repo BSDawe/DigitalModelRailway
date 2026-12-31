@@ -1,0 +1,55 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=705 dir=down days="daily" kind=passenger
+#train col=c1 num=704 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Monett, Mo.|SLSF_MONETT_MO",1,E,5.45a,11.40p
+7.4,"Purdy, Mo.|SLSF_PURDY_MO",0,E,5.59a,11.26p
+12.6,"Butterfield, Mo.|SLSF_BUTTERFIELD_MO",0,E,6.07a,
+18.4,"Exeter, Mo.|SLSF_EXETER_MO",0,E,6.18a,11.06p
+21.2,"Wayne, Mo.|SLSF_WAYNE_MO",0,E,6.22a,
+24.7,"Washburn, Mo.|SLSF_WASHBURN_MO",0,E,6.29a,10.57p
+30.6,"Seligman, Mo.|SLSF_SELIGMAN_MO",0,E,6.42a,10.45p
+37.5,"Garfield, Ark.|SLSF_GARFIELD_AR",0,E,6.53a,10.30p
+44.9,"Avoca, Ark.|SLSF_AVOCA_AR",0,E,7.05a,
+50.7,"Rogers, Ark.|SLSF_ROGERS_AR",1,E,7.22a,10.07p
+55.9,"Lowell, Ark.|SLSF_LOWELL_AR",1,E,7.29a,9.49p
+61.0,"Springdale, Ark.|SLSF_SPRINGDALE_AR",1,E,7.42a,9.42p
+65.5,"Johnsons, Ark.|SLSF_JOHNSONS_AR",0,E,7.48a,9.30p
+70.4,"Fayetteville, Ark.|SLSF_FAYETTEVILLE_AR",1,E,8.08a,9.22p
+72.3,"Fayette Junction, Ark.|SLSF_FAYETTE_JUNCTION_AR",0,E,8.11a,
+75.8,"Greenland, Ark.|SLSF_GREENLAND_AR",0,E,8.17a,9.01p
+80.9,"West Fork, Ark.|SLSF_WEST_FORK_AR",1,E,8.26a,8.53p
+83.8,"Woolsey, Ark.|SLSF_WOOLSEY_AR",0,E,8.30a,8.46p
+88.0,"Brentwood, Ark.|SLSF_BRENTWOOD_AR",1,E,8.37a,8.39p
+92.7,"Winslow, Ark.|SLSF_WINSLOW_AR",0,E,8.48a,8.31p
+98.9,"Schaberg, Ark.|SLSF_SCHABERG_AR",0,E,9.00a,8.12p
+104.0,"Chester, Ark.|SLSF_CHESTER_AR",0,E,9.12a,8.02p
+108.1,"Mountainburg, Ark.|SLSF_MOUNTAINBURG_AR",0,E,9.20a,7.51p
+119.0,"Rudy, Ark.|SLSF_RUDY_AR",0,E,9.36a,7.35p
+127.9,"Van Buren, Ark.|SLSF_VAN_BUREN_AR",1,E,9.50a,7.21p
+134.5,"Fort Smith, Ark.|SLSF_FORT_SMITH_AR",1,E,ar 10.10a / lv 10.30a,ar 6.40p / lv 7.00p
+142.3,"Cedars, Ark.|SLSF_CEDARS_AR",0,E,10.47a,6.15p
+145.1,"Bonanza, Ark.|SLSF_BONANZA_AR",0,E,10.52a,6.10p
+148.1,"Jenson, Ark.|SLSF_JENSON_AR",0,E,10.59a,6.04p
+150.4,"Rock Island, Okla.|SLSF_ROCK_ISLAND_OK",0,E,11.03a,6.00p
+155.4,"Cameron, Okla.|SLSF_CAMERON_OK",1,E,11.11a,5.52p
+163.4,"Poteau, Okla.|SLSF_POTEAU_OK",1,E,11.27a,5.40p
+171.9,"Wister, Okla.|SLSF_WISTER_OK",0,E,11.44a,5.23p
+187.6,"Leflore, Okla.|SLSF_LEFLORE_OK",0,E,12.05p,5.03p
+194.2,"Bengal, Okla.|SLSF_BENGAL_OK",0,E,12.15p,4.53p
+202.5,"Talihina, Okla.|SLSF_TALIHINA_OK",0,E,12.29p,4.38p
+209.1,"Albion, Okla.|SLSF_ALBION_OK",0,E,12.42p,4.26p
+214.5,"Kiamichi, Okla.|SLSF_KIAMICHI_OK",0,E,12.51p,4.17p
+220.2,"Tuskahoma, Okla.|SLSF_TUSKAHOMA_OK",0,E,12.59p,4.09p
+225.5,"Clayton, Okla.|SLSF_CLAYTON_OK",1,E,1.08p,3.59p
+233.2,"Stanley, Okla.|SLSF_STANLEY_OK",0,E,1.19p,3.49p
+241.2,"Dunbar, Okla.|SLSF_DUNBAR_OK",0,E,1.30p,3.38p
+249.7,"Kosoma, Okla.|SLSF_KOSOMA_OK",0,E,1.41p,3.27p
+252.5,"Moyers, Okla.|SLSF_MOYERS_OK",0,E,1.48p,3.22p
+260.7,"Antlers, Okla.|SLSF_ANTLERS_OK",0,E,2.00p,3.09p
+277.8,"Hugo, Okla.|SLSF_HUGO_OK",1,E,2.35p,2.43p
+282.8,"Grant, Okla.|SLSF_GRANT_OK",0,E,2.43p,2.25p
+287.9,"Arthur City, Tex.|SLSF_ARTHUR_CITY_TX",0,E,2.51p,2.18p
+292.1,"Powderly, Tex.|SLSF_POWDERLY_TX",0,E,2.57p,2.12p
+294.4,"Camp Maxey, Tex.|SLSF_CAMP_MAXEY_TX",0,E,3.01p,2.08p
+302.6,"Paris, Tex.|ATSF_PARIS_TX",1,E,3.15p,1.55p

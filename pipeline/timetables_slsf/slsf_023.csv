@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1241 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=1240 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Cuba, Mo.|SLSF_CUBA_MO",1,E,7.30a,1.15p
+8.5,"Steelville, Mo.|SLSF_STEELVILLE_MO",0,E,7.53a,12.30p
+16.4,"Keysville, Mo.|SLSF_KEYSVILLE_MO",0,E,8.20a,12.05p
+21.0,"Wesco, Mo.|SLSF_WESCO_MO",0,E,8.35a,11.50a
+24.4,"Cooks, Mo.|SLSF_COOKS_MO",0,E,8.50a,11.35a
+30.6,"Bangert, Mo.|SLSF_BANGERT_MO",0,E,9.10a,11.15a
+35.3,"Howes, Mo.|SLSF_HOWES_MO",0,E,9.25a,11.00a
+40.3,"Salem, Mo.|SLSF_SALEM_MO",1,E,10.00a,10.45a

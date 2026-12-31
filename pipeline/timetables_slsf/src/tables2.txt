@@ -1,0 +1,1080 @@
+# written by tools/slsf_gen/gen.py
+
+@table t11s T11 Blytheville - Leachville - Jonesboro
+@cols 899
+@days daily
+@start 11.10a
+@note motor 899
+@section A C
+0.0 | Blytheville | 11.10
+1.6 | Chickasawba | 11.20
+5.1 | Roads | 11.28
+7.9 | Dearman | -
+9.9 | Dell | 11.36
+11.8 | Shonyo | -
+13.4 | Roseland | -
+15.2 | Big Lake | 11.48
+18.4 | Manila | 11.56
+21.3 | Brown | -
+24.7 | Leachville | 12.10
+27.0 | Delfore | -
+30.6 | Monette | 12.23
+34.8 | Black Oak | 12.33
+36.9 | Poplar Ridge | -
+38.9 | Lake City | 12.43
+42.2 | Bowman | -
+43.4 | Pekin | -
+44.9 | Needham | -
+51.1 | Nettleton (Ark.) | 1.07
+54.9 | Jonesboro | 1.15
+
+@table t11n T11 Blytheville - Leachville - Jonesboro
+@cols 898
+@days daily
+@start 6.20a
+@note motor 898
+@section A C
+0.0 | Jonesboro | 6.20
+3.8 | Nettleton (Ark.) | 6.26
+10.0 | Needham | -
+11.5 | Pekin | -
+12.7 | Bowman | -
+16.0 | Lake City | 6.53
+18.0 | Poplar Ridge | -
+20.1 | Black Oak | 7.03
+24.3 | Monette | 7.13
+27.9 | Delfore | -
+30.2 | Leachville | 7.24
+33.6 | Brown | -
+36.5 | Manila | 7.39
+39.7 | Big Lake | 7.46
+41.5 | Roseland | -
+43.1 | Shonyo | -
+45.0 | Dell | 7.58
+47.0 | Dearman | -
+49.8 | Roads | 8.06
+53.3 | Chickasawba | 8.16
+54.9 | Blytheville | 8.30
+
+@table t12s T12 Oklahoma City - Lawton - Quanah
+@cols 403
+@days daily
+@start 12.50p
+@section A C
+0.0 | Oklahoma City | 12.50
+8.7 | Wheatland | 1.08
+13.4 | Mustang | 1.15
+22.2 | Tuttle | 1.30
+26.9 | Sooner | -
+32.0 | Amber | 1.43
+40.3 | Chickasha | 2.09
+46.4 | Norge | 2.19
+51.9 | Laverty | 2.28
+59.0 | Cement | 2.39
+64.5 | Cyril | 2.48
+70.1 | Fletcher | 2.57
+74.1 | Elgin | 3.04
+85.0 | Fort Sill | 3.24
+89.7 | Lawton | 3.48
+96.2 | Taupa | -
+103.5 | Cache | 4.10
+111.6 | Indiahoma | 4.21
+117.8 | Odetta | 4.29
+124.0 | Snyder | 4.45
+129.1 | Vickers | -
+135.6 | Headrick | 5.01
+142.3 | Hightower | -
+146.8 | Altus | 5.33
+155.0 | Olustee | 5.53
+162.2 | Creta | -
+168.9 | Eldorado | 6.19
+176.7 | Carnes | -
+183.8 | Quanah | 6.55
+
+@table t12n T12 Oklahoma City - Lawton - Quanah
+@cols 404
+@days daily
+@start 9.15a
+@section A C
+0.0 | Quanah | 9.15
+7.1 | Carnes | -
+14.9 | Eldorado | 9.58
+21.6 | Creta | -
+28.8 | Olustee | 10.25
+37.0 | Altus | 10.48
+41.5 | Hightower | -
+48.2 | Headrick | 11.12
+54.7 | Vickers | -
+59.8 | Snyder | 11.58
+66.0 | Odetta | 12.13
+72.2 | Indiahoma | 12.21
+80.3 | Cache | 12.33
+87.6 | Taupa | -
+94.1 | Lawton | 12.57
+98.8 | Fort Sill | 1.10
+109.7 | Elgin | 1.26
+113.7 | Fletcher | 1.33
+119.3 | Cyril | 1.44
+124.8 | Cement | 1.55
+131.9 | Laverty | 2.06
+137.4 | Norge | 2.19
+143.5 | Chickasha | 2.37
+151.8 | Amber | 2.54
+156.9 | Sooner | -
+161.6 | Tuttle | 3.14
+170.4 | Mustang | 3.31
+175.1 | Wheatland | 3.37
+183.8 | Oklahoma City | 4.00
+
+@table t13s T13 Fort Scott - Pittsburg - Joplin
+@cols 121
+@days daily
+@start 11.30a
+@section A C
+0.0 | Fort Scott | 11.30
+12.2 | Anna | 11.49
+18.5 | Farlington | 11.58
+25.9 | Girard | 12.12
+36.4 | Pittsburg | 12.34
+43.6 | Opolis | 12.45
+48.2 | Asbury | 12.52
+50.3 | Waco | 12.55
+55.4 | Carl Junction | 1.04
+58.4 | Thoms | -
+65.1 | Joplin | 1.30
+
+@table t13n T13 Fort Scott - Pittsburg - Joplin
+@cols 124
+@days daily
+@start 3.10p
+@section A C
+0.0 | Joplin | 3.10
+6.7 | Thoms | -
+9.7 | Carl Junction | 3.34
+14.8 | Waco | 3.40
+16.9 | Asbury | 3.43
+21.5 | Opolis | 3.49
+28.7 | Pittsburg | 4.09
+39.2 | Girard | 4.26
+46.6 | Farlington | 4.36
+52.9 | Anna | 4.45
+65.1 | Fort Scott | 5.00
+
+@table t16s T16 Tulsa - Denison - Dallas - Fort Worth
+@cols 507 509
+@days daily daily
+@start 11.00p 7.50a
+@name 507 The Black Gold
+@section A C
+0.0 | Tulsa | 11.00 7.50
+7.1 | Oakhurst | - 8.04
+9.0 | Bowden | - 8.08
+13.9 | Sapulpa | 11.18 8.14
+18.9 | Kiefer | - 8.25
+23.3 | Mounds | - 8.35
+32.8 | Beggs | - 8.54
+39.9 | Preston | - 9.03
+45.4 | Okmulgee | 12.03 9.17
+52.9 | Schulter | - 9.26
+58.8 | Henryetta | 12.18 9.33
+64.8 | Bryant | 12.34 9.48
+71.5 | Weleetka | 12.46 10.03
+81.1 | Wetumka | 12.58 10.17
+89.7 | Yeager | - 10.27
+96.4 | Holdenville | 1.14 10.35
+101.9 | Spaulding | - 10.48
+109.1 | Sasakwa | - 10.57
+115.8 | Francis | - 11.10
+119.2 | Oakman | - -
+120.7 | Fords | - 11.17
+125.0 | Ada | 2.18 11.30
+140.1 | Roff | 2.44 .
+156.1 | Mill Creek | 3.11 .
+168.9 | Ravia | 3.32 .
+179.8 | Madill | 3.54 .
+187.0 | Kingston | 4.11 .
+201.7 | Platter | - .
+212.9 | Denison | 5.07 .
+222.1 | Sherman (Texas) ar | 5.30 .
+222.1 | Sherman (Texas) lv | 5.40 .
+228.6 | Hilton | - .
+234.1 | Dorchester | - .
+241.2 | Gunter | - .
+244.4 | Marilee | - .
+250.0 | Celina | 6.16 .
+256.1 | Prosper | - .
+261.2 | Frisco | 6.33 .
+267.1 | Camey | - .
+271.2 | Hebron | - .
+276.9 | Carrollton | - .
+280.6 | Gribble | - .
+287.1 | Irving | - .
+295.9 | Dallas ar | 7.25 .
+295.9 | Dallas lv | 7.30 .
+310.0 | Fort Worth | 8.40 .
+
+@table t16n T16 Tulsa - Denison - Dallas - Fort Worth
+@cols 510 508
+@days daily daily
+@start 2.45p 9.35p
+@name 508 The Black Gold
+@section A C
+0.0 | Fort Worth | . 9.35
+14.1 | Dallas ar | . 10.45
+14.1 | Dallas lv | . 11.00
+22.9 | Irving | . -
+29.4 | Gribble | . -
+33.1 | Carrollton | . -
+38.8 | Hebron | . -
+42.9 | Camey | . -
+48.8 | Frisco | . 11.57
+53.9 | Prosper | . -
+60.0 | Celina | . 12.11
+65.6 | Marilee | . -
+68.8 | Gunter | . -
+75.9 | Dorchester | . -
+81.4 | Hilton | . -
+87.9 | Sherman (Texas) ar | . 12.50
+87.9 | Sherman (Texas) lv | . 12.55
+97.1 | Denison | . 1.23
+108.3 | Platter | . -
+123.0 | Kingston | . 2.08
+130.2 | Madill | . 2.28
+141.1 | Ravia | . 2.45
+153.9 | Mill Creek | . 3.11
+169.9 | Roff | . 3.36
+185.0 | Ada | 2.45 4.00
+189.3 | Fords | 2.53 -
+190.8 | Oakman | - -
+194.2 | Francis | 3.03 -
+200.9 | Sasakwa | 3.18 -
+208.1 | Spaulding | 3.26 -
+213.6 | Holdenville | 3.40 4.59
+220.3 | Yeager | 3.50 -
+228.9 | Wetumka | 4.04 5.19
+238.5 | Weleetka | 4.20 5.34
+245.2 | Bryant | 4.30 5.43
+251.2 | Henryetta | 4.45 5.55
+257.1 | Schulter | 4.53 -
+264.6 | Okmulgee | 5.10 6.19
+270.1 | Preston | 5.20 -
+277.2 | Beggs | 5.29 -
+286.7 | Mounds | 5.41 -
+291.1 | Kiefer | 5.50 -
+296.1 | Sapulpa | 6.00 7.00
+301.0 | Bowden | 6.08 -
+302.9 | Oakhurst | 6.11 -
+310.0 | Tulsa | 6.30 7.25
+
+@table t17s T17 Tulsa - Enid - Vernon
+@cols 609 609-m
+@days daily daily
+@start 7.35a 11.30a
+@note motor 609-m
+@section A C
+0.0 | Tulsa | 7.35 .
+1.7 | West Tulsa | 7.40 .
+4.7 | Price | - .
+9.7 | Fisher | - .
+18.3 | Keystone | 8.09 .
+24.8 | Mannford | 8.21 .
+31.5 | Terlton | 8.32 .
+35.2 | Norjen | - .
+37.7 | Hallett | 8.43 .
+39.3 | Greenup | - .
+45.3 | Casey | 8.54 .
+54.1 | Pawnee | 9.10 .
+61.6 | Lela | 9.22 .
+66.7 | Morrison | 9.30 .
+73.2 | Sumner | 9.40 .
+78.2 | Black Bear | 9.47 .
+84.9 | Perry | 10.00 .
+89.6 | Gansel | - .
+94.5 | Lucien | 10.16 .
+98.2 | Hayward | 10.22 .
+102.8 | Covington | 10.30 .
+110.1 | Fairmont | 10.41 .
+115.0 | Shea | - .
+121.0 | Enid | 11.00 11.30
+127.6 | Imo | . 11.43
+132.5 | Drummond | . 11.51
+142.0 | Ames | . 12.09
+153.5 | Okeene | . 12.28
+158.4 | Darrow | . 12.37
+164.8 | Southard | . 12.51
+168.7 | Carleton | . 1.05
+175.6 | Eagle City | . 1.20
+185.1 | Fay | . 1.37
+193.5 | Thomas | . 2.00
+203.7 | Custer City | . 2.19
+211.0 | Arapaho | . 2.30
+216.0 | Clinton | . 2.52
+225.4 | Bessie | . 3.10
+232.2 | Cordell | . 3.25
+242.8 | Rocky | . 3.45
+252.9 | Hobart | . 4.02
+258.7 | Babbs | . 4.12
+265.9 | Roosevelt | . 4.25
+269.8 | Cold Springs | . 4.34
+277.9 | Mountain Park | . 4.49
+280.8 | Snyder | . 5.08
+292.3 | Manitou | . 5.30
+300.7 | Frederick (Okla.) | . 5.50
+311.5 | Davidson | . 6.10
+318.4 | Kingola | . -
+326.3 | Vernon | . 6.40
+
+@table t17n T17 Tulsa - Enid - Vernon
+@cols 610 610-m
+@days daily daily
+@start 3.20p 8.00a
+@note motor 610-m
+@section A C
+0.0 | Vernon | . 8.00
+7.9 | Kingola | . -
+14.8 | Davidson | . 8.27
+25.6 | Frederick (Okla.) | . 8.48
+34.0 | Manitou | . 9.05
+45.5 | Snyder | . 9.30
+48.4 | Mountain Park | . 9.38
+56.5 | Cold Springs | . 9.51
+60.4 | Roosevelt | . 10.00
+67.6 | Babbs | . 10.12
+73.4 | Hobart | . 10.24
+83.5 | Rocky | . 10.42
+94.1 | Cordell | . 11.01
+100.9 | Bessie | . 11.13
+110.3 | Clinton | . 11.33
+115.3 | Arapaho | . 11.47
+122.6 | Custer City | . 12.02
+132.8 | Thomas | . 12.21
+141.2 | Fay | . 12.36
+150.7 | Eagle City | . 12.53
+157.6 | Carleton | . 1.05
+161.5 | Southard | . 1.14
+167.9 | Darrow | . 1.24
+172.8 | Okeene | . 1.35
+184.3 | Ames | . 1.54
+193.8 | Drummond | . 2.12
+198.7 | Imo | . 2.21
+205.3 | Enid | 3.20 2.40
+211.3 | Shea | - .
+216.2 | Fairmont | 3.38 .
+223.5 | Covington | 3.49 .
+228.1 | Hayward | 3.55 .
+231.8 | Lucien | 4.01 .
+236.7 | Gansel | - .
+241.4 | Perry | 4.14 .
+248.1 | Black Bear | 4.29 .
+253.1 | Sumner | 4.36 .
+259.6 | Morrison | 4.45 .
+264.7 | Lela | 4.52 .
+272.2 | Pawnee | 5.10 .
+281.0 | Casey | 5.24 .
+287.0 | Greenup | - .
+288.6 | Hallett | 5.36 .
+291.1 | Norjen | - .
+294.8 | Terlton | 5.47 .
+301.5 | Mannford | 5.59 .
+308.0 | Keystone | 6.09 .
+316.6 | Fisher | - .
+321.6 | Price | - .
+324.6 | West Tulsa | 6.37 .
+326.3 | Tulsa | 6.45 .
+
+@table t19s T19 Chaffee - Poplar Bluff - Hoxie
+@cols M875
+@days exSun
+@start 8.05a
+@section A C
+0.0 | Chaffee | 8.05
+4.5 | Nash | 8.15
+7.0 | Blomeyer | 8.20
+11.5 | Delta | 8.35
+16.2 | Arbor | 8.46
+18.5 | Green Cox | 8.51
+23.1 | Advance | 9.08
+26.3 | Brownwood | 9.15
+29.8 | Sturdivant | 9.23
+31.7 | Eaglette | -
+34.2 | Kinder | 9.32
+35.8 | Idlewild | 9.37
+40.7 | Puxico | 9.57
+43.4 | Mingo | 10.05
+44.8 | Cobb | -
+47.8 | Dale | 10.15
+51.4 | Rombauer | 10.25
+60.5 | Poplar Bluff | 11.25
+68.0 | Harviell | 11.55
+72.2 | Taft | 12.08
+74.4 | Parks | -
+77.9 | Naylor | 12.28
+80.8 | Riga | -
+82.5 | Torch | -
+85.2 | Sinsabaugh | 12.48
+89.1 | Success | 12.58
+93.5 | Datto | 1.10
+96.0 | Reyno | 1.20
+99.6 | Biggers | 1.33
+103.2 | Keller | -
+104.7 | Running Lake | -
+106.2 | Poluca | -
+110.0 | Pocahontas (Ark.) | 2.40
+113.5 | Shannon | 2.50
+115.0 | Manson | 2.56
+117.0 | Elnora | -
+120.6 | Walport | 3.08
+123.5 | Walnut Ridge | 3.20
+125.1 | Hoxie | 3.35
+
+@table t19n T19 Chaffee - Poplar Bluff - Hoxie
+@cols M876
+@days exSun
+@start 7.15a
+@section A C
+0.0 | Hoxie | 7.15
+1.6 | Walnut Ridge | 7.45
+4.5 | Walport | 7.51
+8.1 | Elnora | -
+10.1 | Manson | 8.03
+11.6 | Shannon | 8.07
+15.1 | Pocahontas (Ark.) | 8.40
+18.9 | Poluca | -
+20.4 | Running Lake | -
+21.9 | Keller | -
+25.5 | Biggers | 9.10
+29.1 | Reyno | 9.20
+31.6 | Datto | 9.30
+36.0 | Success | 9.45
+39.9 | Sinsabaugh | 9.53
+42.6 | Torch | -
+44.3 | Riga | -
+47.2 | Naylor | 10.15
+50.7 | Parks | -
+52.9 | Taft | 10.30
+57.1 | Harviell | 10.40
+64.6 | Poplar Bluff | 11.25
+73.7 | Rombauer | 12.05
+77.3 | Dale | 12.12
+80.3 | Cobb | -
+81.7 | Mingo | 12.22
+84.4 | Puxico | 12.40
+89.3 | Idlewild | 12.50
+90.9 | Kinder | 12.54
+93.4 | Eaglette | -
+95.3 | Sturdivant | 1.04
+98.8 | Brownwood | 1.14
+102.0 | Advance | 1.35
+106.6 | Green Cox | 1.45
+108.9 | Arbor | 1.50
+113.6 | Delta | 2.10
+118.1 | Blomeyer | 2.20
+120.6 | Nash | 2.25
+125.1 | Chaffee | 2.40
+
+@table t21s T21 Beaumont - Arkansas City - Enid
+@cols M637
+@days exSun
+@start 6.00a
+@section A C
+0.0 | Beaumont | 6.00
+6.8 | Burgess | 6.15
+12.9 | Latham | 6.35
+18.1 | Wingate | 6.45
+22.8 | Atlanta | 6.55
+30.3 | Wilmot | 7.10
+33.6 | Floral | 7.20
+42.4 | Winfield (Kan.) | 7.40
+49.1 | Tresham | 7.59
+56.6 | Arkansas City | 8.18
+62.3 | Erie | 8.40
+65.9 | Middleton | 8.47
+69.3 | Clifford | 8.54
+71.9 | Peckham | 8.59
+79.9 | Blackwell | 10.45
+86.1 | Retta | 11.00
+91.4 | Eddy | 11.12
+97.5 | Lamont | 11.30
+102.3 | Salt Fork | 11.45
+108.9 | Hunter | 11.59
+119.0 | Breckenridge | 12.23
+127.7 | Enid | 1.05
+
+@table t21n T21 Beaumont - Arkansas City - Enid
+@cols M630
+@days exSun
+@start 3.30a
+@section A C
+0.0 | Enid | 3.30
+8.7 | Breckenridge | 3.55
+18.8 | Hunter | 4.18
+25.4 | Salt Fork | 4.39
+30.2 | Lamont | 4.54
+36.3 | Eddy | 5.08
+41.6 | Retta | 5.20
+47.8 | Blackwell | 6.20
+55.8 | Peckham | 6.40
+58.4 | Clifford | 6.55
+61.8 | Middleton | 7.03
+65.4 | Erie | 7.10
+71.1 | Arkansas City | 7.35
+78.6 | Tresham | 7.59
+85.3 | Winfield (Kan.) | 8.15
+94.1 | Floral | 8.35
+97.4 | Wilmot | 8.42
+104.9 | Atlanta | 9.02
+109.6 | Wingate | 9.12
+114.8 | Latham | 9.26
+120.9 | Burgess | 9.39
+127.7 | Beaumont | 10.00
+
+@table t23s T23 Brooks Junction - Clarkton - Malden
+@cols 881
+@days daily
+@start 1.30p
+@note motor 881
+@section A C
+0.0 | Brooks Junction | 1.30
+3.6 | Vanduser | 1.38
+5.6 | Crowder | 1.43
+8.4 | Tanner | -
+10.4 | Salcedo | 1.52
+13.7 | Morehouse | 2.01
+20.0 | Canalou | 2.14
+23.0 | Charter Oak | 2.22
+24.6 | Claud | -
+27.4 | La Valle | 2.32
+29.9 | Maulsby | -
+32.8 | Parma | 2.44
+36.9 | Risco | 2.53
+39.9 | Tallipoosa | 3.00
+42.6 | Hartzell | -
+46.8 | Gideon | 3.16
+49.4 | Clarkton | 3.23
+53.2 | McGuires | 3.31
+54.2 | Providence | -
+57.4 | Malden | 3.43
+
+@table t23n T23 Brooks Junction - Clarkton - Malden
+@cols 882-c
+@days daily
+@start 8.34a
+@note motor 882-c
+@section A C
+0.0 | Malden | 8.34
+3.2 | Providence | -
+4.2 | McGuires | 8.42
+8.0 | Clarkton | 8.53
+10.6 | Gideon | 9.01
+14.8 | Hartzell | -
+17.5 | Tallipoosa | 9.15
+20.5 | Risco | 9.24
+24.6 | Parma | 9.35
+27.5 | Maulsby | -
+30.0 | La Valle | 9.45
+32.8 | Claud | -
+34.4 | Charter Oak | 9.55
+37.4 | Canalou | 10.03
+43.7 | Morehouse | 10.15
+47.0 | Salcedo | 10.21
+49.0 | Tanner | -
+51.8 | Crowder | 10.31
+53.8 | Vanduser | 10.36
+57.4 | Brooks Junction | 10.50
+
+@table t23bs T23b Malden - Clarkton - Gibson - Campbell
+@cols 881-b
+@days daily
+@start 3.43p
+@note motor 881-b
+@section A C
+0.0 | Malden | 3.43
+3.2 | Providence | -
+4.2 | McGuires | 4.00
+8.0 | Clarkton | 4.14
+11.9 | Gibson | 4.23
+16.2 | Campbell | 4.39
+
+@table t23bn T23b Malden - Clarkton - Gibson - Campbell
+@cols 882-b
+@days daily
+@start 7.39a
+@note motor 882-b
+@section A C
+0.0 | Campbell | 7.39
+4.3 | Gibson | 7.55
+8.2 | Clarkton | 8.03
+12.0 | McGuires | 8.17
+13.0 | Providence | -
+16.2 | Malden | 8.34
+
+@table t23cs T23c Campbell - Gibson - Kennett - Hayti
+@cols 881-c
+@days daily
+@start 4.39p
+@note motor 881-c
+@section A C
+0.0 | Campbell | 4.39
+4.3 | Gibson | 4.49
+6.9 | Holcomb | 4.55
+10.8 | Frisbee | 5.02
+12.1 | White Oak (Mo.) | 5.07
+14.3 | Ipley | -
+18.8 | Kennett ar | 5.20
+18.8 | Kennett lv | 5.28
+22.2 | Mackeys | -
+23.7 | Kirk | -
+25.1 | Yama | -
+27.3 | Bragg City | 5.47
+31.8 | Pascola | 5.57
+36.7 | Hayti | 6.10
+
+@table t23cn T23c Campbell - Gibson - Kennett - Hayti
+@cols 882
+@days daily
+@start 6.05a
+@note motor 882
+@section A C
+0.0 | Hayti | 6.05
+4.9 | Pascola | 6.15
+9.4 | Bragg City | 6.25
+11.6 | Yama | -
+13.0 | Kirk | -
+14.5 | Mackeys | -
+17.9 | Kennett ar | 6.42
+17.9 | Kennett lv | 6.51
+22.4 | Ipley | -
+24.6 | White Oak (Mo.) | 7.07
+25.9 | Frisbee | 7.10
+29.8 | Holcomb | 7.20
+32.4 | Gibson | 7.28
+36.7 | Campbell | 7.39
+
+@table t25s T25 Amory - Pensacola
+@cols 207
+@days daily
+@start 10.45p
+@section A C
+0.0 | Amory | 10.45
+11.8 | Aberdeen | 11.07
+19.6 | Hamilton | 11.22
+25.7 | Kolola Springs | 11.34
+37.0 | Columbus (Miss.) | 11.48
+49.6 | Forreston | 12.25
+58.1 | Pickensville | 12.39
+68.8 | Aliceville | 12.56
+77.7 | Ridge | 1.16
+83.6 | West Greene | 1.27
+88.8 | Mount Hebron | 1.35
+96.9 | Boligee | 1.48
+105.9 | Thornhill | 2.12
+109.4 | Forkland | 2.20
+120.1 | Demopolis | 2.49
+133.9 | Jefferson | 3.10
+138.2 | Linden | 3.24
+153.1 | Magnolia | 3.53
+162.9 | Kimbrough | 4.15
+175.3 | Coy | 4.41
+182.2 | Hybart | 4.59
+193.5 | Pryor | 5.18
+202.9 | Fountain | 5.38
+209.9 | West Monroeville | 5.54
+215.0 | Mexia | 6.08
+219.3 | Frisco City | 6.17
+223.7 | Megargel | -
+226.6 | Goodway | 6.28
+231.7 | Vocation | -
+235.7 | Huxford | 6.43
+241.4 | McCullough | 6.53
+248.6 | Freemanville | 7.05
+251.8 | Atmore | 7.10
+262.3 | Walnut Hill | 7.34
+269.6 | McKinnon | 7.47
+276.3 | Barrineau Park | 7.57
+283.5 | Muscogee | 8.08
+287.4 | North Pensacola | 8.15
+305.3 | Pensacola | 8.45
+
+@table t25n T25 Amory - Pensacola
+@cols 208
+@days daily
+@start 4.00p
+@section A C
+0.0 | Pensacola | 4.00
+17.9 | North Pensacola | 4.32
+21.8 | Muscogee | 4.39
+29.0 | Barrineau Park | 4.50
+35.7 | McKinnon | 5.00
+43.0 | Walnut Hill | 5.13
+53.5 | Atmore | 5.35
+56.7 | Freemanville | 5.41
+63.9 | McCullough | 5.54
+69.6 | Huxford | 6.05
+73.6 | Vocation | -
+78.7 | Goodway | 6.21
+81.6 | Megargel | -
+86.0 | Frisco City | 6.35
+90.3 | Mexia | 6.42
+95.4 | West Monroeville | 6.55
+102.4 | Fountain | 7.09
+111.8 | Pryor | 7.26
+123.1 | Hybart | 7.44
+130.0 | Coy | 8.00
+142.4 | Kimbrough | 8.25
+152.2 | Magnolia | 8.55
+167.1 | Linden | 9.15
+171.4 | Jefferson | 9.25
+185.2 | Demopolis | 9.44
+195.9 | Forkland | 10.06
+199.4 | Thornhill | 10.12
+208.4 | Boligee | 10.33
+216.5 | Mount Hebron | 10.47
+221.7 | West Greene | 10.56
+227.6 | Ridge | 11.05
+236.5 | Aliceville | 11.21
+247.2 | Pickensville | 11.39
+255.7 | Forreston | 11.51
+268.3 | Columbus (Miss.) | 12.16
+279.6 | Kolola Springs | 12.31
+285.7 | Hamilton | 12.42
+293.5 | Aberdeen | 12.57
+305.3 | Amory | 1.25
+
+@table t28s T28 Cuba - Salem
+@cols M1241
+@days exSun
+@start 6.30a
+@section A C
+0.0 | Cuba | 6.30
+8.5 | Steelville | 6.53
+16.4 | Keysville | 7.20
+19.5 | Crooked Creek | -
+21.0 | Wesco | 7.35
+24.4 | Cooks | 7.50
+30.6 | Bangert | 8.10
+35.3 | Howes | 8.25
+40.3 | Salem | 9.00
+
+@table t28n T28 Cuba - Salem
+@cols M1240
+@days exSun
+@start 9.45a
+@section A C
+0.0 | Salem | 9.45
+5.0 | Howes | 10.00
+9.7 | Bangert | 10.15
+15.9 | Cooks | 10.35
+19.3 | Wesco | 10.50
+20.8 | Crooked Creek | -
+23.9 | Keysville | 11.05
+31.8 | Steelville | 11.30
+40.3 | Cuba | 12.15
+
+@table t30s T30 Wilson Junction - Wilson
+@cols M849
+@days exSun
+@start 9.45a
+@section A C
+0.0 | Wilson Junction | 9.45
+2.0 | Lowden | 9.50
+4.9 | McFerrin | -
+12.6 | Shippen | 10.20
+13.0 | Keiser | 10.40
+17.6 | Marie | 11.00
+21.5 | Wilson | 11.55
+
+@table t31n T31 Marked Tree - Lepanto
+@cols M265
+@days Mon,Wed,Fri
+@start 9.20a
+@section A C
+0.0 | Marked Tree | 9.20
+2.3 | Tyronza Junction | 9.30
+11.2 | Lepanto | 10.05
+
+@table t31s T31 Marked Tree - Lepanto
+@cols M264
+@days Mon,Wed,Fri
+@start 10.15a
+@section A C
+0.0 | Lepanto | 10.15
+8.9 | Tyronza Junction | 10.55
+11.2 | Marked Tree | 11.05
+
+@table t32n T32 Enid - Avard
+@cols M631
+@days exSun
+@start 5.00a
+@section A C
+0.0 | Enid | 5.00
+9.7 | Carrier | 5.27
+17.9 | Goltry | 5.52
+24.4 | Helena | 6.16
+29.2 | McWillie | 6.31
+35.6 | Carmen | 6.55
+43.7 | Dacoma | 7.24
+50.0 | Hopeton | 7.40
+57.5 | Avard | 8.00
+
+@table t32s T32 Enid - Avard
+@cols M632
+@days exSun
+@start 9.00a
+@section A C
+0.0 | Avard | 9.00
+7.5 | Hopeton | 9.20
+13.8 | Dacoma | 9.35
+21.9 | Carmen | 9.59
+28.3 | McWillie | 10.25
+33.1 | Helena | 10.40
+39.6 | Goltry | 10.55
+47.8 | Carrier | 11.15
+57.5 | Enid | 11.59
+
+@table t34s T34 Kansas City - Clinton - Bolivar - Springfield
+@cols 21
+@days daily
+@start 9.30a
+@section A C
+0.0 | Kansas City | 9.30
+6.0 | Centropolis | 9.45
+8.7 | Thirty-seventh Street | 9.54
+15.2 | Dodson | 10.05
+17.2 | Holmes | 10.08
+19.1 | Jeffreys | 10.12
+21.8 | Grandview | 10.19
+27.3 | Belton | 10.31
+31.9 | Harrelson | 10.39
+35.8 | Peculiar | 10.45
+44.4 | Harrisonville | 11.00
+50.9 | East Lynne | 11.17
+54.9 | Gunn City | 11.24
+58.7 | Latour | 11.30
+64.4 | Quick City | 11.38
+68.7 | Blairstown | 11.46
+74.0 | Maurine | 11.55
+78.6 | Harvey | 12.02
+85.9 | Clinton (Mo.) ar | 12.15
+85.9 | Clinton (Mo.) lv | 12.45
+96.6 | Brownington | 1.06
+99.9 | Deepwater | 1.14
+105.8 | Chloe | -
+109.0 | Lowry City | 1.32
+116.9 | Osceola (Mo.) | 1.52
+121.3 | Vista | 2.01
+128.1 | Gerster | 2.13
+133.8 | Weaubleau | 2.25
+140.0 | Flemington | 2.38
+148.3 | Cliquot | 2.51
+155.1 | Bolivar | 3.08
+163.5 | Morrisville | 3.23
+165.4 | Wishart | 3.29
+170.4 | Graydon Springs | 3.37
+174.4 | Walnut Grove | 3.47
+177.0 | Harold | 3.51
+179.4 | Pearl | 3.55
+184.2 | Willard | 4.03
+195.2 | Springfield | 4.35
+
+@table t34n T34 Kansas City - Clinton - Bolivar - Springfield
+@cols 20
+@days daily
+@start 10.35a
+@section A C
+0.0 | Springfield | 10.35
+11.0 | Willard | 11.04
+15.8 | Pearl | 11.11
+18.2 | Harold | 11.15
+20.8 | Walnut Grove | 11.21
+24.8 | Graydon Springs | 11.27
+29.8 | Wishart | 11.35
+31.7 | Morrisville | 11.39
+40.1 | Bolivar | 12.02
+46.9 | Cliquot | 12.13
+55.2 | Flemington | 12.27
+61.4 | Weaubleau | 12.39
+67.1 | Gerster | 12.49
+73.9 | Vista | 12.59
+78.3 | Osceola (Mo.) | 1.15
+86.2 | Lowry City | 1.32
+89.4 | Chloe | -
+95.3 | Deepwater | 1.46
+98.6 | Brownington | 1.54
+109.3 | Clinton (Mo.) ar | 2.15
+109.3 | Clinton (Mo.) lv | 2.45
+116.6 | Harvey | 2.59
+121.2 | Maurine | 3.06
+126.5 | Blairstown | 3.17
+130.8 | Quick City | 3.24
+136.5 | Latour | 3.33
+140.3 | Gunn City | 3.38
+144.3 | East Lynne | 3.45
+150.8 | Harrisonville | 4.04
+159.4 | Peculiar | 4.19
+163.3 | Harrelson | 4.26
+167.9 | Belton | 4.35
+173.4 | Grandview | 4.47
+176.1 | Jeffreys | 4.52
+178.0 | Holmes | 4.56
+180.0 | Dodson | 4.59
+186.5 | Thirty-seventh Street | 5.11
+189.2 | Centropolis | 5.19
+195.2 | Kansas City | 5.35
+
+@table t35w T35 Hugo - Madill - Ardmore
+@cols 773
+@days daily
+@start 2.20p
+@note motor 773
+@section A C
+0.0 | Hugo | 2.20
+6.8 | Forney | 2.33
+11.3 | Soper | 2.42
+14.0 | Jasper (Okla.) | 2.48
+21.3 | Boswell | 3.05
+26.5 | Booth | 3.15
+31.6 | Bennington | 3.25
+38.0 | Bokchito | 3.37
+43.0 | Blue | 3.48
+45.5 | Pirtle | 3.53
+52.1 | Durant | 4.14
+57.6 | Kiersey | 4.26
+60.2 | Mead | 4.32
+64.9 | Lakeside | 4.42
+74.5 | Kingston | 5.04
+81.7 | Madill | 5.23
+83.1 | Oakland | 5.28
+90.0 | Simpson | 5.43
+93.3 | Frisco Junction | 5.50
+94.5 | Durwood | 5.53
+99.0 | Provence | 6.03
+105.9 | Ardmore | 6.20
+
+@table t35e T35 Hugo - Madill - Ardmore
+@cols 774
+@days daily
+@start 8.30a
+@note motor 774
+@section A C
+0.0 | Ardmore | 8.30
+6.9 | Provence | 8.44
+11.4 | Durwood | 8.53
+12.6 | Frisco Junction | 8.56
+15.9 | Simpson | 9.03
+22.8 | Oakland | 9.16
+24.2 | Madill | 9.25
+31.4 | Kingston | 9.40
+41.0 | Lakeside | 10.02
+45.7 | Mead | 10.14
+48.3 | Kiersey | 10.20
+53.8 | Durant | 10.30
+60.4 | Pirtle | 10.53
+62.9 | Blue | 10.58
+67.9 | Bokchito | 11.09
+74.3 | Bennington | 11.22
+79.4 | Booth | 11.31
+84.6 | Boswell | 11.42
+91.9 | Jasper (Okla.) | 11.55
+94.6 | Soper | 12.01
+99.1 | Forney | 12.10
+105.9 | Hugo | 12.25
+
+@table t36e T36 Hugo - Hope
+@cols 774-h
+@days daily
+@start 2.10p
+@note motor 774-h
+@section A C
+0.0 | Hugo | 2.10
+8.8 | Sawyer | 2.25
+15.6 | Fort Towson | 2.40
+19.4 | Swink | 2.49
+25.7 | Valliant | 3.05
+30.6 | Millerton | 3.15
+35.0 | Garvin | 3.24
+43.5 | Idabel | 3.38
+50.8 | Kulli | 3.56
+54.8 | Haworth | 4.04
+59.2 | Bokhoma | 4.13
+61.0 | America | -
+66.5 | Arkinda | 4.27
+72.6 | Foreman | 4.40
+76.1 | Pankov | -
+79.4 | Arden | 4.53
+88.5 | Ashdown | 5.15
+96.8 | Cole | -
+98.5 | Red Bluff | -
+100.7 | Orton | 5.38
+103.2 | Dave | -
+106.5 | McNab | 5.49
+112.4 | Powers | 6.01
+120.8 | Hope | 6.20
+
+@table t36w T36 Hugo - Hope
+@cols 773-h
+@days daily
+@start 8.10a
+@note motor 773-h
+@section A C
+0.0 | Hope | 8.10
+8.4 | Powers | 8.26
+14.3 | McNab | 8.37
+17.6 | Dave | -
+20.1 | Orton | 8.48
+22.3 | Red Bluff | -
+24.0 | Cole | -
+32.3 | Ashdown | 9.13
+41.4 | Arden | 9.29
+44.7 | Pankov | -
+48.2 | Foreman | 9.43
+54.3 | Arkinda | 9.55
+59.8 | America | -
+61.6 | Bokhoma | 10.08
+66.0 | Haworth | 10.17
+70.0 | Kulli | 10.25
+77.3 | Idabel | 10.44
+85.8 | Garvin | 11.00
+90.2 | Millerton | 11.10
+95.1 | Valliant | 11.24
+101.4 | Swink | 11.36
+105.2 | Fort Towson | 11.45
+112.0 | Sawyer | 11.59
+120.8 | Hugo | 12.20
+
+@table t60w T60 Quanah, Acme & Pacific: Quanah - Floydada
+@cols 1
+@days exSun
+@start 5.10a
+@section A C
+0.0 | Quanah | 5.10
+6.6 | Acme | 5.35
+17.1 | Lazare | 5.55
+20.9 | Sommer | 6.02
+27.2 | Baker | 6.15
+31.0 | Swearingen | 6.23
+37.7 | Jacobs | 6.35
+43.8 | Paducah | 6.50
+54.1 | Narcisso | 7.15
+70.1 | Russellville | 7.45
+80.8 | Roaring Springs | 8.10
+96.5 | Dougherty | 8.45
+111.2 | Floydada | 9.15
+
+@table t60e T60 Quanah, Acme & Pacific: Quanah - Floydada
+@cols 2
+@days exSun
+@start 10.15a
+@section A C
+0.0 | Floydada | 10.15
+14.7 | Dougherty | 10.43
+30.4 | Roaring Springs | 11.17
+41.1 | Russellville | 11.36
+57.1 | Narcisso | 12.07
+67.4 | Paducah | 12.29
+73.5 | Jacobs | 12.39
+80.2 | Swearingen | 12.51
+84.0 | Baker | 1.00
+90.3 | Sommer | 1.13
+94.1 | Lazare | 1.20
+104.6 | Acme | 1.40
+111.2 | Quanah | 2.00

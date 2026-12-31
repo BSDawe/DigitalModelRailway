@@ -12,11 +12,11 @@ mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
 4.7,"Winton Place (Cincinnati), Ohio|PRR_WINTON_PLACE_CINCINNATI_OH",0,E,5.50p,8.24a,,,,,7.19a,11.50p
 9.2,"Norwood (Cincinnati), Ohio|PRR_NORWOOD_CINCINNATI_OH",0,E,6.00p,8.15a,,,,,7.09a,11.59p
 29.9,"Hamilton, Ohio|PRR_HAMILTON_OH",1,E,6.25p,7.45a,,,,,6.40a,12.27a
-73.8,"Richmond, Ind.|PRR_RICHMOND_IN",1,E,ar 7.25p / lv 7.30p,ar 6.40a / lv 6.45a,,,1.30a,5.30a,5.40a,1.30a
+73.8,"Richmond, Ind.|PRR_RICHMOND_IN",1,E,ar 7.25p / lv 7.30p,ar 6.40a / lv 6.45a,,,,,ar 5.30a / lv 5.40a,1.30a
 98.3,"Winchester, Ind.|PRR_WINCHESTER_IN",0,E,f8.04p,6.07a,,,,,,
 117.0,"Portland, Ind.|PRR_PORTLAND_IN",0,E,f8.25p,5.45a,,,,,,
 144.5,"Decatur, Ind.|PRR_DECATUR_IN",0,E,f8.52p,5.15a,,,,,,
-165.8,"Fort Wayne, Ind.|WAB_FORT_WAYNE_IN",1,E,ar 9.25p / lv 9.35p,ar 4.35a / lv 4.40a,,,ar 3.53a / lv 4.30a,ar 2.23a / lv 2.27a,,
+165.8,"Fort Wayne, Ind.|WAB_FORT_WAYNE_IN",1,E,ar 9.25p / lv 9.35p,ar 4.35a / lv 4.40a,,,4.30a,2.23a,3.27a,3.53a
 194.0,"Kendallville, Ind.|PRR_KENDALLVILLE_IN",0,E,,,,,5.22a,1.33a,,
 201.1,"Rome City, Ind.|PRR_ROME_CITY_IN",0,E,,,,,5.37a,,,
 212.2,"La Grange, Ind.|PRR_LA_GRANGE_IN",0,E,,,,,5.55a,12.58a,,

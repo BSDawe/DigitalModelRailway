@@ -1,0 +1,49 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=117 dir=down days="daily" kind=passenger name="The Firefly"
+#train col=c1 num=118 dir=up days="daily" kind=passenger name="The Firefly"
+#train col=c2 num=111 dir=down days="daily" kind=passenger name="The Oklahoman"
+#train col=c3 num=112 dir=up days="daily" kind=passenger name="The Oklahoman"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,10.00a,8.45p,11.15p,8.40a
+3.2,"Rosedale, Kan.|SLSF_ROSEDALE_KS",0,E,,,11.21p,8.26a
+7.6,"Merriam, Kan.|SLSF_MERRIAM_KS",1,E,,,11.27p,8.16a
+13.1,"Lenexa, Kan.|SLSF_LENEXA_KS",1,E,,,11.33p,8.05a
+19.7,"Olathe, Kan.|SLSF_OLATHE_KS",1,E,,,11.43p,7.54a
+27.6,"Ocheltree, Kan.|SLSF_OCHELTREE_KS",0,E,,,11.51p,7.39a
+29.3,"Spring Hill, Kan.|SLSF_SPRING_HILL_KS",1,E,,,11.53p,7.36a
+35.4,"Hillsdale, Kan.|SLSF_HILLSDALE_KS",0,E,,,12.01a,7.26a
+42.2,"Paola, Kan.|SLSF_PAOLA_KS",1,E,10.55a,7.52p,12.20a,7.16a
+53.4,"Fontana, Kan.|SLSF_FONTANA_KS",0,E,,,12.38a,6.55a
+60.9,"La Cygne, Kan.|SLSF_LA_CYGNE_KS",0,E,11.16a,7.27p,12.48a,6.44a
+66.6,"Boicourt, Kan.|SLSF_BOICOURT_KS",0,E,,,12.55a,6.33a
+73.2,"Pleasanton, Kan.|SLSF_PLEASANTON_KS",0,E,11.31a,7.12p,1.10a,6.26a
+81.1,"Prescott, Kan.|SLSF_PRESCOTT_KS",1,E,,,1.18a,6.12a
+85.2,"Fulton, Kan.|SLSF_FULTON_KS",1,E,,,1.23a,6.02a
+91.0,"Hammond, Kan.|SLSF_HAMMOND_KS",0,E,,,1.29a,5.51a
+97.9,"Fort Scott, Kan.|SLSF_FORT_SCOTT_KS",1,E,ar 12.03p / lv 12.16p,ar 6.23p / lv 6.40p,ar 1.45a / lv 2.15a,ar 5.15a / lv 5.37a
+123.8,"Girard, Kan.|SLSF_GIRARD_KS",1,E,12.49p,5.53p,2.54a,4.29a
+128.9,"Beulah, Kan.|SLSF_BEULAH_KS",0,E,,,,4.12a
+135.3,"Cherokee, Kan.|SLSF_CHEROKEE_KS",0,E,,,3.17a,3.52a
+140.1,"Scammon, Kan.|SLSF_SCAMMON_KS",0,E,,,3.25a,3.44a
+147.5,"Columbus, Kan.|SLSF_COLUMBUS_KS",1,E,1.18p,5.26p,3.50a,3.36a
+158.4,"Baxter Springs, Kan.|SLSF_BAXTER_SPRINGS_KS",1,E,1.32p,5.09p,4.10a,3.14a
+164.7,"Quapaw, Okla.|SLSF_QUAPAW_OK",0,E,,,4.20a,3.05a
+171.9,"Miami, Okla.|SLSF_MIAMI_OK",1,E,1.48p,4.51p,4.28a,2.55a
+186.2,"Afton, Okla.|SLSF_AFTON_OK",0,E,2.10p,,5.35a,2.35a
+197.8,"Vinita, Okla.|SLSF_VINITA_OK",1,E,2.30p,4.18p,,
+235.8,"Claremore, Okla.|SLSF_CLAREMORE_OK",1,E,3.15p,3.33p,,
+261.7,"Tulsa, Okla.|ATSF_TULSA_OK",1,E,ar 4.00p / lv 7.25p,ar 1.15p / lv 3.01p,,
+275.6,"Sapulpa, Okla.|SLSF_SAPULPA_OK",1,E,7.46p,12.52p,,
+283.9,"Kellyville, Okla.|SLSF_KELLYVILLE_OK",0,E,,12.37p,,
+297.3,"Bristow, Okla.|SLSF_BRISTOW_OK",1,E,8.20p,12.16p,,
+304.8,"Depew, Okla.|SLSF_DEPEW_OK",0,E,,12.02p,,
+310.6,"Milfay, Okla.|SLSF_MILFAY_OK",0,E,,11.55a,,
+315.8,"Stroud, Okla.|SLSF_STROUD_OK",1,E,8.42p,11.48a,,
+323.5,"Davenport, Okla.|SLSF_DAVENPORT_OK",0,E,,11.27a,,
+332.2,"Chandler, Okla.|SLSF_CHANDLER_OK",1,E,9.03p,11.14a,,
+341.1,"Warwick, Okla.|SLSF_WARWICK_OK",0,E,,10.59a,,
+343.8,"Wellston, Okla.|SLSF_WELLSTON_OK",0,E,,10.55a,,
+353.0,"Luther, Okla.|SLSF_LUTHER_OK",0,E,,10.41a,,
+362.5,"Jones, Okla.|SLSF_JONES_OK",1,E,,10.25a,,
+369.0,"Spencer, Okla.|SLSF_SPENCER_OK",1,E,,10.14a,,
+378.9,"Oklahoma City, Okla.|RI_OKLAHOMA_CITY_UNION_STATION_OK",1,E,10.10p,10.00a,,

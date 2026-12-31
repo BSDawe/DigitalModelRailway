@@ -1,0 +1,116 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=105 dir=down days="daily" kind=passenger name="Kansas City-Florida Special"
+#train col=c1 num=106 dir=up days="daily" kind=passenger name="Kansas City-Florida Special"
+#train col=c2 num=108 dir=up days="daily" kind=passenger name="The Sunnyland"
+#train col=c3 num=107 dir=down days="daily" kind=passenger name="The Sunnyland"
+#train col=c4 num=107 dir=down days="daily" kind=passenger name="The Sunnyland"
+#train col=c5 num=108 dir=up days="daily" kind=passenger name="The Sunnyland"
+#train col=c6 num=223 dir=down days="daily" kind=passenger
+#train col=c7 num=224 dir=up days="daily" kind=passenger
+#train col=c8 num=103 dir=down days="daily" kind=passenger
+#train col=c9 num=104 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,9.25p,9.00a,,,,,,,,
+42.2,"Paola, Kan.|SLSF_PAOLA_KS",1,E,10.20p,8.02a,,,,,,,,
+97.9,"Fort Scott, Kan.|SLSF_FORT_SCOTT_KS",1,E,ar 11.25p / lv 11.35p,ar 6.40a / lv 6.50a,,,,,,,2.05a,6.10p
+108.4,"Garland, Kan.|SLSF_GARLAND_KS",0,E,,,,,,,,,2.21a,5.52p
+114.8,"Arcadia, Mo.|SLSF_ARCADIA_MO",0,E,,,,,,,,,2.33a,5.42p
+118.3,"Buck, Mo.|SLSF_BUCK_MO",0,E,,,,,,,,,2.37a,5.32p
+123.4,"Liberal, Mo.|SLSF_LIBERAL_MO",1,E,,,,,,,,,2.50a,5.26p
+131.0,"Iantha, Mo.|SLSF_IANTHA_MO",0,E,,,,,,,,,3.02a,5.16p
+138.0,"Lamar, Mo.|SLSF_LAMAR_MO",1,E,12.28a,5.50a,,,,,,,3.19a,5.06p
+143.7,"Kenoma, Mo.|SLSF_KENOMA_MO",0,E,,,,,,,,,3.27a,4.56p
+150.2,"Golden City, Mo.|SLSF_GOLDEN_CITY_MO",0,E,,,,,,,,,3.40a,4.47p
+157.9,"Lockwood, Mo.|SLSF_LOCKWOOD_MO",0,E,,,,,,,,,3.55a,4.36p
+165.5,"Greenfield, Mo.|SLSF_GREENFIELD_MO",0,E,,,,,,,,,4.10a,4.24p
+169.9,"Pilgrim, Mo.|SLSF_PILGRIM_MO",0,E,,,,,,,,,4.17a,4.14p
+175.2,"Everton, Mo.|SLSF_EVERTON_MO",0,E,,,,,,,,,4.27a,4.07p
+178.2,"Hill, Mo.|SLSF_HILL_MO",0,E,,,,,,,,,4.31a,4.01p
+182.6,"Ash Grove, Mo.|SLSF_ASH_GROVE_MO",0,E,,,,,,,,,4.54a,3.55p
+189.0,"Bois d'Arc, Mo.|SLSF_BOIS_DARC_MO",0,E,,,,,,,,,5.05a,3.44p
+193.8,"Elwood, Mo.|SLSF_ELWOOD_MO",0,E,,,,,,,,,5.13a,3.37p
+197.6,"Nichols, Mo.|SLSF_NICHOLS_MO",0,E,,,,,,,,,5.20a,3.32p
+201.3,"Springfield, Mo.|SLSF_SPRINGFIELD_MO",1,E,ar 1.50a / lv 2.15a,ar 4.05a / lv 4.30a,,,8.00a,6.55p,,,5.35a,3.25p
+211.0,"Turner, Mo.|SLSF_TURNER_MO",0,E,,,,,8.18a,6.34p,,,,
+218.4,"Rogersville, Mo.|SLSF_ROGERSVILLE_MO",1,E,,,,,8.30a,6.24p,,,,
+225.9,"Fordland, Mo.|SLSF_FORDLAND_MO",0,E,,,,,8.41a,6.12p,,,,
+230.9,"Diggins, Mo.|SLSF_DIGGINS_MO",0,E,,,,,8.49a,6.03p,,,,
+236.0,"Seymour, Mo.|SLSF_SEYMOUR_MO",1,E,,,,,9.00a,5.54p,,,,
+248.3,"Mansfield, Mo.|SLSF_MANSFIELD_MO",0,E,3.24a,2.37a,,,9.27a,5.31p,,,,
+254.6,"Macomb, Mo.|SLSF_MACOMB_MO",0,E,,,,,9.37a,5.16p,,,,
+259.6,"Norwood, Mo.|SLSF_NORWOOD_MO",0,E,,,,,9.46a,5.07p,,,,
+268.9,"Mountain Grove, Mo.|SLSF_MOUNTAIN_GROVE_MO",1,E,3.59a,1.59a,,,10.05a,4.47p,,,,
+273.0,"Dunn, Mo.|SLSF_DUNN_MO",0,E,,,,,10.11a,4.39p,,,,
+278.5,"Cabool, Mo.|SLSF_CABOOL_MO",0,E,4.13a,1.45a,,,10.25a,4.30p,,,,
+292.7,"Willow Springs, Mo.|SLSF_WILLOW_SPRINGS_MO",0,E,4.40a,1.22a,,,10.55a,4.00p,,,,
+297.7,"Burnham, Mo.|SLSF_BURNHAM_MO",0,E,,,,,11.05a,3.46p,,,,
+302.8,"Pomona, Mo.|SLSF_POMONA_MO",0,E,,,,,11.14a,3.36p,,,,
+305.5,"Olden, Mo.|SLSF_OLDEN_MO",0,E,,,,,11.20a,3.30p,,,,
+313.8,"West Plains, Mo.|SLSF_WEST_PLAINS_MO",1,E,5.20a,12.43a,,,11.40a,3.09p,,,,
+324.7,"Brandsville, Mo.|SLSF_BRANDSVILLE_MO",0,E,,,,,11.56a,2.53p,,,,
+330.2,"Koshkonong, Mo.|SLSF_KOSHKONONG_MO",0,E,,,,,12.06p,2.44p,,,,
+339.3,"Thayer, Mo.|SLSF_THAYER_MO",0,E,6.12a,12.05a,,,12.45p,2.25p,,,,
+341.8,"Mammoth Spring, Ark.|SLSF_MAMMOTH_SPRING_AR",0,E,,,,,12.50p,1.55p,,,,
+357.8,"Hardy, Ark.|SLSF_HARDY_AR",0,E,,,,,1.13p,1.32p,,,,
+367.9,"Williford, Ark.|SLSF_WILLIFORD_AR",0,E,,,,,1.29p,1.08p,,,,
+374.7,"Ravenden, Ark.|SLSF_RAVENDEN_AR",0,E,,,,,1.40p,12.56p,,,,
+380.2,"Imboden, Ark.|SLSF_IMBODEN_AR",0,E,,,,,1.50p,12.45p,,,,
+389.4,"Black Rock, Ark.|SLSF_BLACK_ROCK_AR",0,E,,,,,2.06p,12.28p,,,,
+391.7,"Portia, Ark.|SLSF_PORTIA_AR",0,E,,,,,2.12p,12.20p,,,,
+397.5,"Hoxie, Ark.|SLSF_HOXIE_AR",1,E,7.46a,10.35p,,,2.35p,12.10p,,,,
+405.6,"Sedgwick, Ark.|SLSF_SEDGWICK_AR",0,E,,,,,2.48p,11.46a,,,,
+411.6,"Bono, Ark.|SLSF_BONO_AR",0,E,,,,,2.57p,11.35a,,,,
+419.5,"Jonesboro, Ark.|SLSF_JONESBORO_AR",1,E,8.23a,9.56p,,,3.20p,11.22a,,,,
+423.2,"Nettleton, Ark.|SLSF_NETTLETON_AR",0,E,,,,,3.28p,11.06a,,,,
+430.2,"Bay, Ark.|SLSF_BAY_AR",0,E,,,,,3.40p,10.55a,,,,
+436.1,"Truman, Ark.|SLSF_TRUMAN_AR",0,E,,,,,3.52p,10.43a,,,,
+446.9,"Marked Tree, Ark.|SLSF_MARKED_TREE_AR",1,E,,,,,4.16p,10.22a,,,,
+451.5,"Tyronza, Ark.|SLSF_TYRONZA_AR",0,E,,,,,4.25p,10.10a,,,,
+458.4,"Gilmore, Ark.|SLSF_GILMORE_AR",0,E,,,,,4.37p,9.56a,,,,
+461.8,"Turrell, Ark.|SLSF_TURRELL_AR",0,E,,,,,4.46p,9.50a,,,,
+466.1,"Clarkdale, Ark.|SLSF_CLARKDALE_AR",0,E,,,,,4.55p,9.41a,,,,
+473.1,"Marion, Ark.|SLSF_MARION_AR",1,E,,,,,5.08p,9.29a,,,,
+483.9,"Memphis, Tenn.|IC_MEMPHIS_CENTRAL_STATION_TN",1,E,ar 9.55a / lv 10.25a,ar 7.50p / lv 8.20p,7.40a,11.40p,5.40p,9.05a,7.10p,10.55a,,
+492.7,"Forsythe, Tenn.|SLSF_FORSYTHE_TN",0,E,,,,,,,7.38p,10.21a,,
+496.9,"Capleville, Tenn.|SLSF_CAPLEVILLE_TN",0,E,,,,,,,7.45p,10.14a,,
+502.2,"Olive Branch, Miss.|SLSF_OLIVE_BRANCH_MS",1,E,,,,,,,7.56p,10.06a,,
+506.9,"Miller, Miss.|SLSF_MILLER_MS",0,E,,,,,,,8.05p,9.58a,,
+512.4,"Byhalia, Miss.|SLSF_BYHALIA_MS",0,E,,,,,,,8.14p,9.51a,,
+520.1,"Red Banks, Miss.|SLSF_RED_BANKS_MS",0,E,,,,,,,8.28p,9.38a,,
+529.2,"Holly Springs, Miss.|SLSF_HOLLY_SPRINGS_MS",1,E,11.31a,6.36p,6.31a,12.53a,,,8.45p,9.24a,,
+535.7,"Waites, Miss.|SLSF_WAITES_MS",0,E,,,,,,,8.55p,9.12a,,
+542.1,"Pott's Camp, Miss.|SLSF_POTTS_CAMP_MS",0,E,,,,,,,9.06p,9.03a,,
+549.3,"Hickory Flat, Miss.|SLSF_HICKORY_FLAT_MS",0,E,,,,,,,9.17p,8.52a,,
+555.7,"Myrtle, Miss.|SLSF_MYRTLE_MS",0,E,,,,,,,9.27p,8.43a,,
+563.5,"New Albany, Miss.|SLSF_NEW_ALBANY_MS",1,E,12.20p,5.53p,5.45a,1.47a,,,9.50p,8.31a,,
+569.2,"Wallerville, Miss.|SLSF_WALLERVILLE_MS",0,E,,,,,,,9.59p,8.14a,,
+574.8,"Blue Springs, Miss.|SLSF_BLUE_SPRINGS_MS",0,E,,,,,,,10.07p,8.06a,,
+578.4,"Sherman, Miss.|SLSF_SHERMAN_MS",0,E,,,,,,,10.13p,8.00a,,
+582.8,"Belden, Miss.|SLSF_BELDEN_MS",0,E,,,,,,,10.19p,7.54a,,
+589.3,"Tupelo, Miss.|GMO_TUPELO_MS",1,E,1.01p,5.15p,4.56a,2.35a,,,10.35p,7.45a,,
+593.1,"Plantersville, Miss.|SLSF_PLANTERSVILLE_MS",0,E,,,,,,,10.42p,7.30a,,
+601.4,"Nettleton, Miss.|SLSF_NETTLETON_MS",0,E,,,,,,,10.52p,7.20a,,
+612.3,"Amory, Miss.|SLSF_AMORY_MS",1,E,ar 1.26p / lv 1.36p,ar 4.30p / lv 4.40p,ar 3.55a / lv 4.15a,ar 3.05a / lv 3.20a,,,11.10p,7.05a,,
+621.6,"Quincy, Miss.|SLSF_QUINCY_MS",0,E,,,3.35a,3.35a,,,,,,
+625.7,"Greenwood Springs, Miss.|SLSF_GREENWOOD_SPRINGS_MS",0,E,,,3.23a,3.41a,,,,,,
+629.9,"Gatman, Ala.|SLSF_GATMAN_AL",0,E,,,3.15a,3.49a,,,,,,
+635.9,"Sulligent, Ala.|SLSF_SULLIGENT_AL",0,E,2.05p,3.59p,3.03a,3.58a,,,,,,
+639.2,"Crews, Ala.|SLSF_CREWS_AL",0,E,,,2.49a,4.12a,,,,,,
+642.9,"Beaverton, Ala.|SLSF_BEAVERTON_AL",0,E,,,2.42a,4.20a,,,,,,
+649.5,"Guin, Ala.|SLSF_GUIN_AL",0,E,,,2.30a,4.35a,,,,,,
+656.5,"Winfield, Ala.|SLSF_WINFIELD_AL",1,E,2.33p,3.34p,2.15a,4.51a,,,,,,
+664.0,"Bazemore, Ala.|SLSF_BAZEMORE_AL",0,E,,,1.55a,5.07a,,,,,,
+669.9,"Eldridge, Ala.|SLSF_ELDRIDGE_AL",0,E,,,1.47a,5.19a,,,,,,
+675.9,"Carbon Hill, Ala.|SLSF_CARBON_HILL_AL",0,E,3.05p,3.05p,1.35a,5.33a,,,,,,
+679.1,"Pocahontas, Ala.|SLSF_POCAHONTAS_AL",0,E,,,1.25a,5.38a,,,,,,
+683.9,"Townley, Ala.|SLSF_TOWNLEY_AL",0,E,,,1.18a,5.47a,,,,,,
+694.9,"Jasper, Ala.|SLSF_JASPER_AL",1,E,3.35p,2.26p,12.49a,6.12a,,,,,,
+702.6,"Cordova, Ala.|SLSF_CORDOVA_AL",1,E,,,12.35a,6.28a,,,,,,
+708.6,"Dora, Ala.|SLSF_DORA_AL",0,E,,,12.25a,6.42a,,,,,,
+713.6,"Quinton, Ala.|SLSF_QUINTON_AL",0,E,,,12.14a,6.53a,,,,,,
+716.0,"Palos, Ala.|SLSF_PALOS_AL",0,E,,,12.07a,7.00a,,,,,,
+716.9,"Maben, Ala.|SLSF_MABEN_AL",0,E,,,12.02a,7.03a,,,,,,
+718.4,"Lindbergh, Ala.|SLSF_LINDBERGH_AL",0,E,,,11.59p,7.08a,,,,,,
+723.2,"Adamsville, Ala.|SLSF_ADAMSVILLE_AL",1,E,,,11.49p,7.21a,,,,,,
+730.4,"Pratt City, Ala.|SLSF_PRATT_CITY_AL",0,E,,,,7.37a,,,,,,
+737.0,"Birmingham, Ala.|SOU_BIRMINGHAM_AL",1,E,5.05p,1.10p,11.15p,8.00a,,,,,,

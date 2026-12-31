@@ -1,0 +1,22 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=609 dir=down days="daily" kind=passenger
+#train col=c1 num=610 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Tulsa, Okla.|ATSF_TULSA_OK",1,E,8.35a,7.45p
+1.7,"West Tulsa, Okla.|SLSF_WEST_TULSA_OK",0,E,8.40a,7.37p
+18.3,"Keystone, Okla.|SLSF_KEYSTONE_OK",0,E,9.09a,7.09p
+24.8,"Mannford, Okla.|SLSF_MANNFORD_OK",1,E,9.21a,6.59p
+31.5,"Terlton, Okla.|SLSF_TERLTON_OK",0,E,9.32a,6.47p
+37.7,"Hallett, Okla.|SLSF_HALLETT_OK",0,E,9.43a,6.36p
+45.3,"Casey, Okla.|SLSF_CASEY_OK",0,E,9.54a,6.24p
+54.1,"Pawnee, Okla.|SLSF_PAWNEE_OK",0,E,10.10a,6.10p
+61.6,"Lela, Okla.|SLSF_LELA_OK",0,E,10.22a,5.52p
+66.7,"Morrison, Okla.|SLSF_MORRISON_OK",0,E,10.30a,5.45p
+73.2,"Sumner, Okla.|SLSF_SUMNER_OK",0,E,10.40a,5.36p
+78.2,"Black Bear, Okla.|SLSF_BLACK_BEAR_OK",0,E,10.47a,5.29p
+84.9,"Perry, Okla.|SLSF_PERRY_OK",1,E,11.00a,5.14p
+94.5,"Lucien, Okla.|SLSF_LUCIEN_OK",0,E,11.16a,5.01p
+98.2,"Hayward, Okla.|SLSF_HAYWARD_OK",0,E,11.22a,4.55p
+102.8,"Covington, Okla.|SLSF_COVINGTON_OK",0,E,11.30a,4.49p
+110.1,"Fairmont, Okla.|SLSF_FAIRMONT_OK",0,E,11.41a,4.38p
+121.0,"Enid, Okla.|SLSF_ENID_OK",1,E,12.00p,4.20p

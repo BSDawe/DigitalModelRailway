@@ -1,0 +1,23 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=774 dir=down days="daily" kind=motor
+#train col=c1 num=773 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Hugo, Okla.|SLSF_HUGO_OK",1,E,3.10p,1.20p
+8.8,"Sawyer, Okla.|SLSF_SAWYER_OK",0,E,3.25p,12.59p
+15.6,"Fort Towson, Okla.|SLSF_FORT_TOWSON_OK",0,E,3.40p,12.45p
+19.4,"Swink, Okla.|SLSF_SWINK_OK",0,E,3.49p,12.36p
+25.7,"Valliant, Okla.|SLSF_VALLIANT_OK",0,E,4.05p,12.24p
+30.6,"Millerton, Okla.|SLSF_MILLERTON_OK",0,E,4.15p,12.10p
+35.0,"Garvin, Okla.|SLSF_GARVIN_OK",0,E,4.24p,12.00p
+43.5,"Idabel, Okla.|SLSF_IDABEL_OK",1,E,4.38p,11.44a
+50.8,"Kulli, Okla.|SLSF_KULLI_OK",0,E,4.56p,11.25a
+54.8,"Haworth, Okla.|SLSF_HAWORTH_OK",0,E,5.04p,11.17a
+59.2,"Bokhoma, Okla.|SLSF_BOKHOMA_OK",0,E,5.13p,11.08a
+66.5,"Arkinda, Ark.|SLSF_ARKINDA_AR",0,E,5.27p,10.55a
+72.6,"Foreman, Ark.|SLSF_FOREMAN_AR",0,E,5.40p,10.43a
+79.4,"Arden, Ark.|SLSF_ARDEN_AR",0,E,5.53p,10.29a
+88.5,"Ashdown, Ark.|SLSF_ASHDOWN_AR",1,E,6.15p,10.13a
+100.7,"Orton, Ark.|SLSF_ORTON_AR",0,E,6.38p,9.48a
+106.5,"McNab, Ark.|SLSF_MCNAB_AR",0,E,6.49p,9.37a
+112.4,"Powers, Ark.|SLSF_POWERS_AR",0,E,7.01p,9.26a
+120.8,"Hope, Ark.|SLSF_HOPE_AR",1,E,7.20p,9.10a

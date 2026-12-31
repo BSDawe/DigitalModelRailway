@@ -1,0 +1,5476 @@
+{
+"lines": [
+{
+"key": "slsf_001",
+"road": "slsf",
+"ends": [
+"Kansas City",
+"Birmingham"
+],
+"src": [
+"t03",
+"t03b"
+],
+"n": 10
+},
+{
+"key": "slsf_002",
+"road": "slsf",
+"ends": [
+"St. Louis",
+"Oklahoma City"
+],
+"src": [
+"t01"
+],
+"n": 8
+},
+{
+"key": "slsf_003",
+"road": "slsf",
+"ends": [
+"Monett",
+"Paris"
+],
+"src": [
+"t05"
+],
+"n": 2
+},
+{
+"key": "slsf_004",
+"road": "slsf",
+"ends": [
+"Kansas City",
+"Oklahoma City"
+],
+"src": [
+"t09"
+],
+"n": 4
+},
+{
+"key": "slsf_005",
+"road": "slsf",
+"ends": [
+"St. Louis",
+"Memphis"
+],
+"src": [
+"t04"
+],
+"n": 4
+},
+{
+"key": "slsf_006",
+"road": "slsf",
+"ends": [
+"Tulsa",
+"Fort Worth"
+],
+"src": [
+"t16"
+],
+"n": 4
+},
+{
+"key": "slsf_007",
+"road": "slsf",
+"ends": [
+"Chaffee",
+"Hoxie"
+],
+"src": [
+"t19"
+],
+"n": 2
+},
+{
+"key": "slsf_008",
+"road": "slsf",
+"ends": [
+"Amory",
+"Pensacola"
+],
+"src": [
+"t25"
+],
+"n": 2
+},
+{
+"key": "slsf_009",
+"road": "slsf",
+"ends": [
+"Kansas City",
+"Springfield"
+],
+"src": [
+"t34"
+],
+"n": 2
+},
+{
+"key": "slsf_010",
+"road": "slsf",
+"ends": [
+"Monett",
+"Wichita"
+],
+"src": [
+"t08"
+],
+"n": 2
+},
+{
+"key": "slsf_011",
+"road": "slsf",
+"ends": [
+"Oklahoma City",
+"Quanah"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "slsf_012",
+"road": "slsf",
+"ends": [
+"Enid",
+"Vernon"
+],
+"src": [
+"t17"
+],
+"n": 2
+},
+{
+"key": "slsf_013",
+"road": "slsf",
+"ends": [
+"Tulsa",
+"Enid"
+],
+"src": [
+"t17"
+],
+"n": 2
+},
+{
+"key": "slsf_014",
+"road": "slsf",
+"ends": [
+"Hugo",
+"Hope"
+],
+"src": [
+"t36"
+],
+"n": 2
+},
+{
+"key": "slsf_015",
+"road": "slsf",
+"ends": [
+"Beaumont",
+"Enid"
+],
+"src": [
+"t21"
+],
+"n": 2
+},
+{
+"key": "slsf_016",
+"road": "slsf",
+"ends": [
+"Hugo",
+"Ardmore"
+],
+"src": [
+"t35"
+],
+"n": 2
+},
+{
+"key": "slsf_017",
+"road": "slsf",
+"ends": [
+"Blytheville",
+"Jonesboro"
+],
+"src": [
+"t11"
+],
+"n": 2
+},
+{
+"key": "slsf_018",
+"road": "slsf",
+"ends": [
+"Brooks Junction",
+"Malden"
+],
+"src": [
+"t23"
+],
+"n": 2
+},
+{
+"key": "slsf_019",
+"road": "slsf",
+"ends": [
+"Wichita",
+"Ellsworth"
+],
+"src": [
+"t08"
+],
+"n": 2
+},
+{
+"key": "slsf_020",
+"road": "slsf",
+"ends": [
+"Campbell",
+"Hayti"
+],
+"src": [
+"t23c"
+],
+"n": 2
+},
+{
+"key": "slsf_021",
+"road": "qap",
+"ends": [
+"Quanah",
+"Floydada"
+],
+"src": [
+"t60"
+],
+"n": 2
+},
+{
+"key": "slsf_022",
+"road": "slsf",
+"ends": [
+"Fort Scott",
+"Joplin"
+],
+"src": [
+"t13"
+],
+"n": 2
+},
+{
+"key": "slsf_023",
+"road": "slsf",
+"ends": [
+"Cuba",
+"Salem"
+],
+"src": [
+"t28"
+],
+"n": 2
+},
+{
+"key": "slsf_024",
+"road": "slsf",
+"ends": [
+"Enid",
+"Avard"
+],
+"src": [
+"t32"
+],
+"n": 2
+},
+{
+"key": "slsf_025",
+"road": "slsf",
+"ends": [
+"Wilson Junction",
+"Wilson"
+],
+"src": [
+"t30"
+],
+"n": 1
+},
+{
+"key": "slsf_026",
+"road": "slsf",
+"ends": [
+"Malden",
+"Campbell"
+],
+"src": [
+"t23b"
+],
+"n": 2
+},
+{
+"key": "slsf_027",
+"road": "slsf",
+"ends": [
+"Marked Tree",
+"Lepanto"
+],
+"src": [
+"t31"
+],
+"n": 2
+}
+],
+"stations": {
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis, Mo.",
+"p": [
+-90.207959,
+38.629009
+]
+},
+"SLSF_TOWER_GROVE_MO": {
+"name": "Tower Grove, Mo.",
+"p": [
+-90.259781,
+38.621801
+]
+},
+"SLSF_WEBSTER_GROVES_MO": {
+"name": "Webster Groves, Mo.",
+"p": [
+-90.365264,
+38.579624
+]
+},
+"SLSF_GLENDALE_MO": {
+"name": "Glendale, Mo.",
+"p": [
+-90.380386,
+38.575631
+]
+},
+"SLSF_CRESCENT_MO": {
+"name": "Crescent, Mo.",
+"p": [
+-90.606238,
+38.523512
+]
+},
+"SLSF_PACIFIC_MO": {
+"name": "Pacific, Mo.",
+"p": [
+-90.741541,
+38.481131
+]
+},
+"SLSF_CATAWISSA_MO": {
+"name": "Catawissa, Mo.",
+"p": [
+-90.787929,
+38.424095
+]
+},
+"SLSF_ROBERTSVILLE_MO": {
+"name": "Robertsville, Mo.",
+"p": [
+-90.818166,
+38.416973
+]
+},
+"SLSF_MOSELLE_MO": {
+"name": "Moselle, Mo.",
+"p": [
+-90.901396,
+38.383453
+]
+},
+"SLSF_ST_CLAIR_MO": {
+"name": "St. Clair, Mo.",
+"p": [
+-90.981543,
+38.345734
+]
+},
+"SLSF_ANACONDA_MO": {
+"name": "Anaconda, Mo.",
+"p": [
+-91.042303,
+38.300458
+]
+},
+"SLSF_STANTON_MO": {
+"name": "Stanton, Mo.",
+"p": [
+-91.105345,
+38.273868
+]
+},
+"SLSF_SULLIVAN_MO": {
+"name": "Sullivan, Mo.",
+"p": [
+-91.161442,
+38.209212
+]
+},
+"SLSF_BOURBON_MO": {
+"name": "Bourbon, Mo.",
+"p": [
+-91.243195,
+38.154379
+]
+},
+"SLSF_LEASBURG_MO": {
+"name": "Leasburg, Mo.",
+"p": [
+-91.296991,
+38.091304
+]
+},
+"SLSF_CUBA_MO": {
+"name": "Cuba, Mo.",
+"p": [
+-91.403065,
+38.06174
+]
+},
+"SLSF_ROSATI_MO": {
+"name": "Rosati, Mo.",
+"p": [
+-91.527739,
+38.029157
+]
+},
+"SLSF_ST_JAMES_MO": {
+"name": "St. James, Mo.",
+"p": [
+-91.614662,
+37.997336
+]
+},
+"SLSF_ROLLA_MO": {
+"name": "Rolla, Mo.",
+"p": [
+-91.769299,
+37.950971
+]
+},
+"SLSF_NEWBURG_MO": {
+"name": "Newburg, Mo.",
+"p": [
+-91.894042,
+37.909416
+]
+},
+"SLSF_ARLINGTON_MO": {
+"name": "Arlington, Mo.",
+"p": [
+-91.960235,
+37.919244
+]
+},
+"SLSF_JEROME_MO": {
+"name": "Jerome, Mo.",
+"p": [
+-91.973399,
+37.92071
+]
+},
+"SLSF_DIXON_MO": {
+"name": "Dixon, Mo.",
+"p": [
+-92.100667,
+37.991643
+]
+},
+"SLSF_CROCKER_MO": {
+"name": "Crocker, Mo.",
+"p": [
+-92.263125,
+37.949355
+]
+},
+"SLSF_SWEDEBORG_MO": {
+"name": "Swedeborg, Mo.",
+"p": [
+-92.330191,
+37.913546
+]
+},
+"SLSF_RICHLAND_MO": {
+"name": "Richland, Mo.",
+"p": [
+-92.405075,
+37.856523
+]
+},
+"SLSF_STOUTLAND_MO": {
+"name": "Stoutland, Mo.",
+"p": [
+-92.508765,
+37.818184
+]
+},
+"SLSF_LEBANON_MO": {
+"name": "Lebanon, Mo.",
+"p": [
+-92.663004,
+37.680224
+]
+},
+"SLSF_PHILLIPSBURG_MO": {
+"name": "Phillipsburg, Mo.",
+"p": [
+-92.784313,
+37.554536
+]
+},
+"SLSF_CONWAY_MO": {
+"name": "Conway, Mo.",
+"p": [
+-92.820441,
+37.501769
+]
+},
+"SLSF_NIANGUA_MO": {
+"name": "Niangua, Mo.",
+"p": [
+-92.831835,
+37.386504
+]
+},
+"SLSF_MARSHFIELD_MO": {
+"name": "Marshfield, Mo.",
+"p": [
+-92.907932,
+37.336752
+]
+},
+"SLSF_NORTHVIEW_MO": {
+"name": "Northview, Mo.",
+"p": [
+-92.997912,
+37.287316
+]
+},
+"SLSF_STRAFFORD_MO": {
+"name": "Strafford, Mo.",
+"p": [
+-93.116667,
+37.268316
+]
+},
+"SLSF_SPRINGFIELD_MO": {
+"name": "Springfield, Mo.",
+"p": [
+-93.298202,
+37.211447
+]
+},
+"SLSF_BROOKLINE_MO": {
+"name": "Brookline, Mo.",
+"p": [
+-93.419605,
+37.162645
+]
+},
+"SLSF_REPUBLIC_MO": {
+"name": "Republic, Mo.",
+"p": [
+-93.479914,
+37.119361
+]
+},
+"SLSF_BILLINGS_MO": {
+"name": "Billings, Mo.",
+"p": [
+-93.554533,
+37.066943
+]
+},
+"SLSF_LOGAN_MO": {
+"name": "Logan, Mo.",
+"p": [
+-93.615681,
+37.01395
+]
+},
+"SLSF_MARIONVILLE_MO": {
+"name": "Marionville, Mo.",
+"p": [
+-93.630867,
+36.999088
+]
+},
+"SLSF_AURORA_MO": {
+"name": "Aurora, Mo.",
+"p": [
+-93.721527,
+36.976124
+]
+},
+"SLSF_VERONA_MO": {
+"name": "Verona, Mo.",
+"p": [
+-93.797561,
+36.964155
+]
+},
+"SLSF_MONETT_MO": {
+"name": "Monett, Mo.",
+"p": [
+-93.923787,
+36.919231
+]
+},
+"SLSF_PIERCE_CITY_MO": {
+"name": "Pierce City, Mo.",
+"p": [
+-94.000709,
+36.944032
+]
+},
+"SLSF_RITCHEY_MO": {
+"name": "Ritchey, Mo.",
+"p": [
+-94.185296,
+36.942136
+]
+},
+"SLSF_GRANBY_MO": {
+"name": "Granby, Mo.",
+"p": [
+-94.266826,
+36.942569
+]
+},
+"SLSF_NEOSHO_MO": {
+"name": "Neosho, Mo.",
+"p": [
+-94.377439,
+36.882143
+]
+},
+"SLSF_RACINE_MO": {
+"name": "Racine, Mo.",
+"p": [
+-94.522857,
+36.894216
+]
+},
+"SLSF_SENECA_MO": {
+"name": "Seneca, Mo.",
+"p": [
+-94.609826,
+36.838831
+]
+},
+"SLSF_WYANDOTTE_OK": {
+"name": "Wyandotte, Okla.",
+"p": [
+-94.730611,
+36.794076
+]
+},
+"SLSF_FAIRLAND_OK": {
+"name": "Fairland, Okla.",
+"p": [
+-94.847287,
+36.749769
+]
+},
+"SLSF_AFTON_OK": {
+"name": "Afton, Okla.",
+"p": [
+-94.963974,
+36.695073
+]
+},
+"SLSF_VINITA_OK": {
+"name": "Vinita, Okla.",
+"p": [
+-95.153412,
+36.639437
+]
+},
+"SLSF_WHITE_OAK_OK": {
+"name": "White Oak, Okla.",
+"p": [
+-95.265952,
+36.621112
+]
+},
+"SLSF_CHELSEA_OK": {
+"name": "Chelsea, Okla.",
+"p": [
+-95.430489,
+36.534024
+]
+},
+"SLSF_FOYIL_OK": {
+"name": "Foyil, Okla.",
+"p": [
+-95.520198,
+36.436309
+]
+},
+"SLSF_CLAREMORE_OK": {
+"name": "Claremore, Okla.",
+"p": [
+-95.617415,
+36.313451
+]
+},
+"SLSF_VERDIGRIS_OK": {
+"name": "Verdigris, Okla.",
+"p": [
+-95.690803,
+36.234359
+]
+},
+"SLSF_CATOOSA_OK": {
+"name": "Catoosa, Okla.",
+"p": [
+-95.746907,
+36.189149
+]
+},
+"SLSF_DAWSON_OK": {
+"name": "Dawson, Okla.",
+"p": [
+-95.911294,
+36.180741
+]
+},
+"ATSF_TULSA_OK": {
+"name": "Tulsa, Okla.",
+"p": [
+-95.990979,
+36.156992
+]
+},
+"SLSF_SAPULPA_OK": {
+"name": "Sapulpa, Okla.",
+"p": [
+-96.113997,
+36.000727
+]
+},
+"SLSF_KELLYVILLE_OK": {
+"name": "Kellyville, Okla.",
+"p": [
+-96.21658,
+35.946325
+]
+},
+"SLSF_BRISTOW_OK": {
+"name": "Bristow, Okla.",
+"p": [
+-96.391244,
+35.830042
+]
+},
+"SLSF_DEPEW_OK": {
+"name": "Depew, Okla.",
+"p": [
+-96.50694,
+35.805907
+]
+},
+"SLSF_MILFAY_OK": {
+"name": "Milfay, Okla.",
+"p": [
+-96.570632,
+35.752503
+]
+},
+"SLSF_STROUD_OK": {
+"name": "Stroud, Okla.",
+"p": [
+-96.658923,
+35.747753
+]
+},
+"SLSF_DAVENPORT_OK": {
+"name": "Davenport, Okla.",
+"p": [
+-96.764794,
+35.702163
+]
+},
+"SLSF_CHANDLER_OK": {
+"name": "Chandler, Okla.",
+"p": [
+-96.877865,
+35.701148
+]
+},
+"SLSF_WARWICK_OK": {
+"name": "Warwick, Okla.",
+"p": [
+-97.01811,
+35.688189
+]
+},
+"SLSF_WELLSTON_OK": {
+"name": "Wellston, Okla.",
+"p": [
+-97.064847,
+35.696464
+]
+},
+"SLSF_LUTHER_OK": {
+"name": "Luther, Okla.",
+"p": [
+-97.196326,
+35.662362
+]
+},
+"SLSF_JONES_OK": {
+"name": "Jones, Okla.",
+"p": [
+-97.287628,
+35.564968
+]
+},
+"SLSF_SPENCER_OK": {
+"name": "Spencer, Okla.",
+"p": [
+-97.379526,
+35.523609
+]
+},
+"RI_OKLAHOMA_CITY_UNION_STATION_OK": {
+"name": "Oklahoma City, Okla.",
+"p": [
+-97.517785,
+35.456781
+]
+},
+"MILW_KANSAS_CITY_MO": {
+"name": "Kansas City, Mo.",
+"p": [
+-94.585725,
+39.085712
+]
+},
+"SLSF_ROSEDALE_KS": {
+"name": "Rosedale, Kan.",
+"p": [
+-94.627103,
+39.058717
+]
+},
+"SLSF_MERRIAM_KS": {
+"name": "Merriam, Kan.",
+"p": [
+-94.692368,
+39.02341
+]
+},
+"SLSF_LENEXA_KS": {
+"name": "Lenexa, Kan.",
+"p": [
+-94.739875,
+38.961114
+]
+},
+"SLSF_OLATHE_KS": {
+"name": "Olathe, Kan.",
+"p": [
+-94.805007,
+38.877856
+]
+},
+"SLSF_OCHELTREE_KS": {
+"name": "Ocheltree, Kan.",
+"p": [
+-94.815757,
+38.767968
+]
+},
+"SLSF_SPRING_HILL_KS": {
+"name": "Spring Hill, Kan.",
+"p": [
+-94.816427,
+38.743961
+]
+},
+"SLSF_HILLSDALE_KS": {
+"name": "Hillsdale, Kan.",
+"p": [
+-94.849785,
+38.667094
+]
+},
+"SLSF_PAOLA_KS": {
+"name": "Paola, Kan.",
+"p": [
+-94.885113,
+38.577325
+]
+},
+"SLSF_HENSON_KS": {
+"name": "Henson, Kan.",
+"p": [
+-94.865218,
+38.509474
+]
+},
+"SLSF_FONTANA_KS": {
+"name": "Fontana, Kan.",
+"p": [
+-94.842613,
+38.430251
+]
+},
+"SLSF_LA_CYGNE_KS": {
+"name": "La Cygne, Kan.",
+"p": [
+-94.764755,
+38.348133
+]
+},
+"SLSF_BOICOURT_KS": {
+"name": "Boicourt, Kan.",
+"p": [
+-94.718322,
+38.273363
+]
+},
+"SLSF_PLEASANTON_KS": {
+"name": "Pleasanton, Kan.",
+"p": [
+-94.710334,
+38.178694
+]
+},
+"SLSF_PRESCOTT_KS": {
+"name": "Prescott, Kan.",
+"p": [
+-94.69507,
+38.066372
+]
+},
+"SLSF_FULTON_KS": {
+"name": "Fulton, Kan.",
+"p": [
+-94.716126,
+38.008764
+]
+},
+"SLSF_HAMMOND_KS": {
+"name": "Hammond, Kan.",
+"p": [
+-94.695364,
+37.934164
+]
+},
+"SLSF_FORT_SCOTT_KS": {
+"name": "Fort Scott, Kan.",
+"p": [
+-94.702901,
+37.837413
+]
+},
+"SLSF_GIRARD_KS": {
+"name": "Girard, Kan.",
+"p": [
+-94.838375,
+37.511644
+]
+},
+"SLSF_BEULAH_KS": {
+"name": "Beulah, Kan.",
+"p": [
+-94.828244,
+37.438201
+]
+},
+"SLSF_CHEROKEE_KS": {
+"name": "Cherokee, Kan.",
+"p": [
+-94.81999,
+37.345219
+]
+},
+"SLSF_SCAMMON_KS": {
+"name": "Scammon, Kan.",
+"p": [
+-94.824775,
+37.276116
+]
+},
+"SLSF_COLUMBUS_KS": {
+"name": "Columbus, Kan.",
+"p": [
+-94.838118,
+37.16932
+]
+},
+"SLSF_BAXTER_SPRINGS_KS": {
+"name": "Baxter Springs, Kan.",
+"p": [
+-94.743895,
+37.02392
+]
+},
+"SLSF_QUAPAW_OK": {
+"name": "Quapaw, Okla.",
+"p": [
+-94.793963,
+36.957816
+]
+},
+"SLSF_MIAMI_OK": {
+"name": "Miami, Okla.",
+"p": [
+-94.872718,
+36.87439
+]
+},
+"SLSF_GARLAND_KS": {
+"name": "Garland, Kan.",
+"p": [
+-94.621758,
+37.729035
+]
+},
+"SLSF_ARCADIA_MO": {
+"name": "Arcadia, Mo.",
+"p": [
+-94.626804,
+37.641179
+]
+},
+"SLSF_BUCK_MO": {
+"name": "Buck, Mo.",
+"p": [
+-94.590547,
+37.603818
+]
+},
+"SLSF_LIBERAL_MO": {
+"name": "Liberal, Mo.",
+"p": [
+-94.520652,
+37.55728
+]
+},
+"SLSF_IANTHA_MO": {
+"name": "Iantha, Mo.",
+"p": [
+-94.400368,
+37.516512
+]
+},
+"SLSF_LAMAR_MO": {
+"name": "Lamar, Mo.",
+"p": [
+-94.280726,
+37.486446
+]
+},
+"SLSF_KENOMA_MO": {
+"name": "Kenoma, Mo.",
+"p": [
+-94.198879,
+37.437242
+]
+},
+"SLSF_GOLDEN_CITY_MO": {
+"name": "Golden City, Mo.",
+"p": [
+-94.09164,
+37.399648
+]
+},
+"SLSF_LOCKWOOD_MO": {
+"name": "Lockwood, Mo.",
+"p": [
+-93.952859,
+37.387114
+]
+},
+"SLSF_GREENFIELD_MO": {
+"name": "Greenfield, Mo.",
+"p": [
+-93.83329,
+37.384097
+]
+},
+"SLSF_PILGRIM_MO": {
+"name": "Pilgrim, Mo.",
+"p": [
+-93.774174,
+37.356159
+]
+},
+"SLSF_EVERTON_MO": {
+"name": "Everton, Mo.",
+"p": [
+-93.702489,
+37.339245
+]
+},
+"SLSF_HILL_MO": {
+"name": "Hill, Mo.",
+"p": [
+-93.656336,
+37.32584
+]
+},
+"SLSF_ASH_GROVE_MO": {
+"name": "Ash Grove, Mo.",
+"p": [
+-93.585613,
+37.314714
+]
+},
+"SLSF_BOIS_DARC_MO": {
+"name": "Bois d'Arc, Mo.",
+"p": [
+-93.506367,
+37.25726
+]
+},
+"SLSF_ELWOOD_MO": {
+"name": "Elwood, Mo.",
+"p": [
+-93.43152,
+37.225685
+]
+},
+"SLSF_NICHOLS_MO": {
+"name": "Nichols, Mo.",
+"p": [
+-93.363622,
+37.218573
+]
+},
+"SLSF_TURNER_MO": {
+"name": "Turner, Mo.",
+"p": [
+-93.1542,
+37.180443
+]
+},
+"SLSF_ROGERSVILLE_MO": {
+"name": "Rogersville, Mo.",
+"p": [
+-93.055621,
+37.117683
+]
+},
+"SLSF_FORDLAND_MO": {
+"name": "Fordland, Mo.",
+"p": [
+-92.939888,
+37.156853
+]
+},
+"SLSF_DIGGINS_MO": {
+"name": "Diggins, Mo.",
+"p": [
+-92.853032,
+37.172227
+]
+},
+"SLSF_SEYMOUR_MO": {
+"name": "Seymour, Mo.",
+"p": [
+-92.768334,
+37.147896
+]
+},
+"SLSF_MANSFIELD_MO": {
+"name": "Mansfield, Mo.",
+"p": [
+-92.581838,
+37.105447
+]
+},
+"SLSF_MACOMB_MO": {
+"name": "Macomb, Mo.",
+"p": [
+-92.491844,
+37.093995
+]
+},
+"SLSF_NORWOOD_MO": {
+"name": "Norwood, Mo.",
+"p": [
+-92.414987,
+37.107835
+]
+},
+"SLSF_MOUNTAIN_GROVE_MO": {
+"name": "Mountain Grove, Mo.",
+"p": [
+-92.262828,
+37.127948
+]
+},
+"SLSF_DUNN_MO": {
+"name": "Dunn, Mo.",
+"p": [
+-92.191901,
+37.140528
+]
+},
+"SLSF_CABOOL_MO": {
+"name": "Cabool, Mo.",
+"p": [
+-92.10062,
+37.120988
+]
+},
+"SLSF_STERLING_MO": {
+"name": "Sterling, Mo.",
+"p": [
+-92.006906,
+37.041517
+]
+},
+"SLSF_WILLOW_SPRINGS_MO": {
+"name": "Willow Springs, Mo.",
+"p": [
+-91.970424,
+36.991108
+]
+},
+"SLSF_BURNHAM_MO": {
+"name": "Burnham, Mo.",
+"p": [
+-91.95653,
+36.926056
+]
+},
+"SLSF_POMONA_MO": {
+"name": "Pomona, Mo.",
+"p": [
+-91.913222,
+36.867243
+]
+},
+"SLSF_OLDEN_MO": {
+"name": "Olden, Mo.",
+"p": [
+-91.909769,
+36.83381
+]
+},
+"SLSF_WEST_PLAINS_MO": {
+"name": "West Plains, Mo.",
+"p": [
+-91.850165,
+36.731193
+]
+},
+"SLSF_BRANDSVILLE_MO": {
+"name": "Brandsville, Mo.",
+"p": [
+-91.70024,
+36.649312
+]
+},
+"SLSF_KOSHKONONG_MO": {
+"name": "Koshkonong, Mo.",
+"p": [
+-91.645808,
+36.593748
+]
+},
+"SLSF_THAYER_MO": {
+"name": "Thayer, Mo.",
+"p": [
+-91.537752,
+36.524107
+]
+},
+"SLSF_MAMMOTH_SPRING_AR": {
+"name": "Mammoth Spring, Ark.",
+"p": [
+-91.534257,
+36.494446
+]
+},
+"SLSF_HARDY_AR": {
+"name": "Hardy, Ark.",
+"p": [
+-91.482576,
+36.314856
+]
+},
+"SLSF_WILLIFORD_AR": {
+"name": "Williford, Ark.",
+"p": [
+-91.356996,
+36.250991
+]
+},
+"SLSF_RAVENDEN_AR": {
+"name": "Ravenden, Ark.",
+"p": [
+-91.25208,
+36.230514
+]
+},
+"SLSF_IMBODEN_AR": {
+"name": "Imboden, Ark.",
+"p": [
+-91.174106,
+36.204746
+]
+},
+"SLSF_BLACK_ROCK_AR": {
+"name": "Black Rock, Ark.",
+"p": [
+-91.093515,
+36.108247
+]
+},
+"SLSF_PORTIA_AR": {
+"name": "Portia, Ark.",
+"p": [
+-91.068168,
+36.087314
+]
+},
+"SLSF_HOXIE_AR": {
+"name": "Hoxie, Ark.",
+"p": [
+-90.97415,
+36.052448
+]
+},
+"SLSF_SEDGWICK_AR": {
+"name": "Sedgwick, Ark.",
+"p": [
+-90.861434,
+35.978137
+]
+},
+"SLSF_BONO_AR": {
+"name": "Bono, Ark.",
+"p": [
+-90.801374,
+35.908948
+]
+},
+"SLSF_JONESBORO_AR": {
+"name": "Jonesboro, Ark.",
+"p": [
+-90.70393,
+35.843635
+]
+},
+"SLSF_NETTLETON_AR": {
+"name": "Nettleton, Ark.",
+"p": [
+-90.648032,
+35.817529
+]
+},
+"SLSF_BAY_AR": {
+"name": "Bay, Ark.",
+"p": [
+-90.562313,
+35.742519
+]
+},
+"SLSF_TRUMAN_AR": {
+"name": "Truman, Ark.",
+"p": [
+-90.506149,
+35.671842
+]
+},
+"SLSF_MARKED_TREE_AR": {
+"name": "Marked Tree, Ark.",
+"p": [
+-90.420887,
+35.532463
+]
+},
+"SLSF_TYRONZA_AR": {
+"name": "Tyronza, Ark.",
+"p": [
+-90.359619,
+35.492697
+]
+},
+"SLSF_DECKERVILLE_AR": {
+"name": "Deckerville, Ark.",
+"p": [
+-90.310627,
+35.449441
+]
+},
+"SLSF_GILMORE_AR": {
+"name": "Gilmore, Ark.",
+"p": [
+-90.286958,
+35.419908
+]
+},
+"SLSF_TURRELL_AR": {
+"name": "Turrell, Ark.",
+"p": [
+-90.257875,
+35.379737
+]
+},
+"SLSF_CLARKDALE_AR": {
+"name": "Clarkdale, Ark.",
+"p": [
+-90.237547,
+35.313364
+]
+},
+"SLSF_MARION_AR": {
+"name": "Marion, Ark.",
+"p": [
+-90.197111,
+35.21476
+]
+},
+"SLSF_BRIDGE_JUNCTION_AR": {
+"name": "Bridge Junction, Ark.",
+"p": [
+-90.095591,
+35.145573
+]
+},
+"IC_MEMPHIS_CENTRAL_STATION_TN": {
+"name": "Memphis, Tenn.",
+"p": [
+-90.0596,
+35.13232
+]
+},
+"SLSF_FORSYTHE_TN": {
+"name": "Forsythe, Tenn.",
+"p": [
+-89.942468,
+35.062452
+]
+},
+"SLSF_CAPLEVILLE_TN": {
+"name": "Capleville, Tenn.",
+"p": [
+-89.889385,
+35.019467
+]
+},
+"SLSF_MINERAL_WELLS_MS": {
+"name": "Mineral Wells, Miss.",
+"p": [
+-89.859543,
+34.989311
+]
+},
+"SLSF_OLIVE_BRANCH_MS": {
+"name": "Olive Branch, Miss.",
+"p": [
+-89.826904,
+34.963909
+]
+},
+"SLSF_MILLER_MS": {
+"name": "Miller, Miss.",
+"p": [
+-89.768116,
+34.918067
+]
+},
+"SLSF_BYHALIA_MS": {
+"name": "Byhalia, Miss.",
+"p": [
+-89.690687,
+34.874204
+]
+},
+"SLSF_VICTORIA_MS": {
+"name": "Victoria, Miss.",
+"p": [
+-89.621706,
+34.848382
+]
+},
+"SLSF_RED_BANKS_MS": {
+"name": "Red Banks, Miss.",
+"p": [
+-89.566766,
+34.834415
+]
+},
+"SLSF_MAHON_MS": {
+"name": "Mahon, Miss.",
+"p": [
+-89.506664,
+34.815016
+]
+},
+"SLSF_HOLLY_SPRINGS_MS": {
+"name": "Holly Springs, Miss.",
+"p": [
+-89.433255,
+34.773407
+]
+},
+"SLSF_WAITES_MS": {
+"name": "Waites, Miss.",
+"p": [
+-89.379172,
+34.701674
+]
+},
+"SLSF_POTTS_CAMP_MS": {
+"name": "Pott's Camp, Miss.",
+"p": [
+-89.306194,
+34.644337
+]
+},
+"SLSF_WINBORN_MS": {
+"name": "Winborn, Miss.",
+"p": [
+-89.272719,
+34.63053
+]
+},
+"SLSF_HICKORY_FLAT_MS": {
+"name": "Hickory Flat, Miss.",
+"p": [
+-89.188472,
+34.613191
+]
+},
+"SLSF_MYRTLE_MS": {
+"name": "Myrtle, Miss.",
+"p": [
+-89.118359,
+34.559238
+]
+},
+"SLSF_NEW_ALBANY_MS": {
+"name": "New Albany, Miss.",
+"p": [
+-89.008295,
+34.494745
+]
+},
+"SLSF_WALLERVILLE_MS": {
+"name": "Wallerville, Miss.",
+"p": [
+-88.946627,
+34.43796
+]
+},
+"SLSF_BLUE_SPRINGS_MS": {
+"name": "Blue Springs, Miss.",
+"p": [
+-88.872119,
+34.40255
+]
+},
+"SLSF_SHERMAN_MS": {
+"name": "Sherman, Miss.",
+"p": [
+-88.84201,
+34.359459
+]
+},
+"SLSF_BELDEN_MS": {
+"name": "Belden, Miss.",
+"p": [
+-88.790042,
+34.31102
+]
+},
+"GMO_TUPELO_MS": {
+"name": "Tupelo, Miss.",
+"p": [
+-88.703411,
+34.25318
+]
+},
+"SLSF_PLANTERSVILLE_MS": {
+"name": "Plantersville, Miss.",
+"p": [
+-88.671275,
+34.203671
+]
+},
+"SLSF_NETTLETON_MS": {
+"name": "Nettleton, Miss.",
+"p": [
+-88.624059,
+34.088078
+]
+},
+"SLSF_AMORY_MS": {
+"name": "Amory, Miss.",
+"p": [
+-88.489672,
+33.983238
+]
+},
+"SLSF_QUINCY_MS": {
+"name": "Quincy, Miss.",
+"p": [
+-88.368056,
+33.91085
+]
+},
+"SLSF_GREENWOOD_SPRINGS_MS": {
+"name": "Greenwood Springs, Miss.",
+"p": [
+-88.307236,
+33.891811
+]
+},
+"SLSF_GATMAN_AL": {
+"name": "Gatman, Ala.",
+"p": [
+-88.234464,
+33.886624
+]
+},
+"SLSF_SULLIGENT_AL": {
+"name": "Sulligent, Ala.",
+"p": [
+-88.13428,
+33.902227
+]
+},
+"SLSF_CREWS_AL": {
+"name": "Crews, Ala.",
+"p": [
+-88.079805,
+33.913422
+]
+},
+"SLSF_BEAVERTON_AL": {
+"name": "Beaverton, Ala.",
+"p": [
+-88.021394,
+33.932651
+]
+},
+"SLSF_GUIN_AL": {
+"name": "Guin, Ala.",
+"p": [
+-87.914428,
+33.963989
+]
+},
+"SLSF_WINFIELD_AL": {
+"name": "Winfield, Ala.",
+"p": [
+-87.816192,
+33.927765
+]
+},
+"SLSF_BAZEMORE_AL": {
+"name": "Bazemore, Ala.",
+"p": [
+-87.702464,
+33.894167
+]
+},
+"SLSF_ELDRIDGE_AL": {
+"name": "Eldridge, Ala.",
+"p": [
+-87.612778,
+33.921197
+]
+},
+"SLSF_CARBON_HILL_AL": {
+"name": "Carbon Hill, Ala.",
+"p": [
+-87.52795,
+33.887469
+]
+},
+"SLSF_POCAHONTAS_AL": {
+"name": "Pocahontas, Ala.",
+"p": [
+-87.476482,
+33.873132
+]
+},
+"SLSF_TOWNLEY_AL": {
+"name": "Townley, Ala.",
+"p": [
+-87.430438,
+33.826758
+]
+},
+"SLSF_JASPER_AL": {
+"name": "Jasper, Ala.",
+"p": [
+-87.27445,
+33.826334
+]
+},
+"SLSF_CORDOVA_AL": {
+"name": "Cordova, Ala.",
+"p": [
+-87.183467,
+33.759973
+]
+},
+"SLSF_BENOIT_AL": {
+"name": "Benoit, Ala.",
+"p": [
+-87.149181,
+33.749365
+]
+},
+"SLSF_DORA_AL": {
+"name": "Dora, Ala.",
+"p": [
+-87.091319,
+33.725094
+]
+},
+"SLSF_QUINTON_AL": {
+"name": "Quinton, Ala.",
+"p": [
+-87.063012,
+33.666701
+]
+},
+"SLSF_PALOS_AL": {
+"name": "Palos, Ala.",
+"p": [
+-87.044883,
+33.640912
+]
+},
+"SLSF_MABEN_AL": {
+"name": "Maben, Ala.",
+"p": [
+-87.033825,
+33.63579
+]
+},
+"SLSF_LINDBERGH_AL": {
+"name": "Lindbergh, Ala.",
+"p": [
+-87.017265,
+33.621212
+]
+},
+"SLSF_ADAMSVILLE_AL": {
+"name": "Adamsville, Ala.",
+"p": [
+-86.955654,
+33.60128
+]
+},
+"SLSF_OAKWOOD_AL": {
+"name": "Oakwood, Ala.",
+"p": [
+-86.937503,
+33.568118
+]
+},
+"SLSF_PRATT_CITY_AL": {
+"name": "Pratt City, Ala.",
+"p": [
+-86.893095,
+33.529626
+]
+},
+"SOU_BIRMINGHAM_AL": {
+"name": "Birmingham, Ala.",
+"p": [
+-86.798216,
+33.5222
+]
+},
+"SLSF_BARNHART_MO": {
+"name": "Barnhart, Mo.",
+"p": [
+-90.39414,
+38.344004
+]
+},
+"SLSF_FESTUS_MO": {
+"name": "Festus, Mo.",
+"p": [
+-90.395604,
+38.223754
+]
+},
+"SLSF_CRYSTAL_CITY_MO": {
+"name": "Crystal City, Mo.",
+"p": [
+-90.378979,
+38.220248
+]
+},
+"SLSF_RUSH_TOWER_MO": {
+"name": "Rush Tower, Mo.",
+"p": [
+-90.293301,
+38.150644
+]
+},
+"SLSF_BRICKEYS_MO": {
+"name": "Brickeys, Mo.",
+"p": [
+-90.210978,
+38.086138
+]
+},
+"SLSF_STE_GENEVIEVE_MO": {
+"name": "Ste. Genevieve, Mo.",
+"p": [
+-90.041967,
+37.983057
+]
+},
+"SLSF_ST_MARYS_MO": {
+"name": "St. Marys, Mo.",
+"p": [
+-89.944476,
+37.876832
+]
+},
+"SLSF_MCBRIDE_MO": {
+"name": "McBride, Mo.",
+"p": [
+-89.841101,
+37.833498
+]
+},
+"SLSF_MENFRO_MO": {
+"name": "Menfro, Mo.",
+"p": [
+-89.723585,
+37.777913
+]
+},
+"SLSF_SEVENTY_SIX_MO": {
+"name": "Seventy-Six, Mo.",
+"p": [
+-89.614081,
+37.720776
+]
+},
+"SLSF_WITTENBERG_MO": {
+"name": "Wittenberg, Mo.",
+"p": [
+-89.524326,
+37.661928
+]
+},
+"SLSF_NEELYS_MO": {
+"name": "Neelys, Mo.",
+"p": [
+-89.500283,
+37.498768
+]
+},
+"SLSF_CAPE_GIRARDEAU_MO": {
+"name": "Cape Girardeau, Mo.",
+"p": [
+-89.517367,
+37.306194
+]
+},
+"SLSF_CHAFFEE_MO": {
+"name": "Chaffee, Mo.",
+"p": [
+-89.653185,
+37.180083
+]
+},
+"SLSF_ORAN_MO": {
+"name": "Oran, Mo.",
+"p": [
+-89.65684,
+37.08449
+]
+},
+"SLSF_BROOKS_JUNCTION_MO": {
+"name": "Brooks Junction, Mo.",
+"p": [
+-89.6422,
+37.023362
+]
+},
+"SLSF_SIKESTON_MO": {
+"name": "Sikeston, Mo.",
+"p": [
+-89.596827,
+36.876683
+]
+},
+"SLSF_MATTHEWS_MO": {
+"name": "Matthews, Mo.",
+"p": [
+-89.58469,
+36.759651
+]
+},
+"SLSF_KEWANEE_MO": {
+"name": "Kewanee, Mo.",
+"p": [
+-89.57082,
+36.67166
+]
+},
+"SLSF_LILBOURN_MO": {
+"name": "Lilbourn, Mo.",
+"p": [
+-89.614446,
+36.591826
+]
+},
+"SLSF_MARSTON_MO": {
+"name": "Marston, Mo.",
+"p": [
+-89.616165,
+36.515385
+]
+},
+"SLSF_CONRAN_MO": {
+"name": "Conran, Mo.",
+"p": [
+-89.649014,
+36.481782
+]
+},
+"SLSF_PORTAGEVILLE_MO": {
+"name": "Portageville, Mo.",
+"p": [
+-89.698664,
+36.424528
+]
+},
+"SLSF_NETHERLANDS_MO": {
+"name": "Netherlands, Mo.",
+"p": [
+-89.7516,
+36.296196
+]
+},
+"SLSF_HAYTI_MO": {
+"name": "Hayti, Mo.",
+"p": [
+-89.747551,
+36.235342
+]
+},
+"SLSF_STEELE_MO": {
+"name": "Steele, Mo.",
+"p": [
+-89.830323,
+36.085002
+]
+},
+"SLSF_HOLLAND_MO": {
+"name": "Holland, Mo.",
+"p": [
+-89.873066,
+36.055812
+]
+},
+"SLSF_BLYTHEVILLE_AR": {
+"name": "Blytheville, Ark.",
+"p": [
+-89.918788,
+35.925662
+]
+},
+"SLSF_BURDETTE_AR": {
+"name": "Burdette, Ark.",
+"p": [
+-89.92194,
+35.826129
+]
+},
+"SLSF_LUXORA_AR": {
+"name": "Luxora, Ark.",
+"p": [
+-89.932355,
+35.758723
+]
+},
+"SLSF_OSCEOLA_AR": {
+"name": "Osceola, Ark.",
+"p": [
+-89.968344,
+35.704518
+]
+},
+"SLSF_DRIVER_AR": {
+"name": "Driver, Ark.",
+"p": [
+-90.010186,
+35.613158
+]
+},
+"SLSF_WILSON_AR": {
+"name": "Wilson, Ark.",
+"p": [
+-90.041498,
+35.568257
+]
+},
+"SLSF_BASSETT_AR": {
+"name": "Bassett, Ark.",
+"p": [
+-90.124234,
+35.536302
+]
+},
+"SLSF_JOINER_AR": {
+"name": "Joiner, Ark.",
+"p": [
+-90.148149,
+35.508958
+]
+},
+"SLSF_FRENCHMANS_BAYOU_AR": {
+"name": "Frenchman's Bayou, Ark.",
+"p": [
+-90.183893,
+35.464726
+]
+},
+"SLSF_JERICHO_AR": {
+"name": "Jericho, Ark.",
+"p": [
+-90.229439,
+35.293156
+]
+},
+"SLSF_PURDY_MO": {
+"name": "Purdy, Mo.",
+"p": [
+-93.921962,
+36.81742
+]
+},
+"SLSF_BUTTERFIELD_MO": {
+"name": "Butterfield, Mo.",
+"p": [
+-93.905014,
+36.749201
+]
+},
+"SLSF_EXETER_MO": {
+"name": "Exeter, Mo.",
+"p": [
+-93.94065,
+36.672477
+]
+},
+"SLSF_WAYNE_MO": {
+"name": "Wayne, Mo.",
+"p": [
+-93.962609,
+36.637148
+]
+},
+"SLSF_WASHBURN_MO": {
+"name": "Washburn, Mo.",
+"p": [
+-93.963179,
+36.589646
+]
+},
+"SLSF_SELIGMAN_MO": {
+"name": "Seligman, Mo.",
+"p": [
+-93.939841,
+36.523043
+]
+},
+"SLSF_GARFIELD_AR": {
+"name": "Garfield, Ark.",
+"p": [
+-93.974222,
+36.447397
+]
+},
+"SLSF_AVOCA_AR": {
+"name": "Avoca, Ark.",
+"p": [
+-94.070782,
+36.402503
+]
+},
+"SLSF_ROGERS_AR": {
+"name": "Rogers, Ark.",
+"p": [
+-94.116557,
+36.328962
+]
+},
+"SLSF_LOWELL_AR": {
+"name": "Lowell, Ark.",
+"p": [
+-94.131308,
+36.255502
+]
+},
+"SLSF_SPRINGDALE_AR": {
+"name": "Springdale, Ark.",
+"p": [
+-94.128837,
+36.184304
+]
+},
+"SLSF_JOHNSONS_AR": {
+"name": "Johnsons, Ark.",
+"p": [
+-94.167584,
+36.133758
+]
+},
+"SLSF_FAYETTEVILLE_AR": {
+"name": "Fayetteville, Ark.",
+"p": [
+-94.166412,
+36.065635
+]
+},
+"SLSF_FAYETTE_JUNCTION_AR": {
+"name": "Fayette Junction, Ark.",
+"p": [
+-94.18098,
+36.042482
+]
+},
+"SLSF_GREENLAND_AR": {
+"name": "Greenland, Ark.",
+"p": [
+-94.174884,
+35.992719
+]
+},
+"SLSF_WEST_FORK_AR": {
+"name": "West Fork, Ark.",
+"p": [
+-94.188205,
+35.923873
+]
+},
+"SLSF_WOOLSEY_AR": {
+"name": "Woolsey, Ark.",
+"p": [
+-94.172478,
+35.886374
+]
+},
+"SLSF_BRENTWOOD_AR": {
+"name": "Brentwood, Ark.",
+"p": [
+-94.112303,
+35.860178
+]
+},
+"SLSF_WINSLOW_AR": {
+"name": "Winslow, Ark.",
+"p": [
+-94.134928,
+35.803149
+]
+},
+"SLSF_SCHABERG_AR": {
+"name": "Schaberg, Ark.",
+"p": [
+-94.162215,
+35.72751
+]
+},
+"SLSF_CHESTER_AR": {
+"name": "Chester, Ark.",
+"p": [
+-94.182325,
+35.68533
+]
+},
+"SLSF_MOUNTAINBURG_AR": {
+"name": "Mountainburg, Ark.",
+"p": [
+-94.168861,
+35.636664
+]
+},
+"SLSF_LANCASTER_AR": {
+"name": "Lancaster, Ark.",
+"p": [
+-94.227276,
+35.578292
+]
+},
+"SLSF_RUDY_AR": {
+"name": "Rudy, Ark.",
+"p": [
+-94.274382,
+35.531002
+]
+},
+"SLSF_MEADOWS_AR": {
+"name": "Meadows, Ark.",
+"p": [
+-94.271216,
+35.498067
+]
+},
+"SLSF_VAN_BUREN_AR": {
+"name": "Van Buren, Ark.",
+"p": [
+-94.349054,
+35.438269
+]
+},
+"SLSF_FORT_SMITH_AR": {
+"name": "Fort Smith, Ark.",
+"p": [
+-94.43101,
+35.382537
+]
+},
+"SLSF_CEDARS_AR": {
+"name": "Cedars, Ark.",
+"p": [
+-94.441444,
+35.275334
+]
+},
+"SLSF_BONANZA_AR": {
+"name": "Bonanza, Ark.",
+"p": [
+-94.431569,
+35.240314
+]
+},
+"SLSF_JENSON_AR": {
+"name": "Jenson, Ark.",
+"p": [
+-94.438192,
+35.200152
+]
+},
+"SLSF_ROCK_ISLAND_OK": {
+"name": "Rock Island, Okla.",
+"p": [
+-94.472072,
+35.182292
+]
+},
+"SLSF_CAMERON_OK": {
+"name": "Cameron, Okla.",
+"p": [
+-94.533851,
+35.134218
+]
+},
+"SLSF_POTEAU_OK": {
+"name": "Poteau, Okla.",
+"p": [
+-94.623428,
+35.053409
+]
+},
+"SLSF_WISTER_OK": {
+"name": "Wister, Okla.",
+"p": [
+-94.724266,
+34.964703
+]
+},
+"SLSF_LEFLORE_OK": {
+"name": "Leflore, Okla.",
+"p": [
+-94.985183,
+34.900056
+]
+},
+"SLSF_BENGAL_OK": {
+"name": "Bengal, Okla.",
+"p": [
+-95.059264,
+34.835653
+]
+},
+"SLSF_TALIHINA_OK": {
+"name": "Talihina, Okla.",
+"p": [
+-95.049186,
+34.753758
+]
+},
+"SLSF_ALBION_OK": {
+"name": "Albion, Okla.",
+"p": [
+-95.095157,
+34.667771
+]
+},
+"SLSF_KIAMICHI_OK": {
+"name": "Kiamichi, Okla.",
+"p": [
+-95.177511,
+34.632619
+]
+},
+"SLSF_TUSKAHOMA_OK": {
+"name": "Tuskahoma, Okla.",
+"p": [
+-95.272564,
+34.613127
+]
+},
+"SLSF_CLAYTON_OK": {
+"name": "Clayton, Okla.",
+"p": [
+-95.351534,
+34.588914
+]
+},
+"SLSF_STANLEY_OK": {
+"name": "Stanley, Okla.",
+"p": [
+-95.466743,
+34.541394
+]
+},
+"SLSF_DUNBAR_OK": {
+"name": "Dunbar, Okla.",
+"p": [
+-95.561812,
+34.457859
+]
+},
+"SLSF_KOSOMA_OK": {
+"name": "Kosoma, Okla.",
+"p": [
+-95.611478,
+34.348258
+]
+},
+"SLSF_MOYERS_OK": {
+"name": "Moyers, Okla.",
+"p": [
+-95.650279,
+34.325952
+]
+},
+"SLSF_ANTLERS_OK": {
+"name": "Antlers, Okla.",
+"p": [
+-95.621217,
+34.2301
+]
+},
+"SLSF_HAMDEN_OK": {
+"name": "Hamden, Okla.",
+"p": [
+-95.564356,
+34.14123
+]
+},
+"SLSF_SPEER_OK": {
+"name": "Speer, Okla.",
+"p": [
+-95.555966,
+34.110139
+]
+},
+"SLSF_HUGO_OK": {
+"name": "Hugo, Okla.",
+"p": [
+-95.511065,
+34.007836
+]
+},
+"SLSF_GRANT_OK": {
+"name": "Grant, Okla.",
+"p": [
+-95.511044,
+33.940775
+]
+},
+"SLSF_ARTHUR_CITY_TX": {
+"name": "Arthur City, Tex.",
+"p": [
+-95.505293,
+33.870302
+]
+},
+"SLSF_POWDERLY_TX": {
+"name": "Powderly, Tex.",
+"p": [
+-95.524717,
+33.811399
+]
+},
+"SLSF_CAMP_MAXEY_TX": {
+"name": "Camp Maxey, Tex.",
+"p": [
+-95.535804,
+33.778691
+]
+},
+"SLSF_HINCKLEY_TX": {
+"name": "Hinckley, Tex.",
+"p": [
+-95.550167,
+33.736463
+]
+},
+"ATSF_PARIS_TX": {
+"name": "Paris, Tex.",
+"p": [
+-95.567182,
+33.661371
+]
+},
+"SLSF_WENTWORTH_MO": {
+"name": "Wentworth, Mo.",
+"p": [
+-94.07364,
+36.994642
+]
+},
+"SLSF_SARCOXIE_MO": {
+"name": "Sarcoxie, Mo.",
+"p": [
+-94.117752,
+37.069543
+]
+},
+"SLSF_REEDS_MO": {
+"name": "Reeds, Mo.",
+"p": [
+-94.168986,
+37.117582
+]
+},
+"SLSF_CARTHAGE_MO": {
+"name": "Carthage, Mo.",
+"p": [
+-94.305646,
+37.18108
+]
+},
+"SLSF_ORONOGO_MO": {
+"name": "Oronogo, Mo.",
+"p": [
+-94.468351,
+37.188608
+]
+},
+"SLSF_WEBB_CITY_MO": {
+"name": "Webb City, Mo.",
+"p": [
+-94.478394,
+37.142723
+]
+},
+"SLSF_JOPLIN_MO": {
+"name": "Joplin, Mo.",
+"p": [
+-94.513371,
+37.079972
+]
+},
+"SLSF_GALENA_KS": {
+"name": "Galena, Kan.",
+"p": [
+-94.641718,
+37.080633
+]
+},
+"SLSF_RIVERTON_KS": {
+"name": "Riverton, Kan.",
+"p": [
+-94.710747,
+37.0683
+]
+},
+"SLSF_NEUTRAL_KS": {
+"name": "Neutral, Kan.",
+"p": [
+-94.791711,
+37.093031
+]
+},
+"SLSF_SHERWIN_KS": {
+"name": "Sherwin, Kan.",
+"p": [
+-94.946497,
+37.178997
+]
+},
+"SLSF_HALLOWELL_KS": {
+"name": "Hallowell, Kan.",
+"p": [
+-94.9987,
+37.173989
+]
+},
+"SLSF_OSWEGO_KS": {
+"name": "Oswego, Kan.",
+"p": [
+-95.110834,
+37.162202
+]
+},
+"SLSF_ALTAMONT_KS": {
+"name": "Altamont, Kan.",
+"p": [
+-95.297942,
+37.190397
+]
+},
+"SLSF_MOUND_VALLEY_KS": {
+"name": "Mound Valley, Kan.",
+"p": [
+-95.407379,
+37.207666
+]
+},
+"SLSF_CHERRYVALE_KS": {
+"name": "Cherryvale, Kan.",
+"p": [
+-95.550807,
+37.273155
+]
+},
+"SLSF_NEODESHA_KS": {
+"name": "Neodesha, Kan.",
+"p": [
+-95.685229,
+37.414771
+]
+},
+"SLSF_FREDONIA_KS": {
+"name": "Fredonia, Kan.",
+"p": [
+-95.835053,
+37.530276
+]
+},
+"SLSF_NEW_ALBANY_KS": {
+"name": "New Albany, Kan.",
+"p": [
+-95.939428,
+37.56967
+]
+},
+"SLSF_FALL_RIVER_KS": {
+"name": "Fall River, Kan.",
+"p": [
+-96.025408,
+37.606342
+]
+},
+"SLSF_ASHLEY_KS": {
+"name": "Ashley, Kan.",
+"p": [
+-96.126264,
+37.62303
+]
+},
+"SLSF_SEVERY_KS": {
+"name": "Severy, Kan.",
+"p": [
+-96.222468,
+37.623811
+]
+},
+"SLSF_PIEDMONT_KS": {
+"name": "Piedmont, Kan.",
+"p": [
+-96.362761,
+37.62214
+]
+},
+"SLSF_BLODGETT_KS": {
+"name": "Blodgett, Kan.",
+"p": [
+-96.45544,
+37.629267
+]
+},
+"SLSF_BEAUMONT_KS": {
+"name": "Beaumont, Kan.",
+"p": [
+-96.52629,
+37.655307
+]
+},
+"SLSF_KEIGHLEY_KS": {
+"name": "Keighley, Kan.",
+"p": [
+-96.64171,
+37.670591
+]
+},
+"SLSF_LEON_KS": {
+"name": "Leon, Kan.",
+"p": [
+-96.781941,
+37.686917
+]
+},
+"SLSF_HAVERHILL_KS": {
+"name": "Haverhill, Kan.",
+"p": [
+-96.880701,
+37.685875
+]
+},
+"SLSF_AUGUSTA_KS": {
+"name": "Augusta, Kan.",
+"p": [
+-96.974982,
+37.678953
+]
+},
+"SLSF_ANDOVER_KS": {
+"name": "Andover, Kan.",
+"p": [
+-97.136067,
+37.714382
+]
+},
+"ATSF_WICHITA_KS": {
+"name": "Wichita, Kan.",
+"p": [
+-97.330183,
+37.6845
+]
+},
+"SLSF_WICHITA_HEIGHTS_KS": {
+"name": "Wichita Heights, Kan.",
+"p": [
+-97.336215,
+37.784577
+]
+},
+"SLSF_VALLEY_CENTER_KS": {
+"name": "Valley Center, Kan.",
+"p": [
+-97.376121,
+37.830626
+]
+},
+"SLSF_COLEMAN_KS": {
+"name": "Coleman, Kan.",
+"p": [
+-97.463354,
+37.864215
+]
+},
+"SLSF_BENTLEY_KS": {
+"name": "Bentley, Kan.",
+"p": [
+-97.517375,
+37.884874
+]
+},
+"SLSF_PATTERSON_KS": {
+"name": "Patterson, Kan.",
+"p": [
+-97.656443,
+37.944007
+]
+},
+"SLSF_BURRTON_KS": {
+"name": "Burrton, Kan.",
+"p": [
+-97.67682,
+38.023511
+]
+},
+"SLSF_BUHLER_KS": {
+"name": "Buhler, Kan.",
+"p": [
+-97.769622,
+38.134013
+]
+},
+"SLSF_MEDORA_KS": {
+"name": "Medora, Kan.",
+"p": [
+-97.845926,
+38.149317
+]
+},
+"SLSF_CARTER_KS": {
+"name": "Carter, Kan.",
+"p": [
+-97.921155,
+38.173005
+]
+},
+"SLSF_MATHESON_KS": {
+"name": "Matheson, Kan.",
+"p": [
+-97.976475,
+38.216789
+]
+},
+"SLSF_SAXMAN_KS": {
+"name": "Saxman, Kan.",
+"p": [
+-98.116857,
+38.274589
+]
+},
+"SLSF_LYONS_KS": {
+"name": "Lyons, Kan.",
+"p": [
+-98.210021,
+38.345017
+]
+},
+"SLSF_POLLARD_KS": {
+"name": "Pollard, Kan.",
+"p": [
+-98.210518,
+38.445121
+]
+},
+"SLSF_FREDERICK_KS": {
+"name": "Frederick, Kan.",
+"p": [
+-98.2457,
+38.510311
+]
+},
+"SLSF_LORRAINE_KS": {
+"name": "Lorraine, Kan.",
+"p": [
+-98.314511,
+38.574951
+]
+},
+"SLSF_ELLSWORTH_KS": {
+"name": "Ellsworth, Kan.",
+"p": [
+-98.237015,
+38.734386
+]
+},
+"SLSF_CHICKASAWBA_AR": {
+"name": "Chickasawba, Ark.",
+"p": [
+-89.943204,
+35.919172
+]
+},
+"SLSF_ROADS_AR": {
+"name": "Roads, Ark.",
+"p": [
+-89.986552,
+35.886617
+]
+},
+"SLSF_DEARMAN_AR": {
+"name": "Dearman, Ark.",
+"p": [
+-90.024887,
+35.863957
+]
+},
+"SLSF_DELL_AR": {
+"name": "Dell, Ark.",
+"p": [
+-90.051613,
+35.848645
+]
+},
+"SLSF_SHONYO_AR": {
+"name": "Shonyo, Ark.",
+"p": [
+-90.083969,
+35.847032
+]
+},
+"SLSF_ROSELAND_AR": {
+"name": "Roseland, Ark.",
+"p": [
+-90.110653,
+35.846267
+]
+},
+"SLSF_BIG_LAKE_AR": {
+"name": "Big Lake, Ark.",
+"p": [
+-90.138144,
+35.854966
+]
+},
+"SLSF_MANILA_AR": {
+"name": "Manila, Ark.",
+"p": [
+-90.176334,
+35.882932
+]
+},
+"SLSF_BROWN_AR": {
+"name": "Brown, Ark.",
+"p": [
+-90.212982,
+35.910263
+]
+},
+"SLSF_LEACHVILLE_AR": {
+"name": "Leachville, Ark.",
+"p": [
+-90.257477,
+35.938347
+]
+},
+"SLSF_DELFORE_AR": {
+"name": "Delfore, Ark.",
+"p": [
+-90.292738,
+35.921797
+]
+},
+"SLSF_MONETTE_AR": {
+"name": "Monette, Ark.",
+"p": [
+-90.342557,
+35.891262
+]
+},
+"SLSF_BLACK_OAK_AR": {
+"name": "Black Oak, Ark.",
+"p": [
+-90.370181,
+35.838232
+]
+},
+"SLSF_POPLAR_RIDGE_AR": {
+"name": "Poplar Ridge, Ark.",
+"p": [
+-90.408243,
+35.834025
+]
+},
+"SLSF_LAKE_CITY_AR": {
+"name": "Lake City, Ark.",
+"p": [
+-90.435881,
+35.81761
+]
+},
+"SLSF_BOWMAN_AR": {
+"name": "Bowman, Ark.",
+"p": [
+-90.491474,
+35.819433
+]
+},
+"SLSF_PEKIN_AR": {
+"name": "Pekin, Ark.",
+"p": [
+-90.512548,
+35.819201
+]
+},
+"SLSF_NEEDHAM_AR": {
+"name": "Needham, Ark.",
+"p": [
+-90.536654,
+35.818827
+]
+},
+"SLSF_NETTLETON_EAST_AR": {
+"name": "Nettleton, Ark.",
+"p": [
+-90.640936,
+35.820007
+]
+},
+"SLSF_WHEATLAND_OK": {
+"name": "Wheatland, Okla.",
+"p": [
+-97.653761,
+35.398624
+]
+},
+"SLSF_MUSTANG_OK": {
+"name": "Mustang, Okla.",
+"p": [
+-97.724177,
+35.380506
+]
+},
+"SLSF_TUTTLE_OK": {
+"name": "Tuttle, Okla.",
+"p": [
+-97.816962,
+35.293371
+]
+},
+"SLSF_SOONER_OK": {
+"name": "Sooner, Okla.",
+"p": [
+-97.85452,
+35.231702
+]
+},
+"SLSF_AMBER_OK": {
+"name": "Amber, Okla.",
+"p": [
+-97.878913,
+35.16321
+]
+},
+"SLSF_CHICKASHA_OK": {
+"name": "Chickasha, Okla.",
+"p": [
+-97.939934,
+35.057261
+]
+},
+"SLSF_NORGE_OK": {
+"name": "Norge, Okla.",
+"p": [
+-97.996598,
+34.98771
+]
+},
+"SLSF_LAVERTY_OK": {
+"name": "Laverty, Okla.",
+"p": [
+-98.072939,
+34.988094
+]
+},
+"SLSF_CEMENT_OK": {
+"name": "Cement, Okla.",
+"p": [
+-98.141468,
+34.935298
+]
+},
+"SLSF_CYRIL_OK": {
+"name": "Cyril, Okla.",
+"p": [
+-98.198579,
+34.894667
+]
+},
+"SLSF_FLETCHER_OK": {
+"name": "Fletcher, Okla.",
+"p": [
+-98.246757,
+34.823783
+]
+},
+"SLSF_ELGIN_OK": {
+"name": "Elgin, Okla.",
+"p": [
+-98.293753,
+34.781304
+]
+},
+"SLSF_FORT_SILL_OK": {
+"name": "Fort Sill, Okla.",
+"p": [
+-98.382096,
+34.656547
+]
+},
+"SLSF_LAWTON_OK": {
+"name": "Lawton, Okla.",
+"p": [
+-98.397116,
+34.600969
+]
+},
+"SLSF_TAUPA_OK": {
+"name": "Taupa, Okla.",
+"p": [
+-98.507957,
+34.604119
+]
+},
+"SLSF_CACHE_OK": {
+"name": "Cache, Okla.",
+"p": [
+-98.628298,
+34.630791
+]
+},
+"SLSF_INDIAHOMA_OK": {
+"name": "Indiahoma, Okla.",
+"p": [
+-98.74972,
+34.621552
+]
+},
+"SLSF_ODETTA_OK": {
+"name": "Odetta, Okla.",
+"p": [
+-98.84152,
+34.663939
+]
+},
+"SLSF_SNYDER_OK": {
+"name": "Snyder, Okla.",
+"p": [
+-98.951843,
+34.660675
+]
+},
+"SLSF_VICKERS_OK": {
+"name": "Vickers, Okla.",
+"p": [
+-99.041311,
+34.657917
+]
+},
+"SLSF_HEADRICK_OK": {
+"name": "Headrick, Okla.",
+"p": [
+-99.136921,
+34.629843
+]
+},
+"SLSF_HIGHTOWER_OK": {
+"name": "Hightower, Okla.",
+"p": [
+-99.254637,
+34.630782
+]
+},
+"SLSF_ALTUS_OK": {
+"name": "Altus, Okla.",
+"p": [
+-99.33363,
+34.630642
+]
+},
+"SLSF_OLUSTEE_OK": {
+"name": "Olustee, Okla.",
+"p": [
+-99.422002,
+34.547708
+]
+},
+"SLSF_CRETA_OK": {
+"name": "Creta, Okla.",
+"p": [
+-99.544175,
+34.52099
+]
+},
+"SLSF_ELDORADO_OK": {
+"name": "Eldorado, Okla.",
+"p": [
+-99.644629,
+34.473603
+]
+},
+"SLSF_CARNES_TX": {
+"name": "Carnes, Tex.",
+"p": [
+-99.737969,
+34.399584
+]
+},
+"SLSF_QUANAH_TX": {
+"name": "Quanah, Tex.",
+"p": [
+-99.736092,
+34.299529
+]
+},
+"SLSF_ANNA_KS": {
+"name": "Anna, Kan.",
+"p": [
+-94.796162,
+37.698737
+]
+},
+"SLSF_FARLINGTON_KS": {
+"name": "Farlington, Kan.",
+"p": [
+-94.829757,
+37.615916
+]
+},
+"SLSF_PITTSBURG_KS": {
+"name": "Pittsburg, Kan.",
+"p": [
+-94.705568,
+37.409133
+]
+},
+"SLSF_OPOLIS_KS": {
+"name": "Opolis, Kan.",
+"p": [
+-94.620313,
+37.341924
+]
+},
+"SLSF_ASBURY_MO": {
+"name": "Asbury, Mo.",
+"p": [
+-94.605747,
+37.27663
+]
+},
+"SLSF_WACO_MO": {
+"name": "Waco, Mo.",
+"p": [
+-94.599693,
+37.246397
+]
+},
+"SLSF_CARL_JUNCTION_MO": {
+"name": "Carl Junction, Mo.",
+"p": [
+-94.564025,
+37.177382
+]
+},
+"SLSF_THOMS_MO": {
+"name": "Thoms, Mo.",
+"p": [
+-94.53882,
+37.149279
+]
+},
+"SLSF_OAKHURST_OK": {
+"name": "Oakhurst, Okla.",
+"p": [
+-96.065138,
+36.078422
+]
+},
+"SLSF_BOWDEN_OK": {
+"name": "Bowden, Okla.",
+"p": [
+-96.088543,
+36.063318
+]
+},
+"SLSF_KIEFER_OK": {
+"name": "Kiefer, Okla.",
+"p": [
+-96.063008,
+35.94513
+]
+},
+"SLSF_MOUNDS_OK": {
+"name": "Mounds, Okla.",
+"p": [
+-96.062906,
+35.877575
+]
+},
+"SLSF_BEGGS_OK": {
+"name": "Beggs, Okla.",
+"p": [
+-96.067633,
+35.742483
+]
+},
+"SLSF_PRESTON_OK": {
+"name": "Preston, Okla.",
+"p": [
+-95.989709,
+35.698634
+]
+},
+"SLSF_OKMULGEE_OK": {
+"name": "Okmulgee, Okla.",
+"p": [
+-95.96265,
+35.622946
+]
+},
+"SLSF_SCHULTER_OK": {
+"name": "Schulter, Okla.",
+"p": [
+-95.95463,
+35.514523
+]
+},
+"SLSF_HENRYETTA_OK": {
+"name": "Henryetta, Okla.",
+"p": [
+-95.982528,
+35.439739
+]
+},
+"SLSF_BRYANT_OK": {
+"name": "Bryant, Okla.",
+"p": [
+-96.060725,
+35.391101
+]
+},
+"SLSF_WELEETKA_OK": {
+"name": "Weleetka, Okla.",
+"p": [
+-96.134442,
+35.333635
+]
+},
+"SLSF_WETUMKA_OK": {
+"name": "Wetumka, Okla.",
+"p": [
+-96.243034,
+35.239164
+]
+},
+"SLSF_YEAGER_OK": {
+"name": "Yeager, Okla.",
+"p": [
+-96.340197,
+35.156437
+]
+},
+"SLSF_HOLDENVILLE_OK": {
+"name": "Holdenville, Okla.",
+"p": [
+-96.404862,
+35.084816
+]
+},
+"SLSF_SPAULDING_OK": {
+"name": "Spaulding, Okla.",
+"p": [
+-96.440001,
+35.01498
+]
+},
+"SLSF_SASAKWA_OK": {
+"name": "Sasakwa, Okla.",
+"p": [
+-96.526588,
+34.948033
+]
+},
+"SLSF_FRANCIS_OK": {
+"name": "Francis, Okla.",
+"p": [
+-96.591671,
+34.874939
+]
+},
+"SLSF_OAKMAN_OK": {
+"name": "Oakman, Okla.",
+"p": [
+-96.622246,
+34.834471
+]
+},
+"SLSF_FORDS_OK": {
+"name": "Fords, Okla.",
+"p": [
+-96.625751,
+34.813407
+]
+},
+"SLSF_ADA_OK": {
+"name": "Ada, Okla.",
+"p": [
+-96.680124,
+34.77606
+]
+},
+"SLSF_ROFF_OK": {
+"name": "Roff, Okla.",
+"p": [
+-96.845688,
+34.629979
+]
+},
+"SLSF_MILL_CREEK_OK": {
+"name": "Mill Creek, Okla.",
+"p": [
+-96.828721,
+34.407232
+]
+},
+"SLSF_RAVIA_OK": {
+"name": "Ravia, Okla.",
+"p": [
+-96.75462,
+34.241397
+]
+},
+"SLSF_MADILL_OK": {
+"name": "Madill, Okla.",
+"p": [
+-96.772424,
+34.092842
+]
+},
+"SLSF_KINGSTON_OK": {
+"name": "Kingston, Okla.",
+"p": [
+-96.720851,
+33.996874
+]
+},
+"SLSF_PLATTER_OK": {
+"name": "Platter, Okla.",
+"p": [
+-96.532399,
+33.90608
+]
+},
+"SLSF_DENISON_TX": {
+"name": "Denison, Tex.",
+"p": [
+-96.533568,
+33.753813
+]
+},
+"SLSF_SHERMAN_TX": {
+"name": "Sherman, Tex.",
+"p": [
+-96.604512,
+33.636988
+]
+},
+"SLSF_HILTON_TX": {
+"name": "Hilton, Tex.",
+"p": [
+-96.628602,
+33.568364
+]
+},
+"SLSF_DORCHESTER_TX": {
+"name": "Dorchester, Tex.",
+"p": [
+-96.69062,
+33.527768
+]
+},
+"SLSF_GUNTER_TX": {
+"name": "Gunter, Tex.",
+"p": [
+-96.749063,
+33.448713
+]
+},
+"SLSF_MARILEE_TX": {
+"name": "Marilee, Tex.",
+"p": [
+-96.761989,
+33.403206
+]
+},
+"SLSF_CELINA_TX": {
+"name": "Celina, Tex.",
+"p": [
+-96.784195,
+33.324851
+]
+},
+"SLSF_PROSPER_TX": {
+"name": "Prosper, Tex.",
+"p": [
+-96.806798,
+33.237683
+]
+},
+"SLSF_FRISCO_TX": {
+"name": "Frisco, Tex.",
+"p": [
+-96.82556,
+33.164975
+]
+},
+"SLSF_CAMEY_TX": {
+"name": "Camey, Tex.",
+"p": [
+-96.855983,
+33.083193
+]
+},
+"SLSF_HEBRON_TX": {
+"name": "Hebron, Tex.",
+"p": [
+-96.865159,
+33.024248
+]
+},
+"SLSF_CARROLLTON_TX": {
+"name": "Carrollton, Tex.",
+"p": [
+-96.909537,
+32.953692
+]
+},
+"SLSF_GRIBBLE_TX": {
+"name": "Gribble, Tex.",
+"p": [
+-96.910427,
+32.900845
+]
+},
+"RI_IRVING_TX": {
+"name": "Irving, Tex.",
+"p": [
+-96.949265,
+32.814981
+]
+},
+"SP_DALLAS_UNION_STATION_TX": {
+"name": "Dallas, Tex.",
+"p": [
+-96.808732,
+32.776839
+]
+},
+"SP_FORT_WORTH_UNION_STATION_TX": {
+"name": "Fort Worth, Tex.",
+"p": [
+-97.322923,
+32.749717
+]
+},
+"SLSF_WEST_TULSA_OK": {
+"name": "West Tulsa, Okla.",
+"p": [
+-96.008407,
+36.138325
+]
+},
+"SLSF_PRICE_OK": {
+"name": "Price, Okla.",
+"p": [
+-96.057762,
+36.13549
+]
+},
+"SLSF_FISHER_OK": {
+"name": "Fisher, Okla.",
+"p": [
+-96.14153,
+36.127291
+]
+},
+"SLSF_KEYSTONE_OK": {
+"name": "Keystone, Okla.",
+"p": [
+-96.289038,
+36.131882
+]
+},
+"SLSF_MANNFORD_OK": {
+"name": "Mannford, Okla.",
+"p": [
+-96.400926,
+36.13887
+]
+},
+"SLSF_TERLTON_OK": {
+"name": "Terlton, Okla.",
+"p": [
+-96.499296,
+36.189988
+]
+},
+"SLSF_NORJEN_OK": {
+"name": "Norjen, Okla.",
+"p": [
+-96.558117,
+36.201738
+]
+},
+"SLSF_HALLETT_OK": {
+"name": "Hallett, Okla.",
+"p": [
+-96.575146,
+36.235043
+]
+},
+"SLSF_GREENUP_OK": {
+"name": "Greenup, Okla.",
+"p": [
+-96.582127,
+36.256307
+]
+},
+"SLSF_CASEY_OK": {
+"name": "Casey, Okla.",
+"p": [
+-96.677535,
+36.284592
+]
+},
+"SLSF_PAWNEE_OK": {
+"name": "Pawnee, Okla.",
+"p": [
+-96.805339,
+36.340093
+]
+},
+"SLSF_LELA_OK": {
+"name": "Lela, Okla.",
+"p": [
+-96.925148,
+36.319526
+]
+},
+"SLSF_MORRISON_OK": {
+"name": "Morrison, Okla.",
+"p": [
+-97.008314,
+36.295214
+]
+},
+"SLSF_SUMNER_OK": {
+"name": "Sumner, Okla.",
+"p": [
+-97.117357,
+36.320053
+]
+},
+"SLSF_BLACK_BEAR_OK": {
+"name": "Black Bear, Okla.",
+"p": [
+-97.198875,
+36.339549
+]
+},
+"SLSF_PERRY_OK": {
+"name": "Perry, Okla.",
+"p": [
+-97.283606,
+36.286962
+]
+},
+"SLSF_GANSEL_OK": {
+"name": "Gansel, Okla.",
+"p": [
+-97.366233,
+36.281673
+]
+},
+"SLSF_LUCIEN_OK": {
+"name": "Lucien, Okla.",
+"p": [
+-97.453099,
+36.275277
+]
+},
+"SLSF_HAYWARD_OK": {
+"name": "Hayward, Okla.",
+"p": [
+-97.512773,
+36.275838
+]
+},
+"SLSF_COVINGTON_OK": {
+"name": "Covington, Okla.",
+"p": [
+-97.588768,
+36.303834
+]
+},
+"SLSF_FAIRMONT_OK": {
+"name": "Fairmont, Okla.",
+"p": [
+-97.7046,
+36.352432
+]
+},
+"SLSF_SHEA_OK": {
+"name": "Shea, Okla.",
+"p": [
+-97.782216,
+36.38486
+]
+},
+"SLSF_ENID_OK": {
+"name": "Enid, Okla.",
+"p": [
+-97.878789,
+36.404634
+]
+},
+"SLSF_IMO_OK": {
+"name": "Imo, Okla.",
+"p": [
+-97.977453,
+36.354234
+]
+},
+"SLSF_DRUMMOND_OK": {
+"name": "Drummond, Okla.",
+"p": [
+-98.035309,
+36.300816
+]
+},
+"SLSF_AMES_OK": {
+"name": "Ames, Okla.",
+"p": [
+-98.185996,
+36.245218
+]
+},
+"SLSF_OKEENE_OK": {
+"name": "Okeene, Okla.",
+"p": [
+-98.313198,
+36.116387
+]
+},
+"SLSF_DARROW_OK": {
+"name": "Darrow, Okla.",
+"p": [
+-98.391013,
+36.097771
+]
+},
+"SLSF_SOUTHARD_OK": {
+"name": "Southard, Okla.",
+"p": [
+-98.478132,
+36.05555
+]
+},
+"SLSF_CARLETON_OK": {
+"name": "Carleton, Okla.",
+"p": [
+-98.518457,
+36.011384
+]
+},
+"SLSF_EAGLE_CITY_OK": {
+"name": "Eagle City, Okla.",
+"p": [
+-98.591499,
+35.93102
+]
+},
+"SLSF_FAY_OK": {
+"name": "Fay, Okla.",
+"p": [
+-98.65488,
+35.811063
+]
+},
+"SLSF_THOMAS_OK": {
+"name": "Thomas, Okla.",
+"p": [
+-98.74101,
+35.739858
+]
+},
+"SLSF_CUSTER_CITY_OK": {
+"name": "Custer City, Okla.",
+"p": [
+-98.885113,
+35.665595
+]
+},
+"SLSF_ARAPAHO_OK": {
+"name": "Arapaho, Okla.",
+"p": [
+-98.949587,
+35.581172
+]
+},
+"SLSF_CLINTON_OK": {
+"name": "Clinton, Okla.",
+"p": [
+-98.959993,
+35.514744
+]
+},
+"SLSF_BESSIE_OK": {
+"name": "Bessie, Okla.",
+"p": [
+-98.985018,
+35.385638
+]
+},
+"SLSF_CORDELL_OK": {
+"name": "Cordell, Okla.",
+"p": [
+-98.990821,
+35.288922
+]
+},
+"SLSF_ROCKY_OK": {
+"name": "Rocky, Okla.",
+"p": [
+-99.061738,
+35.158978
+]
+},
+"SLSF_HOBART_OK": {
+"name": "Hobart, Okla.",
+"p": [
+-99.086453,
+35.018665
+]
+},
+"SLSF_BABBS_OK": {
+"name": "Babbs, Okla.",
+"p": [
+-99.057172,
+34.940768
+]
+},
+"SLSF_ROOSEVELT_OK": {
+"name": "Roosevelt, Okla.",
+"p": [
+-99.02501,
+34.842888
+]
+},
+"SLSF_COLD_SPRINGS_OK": {
+"name": "Cold Springs, Okla.",
+"p": [
+-99.011289,
+34.79609
+]
+},
+"SLSF_MOUNTAIN_PARK_OK": {
+"name": "Mountain Park, Okla.",
+"p": [
+-98.952958,
+34.695423
+]
+},
+"SLSF_MANITOU_OK": {
+"name": "Manitou, Okla.",
+"p": [
+-98.984635,
+34.508187
+]
+},
+"SLSF_FREDERICK_OK": {
+"name": "Frederick, Okla.",
+"p": [
+-99.019967,
+34.392063
+]
+},
+"SLSF_DAVIDSON_OK": {
+"name": "Davidson, Okla.",
+"p": [
+-99.074106,
+34.248488
+]
+},
+"SLSF_KINGOLA_TX": {
+"name": "Kingola, Tex.",
+"p": [
+-99.138647,
+34.180679
+]
+},
+"SLSF_VERNON_TX": {
+"name": "Vernon, Tex.",
+"p": [
+-99.264331,
+34.1598
+]
+},
+"SLSF_NASH_MO": {
+"name": "Nash, Mo.",
+"p": [
+-89.623597,
+37.236796
+]
+},
+"SLSF_BLOMEYER_MO": {
+"name": "Blomeyer, Mo.",
+"p": [
+-89.664575,
+37.221552
+]
+},
+"SLSF_DELTA_MO": {
+"name": "Delta, Mo.",
+"p": [
+-89.73696,
+37.194789
+]
+},
+"SLSF_ARBOR_MO": {
+"name": "Arbor, Mo.",
+"p": [
+-89.805317,
+37.158369
+]
+},
+"SLSF_GREEN_COX_MO": {
+"name": "Green Cox, Mo.",
+"p": [
+-89.840809,
+37.139781
+]
+},
+"SLSF_ADVANCE_MO": {
+"name": "Advance, Mo.",
+"p": [
+-89.908846,
+37.104189
+]
+},
+"SLSF_BROWNWOOD_MO": {
+"name": "Brownwood, Mo.",
+"p": [
+-89.958082,
+37.078582
+]
+},
+"SLSF_STURDIVANT_MO": {
+"name": "Sturdivant, Mo.",
+"p": [
+-90.011278,
+37.050677
+]
+},
+"SLSF_EAGLETTE_MO": {
+"name": "Eaglette, Mo.",
+"p": [
+-90.040351,
+37.035349
+]
+},
+"SLSF_KINDER_MO": {
+"name": "Kinder, Mo.",
+"p": [
+-90.079166,
+37.015172
+]
+},
+"SLSF_IDLEWILD_MO": {
+"name": "Idlewild, Mo.",
+"p": [
+-90.103475,
+37.003572
+]
+},
+"SLSF_PUXICO_MO": {
+"name": "Puxico, Mo.",
+"p": [
+-90.158581,
+36.950217
+]
+},
+"SLSF_MINGO_MO": {
+"name": "Mingo, Mo.",
+"p": [
+-90.200475,
+36.936888
+]
+},
+"SLSF_COBB_MO": {
+"name": "Cobb, Mo.",
+"p": [
+-90.212376,
+36.919316
+]
+},
+"SLSF_DALE_MO": {
+"name": "Dale, Mo.",
+"p": [
+-90.240162,
+36.883589
+]
+},
+"SLSF_ROMBAUER_MO": {
+"name": "Rombauer, Mo.",
+"p": [
+-90.280434,
+36.844148
+]
+},
+"SLSF_POPLAR_BLUFF_MO": {
+"name": "Poplar Bluff, Mo.",
+"p": [
+-90.394447,
+36.757105
+]
+},
+"SLSF_HARVIELL_MO": {
+"name": "Harviell, Mo.",
+"p": [
+-90.472416,
+36.667679
+]
+},
+"SLSF_TAFT_MO": {
+"name": "Taft, Mo.",
+"p": [
+-90.534876,
+36.63679
+]
+},
+"SLSF_PARKS_MO": {
+"name": "Parks, Mo.",
+"p": [
+-90.564469,
+36.615507
+]
+},
+"SLSF_NAYLOR_MO": {
+"name": "Naylor, Mo.",
+"p": [
+-90.607752,
+36.577691
+]
+},
+"SLSF_RIGA_AR": {
+"name": "Riga, Ark.",
+"p": [
+-90.648281,
+36.551829
+]
+},
+"SLSF_TORCH_AR": {
+"name": "Torch, Ark.",
+"p": [
+-90.674102,
+36.538988
+]
+},
+"SLSF_SINSABAUGH_AR": {
+"name": "Sinsabaugh, Ark.",
+"p": [
+-90.704304,
+36.509434
+]
+},
+"SLSF_SUCCESS_AR": {
+"name": "Success, Ark.",
+"p": [
+-90.721394,
+36.454765
+]
+},
+"SLSF_DATTO_AR": {
+"name": "Datto, Ark.",
+"p": [
+-90.727525,
+36.390845
+]
+},
+"SLSF_REYNO_AR": {
+"name": "Reyno, Ark.",
+"p": [
+-90.753709,
+36.36252
+]
+},
+"SLSF_BIGGERS_AR": {
+"name": "Biggers, Ark.",
+"p": [
+-90.80754,
+36.331846
+]
+},
+"SLSF_KELLER_AR": {
+"name": "Keller, Ark.",
+"p": [
+-90.863417,
+36.308694
+]
+},
+"SLSF_RUNNING_LAKE_AR": {
+"name": "Running Lake, Ark.",
+"p": [
+-90.888162,
+36.301415
+]
+},
+"SLSF_POLUCA_AR": {
+"name": "Poluca, Ark.",
+"p": [
+-90.914132,
+36.293187
+]
+},
+"SLSF_POCAHONTAS_AR": {
+"name": "Pocahontas, Ark.",
+"p": [
+-90.967998,
+36.261106
+]
+},
+"SLSF_SHANNON_AR": {
+"name": "Shannon, Ark.",
+"p": [
+-90.963012,
+36.212431
+]
+},
+"SLSF_MANSON_AR": {
+"name": "Manson, Ark.",
+"p": [
+-90.963003,
+36.190348
+]
+},
+"SLSF_ELNORA_AR": {
+"name": "Elnora, Ark.",
+"p": [
+-90.963185,
+36.161605
+]
+},
+"SLSF_WALPORT_AR": {
+"name": "Walport, Ark.",
+"p": [
+-90.966119,
+36.110291
+]
+},
+"SLSF_WALNUT_RIDGE_AR": {
+"name": "Walnut Ridge, Ark.",
+"p": [
+-90.959828,
+36.070418
+]
+},
+"SLSF_BURGESS_KS": {
+"name": "Burgess, Kan.",
+"p": [
+-96.635158,
+37.615778
+]
+},
+"SLSF_LATHAM_KS": {
+"name": "Latham, Kan.",
+"p": [
+-96.641675,
+37.532607
+]
+},
+"SLSF_WINGATE_KS": {
+"name": "Wingate, Kan.",
+"p": [
+-96.702962,
+37.478311
+]
+},
+"SLSF_ATLANTA_KS": {
+"name": "Atlanta, Kan.",
+"p": [
+-96.767319,
+37.434023
+]
+},
+"SLSF_WILMOT_KS": {
+"name": "Wilmot, Kan.",
+"p": [
+-96.878088,
+37.377319
+]
+},
+"SLSF_FLORAL_KS": {
+"name": "Floral, Kan.",
+"p": [
+-96.923711,
+37.350916
+]
+},
+"SLSF_WINFIELD_KS": {
+"name": "Winfield, Kan.",
+"p": [
+-96.999858,
+37.243726
+]
+},
+"SLSF_TRESHAM_KS": {
+"name": "Tresham, Kan.",
+"p": [
+-97.049599,
+37.168999
+]
+},
+"SLSF_ARKANSAS_CITY_KS": {
+"name": "Arkansas City, Kan.",
+"p": [
+-97.04659,
+37.06295
+]
+},
+"SLSF_ERIE_OK": {
+"name": "Erie, Okla.",
+"p": [
+-97.07802,
+36.997964
+]
+},
+"SLSF_MIDDLETON_OK": {
+"name": "Middleton, Okla.",
+"p": [
+-97.114768,
+36.955571
+]
+},
+"SLSF_CLIFFORD_OK": {
+"name": "Clifford, Okla.",
+"p": [
+-97.153311,
+36.917612
+]
+},
+"SLSF_PECKHAM_OK": {
+"name": "Peckham, Okla.",
+"p": [
+-97.181171,
+36.886678
+]
+},
+"SLSF_BLACKWELL_OK": {
+"name": "Blackwell, Okla.",
+"p": [
+-97.283419,
+36.808237
+]
+},
+"SLSF_RETTA_OK": {
+"name": "Retta, Okla.",
+"p": [
+-97.37335,
+36.762111
+]
+},
+"SLSF_EDDY_OK": {
+"name": "Eddy, Okla.",
+"p": [
+-97.458772,
+36.731589
+]
+},
+"SLSF_LAMONT_OK": {
+"name": "Lamont, Okla.",
+"p": [
+-97.557322,
+36.694544
+]
+},
+"SLSF_SALT_FORK_OK": {
+"name": "Salt Fork, Okla.",
+"p": [
+-97.590622,
+36.634628
+]
+},
+"SLSF_HUNTER_OK": {
+"name": "Hunter, Okla.",
+"p": [
+-97.66329,
+36.563869
+]
+},
+"SLSF_BRECKENRIDGE_OK": {
+"name": "Breckenridge, Okla.",
+"p": [
+-97.736726,
+36.436633
+]
+},
+"SLSF_VANDUSER_MO": {
+"name": "Vanduser, Mo.",
+"p": [
+-89.684473,
+36.990005
+]
+},
+"SLSF_CROWDER_MO": {
+"name": "Crowder, Mo.",
+"p": [
+-89.684596,
+36.961815
+]
+},
+"SLSF_TANNER_MO": {
+"name": "Tanner, Mo.",
+"p": [
+-89.684007,
+36.921442
+]
+},
+"SLSF_SALCEDO_MO": {
+"name": "Salcedo, Mo.",
+"p": [
+-89.68354,
+36.893676
+]
+},
+"SLSF_MOREHOUSE_MO": {
+"name": "Morehouse, Mo.",
+"p": [
+-89.689928,
+36.847491
+]
+},
+"SLSF_CANALOU_MO": {
+"name": "Canalou, Mo.",
+"p": [
+-89.687406,
+36.755853
+]
+},
+"SLSF_CHARTER_OAK_MO": {
+"name": "Charter Oak, Mo.",
+"p": [
+-89.712635,
+36.721168
+]
+},
+"SLSF_CLAUD_MO": {
+"name": "Claud, Mo.",
+"p": [
+-89.733687,
+36.70513
+]
+},
+"SLSF_LA_VALLE_MO": {
+"name": "La Valle, Mo.",
+"p": [
+-89.770675,
+36.676755
+]
+},
+"SLSF_MAULSBY_MO": {
+"name": "Maulsby, Mo.",
+"p": [
+-89.803645,
+36.651484
+]
+},
+"SLSF_PARMA_MO": {
+"name": "Parma, Mo.",
+"p": [
+-89.81773,
+36.613741
+]
+},
+"SLSF_RISCO_MO": {
+"name": "Risco, Mo.",
+"p": [
+-89.817868,
+36.552387
+]
+},
+"SLSF_TALLIPOOSA_MO": {
+"name": "Tallipoosa, Mo.",
+"p": [
+-89.8181,
+36.508249
+]
+},
+"SLSF_HARTZELL_MO": {
+"name": "Hartzell, Mo.",
+"p": [
+-89.8561,
+36.485367
+]
+},
+"SLSF_GIDEON_MO": {
+"name": "Gideon, Mo.",
+"p": [
+-89.924592,
+36.457637
+]
+},
+"SLSF_CLARKTON_MO": {
+"name": "Clarkton, Mo.",
+"p": [
+-89.969741,
+36.447801
+]
+},
+"SLSF_MCGUIRES_MO": {
+"name": "McGuires, Mo.",
+"p": [
+-89.972107,
+36.496681
+]
+},
+"SLSF_PROVIDENCE_MO": {
+"name": "Providence, Mo.",
+"p": [
+-89.971831,
+36.510496
+]
+},
+"SLSF_MALDEN_MO": {
+"name": "Malden, Mo.",
+"p": [
+-89.970191,
+36.5531
+]
+},
+"SLSF_GIBSON_MO": {
+"name": "Gibson, Mo.",
+"p": [
+-90.033637,
+36.443742
+]
+},
+"SLSF_CAMPBELL_MO": {
+"name": "Campbell, Mo.",
+"p": [
+-90.076345,
+36.493073
+]
+},
+"SLSF_HOLCOMB_MO": {
+"name": "Holcomb, Mo.",
+"p": [
+-90.028226,
+36.406692
+]
+},
+"SLSF_FRISBEE_MO": {
+"name": "Frisbee, Mo.",
+"p": [
+-90.028166,
+36.349382
+]
+},
+"SLSF_WHITE_OAK_MO": {
+"name": "White Oak, Mo.",
+"p": [
+-90.028157,
+36.32996
+]
+},
+"SLSF_IPLEY_MO": {
+"name": "Ipley, Mo.",
+"p": [
+-90.028132,
+36.298098
+]
+},
+"SLSF_KENNETT_MO": {
+"name": "Kennett, Mo.",
+"p": [
+-90.05252,
+36.236287
+]
+},
+"SLSF_MACKEYS_MO": {
+"name": "Mackeys, Mo.",
+"p": [
+-89.994226,
+36.249339
+]
+},
+"SLSF_KIRK_MO": {
+"name": "Kirk, Mo.",
+"p": [
+-89.968379,
+36.254841
+]
+},
+"SLSF_YAMA_MO": {
+"name": "Yama, Mo.",
+"p": [
+-89.942946,
+36.260176
+]
+},
+"SLSF_BRAGG_CITY_MO": {
+"name": "Bragg City, Mo.",
+"p": [
+-89.905121,
+36.268093
+]
+},
+"SLSF_PASCOLA_MO": {
+"name": "Pascola, Mo.",
+"p": [
+-89.825059,
+36.266653
+]
+},
+"SLSF_ABERDEEN_MS": {
+"name": "Aberdeen, Miss.",
+"p": [
+-88.485065,
+33.824501
+]
+},
+"SLSF_HAMILTON_MS": {
+"name": "Hamilton, Miss.",
+"p": [
+-88.440975,
+33.725329
+]
+},
+"SLSF_KOLOLA_SPRINGS_MS": {
+"name": "Kolola Springs, Miss.",
+"p": [
+-88.407457,
+33.644895
+]
+},
+"SLSF_COLUMBUS_MS": {
+"name": "Columbus, Miss.",
+"p": [
+-88.407706,
+33.49255
+]
+},
+"SLSF_FORRESTON_MS": {
+"name": "Forreston, Miss.",
+"p": [
+-88.311864,
+33.336763
+]
+},
+"SLSF_PICKENSVILLE_AL": {
+"name": "Pickensville, Ala.",
+"p": [
+-88.272385,
+33.229655
+]
+},
+"SLSF_ALICEVILLE_AL": {
+"name": "Aliceville, Ala.",
+"p": [
+-88.156635,
+33.128742
+]
+},
+"SLSF_RIDGE_AL": {
+"name": "Ridge, Ala.",
+"p": [
+-88.148542,
+33.006163
+]
+},
+"SLSF_WEST_GREENE_AL": {
+"name": "West Greene, Ala.",
+"p": [
+-88.135449,
+32.922435
+]
+},
+"SLSF_MOUNT_HEBRON_AL": {
+"name": "Mount Hebron, Ala.",
+"p": [
+-88.096877,
+32.856213
+]
+},
+"SLSF_BOLIGEE_AL": {
+"name": "Boligee, Ala.",
+"p": [
+-88.025266,
+32.759334
+]
+},
+"SLSF_THORNHILL_AL": {
+"name": "Thornhill, Ala.",
+"p": [
+-87.932805,
+32.673541
+]
+},
+"SLSF_FORKLAND_AL": {
+"name": "Forkland, Ala.",
+"p": [
+-87.885048,
+32.644517
+]
+},
+"SLSF_DEMOPOLIS_AL": {
+"name": "Demopolis, Ala.",
+"p": [
+-87.829093,
+32.517678
+]
+},
+"SLSF_JEFFERSON_AL": {
+"name": "Jefferson, Ala.",
+"p": [
+-87.844614,
+32.350259
+]
+},
+"SLSF_LINDEN_AL": {
+"name": "Linden, Ala.",
+"p": [
+-87.804236,
+32.300192
+]
+},
+"SLSF_MAGNOLIA_AL": {
+"name": "Magnolia, Ala.",
+"p": [
+-87.678598,
+32.121391
+]
+},
+"SLSF_KIMBROUGH_AL": {
+"name": "Kimbrough, Ala.",
+"p": [
+-87.56405,
+32.030354
+]
+},
+"SLSF_COY_AL": {
+"name": "Coy, Ala.",
+"p": [
+-87.469278,
+31.895674
+]
+},
+"SLSF_HYBART_AL": {
+"name": "Hybart, Ala.",
+"p": [
+-87.381016,
+31.829251
+]
+},
+"SLSF_PRYOR_AL": {
+"name": "Pryor, Ala.",
+"p": [
+-87.324656,
+31.702927
+]
+},
+"SLSF_FOUNTAIN_AL": {
+"name": "Fountain, Ala.",
+"p": [
+-87.410413,
+31.595932
+]
+},
+"SLSF_WEST_MONROEVILLE_AL": {
+"name": "West Monroeville, Ala.",
+"p": [
+-87.355377,
+31.518231
+]
+},
+"SLSF_MEXIA_AL": {
+"name": "Mexia, Ala.",
+"p": [
+-87.371063,
+31.488043
+]
+},
+"SLSF_FRISCO_CITY_AL": {
+"name": "Frisco City, Ala.",
+"p": [
+-87.399919,
+31.432471
+]
+},
+"SLSF_MEGARGEL_AL": {
+"name": "Megargel, Ala.",
+"p": [
+-87.426928,
+31.376954
+]
+},
+"SLSF_GOODWAY_AL": {
+"name": "Goodway, Ala.",
+"p": [
+-87.424367,
+31.335426
+]
+},
+"SLSF_VOCATION_AL": {
+"name": "Vocation, Ala.",
+"p": [
+-87.433152,
+31.261285
+]
+},
+"SLSF_HUXFORD_AL": {
+"name": "Huxford, Ala.",
+"p": [
+-87.465272,
+31.21982
+]
+},
+"SLSF_MCCULLOUGH_AL": {
+"name": "McCullough, Ala.",
+"p": [
+-87.530964,
+31.164371
+]
+},
+"SLSF_FREEMANVILLE_AL": {
+"name": "Freemanville, Ala.",
+"p": [
+-87.512023,
+31.067331
+]
+},
+"SLSF_ATMORE_AL": {
+"name": "Atmore, Ala.",
+"p": [
+-87.497031,
+31.023743
+]
+},
+"SLSF_WALNUT_HILL_FL": {
+"name": "Walnut Hill, Fla.",
+"p": [
+-87.506204,
+30.872077
+]
+},
+"SLSF_MCKINNON_FL": {
+"name": "McKinnon, Fla.",
+"p": [
+-87.475169,
+30.780739
+]
+},
+"SLSF_BARRINEAU_PARK_FL": {
+"name": "Barrineau Park, Fla.",
+"p": [
+-87.437566,
+30.69287
+]
+},
+"SLSF_MUSCOGEE_FL": {
+"name": "Muscogee, Fla.",
+"p": [
+-87.389539,
+30.602813
+]
+},
+"SLSF_NORTH_PENSACOLA_FL": {
+"name": "North Pensacola, Fla.",
+"p": [
+-87.325682,
+30.603515
+]
+},
+"SLSF_PENSACOLA_FL": {
+"name": "Pensacola, Fla.",
+"p": [
+-87.21434,
+30.407439
+]
+},
+"SLSF_STEELVILLE_MO": {
+"name": "Steelville, Mo.",
+"p": [
+-91.354721,
+37.968929
+]
+},
+"SLSF_KEYSVILLE_MO": {
+"name": "Keysville, Mo.",
+"p": [
+-91.388384,
+37.875443
+]
+},
+"SLSF_CROOKED_CREEK_MO": {
+"name": "Crooked Creek, Mo.",
+"p": [
+-91.437159,
+37.878861
+]
+},
+"SLSF_WESCO_MO": {
+"name": "Wesco, Mo.",
+"p": [
+-91.43218,
+37.858126
+]
+},
+"SLSF_COOKS_MO": {
+"name": "Cooks, Mo.",
+"p": [
+-91.43712,
+37.813018
+]
+},
+"SLSF_BANGERT_MO": {
+"name": "Bangert, Mo.",
+"p": [
+-91.51602,
+37.771805
+]
+},
+"SLSF_HOWES_MO": {
+"name": "Howes, Mo.",
+"p": [
+-91.514937,
+37.70924
+]
+},
+"SLSF_SALEM_MO": {
+"name": "Salem, Mo.",
+"p": [
+-91.540926,
+37.647084
+]
+},
+"SLSF_WILSON_JUNCTION_AR": {
+"name": "Wilson Junction, Ark.",
+"p": [
+-90.058713,
+35.847756
+]
+},
+"SLSF_LOWDEN_AR": {
+"name": "Lowden, Ark.",
+"p": [
+-90.06228,
+35.818595
+]
+},
+"SLSF_MCFERRIN_AR": {
+"name": "McFerrin, Ark.",
+"p": [
+-90.042603,
+35.779408
+]
+},
+"SLSF_SHIPPEN_AR": {
+"name": "Shippen, Ark.",
+"p": [
+-90.098856,
+35.680956
+]
+},
+"SLSF_KEISER_AR": {
+"name": "Keiser, Ark.",
+"p": [
+-90.098832,
+35.674615
+]
+},
+"SLSF_MARIE_AR": {
+"name": "Marie, Ark.",
+"p": [
+-90.081655,
+35.610887
+]
+},
+"SLSF_TYRONZA_JUNCTION_AR": {
+"name": "Tyronza Junction, Ark.",
+"p": [
+-90.388601,
+35.512255
+]
+},
+"SLSF_LEPANTO_AR": {
+"name": "Lepanto, Ark.",
+"p": [
+-90.330258,
+35.610746
+]
+},
+"SLSF_CARRIER_OK": {
+"name": "Carrier, Okla.",
+"p": [
+-98.02301,
+36.477991
+]
+},
+"SLSF_GOLTRY_OK": {
+"name": "Goltry, Okla.",
+"p": [
+-98.155639,
+36.532879
+]
+},
+"SLSF_HELENA_OK": {
+"name": "Helena, Okla.",
+"p": [
+-98.270146,
+36.542872
+]
+},
+"SLSF_MCWILLIE_OK": {
+"name": "McWillie, Okla.",
+"p": [
+-98.354619,
+36.536372
+]
+},
+"SLSF_CARMEN_OK": {
+"name": "Carmen, Okla.",
+"p": [
+-98.456827,
+36.575896
+]
+},
+"SLSF_DACOMA_OK": {
+"name": "Dacoma, Okla.",
+"p": [
+-98.562462,
+36.654337
+]
+},
+"SLSF_HOPETON_OK": {
+"name": "Hopeton, Okla.",
+"p": [
+-98.660991,
+36.68867
+]
+},
+"SLSF_AVARD_OK": {
+"name": "Avard, Okla.",
+"p": [
+-98.791964,
+36.69892
+]
+},
+"SLSF_CENTROPOLIS_MO": {
+"name": "Centropolis, Mo.",
+"p": [
+-94.497299,
+39.093155
+]
+},
+"SLSF_THIRTY_SEVENTH_STREET_MO": {
+"name": "Thirty-seventh Street, Mo.",
+"p": [
+-94.506464,
+39.056417
+]
+},
+"SLSF_DODSON_MO": {
+"name": "Dodson, Mo.",
+"p": [
+-94.548301,
+38.976655
+]
+},
+"SLSF_HOLMES_MO": {
+"name": "Holmes, Mo.",
+"p": [
+-94.535956,
+38.948858
+]
+},
+"SLSF_JEFFREYS_MO": {
+"name": "Jeffreys, Mo.",
+"p": [
+-94.531117,
+38.923346
+]
+},
+"SLSF_GRANDVIEW_MO": {
+"name": "Grandview, Mo.",
+"p": [
+-94.537479,
+38.885907
+]
+},
+"SLSF_BELTON_MO": {
+"name": "Belton, Mo.",
+"p": [
+-94.53186,
+38.812703
+]
+},
+"SLSF_HARRELSON_MO": {
+"name": "Harrelson, Mo.",
+"p": [
+-94.491392,
+38.766011
+]
+},
+"SLSF_PECULIAR_MO": {
+"name": "Peculiar, Mo.",
+"p": [
+-94.460548,
+38.716757
+]
+},
+"SLSF_HARRISONVILLE_MO": {
+"name": "Harrisonville, Mo.",
+"p": [
+-94.348311,
+38.659251
+]
+},
+"SLSF_EAST_LYNNE_MO": {
+"name": "East Lynne, Mo.",
+"p": [
+-94.294389,
+38.607784
+]
+},
+"SLSF_GUNN_CITY_MO": {
+"name": "Gunn City, Mo.",
+"p": [
+-94.230384,
+38.586784
+]
+},
+"SLSF_LATOUR_MO": {
+"name": "Latour, Mo.",
+"p": [
+-94.178316,
+38.55333
+]
+},
+"SLSF_QUICK_CITY_MO": {
+"name": "Quick City, Mo.",
+"p": [
+-94.100803,
+38.510787
+]
+},
+"SLSF_BLAIRSTOWN_MO": {
+"name": "Blairstown, Mo.",
+"p": [
+-94.043865,
+38.470162
+]
+},
+"SLSF_MAURINE_MO": {
+"name": "Maurine, Mo.",
+"p": [
+-93.960846,
+38.445442
+]
+},
+"SLSF_HARVEY_MO": {
+"name": "Harvey, Mo.",
+"p": [
+-93.88965,
+38.414648
+]
+},
+"SLSF_CLINTON_MO": {
+"name": "Clinton, Mo.",
+"p": [
+-93.785154,
+38.363638
+]
+},
+"SLSF_BROWNINGTON_MO": {
+"name": "Brownington, Mo.",
+"p": [
+-93.720591,
+38.254687
+]
+},
+"SLSF_DEEPWATER_MO": {
+"name": "Deepwater, Mo.",
+"p": [
+-93.770281,
+38.2532
+]
+},
+"SLSF_CHLOE_MO": {
+"name": "Chloe, Mo.",
+"p": [
+-93.729847,
+38.181861
+]
+},
+"SLSF_LOWRY_CITY_MO": {
+"name": "Lowry City, Mo.",
+"p": [
+-93.726835,
+38.140211
+]
+},
+"SLSF_OSCEOLA_MO": {
+"name": "Osceola, Mo.",
+"p": [
+-93.701238,
+38.048103
+]
+},
+"SLSF_VISTA_MO": {
+"name": "Vista, Mo.",
+"p": [
+-93.668885,
+37.992714
+]
+},
+"SLSF_GERSTER_MO": {
+"name": "Gerster, Mo.",
+"p": [
+-93.578966,
+37.953946
+]
+},
+"SLSF_WEAUBLEAU_MO": {
+"name": "Weaubleau, Mo.",
+"p": [
+-93.536776,
+37.893117
+]
+},
+"SLSF_FLEMINGTON_MO": {
+"name": "Flemington, Mo.",
+"p": [
+-93.499737,
+37.807496
+]
+},
+"SLSF_CLIQUOT_MO": {
+"name": "Cliquot, Mo.",
+"p": [
+-93.476651,
+37.694
+]
+},
+"SLSF_BOLIVAR_MO": {
+"name": "Bolivar, Mo.",
+"p": [
+-93.41961,
+37.611995
+]
+},
+"SLSF_MORRISVILLE_MO": {
+"name": "Morrisville, Mo.",
+"p": [
+-93.427025,
+37.50566
+]
+},
+"SLSF_WISHART_MO": {
+"name": "Wishart, Mo.",
+"p": [
+-93.46007,
+37.508522
+]
+},
+"SLSF_GRAYDON_SPRINGS_MO": {
+"name": "Graydon Springs, Mo.",
+"p": [
+-93.509543,
+37.457469
+]
+},
+"SLSF_WALNUT_GROVE_MO": {
+"name": "Walnut Grove, Mo.",
+"p": [
+-93.536541,
+37.411041
+]
+},
+"SLSF_HAROLD_MO": {
+"name": "Harold, Mo.",
+"p": [
+-93.516144,
+37.378469
+]
+},
+"SLSF_PEARL_MO": {
+"name": "Pearl, Mo.",
+"p": [
+-93.487627,
+37.353569
+]
+},
+"SLSF_WILLARD_MO": {
+"name": "Willard, Mo.",
+"p": [
+-93.428278,
+37.305594
+]
+},
+"SLSF_FORNEY_OK": {
+"name": "Forney, Okla.",
+"p": [
+-95.619097,
+34.030354
+]
+},
+"SLSF_SOPER_OK": {
+"name": "Soper, Okla.",
+"p": [
+-95.69803,
+34.031446
+]
+},
+"SLSF_JASPER_OK": {
+"name": "Jasper, Okla.",
+"p": [
+-95.742855,
+34.026727
+]
+},
+"SLSF_BOSWELL_OK": {
+"name": "Boswell, Okla.",
+"p": [
+-95.867777,
+34.025204
+]
+},
+"SLSF_BOOTH_OK": {
+"name": "Booth, Okla.",
+"p": [
+-95.954726,
+34.014014
+]
+},
+"SLSF_BENNINGTON_OK": {
+"name": "Bennington, Okla.",
+"p": [
+-96.036343,
+34.002198
+]
+},
+"SLSF_BOKCHITO_OK": {
+"name": "Bokchito, Okla.",
+"p": [
+-96.144021,
+34.014528
+]
+},
+"SLSF_BLUE_OK": {
+"name": "Blue, Okla.",
+"p": [
+-96.224037,
+33.998017
+]
+},
+"SLSF_PIRTLE_OK": {
+"name": "Pirtle, Okla.",
+"p": [
+-96.266352,
+33.990302
+]
+},
+"SLSF_DURANT_OK": {
+"name": "Durant, Okla.",
+"p": [
+-96.373532,
+33.988507
+]
+},
+"SLSF_KIERSEY_OK": {
+"name": "Kiersey, Okla.",
+"p": [
+-96.472051,
+34.008602
+]
+},
+"SLSF_MEAD_OK": {
+"name": "Mead, Okla.",
+"p": [
+-96.518486,
+33.999987
+]
+},
+"SLSF_LAKESIDE_OK": {
+"name": "Lakeside, Okla.",
+"p": [
+-96.564869,
+33.956195
+]
+},
+"SLSF_OAKLAND_OK": {
+"name": "Oakland, Okla.",
+"p": [
+-96.793607,
+34.100956
+]
+},
+"SLSF_SIMPSON_OK": {
+"name": "Simpson, Okla.",
+"p": [
+-96.888807,
+34.153353
+]
+},
+"SLSF_FRISCO_JUNCTION_OK": {
+"name": "Frisco Junction, Okla.",
+"p": [
+-96.942314,
+34.158256
+]
+},
+"SLSF_DURWOOD_OK": {
+"name": "Durwood, Okla.",
+"p": [
+-96.9599,
+34.164328
+]
+},
+"SLSF_PROVENCE_OK": {
+"name": "Provence, Okla.",
+"p": [
+-97.022594,
+34.1515
+]
+},
+"SLSF_ARDMORE_OK": {
+"name": "Ardmore, Okla.",
+"p": [
+-97.125013,
+34.173069
+]
+},
+"SLSF_SAWYER_OK": {
+"name": "Sawyer, Okla.",
+"p": [
+-95.370349,
+34.013629
+]
+},
+"SLSF_FORT_TOWSON_OK": {
+"name": "Fort Towson, Okla.",
+"p": [
+-95.262471,
+34.016641
+]
+},
+"SLSF_SWINK_OK": {
+"name": "Swink, Okla.",
+"p": [
+-95.19923,
+34.018936
+]
+},
+"SLSF_VALLIANT_OK": {
+"name": "Valliant, Okla.",
+"p": [
+-95.093824,
+34.00064
+]
+},
+"SLSF_MILLERTON_OK": {
+"name": "Millerton, Okla.",
+"p": [
+-95.011577,
+33.982839
+]
+},
+"SLSF_GARVIN_OK": {
+"name": "Garvin, Okla.",
+"p": [
+-94.943801,
+33.953446
+]
+},
+"SLSF_IDABEL_OK": {
+"name": "Idabel, Okla.",
+"p": [
+-94.82948,
+33.894503
+]
+},
+"SLSF_KULLI_OK": {
+"name": "Kulli, Okla.",
+"p": [
+-94.723991,
+33.852462
+]
+},
+"SLSF_HAWORTH_OK": {
+"name": "Haworth, Okla.",
+"p": [
+-94.654938,
+33.844098
+]
+},
+"SLSF_BOKHOMA_OK": {
+"name": "Bokhoma, Okla.",
+"p": [
+-94.581111,
+33.82776
+]
+},
+"SLSF_AMERICA_OK": {
+"name": "America, Okla.",
+"p": [
+-94.552841,
+33.817392
+]
+},
+"SLSF_ARKINDA_AR": {
+"name": "Arkinda, Ark.",
+"p": [
+-94.468866,
+33.779761
+]
+},
+"SLSF_FOREMAN_AR": {
+"name": "Foreman, Ark.",
+"p": [
+-94.397168,
+33.720191
+]
+},
+"SLSF_PANKOV_AR": {
+"name": "Pankov, Ark.",
+"p": [
+-94.340532,
+33.704598
+]
+},
+"SLSF_ARDEN_AR": {
+"name": "Arden, Ark.",
+"p": [
+-94.286305,
+33.690011
+]
+},
+"SLSF_ASHDOWN_AR": {
+"name": "Ashdown, Ark.",
+"p": [
+-94.131386,
+33.675179
+]
+},
+"SLSF_COLE_AR": {
+"name": "Cole, Ark.",
+"p": [
+-93.989862,
+33.65178
+]
+},
+"SLSF_RED_BLUFF_AR": {
+"name": "Red Bluff, Ark.",
+"p": [
+-93.961876,
+33.64678
+]
+},
+"SLSF_ORTON_AR": {
+"name": "Orton, Ark.",
+"p": [
+-93.923708,
+33.646397
+]
+},
+"SLSF_DAVE_AR": {
+"name": "Dave, Ark.",
+"p": [
+-93.881454,
+33.642774
+]
+},
+"SLSF_MCNAB_AR": {
+"name": "McNab, Ark.",
+"p": [
+-93.831337,
+33.661522
+]
+},
+"SLSF_POWERS_AR": {
+"name": "Powers, Ark.",
+"p": [
+-93.730566,
+33.66626
+]
+},
+"SLSF_HOPE_AR": {
+"name": "Hope, Ark.",
+"p": [
+-93.59468,
+33.668646
+]
+},
+"SLSF_ACME_TX": {
+"name": "Acme, Tex.",
+"p": [
+-99.827167,
+34.316501
+]
+},
+"SLSF_LAZARE_TX": {
+"name": "Lazare, Tex.",
+"p": [
+-100.00504,
+34.281614
+]
+},
+"SLSF_SOMMER_TX": {
+"name": "Sommer, Tex.",
+"p": [
+-100.055411,
+34.252772
+]
+},
+"SLSF_BAKER_TX": {
+"name": "Baker, Tex.",
+"p": [
+-100.118602,
+34.192776
+]
+},
+"SLSF_SWEARINGEN_TX": {
+"name": "Swearingen, Tex.",
+"p": [
+-100.150271,
+34.144308
+]
+},
+"SLSF_JACOBS_TX": {
+"name": "Jacobs, Tex.",
+"p": [
+-100.224071,
+34.07169
+]
+},
+"SLSF_PADUCAH_TX": {
+"name": "Paducah, Tex.",
+"p": [
+-100.306106,
+34.017743
+]
+},
+"SLSF_NARCISSO_TX": {
+"name": "Narcisso, Tex.",
+"p": [
+-100.473615,
+34.000394
+]
+},
+"SLSF_RUSSELLVILLE_TX": {
+"name": "Russellville, Tex.",
+"p": [
+-100.69035,
+33.920511
+]
+},
+"SLSF_ROARING_SPRINGS_TX": {
+"name": "Roaring Springs, Tex.",
+"p": [
+-100.85989,
+33.894845
+]
+},
+"SLSF_DOUGHERTY_TX": {
+"name": "Dougherty, Tex.",
+"p": [
+-101.09152,
+33.945615
+]
+},
+"SLSF_FLOYDADA_TX": {
+"name": "Floydada, Tex.",
+"p": [
+-101.330454,
+33.984546
+]
+}
+}
+}

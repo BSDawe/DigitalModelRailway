@@ -1,0 +1,39 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=303 dir=down days="daily" kind=passenger name="The Will Rogers"
+#train col=c1 num=304 dir=up days="daily" kind=passenger name="The Will Rogers"
+mile,station,principal,tz,c0,c1
+0.0,"Monett, Mo.|SLSF_MONETT_MO",1,E,7.30a,11.45p
+4.9,"Pierce City, Mo.|SLSF_PIERCE_CITY_MO",0,E,7.38a,11.34p
+11.0,"Wentworth, Mo.|SLSF_WENTWORTH_MO",0,E,7.51a,11.23p
+16.7,"Sarcoxie, Mo.|SLSF_SARCOXIE_MO",0,E,7.59a,11.12p
+21.8,"Reeds, Mo.|SLSF_REEDS_MO",0,E,8.09a,10.59p
+31.2,"Carthage, Mo.|SLSF_CARTHAGE_MO",1,E,8.28a,10.45p
+40.3,"Oronogo, Mo.|SLSF_ORONOGO_MO",0,E,8.42a,10.22p
+44.0,"Webb City, Mo.|SLSF_WEBB_CITY_MO",1,E,8.50a,10.14p
+49.5,"Joplin, Mo.|SLSF_JOPLIN_MO",1,E,ar 9.10a / lv 9.25a,ar 9.40p / lv 10.00p
+58.6,"Galena, Kan.|SLSF_GALENA_KS",1,E,9.48a,9.16p
+62.6,"Riverton, Kan.|SLSF_RIVERTON_KS",0,E,9.54a,9.08p
+66.7,"Baxter Springs, Kan.|SLSF_BAXTER_SPRINGS_KS",1,E,10.05a,9.03p
+71.9,"Neutral, Kan.|SLSF_NEUTRAL_KS",0,E,,8.55p
+77.6,"Columbus, Kan.|SLSF_COLUMBUS_KS",1,E,10.24a,8.48p
+84.0,"Sherwin, Kan.|SLSF_SHERWIN_KS",0,E,10.37a,8.33p
+86.8,"Hallowell, Kan.|SLSF_HALLOWELL_KS",0,E,10.42a,8.29p
+94.2,"Oswego, Kan.|SLSF_OSWEGO_KS",0,E,10.57a,8.13p
+104.9,"Altamont, Kan.|SLSF_ALTAMONT_KS",0,E,11.16a,7.59p
+111.1,"Mound Valley, Kan.|SLSF_MOUND_VALLEY_KS",0,E,11.26a,7.48p
+121.3,"Cherryvale, Kan.|SLSF_CHERRYVALE_KS",0,E,11.50a,7.28p
+135.7,"Neodesha, Kan.|SLSF_NEODESHA_KS",0,E,12.15p,7.11p
+148.3,"Fredonia, Kan.|SLSF_FREDONIA_KS",0,E,12.32p,6.47p
+154.9,"New Albany, Kan.|SLSF_NEW_ALBANY_KS",0,E,12.44p,6.35p
+160.7,"Fall River, Kan.|SLSF_FALL_RIVER_KS",0,E,12.53p,6.27p
+166.7,"Ashley, Kan.|SLSF_ASHLEY_KS",0,E,1.01p,
+172.9,"Severy, Kan.|SLSF_SEVERY_KS",0,E,1.11p,6.07p
+181.1,"Piedmont, Kan.|SLSF_PIEDMONT_KS",0,E,1.25p,5.57p
+187.2,"Blodgett, Kan.|SLSF_BLODGETT_KS",0,E,1.34p,5.48p
+192.8,"Beaumont, Kan.|SLSF_BEAUMONT_KS",1,E,1.41p,5.37p
+199.2,"Keighley, Kan.|SLSF_KEIGHLEY_KS",0,E,1.53p,5.25p
+207.1,"Leon, Kan.|SLSF_LEON_KS",0,E,2.03p,5.15p
+212.8,"Haverhill, Kan.|SLSF_HAVERHILL_KS",0,E,2.11p,5.05p
+218.3,"Augusta, Kan.|SLSF_AUGUSTA_KS",1,E,2.17p,4.58p
+227.8,"Andover, Kan.|SLSF_ANDOVER_KS",1,E,2.36p,4.40p
+239.6,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,3.00p,4.15p

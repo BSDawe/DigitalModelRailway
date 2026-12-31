@@ -1,0 +1,41 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=207 dir=down days="daily" kind=passenger
+#train col=c1 num=208 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Amory, Miss.|SLSF_AMORY_MS",1,E,11.45p,2.25a
+11.8,"Aberdeen, Miss.|SLSF_ABERDEEN_MS",1,E,12.07a,1.57a
+19.6,"Hamilton, Miss.|SLSF_HAMILTON_MS",1,E,12.22a,1.42a
+25.7,"Kolola Springs, Miss.|SLSF_KOLOLA_SPRINGS_MS",0,E,12.34a,1.31a
+37.0,"Columbus, Miss.|SLSF_COLUMBUS_MS",1,E,12.48a,1.16a
+49.6,"Forreston, Miss.|SLSF_FORRESTON_MS",0,E,1.25a,12.51a
+58.1,"Pickensville, Ala.|SLSF_PICKENSVILLE_AL",0,E,1.39a,12.39a
+68.8,"Aliceville, Ala.|SLSF_ALICEVILLE_AL",0,E,1.56a,12.21a
+77.7,"Ridge, Ala.|SLSF_RIDGE_AL",0,E,2.16a,12.05a
+83.6,"West Greene, Ala.|SLSF_WEST_GREENE_AL",0,E,2.27a,11.56p
+88.8,"Mount Hebron, Ala.|SLSF_MOUNT_HEBRON_AL",0,E,2.35a,11.47p
+96.9,"Boligee, Ala.|SLSF_BOLIGEE_AL",0,E,2.48a,11.33p
+105.9,"Thornhill, Ala.|SLSF_THORNHILL_AL",0,E,3.12a,11.12p
+109.4,"Forkland, Ala.|SLSF_FORKLAND_AL",0,E,3.20a,11.06p
+120.1,"Demopolis, Ala.|SLSF_DEMOPOLIS_AL",1,E,3.49a,10.44p
+133.9,"Jefferson, Ala.|SLSF_JEFFERSON_AL",0,E,4.10a,10.25p
+138.2,"Linden, Ala.|SLSF_LINDEN_AL",0,E,4.24a,10.15p
+153.1,"Magnolia, Ala.|SLSF_MAGNOLIA_AL",0,E,4.53a,9.55p
+162.9,"Kimbrough, Ala.|SLSF_KIMBROUGH_AL",0,E,5.15a,9.25p
+175.3,"Coy, Ala.|SLSF_COY_AL",0,E,5.41a,9.00p
+182.2,"Hybart, Ala.|SLSF_HYBART_AL",0,E,5.59a,8.44p
+193.5,"Pryor, Ala.|SLSF_PRYOR_AL",0,E,6.18a,8.26p
+202.9,"Fountain, Ala.|SLSF_FOUNTAIN_AL",0,E,6.38a,8.09p
+209.9,"West Monroeville, Ala.|SLSF_WEST_MONROEVILLE_AL",0,E,6.54a,7.55p
+215.0,"Mexia, Ala.|SLSF_MEXIA_AL",0,E,7.08a,7.42p
+219.3,"Frisco City, Ala.|SLSF_FRISCO_CITY_AL",0,E,7.17a,7.35p
+226.6,"Goodway, Ala.|SLSF_GOODWAY_AL",0,E,7.28a,7.21p
+235.7,"Huxford, Ala.|SLSF_HUXFORD_AL",0,E,7.43a,7.05p
+241.4,"McCullough, Ala.|SLSF_MCCULLOUGH_AL",0,E,7.53a,6.54p
+248.6,"Freemanville, Ala.|SLSF_FREEMANVILLE_AL",0,E,8.05a,6.41p
+251.8,"Atmore, Ala.|SLSF_ATMORE_AL",1,E,8.10a,6.35p
+262.3,"Walnut Hill, Fla.|SLSF_WALNUT_HILL_FL",0,E,8.34a,6.13p
+269.6,"McKinnon, Fla.|SLSF_MCKINNON_FL",0,E,8.47a,6.00p
+276.3,"Barrineau Park, Fla.|SLSF_BARRINEAU_PARK_FL",0,E,8.57a,5.50p
+283.5,"Muscogee, Fla.|SLSF_MUSCOGEE_FL",0,E,9.08a,5.39p
+287.4,"North Pensacola, Fla.|SLSF_NORTH_PENSACOLA_FL",0,E,9.15a,5.32p
+305.3,"Pensacola, Fla.|SLSF_PENSACOLA_FL",1,E,9.45a,5.00p

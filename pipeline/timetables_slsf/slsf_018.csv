@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=881 dir=down days="daily" kind=motor
+#train col=c1 num=882 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Brooks Junction, Mo.|SLSF_BROOKS_JUNCTION_MO",1,E,2.30p,11.50a
+3.6,"Vanduser, Mo.|SLSF_VANDUSER_MO",0,E,2.38p,11.36a
+5.6,"Crowder, Mo.|SLSF_CROWDER_MO",0,E,2.43p,11.31a
+10.4,"Salcedo, Mo.|SLSF_SALCEDO_MO",0,E,2.52p,11.21a
+13.7,"Morehouse, Mo.|SLSF_MOREHOUSE_MO",0,E,3.01p,11.15a
+20.0,"Canalou, Mo.|SLSF_CANALOU_MO",0,E,3.14p,11.03a
+23.0,"Charter Oak, Mo.|SLSF_CHARTER_OAK_MO",0,E,3.22p,10.55a
+27.4,"La Valle, Mo.|SLSF_LA_VALLE_MO",0,E,3.32p,10.45a
+32.8,"Parma, Mo.|SLSF_PARMA_MO",0,E,3.44p,10.35a
+36.9,"Risco, Mo.|SLSF_RISCO_MO",0,E,3.53p,10.24a
+39.9,"Tallipoosa, Mo.|SLSF_TALLIPOOSA_MO",0,E,4.00p,10.15a
+46.8,"Gideon, Mo.|SLSF_GIDEON_MO",0,E,4.16p,10.01a
+49.4,"Clarkton, Mo.|SLSF_CLARKTON_MO",0,E,4.23p,9.53a
+53.2,"McGuires, Mo.|SLSF_MCGUIRES_MO",0,E,4.31p,9.42a
+57.4,"Malden, Mo.|SLSF_MALDEN_MO",1,E,4.43p,9.34a

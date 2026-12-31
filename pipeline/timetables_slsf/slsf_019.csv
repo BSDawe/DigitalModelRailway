@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=331 dir=down days="daily" kind=passenger
+#train col=c1 num=330 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Wichita, Kan.|ATSF_WICHITA_KS",1,E,6.10a,7.55p
+7.2,"Wichita Heights, Kan.|SLSF_WICHITA_HEIGHTS_KS",0,E,6.30a,7.30p
+11.1,"Valley Center, Kan.|SLSF_VALLEY_CENTER_KS",1,E,6.40a,7.20p
+16.5,"Coleman, Kan.|SLSF_COLEMAN_KS",0,E,6.55a,7.08p
+19.8,"Bentley, Kan.|SLSF_BENTLEY_KS",0,E,7.05a,7.00p
+28.5,"Patterson, Kan.|SLSF_PATTERSON_KS",0,E,7.25a,6.40p
+34.3,"Burrton, Kan.|SLSF_BURRTON_KS",0,E,7.50a,6.30p
+43.5,"Buhler, Kan.|SLSF_BUHLER_KS",0,E,8.30a,6.00p
+48.0,"Medora, Kan.|SLSF_MEDORA_KS",0,E,8.45a,5.35p
+52.6,"Carter, Kan.|SLSF_CARTER_KS",0,E,8.55a,5.25p
+57.1,"Matheson, Kan.|SLSF_MATHESON_KS",0,E,9.05a,5.15p
+66.4,"Saxman, Kan.|SLSF_SAXMAN_KS",0,E,9.21a,4.50p
+73.9,"Lyons, Kan.|SLSF_LYONS_KS",1,E,10.10a,4.10p
+81.1,"Pollard, Kan.|SLSF_POLLARD_KS",0,E,10.25a,3.52p
+86.5,"Frederick, Kan.|SLSF_FREDERICK_KS",0,E,10.40a,3.40p
+92.8,"Lorraine, Kan.|SLSF_LORRAINE_KS",0,E,10.55a,3.25p
+106.6,"Ellsworth, Kan.|SLSF_ELLSWORTH_KS",1,E,11.30a,3.00p

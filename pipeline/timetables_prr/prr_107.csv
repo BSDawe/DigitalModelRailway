@@ -15,8 +15,8 @@
 #train col=c13 num=276 dir=up days="Mon,Sun" kind=motor
 #train col=c14 num=274 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=motor
 #train col=c15 num=252 dir=up days="daily" kind=motor
-#train col=c16 num=200 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="The Southland (by Fort Wayne)"
-#train col=c17 num=201 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger name="The Southland (by Fort Wayne)"
+#train col=c16 num=200 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=passenger
+#train col=c17 num=201 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=passenger
 #train col=c18 num=213 dir=down days="daily" kind=passenger note="From No. 13; Pittsburgh - Columbus daily, Columbus - Cincinnati except Saturday."
 #train col=c19 num=227 dir=down days="daily" kind=passenger note="From No. 47, The St. Louisan (Pittsburgh Section)."
 #train col=c20 num=202 dir=up days="ex Sun" kind=passenger note="To No. 32, The St. Louisan."

@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 22 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=121 dir=down days="daily" kind=passenger
+#train col=c1 num=124 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Fort Scott, Kan.|SLSF_FORT_SCOTT_KS",1,E,12.30p,6.00p
+12.2,"Anna, Kan.|SLSF_ANNA_KS",0,E,12.49p,5.45p
+18.5,"Farlington, Kan.|SLSF_FARLINGTON_KS",0,E,12.58p,5.36p
+25.9,"Girard, Kan.|SLSF_GIRARD_KS",1,E,1.12p,5.26p
+36.4,"Pittsburg, Kan.|SLSF_PITTSBURG_KS",1,E,1.34p,5.09p
+43.6,"Opolis, Kan.|SLSF_OPOLIS_KS",0,E,1.45p,4.49p
+48.2,"Asbury, Mo.|SLSF_ASBURY_MO",0,E,1.52p,4.43p
+50.3,"Waco, Mo.|SLSF_WACO_MO",0,E,1.55p,4.40p
+55.4,"Carl Junction, Mo.|SLSF_CARL_JUNCTION_MO",1,E,2.04p,4.34p
+65.1,"Joplin, Mo.|SLSF_JOPLIN_MO",1,E,2.30p,4.10p

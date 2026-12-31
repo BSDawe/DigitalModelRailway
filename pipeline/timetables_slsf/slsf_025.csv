@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 25 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=849 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0
+0.0,"Wilson Junction, Ark.|SLSF_WILSON_JUNCTION_AR",1,E,10.45a
+2.0,"Lowden, Ark.|SLSF_LOWDEN_AR",0,E,10.50a
+12.6,"Shippen, Ark.|SLSF_SHIPPEN_AR",0,E,11.20a
+13.0,"Keiser, Ark.|SLSF_KEISER_AR",0,E,11.40a
+17.6,"Marie, Ark.|SLSF_MARIE_AR",0,E,12.00p
+21.5,"Wilson, Ark.|SLSF_WILSON_AR",1,E,12.55p

@@ -1,0 +1,140 @@
+# The Frisco, pages 693 - 696
+= T11 Blytheville - Leachville - Jonesboro
+!C
+0 Blytheville;1.6 Chickasawba;5.1 Roads;7.9 Dearman;9.9 Dell;11.8 Shonyo;13.4 Roseland;15.2 Big Lake;18.4 Manila;21.3 Brown;24.7 Leachville;27.0 Delfore;30.6 Monette;34.8 Black Oak;36.9 Poplar Ridge;38.9 Lake City;42.2 Bowman;43.4 Pekin;44.9 Needham;51.1 Nettleton (Ark.);54.9 Jonesboro
+> t11s
+899 D a motor: @Blytheville 11.10 11.20 11.28 - 11.36 - - 11.48 11.56 - 12.10 - 12.23 12.33 - 12.43 - - - 1.07 1.15
+> t11n up
+898 D a motor: @Blytheville 8.30 8.16 8.06 - 7.58 - - 7.46 7.39 - 7.24 - 7.13 7.03 - 6.53 - - - 6.26 6.20
+= T12 Oklahoma City - Lawton - Quanah
+!C
+0 Oklahoma City;8.7 Wheatland;13.4 Mustang;22.2 Tuttle;26.9 Sooner;32.0 Amber;40.3 Chickasha;46.4 Norge;51.9 Laverty;59.0 Cement;64.5 Cyril;70.1 Fletcher;74.1 Elgin;85.0 Fort Sill;89.7 Lawton;96.2 Taupa;103.5 Cache;111.6 Indiahoma;117.8 Odetta;124.0 Snyder;129.1 Vickers;135.6 Headrick;142.3 Hightower;146.8 Altus;155.0 Olustee;162.2 Creta;168.9 Eldorado;176.7 Carnes;183.8 Quanah
+> t12s
+403 D p: @Oklahoma City 12.50 1.08 1.15 1.30 - 1.43 2.09 2.19 2.28 2.39 2.48 2.57 3.04 3.24 3.48 - 4.10 4.21 4.29 4.45 - 5.01 - 5.33 5.53 - 6.19 - 6.55
+> t12n up
+404 D a: @Oklahoma City 4.00 3.37 3.31 3.14 - 2.54 2.37 2.19 2.06 1.55 1.44 1.33 1.26 1.10 12.57 - 12.33 12.21 12.13 11.58 - 11.12 - 10.48 10.25 - 9.58 - 9.15
+# Nos. 117-121-320 and 323-124-118: where 121 becomes 320, and 323 becomes 124, is not printed: drawn as 121 and 124
+= T13 Fort Scott - Pittsburg - Joplin
+!C
+97.9 Fort Scott;110.1 Anna;116.4 Farlington;123.8 Girard;134.3 Pittsburg;141.5 Opolis;146.1 Asbury;148.2 Waco;153.3 Carl Junction;156.3 Thoms;163.0 Joplin
+> t13s
+121 D a: @Fort Scott 11.30 11.49 11.58 12.12 12.34 12.45 12.52 12.55 1.04 - 1.30
+> t13n up
+124 D p: @Fort Scott 5.00 4.45 4.36 4.26 4.09 3.49 3.43 3.40 3.34 - 3.10
+= T16 Tulsa - Denison - Dallas - Fort Worth
+!C
+0 Tulsa;7.1 Oakhurst;9.0 Bowden;13.9 Sapulpa;18.9 Kiefer;23.3 Mounds;32.8 Beggs;39.9 Preston;45.4 Okmulgee;52.9 Schulter;58.8 Henryetta;64.8 Bryant;71.5 Weleetka;81.1 Wetumka;89.7 Yeager;96.4 Holdenville;101.9 Spaulding;109.1 Sasakwa;115.8 Francis;119.2 Oakman;120.7 Fords;125.0 Ada;140.1 Roff;156.1 Mill Creek;168.9 Ravia;179.8 Madill;187.0 Kingston;201.7 Platter;212.9 Denison;222.1 Sherman (Texas);228.6 Hilton;234.1 Dorchester;241.2 Gunter;244.4 Marilee;250.0 Celina;256.1 Prosper;261.2 Frisco;267.1 Camey;271.2 Hebron;276.9 Carrollton;280.6 Gribble;287.1 Irving;295.9 Dallas;310.0 Fort Worth
+> t16s
+507 D p The Black Gold: Tulsa 11.00;Sapulpa 11.18;Okmulgee 12.03;Henryetta 12.18;Bryant 12.34;Weleetka 12.46;Wetumka 12.58;Holdenville 1.14;Ada 2.18;Roff 2.44;Mill Creek 3.11;Ravia 3.32;Madill 3.54;Kingston 4.11;Denison 5.07;Sherman (Texas) 5.30/5.40;Celina 6.16;Frisco 6.33;Dallas 7.25/7.30;Fort Worth 8.40
+509 D a: @Tulsa 7.50 8.04 8.08 8.14 8.25 8.35 8.54 9.03 9.17 9.26 9.33 9.48 10.03 10.17 10.27 10.35 10.48 10.57 11.10 - 11.17 11.30
+> t16n up
+510 D p: @Tulsa 6.30 6.11 6.08 6.00 5.50 5.41 5.29 5.20 5.10 4.53 4.45 4.30 4.20 4.04 3.50 3.40 3.26 3.18 3.03 - 2.53 2.45
+508 D p The Black Gold: Tulsa 7.25;Sapulpa 7.00;Okmulgee 6.19;Henryetta 5.55;Bryant 5.43;Weleetka 5.34;Wetumka 5.19;Holdenville 4.59;Ada 4.00;Roff 3.36;Mill Creek 3.11;Ravia 2.45;Madill 2.28;Kingston 2.08;Denison 1.23;Sherman (Texas) 12.50/12.55;Celina 12.11;Frisco 11.57;Dallas 10.45/11.00;Fort Worth 9.35
+= T17 Tulsa - Enid - Vernon
+!C
+0 Tulsa;1.7 West Tulsa;4.7 Price;9.7 Fisher;18.3 Keystone;24.8 Mannford;31.5 Terlton;35.2 Norjen;37.7 Hallett;39.3 Greenup;45.3 Casey;54.1 Pawnee;61.6 Lela;66.7 Morrison;73.2 Sumner;78.2 Black Bear;84.9 Perry;89.6 Gansel;94.5 Lucien;98.2 Hayward;102.8 Covington;110.1 Fairmont;115.0 Shea;121.0 Enid;127.6 Imo;132.5 Drummond;142.0 Ames;153.5 Okeene;158.4 Darrow;164.8 Southard;168.7 Carleton;175.6 Eagle City;185.1 Fay;193.5 Thomas;203.7 Custer City;211.0 Arapaho;216.0 Clinton;225.4 Bessie;232.2 Cordell;242.8 Rocky;252.9 Hobart;258.7 Babbs;265.9 Roosevelt;269.8 Cold Springs;277.9 Mountain Park;280.8 Snyder;292.3 Manitou;300.7 Frederick (Okla.);311.5 Davidson;318.4 Kingola;326.3 Vernon
+> t17s
+609 D a: @Tulsa 7.35 7.40 - - 8.09 8.21 8.32 - 8.43 - 8.54 9.10 9.22 9.30 9.40 9.47 10.00 - 10.16 10.22 10.30 10.41 - 11.00
+609-m D a motor: @Enid 11.30 11.43 11.51 12.09 12.28 12.37 12.51 1.05 1.20 1.37 2.00 2.19 2.30 2.52 3.10 3.25 3.45 4.02 4.12 4.25 4.34 4.49 5.08 5.30 5.50 6.10 - 6.40
+> t17n up
+610 D p: @Tulsa 6.45 6.37 - - 6.09 5.59 5.47 - 5.36 - 5.24 5.10 4.52 4.45 4.36 4.29 4.14 - 4.01 3.55 3.49 3.38 - 3.20
+610-m D a motor: @Enid 2.40 2.21 2.12 1.54 1.35 1.24 1.14 1.05 12.53 12.36 12.21 12.02 11.47 11.33 11.13 11.01 10.42 10.24 10.12 10.00 9.51 9.38 9.30 9.05 8.48 8.27 - 8.00
+# The miles from Cape Girardeau, less 3.3: Chaffee is 4.5 miles from Nash
+= T19 Chaffee - Poplar Bluff - Hoxie
+!C
+0 Chaffee;4.5 Nash;7.0 Blomeyer;11.5 Delta;16.2 Arbor;18.5 Green Cox;23.1 Advance;26.3 Brownwood;29.8 Sturdivant;31.7 Eaglette;34.2 Kinder;35.8 Idlewild;40.7 Puxico;43.4 Mingo;44.8 Cobb;47.8 Dale;51.4 Rombauer;60.5 Poplar Bluff;68.0 Harviell;72.2 Taft;74.4 Parks;77.9 Naylor;80.8 Riga;82.5 Torch;85.2 Sinsabaugh;89.1 Success;93.5 Datto;96.0 Reyno;99.6 Biggers;103.2 Keller;104.7 Running Lake;106.2 Poluca;110.0 Pocahontas (Ark.);113.5 Shannon;115.0 Manson;117.0 Elnora;120.6 Walport;123.5 Walnut Ridge;125.1 Hoxie
+> t19s
+M875 S a: @Chaffee 8.05 8.15 8.20 8.35 8.46 8.51 9.08 9.15 9.23 - 9.32 9.37 9.57 10.05 - 10.15 10.25 11.25 11.55 12.08 - 12.28 - - 12.48 12.58 1.10 1.20 1.33 - - - 2.40 2.50 2.56 - 3.08 3.20 3.35
+> t19n up
+M876 S a: @Chaffee 2.40 2.25 2.20 2.10 1.50 1.45 1.35 1.14 1.04 - 12.54 12.50 12.40 12.22 - 12.12 12.05 11.25 10.40 10.30 - 10.15 - - 9.53 9.45 9.30 9.20 9.10 - - - 8.40 8.07 8.03 - 7.51 7.45 7.15
+= T21 Beaumont - Arkansas City - Enid
+!C
+0 Beaumont;6.8 Burgess;12.9 Latham;18.1 Wingate;22.8 Atlanta;30.3 Wilmot;33.6 Floral;42.4 Winfield (Kan.);49.1 Tresham;56.6 Arkansas City;62.3 Erie;65.9 Middleton;69.3 Clifford;71.9 Peckham;79.9 Blackwell;86.1 Retta;91.4 Eddy;97.5 Lamont;102.3 Salt Fork;108.9 Hunter;119.0 Breckenridge;127.7 Enid
+> t21s
+M637 S a: @Beaumont 6.00 6.15 6.35 6.45 6.55 7.10 7.20 7.40 7.59 8.18 8.40 8.47 8.54 8.59 10.45 11.00 11.12 11.30 11.45 11.59 12.23 1.05
+> t21n up
+M630 S a: @Beaumont 10.00 9.39 9.26 9.12 9.02 8.42 8.35 8.15 7.59 7.35 7.10 7.03 6.55 6.40 6.20 5.20 5.08 4.54 4.39 4.18 3.55 3.30
+# Nos. 881 and 882 run into Malden and Campbell and back: in three pieces, joined. Hayti - Caruthersville is a bus
+= T23 Brooks Junction - Clarkton - Malden
+!C
+155.1 Brooks Junction;158.7 Vanduser;160.7 Crowder;163.5 Tanner;165.5 Salcedo;168.8 Morehouse;175.1 Canalou;178.1 Charter Oak;179.7 Claud;182.5 La Valle;185.0 Maulsby;187.9 Parma;192.0 Risco;195.0 Tallipoosa;197.7 Hartzell;201.9 Gideon;204.5 Clarkton;208.3 McGuires;209.3 Providence;212.5 Malden
+> t23s
+881 D p motor: @Brooks Junction 1.30 1.38 1.43 - 1.52 2.01 2.14 2.22 - 2.32 - 2.44 2.53 3.00 - 3.16 3.23 3.31 - 3.43
+> t23n up
+882-c D a motor: @Brooks Junction 10.50 10.36 10.31 - 10.21 10.15 10.03 9.55 - 9.45 - 9.35 9.24 9.15 - 9.01 8.53 8.42 - 8.34
+= T23b Malden - Clarkton - Gibson - Campbell
+!C
+0 Malden;3.2 Providence;4.2 McGuires;8.0 Clarkton;11.9 Gibson;16.2 Campbell
+> t23bs
+881-b D p motor: Malden 3.43;McGuires 4.00;Clarkton 4.14;Gibson 4.23;Campbell 4.39
+> t23bn up
+882-b D a motor: Campbell 7.39;Gibson 7.55;Clarkton 8.03;McGuires 8.17;Malden 8.34
+= T23c Campbell - Gibson - Kennett - Hayti
+!C
+0 Campbell;4.3 Gibson;6.9 Holcomb;10.8 Frisbee;12.1 White Oak (Mo.);14.3 Ipley;18.8 Kennett;22.2 Mackeys;23.7 Kirk;25.1 Yama;27.3 Bragg City;31.8 Pascola;36.7 Hayti
+> t23cs
+881-c D p motor: @Campbell 4.39 4.49 4.55 5.02 5.07 - 5.20/5.28 - - - 5.47 5.57 6.10
+> t23cn up
+882 D a motor: @Campbell 7.39 7.28 7.20 7.10 7.07 - 6.42/6.51 - - - 6.25 6.15 6.05
+= T25 Amory - Pensacola
+!C
+128.4 Amory;140.2 Aberdeen;148.0 Hamilton;154.1 Kolola Springs;165.4 Columbus (Miss.);178.0 Forreston;186.5 Pickensville;197.2 Aliceville;206.1 Ridge;212.0 West Greene;217.2 Mount Hebron;225.3 Boligee;234.3 Thornhill;237.8 Forkland;248.5 Demopolis;262.3 Jefferson;266.6 Linden;281.5 Magnolia;291.3 Kimbrough;303.7 Coy;310.6 Hybart;321.9 Pryor;331.3 Fountain;338.3 West Monroeville;343.4 Mexia;347.7 Frisco City;352.1 Megargel;355.0 Goodway;360.1 Vocation;364.1 Huxford;369.8 McCullough;377.0 Freemanville;380.2 Atmore;390.7 Walnut Hill;398.0 McKinnon;404.7 Barrineau Park;411.9 Muscogee;415.8 North Pensacola;433.7 Pensacola
+> t25s
+207 D p: @Amory 10.45 11.07 11.22 11.34 11.48 12.25 12.39 12.56 1.16 1.27 1.35 1.48 2.12 2.20 2.49 3.10 3.24 3.53 4.15 4.41 4.59 5.18 5.38 5.54 6.08 6.17 - 6.28 - 6.43 6.53 7.05 7.10 7.34 7.47 7.57 8.08 8.15 8.45
+> t25n up
+208 D p: @Amory 1.25 12.57 12.42 12.31 12.16 11.51 11.39 11.21 11.05 10.56 10.47 10.33 10.12 10.06 9.44 9.25 9.15 8.55 8.25 8.00 7.44 7.26 7.09 6.55 6.42 6.35 - 6.21 - 6.05 5.54 5.41 5.35 5.13 5.00 4.50 4.39 4.32 4.00
+= T28 Cuba - Salem
+!C
+0 Cuba;8.5 Steelville;16.4 Keysville;19.5 Crooked Creek;21.0 Wesco;24.4 Cooks;30.6 Bangert;35.3 Howes;40.3 Salem
+> t28s
+M1241 S a: @Cuba 6.30 6.53 7.20 - 7.35 7.50 8.10 8.25 9.00
+> t28n up
+M1240 S a: @Cuba 12.15 11.30 11.05 - 10.50 10.35 10.15 10.00 9.45
+= T30 Wilson Junction - Wilson
+!C
+0 Wilson Junction;2.0 Lowden;4.9 McFerrin;12.6 Shippen;13.0 Keiser;17.6 Marie;21.5 Wilson
+> t30s
+M849 S a: @Wilson Junction 9.45 9.50 - 10.20 10.40 11.00 11.55
+= T31 Marked Tree - Lepanto
+!C
+0 Marked Tree;2.3 Tyronza Junction;11.2 Lepanto
+> t31n
+M265 A a: @Marked Tree 9.20 9.30 10.05
+> t31s up
+M264 A a: @Marked Tree 11.05 10.55 10.15
+= T32 Enid - Avard
+!C
+0 Enid;9.7 Carrier;17.9 Goltry;24.4 Helena;29.2 McWillie;35.6 Carmen;43.7 Dacoma;50.0 Hopeton;57.5 Avard
+> t32n
+M631 S a: @Enid 5.00 5.27 5.52 6.16 6.31 6.55 7.24 7.40 8.00
+> t32s up
+M632 S a: @Enid 11.59 11.15 10.55 10.40 10.25 9.59 9.35 9.20 9.00
+= T34 Kansas City - Clinton - Bolivar - Springfield
+!C
+0 Kansas City;6.0 Centropolis;8.7 Thirty-seventh Street;15.2 Dodson;17.2 Holmes;19.1 Jeffreys;21.8 Grandview;27.3 Belton;31.9 Harrelson;35.8 Peculiar;44.4 Harrisonville;50.9 East Lynne;54.9 Gunn City;58.7 Latour;64.4 Quick City;68.7 Blairstown;74.0 Maurine;78.6 Harvey;85.9 Clinton (Mo.);96.6 Brownington;99.9 Deepwater;105.8 Chloe;109.0 Lowry City;116.9 Osceola (Mo.);121.3 Vista;128.1 Gerster;133.8 Weaubleau;140.0 Flemington;148.3 Cliquot;155.1 Bolivar;163.5 Morrisville;165.4 Wishart;170.4 Graydon Springs;174.4 Walnut Grove;177.0 Harold;179.4 Pearl;184.2 Willard;195.2 Springfield
+> t34s
+21 D a: @Kansas City 9.30 9.45 9.54 10.05 10.08 10.12 10.19 10.31 10.39 10.45 11.00 11.17 11.24 11.30 11.38 11.46 11.55 12.02 12.15/12.45 1.06 1.14 - 1.32 1.52 2.01 2.13 2.25 2.38 2.51 3.08 3.23 3.29 3.37 3.47 3.51 3.55 4.03 4.35
+> t34n up
+20 D a: @Kansas City 5.35 5.19 5.11 4.59 4.56 4.52 4.47 4.35 4.26 4.19 4.04 3.45 3.38 3.33 3.24 3.17 3.06 2.59 2.15/2.45 1.54 1.46 - 1.32 1.15 12.59 12.49 12.39 12.27 12.13 12.02 11.39 11.35 11.27 11.21 11.15 11.11 11.04 10.35
+= T35 Hugo - Madill - Ardmore
+!C
+0 Hugo;6.8 Forney;11.3 Soper;14.0 Jasper (Okla.);21.3 Boswell;26.5 Booth;31.6 Bennington;38.0 Bokchito;43.0 Blue;45.5 Pirtle;52.1 Durant;57.6 Kiersey;60.2 Mead;64.9 Lakeside;74.5 Kingston;81.7 Madill;83.1 Oakland;90.0 Simpson;93.3 Frisco Junction;94.5 Durwood;99.0 Provence;105.9 Ardmore
+> t35w
+773 D p motor: @Hugo 2.20 2.33 2.42 2.48 3.05 3.15 3.25 3.37 3.48 3.53 4.14 4.26 4.32 4.42 5.04 5.23 5.28 5.43 5.50 5.53 6.03 6.20
+> t35e up
+774 D a motor: @Hugo 12.25 12.10 12.01 11.55 11.42 11.31 11.22 11.09 10.58 10.53 10.30 10.20 10.14 10.02 9.40 9.25 9.16 9.03 8.56 8.53 8.44 8.30
+= T36 Hugo - Hope
+!C
+0 Hugo;8.8 Sawyer;15.6 Fort Towson;19.4 Swink;25.7 Valliant;30.6 Millerton;35.0 Garvin;43.5 Idabel;50.8 Kulli;54.8 Haworth;59.2 Bokhoma;61.0 America;66.5 Arkinda;72.6 Foreman;76.1 Pankov;79.4 Arden;88.5 Ashdown;96.8 Cole;98.5 Red Bluff;100.7 Orton;103.2 Dave;106.5 McNab;112.4 Powers;120.8 Hope
+> t36e
+774-h D p motor: @Hugo 2.10 2.25 2.40 2.49 3.05 3.15 3.24 3.38 3.56 4.04 4.13 - 4.27 4.40 - 4.53 5.15 - - 5.38 - 5.49 6.01 6.20
+> t36w up
+773-h D a motor: @Hugo 12.20 11.59 11.45 11.36 11.24 11.10 11.00 10.44 10.25 10.17 10.08 - 9.55 9.43 - 9.29 9.13 - - 8.48 - 8.37 8.26 8.10
+# The Quanah, Acme & Pacific, the Frisco's own (February 1948; Brendan's image)
+= T60 Quanah, Acme & Pacific: Quanah - Floydada
+!C
+0 Quanah;6.6 Acme;17.1 Lazare;20.9 Sommer;27.2 Baker;31.0 Swearingen;37.7 Jacobs;43.8 Paducah;54.1 Narcisso;70.1 Russellville;80.8 Roaring Springs;96.5 Dougherty;111.2 Floydada
+> t60w
+1 S a: @Quanah 5.10 5.35 5.55 6.02 6.15 6.23 6.35 6.50 7.15 7.45 8.10 8.45 9.15
+> t60e up
+2 S a: @Quanah 2.00 1.40 1.20 1.13 1.00 12.51 12.39 12.29 12.07 11.36 11.17 10.43 10.15

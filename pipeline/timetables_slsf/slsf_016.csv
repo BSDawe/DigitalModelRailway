@@ -1,0 +1,26 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/slsf_lines.py (the notes are with the transcriptions, timetables_slsf/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=773 dir=down days="daily" kind=motor
+#train col=c1 num=774 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Hugo, Okla.|SLSF_HUGO_OK",1,E,3.20p,1.25p
+6.8,"Forney, Okla.|SLSF_FORNEY_OK",0,E,3.33p,1.10p
+11.3,"Soper, Okla.|SLSF_SOPER_OK",0,E,3.42p,1.01p
+14.0,"Jasper, Okla.|SLSF_JASPER_OK",0,E,3.48p,12.55p
+21.3,"Boswell, Okla.|SLSF_BOSWELL_OK",0,E,4.05p,12.42p
+26.5,"Booth, Okla.|SLSF_BOOTH_OK",0,E,4.15p,12.31p
+31.6,"Bennington, Okla.|SLSF_BENNINGTON_OK",0,E,4.25p,12.22p
+38.0,"Bokchito, Okla.|SLSF_BOKCHITO_OK",0,E,4.37p,12.09p
+43.0,"Blue, Okla.|SLSF_BLUE_OK",0,E,4.48p,11.58a
+45.5,"Pirtle, Okla.|SLSF_PIRTLE_OK",0,E,4.53p,11.53a
+52.1,"Durant, Okla.|SLSF_DURANT_OK",1,E,5.14p,11.30a
+57.6,"Kiersey, Okla.|SLSF_KIERSEY_OK",0,E,5.26p,11.20a
+60.2,"Mead, Okla.|SLSF_MEAD_OK",0,E,5.32p,11.14a
+64.9,"Lakeside, Okla.|SLSF_LAKESIDE_OK",0,E,5.42p,11.02a
+74.5,"Kingston, Okla.|SLSF_KINGSTON_OK",0,E,6.04p,10.40a
+81.7,"Madill, Okla.|SLSF_MADILL_OK",1,E,6.23p,10.25a
+83.1,"Oakland, Okla.|SLSF_OAKLAND_OK",0,E,6.28p,10.16a
+90.0,"Simpson, Okla.|SLSF_SIMPSON_OK",0,E,6.43p,10.03a
+93.3,"Frisco Junction, Okla.|SLSF_FRISCO_JUNCTION_OK",0,E,6.50p,9.56a
+94.5,"Durwood, Okla.|SLSF_DURWOOD_OK",0,E,6.53p,9.53a
+99.0,"Provence, Okla.|SLSF_PROVENCE_OK",0,E,7.03p,9.44a
+105.9,"Ardmore, Okla.|SLSF_ARDMORE_OK",1,E,7.20p,9.30a
