@@ -1,5 +1,9 @@
 {
 "_pt": {
+"Atlanta (Union Station)": [
+-84.392525,
+33.75488
+],
 "Columbus": [
 -84.98412,
 32.46915
@@ -42,6 +46,7 @@
 ]
 },
 "_gid": {
+"Atlanta (Union Station)": "LN_ATLANTA_GA",
 "Columbus": "SOU_COLUMBUS_GA",
 "Atlanta (Terminal Station)": "CGA_ATLANTA_GA",
 "Macon (Terminal Station)": "CGA_MACON_GA",
@@ -220,6 +225,7 @@
 "Missionary Ridge": "GA",
 "Rossville": "GA",
 "Chattanooga": "TN",
+"Atlanta (Union Station)": "GA",
 "Atlanta (Terminal Station)": "GA",
 "Fort McPherson": "GA",
 "East Point": "GA",

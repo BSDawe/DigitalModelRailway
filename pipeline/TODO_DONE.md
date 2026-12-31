@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V579, 30 Dec 2026
+- [x] The Southland, Dixie Flyer, Dixie Limited and Flamingo joined at Atlanta (Brendan).
+
 ## V578, 30 Dec 2026
 - [x] The Central of Georgia with the Florida trains joined at Albany and Nos. 17 - 20 over the A. & W. P.; its short lines; Georgia & Florida; Columbus & Greenville.
 - [x] Charleston: Line Street and Grove Street stations (Brendan). The B. & O. into the Relay Depot (Brendan).

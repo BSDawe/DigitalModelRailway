@@ -5917,3 +5917,9 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Charleston, S.C. (Brendan): the Southern at Line Street Station, used after the fire of 1947 at Union Station; the Seaboard at Grove Street Station; the Coast Line's through trains stay at North Charleston. The dashed link to Union Station is gone.
 - East St. Louis (Brendan's trace): the Baltimore & Ohio reaches the Relay Depot by its own connection.
 - Merchants Bridge (Brendan, with his trace): the trains of the old Alton and of the Wabash use the Terminal Railroad from Union Station by the levee and the bridge to Hoyt and join their own lines near Granite City. The turn drawn at the east end of the bridge could not be made, and the Alton trains no longer run on the Burlington's track along the levee.
+
+## Version 579
+
+30 December 2026.
+- The Florida trains run through Atlanta (Brendan): the Southland (Louisville & Nashville 33 / 32, Central of Georgia 32 - 33), the Dixie Flyer (Nashville, Chattanooga & St. Louis 95 / 94, Central of Georgia 94 - 95) and the Dixie Limited (93 / 92, 92 - 93); the Flamingo (Louisville & Nashville 17 / 18) is put on and taken off the Dixie Limited there. The Guide shows through sleepers and coaches on all four (page 666).
+- They go from Union Station to Terminal Station and back over the Atlanta & West Point's track. The Guide prints only the arrival at one station and the departure from the other; the minutes of the move itself are Claude's and marked as estimates.

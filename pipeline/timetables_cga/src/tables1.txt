@@ -3,13 +3,15 @@
 @table t01s T1 Atlanta - Macon - Savannah
 @cols 94 32 M70 4 108 92 2 6
 @days daily daily daily daily daily daily daily daily
-@start 9.05p 8.00p 5.30a 10.45p 6.00p 10.45a 9.00a 9.21a
+@start 8.50p 7.45p 5.30a 10.45p 6.00p 10.30a 9.00a 9.21a
 @name 94 Dixie Flyer
 @name 32 The Southland
 @name 108 Nancy Hanks II
 @name 92 The Flamingo - Dixie Limited
 @section A E
-0.0 | Atlanta (Terminal Station) | 9.05 8.00 . 10.45 6.00 10.45 9.00 .
+0.0 | Atlanta (Union Station) | ~8.50 ~7.45 . . . ~10.30 . .
+0.0 | Atlanta (Terminal Station) ar | ~9.00 ~7.55 . . . ~10.40 . .
+0.0 | Atlanta (Terminal Station) lv | ~9.05 ~8.00 . 10.45 6.00 ~10.45 9.00 .
 3.5 | Fort McPherson | - - . - - - - .
 6.0 | East Point | - - . - - - - .
 8.4 | Hapeville | - - . 11.05 - - 9.20 .
@@ -126,7 +128,9 @@
 285.3 | Hapeville | - 4.50 - - - - . .
 287.7 | East Point | - - - - - - . .
 290.2 | Fort McPherson | - - - - - - . .
-293.7 | Atlanta (Terminal Station) | 1.40 5.45 7.00 8.00 9.00 6.20 . .
+293.7 | Atlanta (Terminal Station) ar | 1.40 5.45 7.00 8.00 9.00 6.20 . .
+293.7 | Atlanta (Terminal Station) lv | . . . ~8.10 ~9.10 ~6.25 . .
+293.7 | Atlanta (Union Station) | . . . ~8.20 ~9.20 ~6.35 . .
 
 @table t14n T14 Millen - Augusta
 @cols 5

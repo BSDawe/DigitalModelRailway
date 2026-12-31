@@ -21,3 +21,12 @@ if __name__ == '__main__':
     json.dump(dict(lines=S, stations={s: dict(name=I['name'], p=I['p']) for s, I in INFO.items()}), open(os.path.join(H, 'timetables_cga', 'specs.json'), 'w'), ensure_ascii=False, indent=0)
     print(len(RUN), 'trains;', len(S), 'lines;', len(INFO), 'stations')
     for s, l in zip(S, L): print(f"  {s['key']} {s['road']:4s} {s['n']:3d} runs {l['c'][-1]:6.1f} mi {len(l['s']):3d} st  {s['ends'][0]} - {s['ends'][1]}  {' '.join(s['src'])}  {' '.join(r['num'] for r, _ in l['runs'][:16])}")
+    # the move between the two stations of Atlanta (V579): times by Claude, marked as estimates
+    for s in S:
+        fn = os.path.join(H, 'timetables_cga', s['key'] + '.csv'); X = open(fn).read()
+        if 'LN_ATLANTA_GA' not in X: continue
+        O = X.split('\n'); D = [re.search(r' dir=(\w+)', x)[1] for x in O if x.startswith('#train')]
+        for i, l in enumerate(O):
+            m = re.match(r'(.*?\|(LN_ATLANTA_GA|CGA_ATLANTA_GA)",\d,\w,)(.*)', l)
+            if m: O[i] = m[1] + ','.join(('~' + c if c else c) if m[2][0] == 'L' else re.sub('ar ' if d == 'down' else 'lv ', lambda q: q[0] + '~', c) for c, d in zip(m[3].split(','), D))
+        open(fn, 'w').write('\n'.join(O))

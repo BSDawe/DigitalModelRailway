@@ -1,10 +1,10 @@
 {
 "lines": [
 {
-"key": "cga_001",
+"key": "cga_032",
 "road": "cofg",
 "ends": [
-"Atlanta (Terminal Station)",
+"Atlanta (Union Station)",
 "Savannah"
 ],
 "src": [
@@ -328,6 +328,13 @@
 }
 ],
 "stations": {
+"LN_ATLANTA_GA": {
+"name": "Atlanta (Union Station), Ga.",
+"p": [
+-84.392525,
+33.75488
+]
+},
 "CGA_ATLANTA_GA": {
 "name": "Atlanta (Terminal Station), Ga.",
 "p": [
