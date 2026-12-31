@@ -1,5 +1,5 @@
 """traces/mkt/mkt_links.geojson: joins between the pieces of mkt.geojson and the ways into union stations over other railways' track, cut from the lines on the map. Run after mkt_import.py: python3 tools/mkt_hosts.py"""
-import json, os, sys
+import json, os, re, sys, zipfile
 os.environ['RAIL_SYS'] = 'mkt'
 H = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, os.path.join(H, 'tools'))
 import nw_hosts as N
@@ -21,6 +21,11 @@ for k, c in S.items():
 def bit(k, a, b):
     """a piece's points between the ones nearest a and b"""
     c = S[k]; i, j = sorted(min(range(len(c)), key=lambda n: N.D(c[n], p)) for p in (a, b)); return c[i:j + 1]
+def state_map(state, p):
+    """the path of a state map that starts at p"""
+    T = zipfile.ZipFile(os.path.join(H, 'traces', 'mkt', state + '_State_Map.kmz')).read('doc.kml').decode('utf-8', 'replace')
+    C = ([tuple(round(float(v), 6) for v in q.split(',')[:2]) for q in m.split() if ',' in q] for m in re.findall(r'<LineString>.*?<coordinates>(.*?)</coordinates>', T, re.S))
+    return next(c for c in C if c and N.D(c[0], p) < 2)
 if __name__ == '__main__':
     US, KC, DU, FW, WF = (-90.207959, 38.629009), (-94.585725, 39.085712), (-96.80849, 32.77604), (-97.3262, 32.7462), (-98.49073, 33.91593)
     F += way('St. Louis Union Station', 'cbq_013', S['K87'][-1], US) + way('Kansas City Union Station, over the Frisco from Paola', 'slsf_001', S['K41'][0], KC)
@@ -37,7 +42,7 @@ if __name__ == '__main__':
     SU = (-93.75514, 32.49712); C1 = (-93.758978, 32.492238); F += link('Shreveport, Kansas City Southern', to(C1, 'S26'), on('spsys073', C1), own='kcs') + N.cut('Shreveport Union Station from the west', 'spsys073', C1, SU)
     F += way('Shreveport Union Station, from Alexandria', 'sswt002', S['A11'][-1], SU, own='lna') + way('Shreveport Union Station, from Minden', 'sswt002', S['S22'][-1], SU, own='lna')
     TX = (-94.04189, 33.41829); Q = to(S['S30'][-1], 'X1058'); B = bit('X1058', Q, TX); F += link('Texarkana, Kansas City Southern', to(Q, 'S30'), Q, own='kcs') + link('Texarkana Union Station', S['X1058'][0], TX, own='union')
-    F += link('New Orleans, Rampart Street Station', S['A5'][0], (-90.0763, 29.9496), est=True, own='lna')
+    F += link('New Orleans, Rampart Street Station', S['A5'][3], *state_map('Louisiana', (-90.1016136, 29.9638166)), own='lna')      # the Louisiana & Arkansas folder of the state map, from 1941 property maps (Brendan, 31 Dec 2026)
     F += way('Nacogdoches', next(k for k, L in N.L.items() if any(s['gid'] == 'SP_NACOGDOCHES_TX' for s in L['stations']) and N.D(on(k, S['X1323'][0]), S['X1323'][0]) < 400), S['X1323'][0], (-94.659041, 31.60314), own='nse')
     F = [f for f in F if len({tuple(q[:2]) for q in f['geometry']['coordinates']}) > 1]
     json.dump(dict(type='FeatureCollection', source='links; cut from lines on the map', features=F), open(os.path.join(H, 'traces', 'mkt', 'mkt_links.geojson'), 'w')); print(len(F), 'pieces')
