@@ -58,6 +58,14 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Not in: Ferrocarriles Unidos de Yucatan, the Sureste, Tables 32, 44, 48 (traffic suspended).
 - [ ] Sonora - Baja California: the track is on file (MexList), no table on the Guide's Mexican pages (1181 - 1186). Look in the May 1948 Guide's index, or use a later timetable. Did it carry passengers in July 1948?
 
+## To decide: one scheme for through trains (Brendan, 30 Dec 2026: "it should be consistent")
+Claude's proposal, not built:
+- **Through train** (the train itself goes on): one train on the map, one name, the whole run's ends. Evidence wanted: one printed column through, or the same name on both railways' pages, or the page says so.
+- **Through cars** (only a sleeper or coach goes on, in another railway's train): each train ends where it ends; the card says "Through cars to ... by the ... No. n"; the planner counts it as no change of train. Never changes the other train's name or ends.
+- **Connection** (heading or note only): two trains; the planner shows a change.
+- Every join in both directions or neither, unless the page shows a difference; the evidence kept beside each join in one table (now spread over NUM_JOINS, JOINT, CARS, NO_JOINS, SPLIT_OFF, PUT_ON in real_ends.py and handoffs.py).
+- To review: 269 joins between railways, 54 pairs: 125 with one number, 78 with one name, 66 with neither exactly (some only spell the name differently); eight trains that take in a second railway's train. Known uneven: T. & P. 7, 8, 11, 2 and 21 are shown to or from Los Angeles as whole trains though only cars go on over the S.P. (S.P. 1 and 2 stay New Orleans - Los Angeles); trains that only give off or take on cars elsewhere keep their own ends (V580).
+
 ## Fixes queued
 - [ ] Hold (Brendan, 30 Dec 2026, "wait for more timetables"): the Katy is hidden by the Texas Electric in places (Dallas - Waco side by side?). Do it with the next railway's build: see whether parallel.py leaves out steam railways beside interurbans, and look for other such pairs.
 - [ ] Hold (Brendan, 30 Dec 2026, "this can wait"): take apart the through trains that rest on a column heading alone. His ruling: a branch train is very often headed by several numbers only to show its connection; no through train without good evidence.
