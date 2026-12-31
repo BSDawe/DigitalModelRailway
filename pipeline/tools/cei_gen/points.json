@@ -1,0 +1,402 @@
+{
+"_pt": {
+"Chicago": [
+-87.62921,
+41.87167
+],
+"Englewood": [
+-87.63963,
+41.77985
+],
+"Kensington": [
+-87.61966,
+41.6825
+],
+"Dolton": [
+-87.612228,
+41.642832
+],
+"Danville": [
+-87.617906,
+40.136099
+],
+"Evansville": [
+-87.577833,
+37.976592
+],
+"St. Louis": [
+-90.207959,
+38.629009
+],
+"Washington Avenue": [
+-90.18248,
+38.62917
+],
+"Hillsboro": [
+-89.470883,
+39.160697
+],
+"Nokomis": [
+-89.283938,
+39.302954
+],
+"Livingston": [
+-89.764611,
+38.969135
+],
+"Tuscola": [
+-88.287005,
+39.798536
+],
+"Arthur": [
+-88.471649,
+39.717411
+],
+"St. Anne": [
+-87.712174,
+41.024601
+],
+"Terre Haute": [
+-87.40258,
+39.47343
+],
+"Vincennes": [
+-87.51692,
+38.68192
+],
+"Thebes": [
+-89.4623,
+37.2174
+],
+"Joppa": [
+-88.84448,
+37.201957
+],
+"Pana": [
+-89.08013,
+39.39279
+]
+},
+"_gid": {
+"Chicago": "CN_CHICAGO_DEARBORN_ILL",
+"Englewood": "WAB_ENGLEWOOD_63D_ST_IL",
+"Kensington": "CWI_KENSINGTON_IL",
+"Dolton": "CWI_DOLTON_IL",
+"Danville": "WAB_DANVILLE_IL",
+"Evansville": "LN_EVANSVILLE_IN",
+"St. Louis": "NYC_ST_LOUIS_UNION_STATION_MO",
+"Washington Avenue": "NYC_WASHINGTON_AVENUE_MO",
+"Hillsboro": "NYC_HILLSBORO_ILL",
+"Nokomis": "NYC_NOKOMIS_ILL",
+"Livingston": "NYC_LIVINGSTON_ILL",
+"Tuscola": "BO_TUSCOLA_IL",
+"Arthur": "PRR_ARTHUR_IL",
+"St. Anne": "NYC_ST_ANNE_ILL"
+},
+"_names": {
+"Sullivan (Ind.)": "Sullivan",
+"Mt. Vernon (Ind.)": "Mt. Vernon",
+"Sullivan (Ill.)": "Sullivan"
+},
+"_st": {
+"Sullivan (Ind.)": "IN",
+"Mt. Vernon (Ind.)": "IN",
+"Sullivan (Ill.)": "IL",
+"Chicago": "IL",
+"Englewood": "IL",
+"Kensington": "IL",
+"Dolton": "IL",
+"South Holland": "IL",
+"Thornton": "IL",
+"Chicago Heights": "IL",
+"Steger": "IL",
+"Crete": "IL",
+"Goodenow": "IL",
+"Beecher": "IL",
+"Grant Park": "IL",
+"Momence": "IL",
+"Wichert": "IL",
+"St. Anne": "IL",
+"Papineau": "IL",
+"Martinton": "IL",
+"Pittwood": "IL",
+"Watseka": "IL",
+"Woodland": "IL",
+"Milford": "IL",
+"Wellington": "IL",
+"Hoopeston": "IL",
+"Rossville": "IL",
+"Alvin": "IL",
+"Bismarck": "IL",
+"Danville": "IL",
+"Gessie": "IN",
+"Perrysville": "IN",
+"Cayuga": "IN",
+"Newport": "IN",
+"Montezuma": "IN",
+"Hillsdale": "IN",
+"Clinton": "IN",
+"Terre Haute": "IN",
+"Farmersburg": "IN",
+"Shelburn": "IN",
+"Carlisle": "IN",
+"Oaktown": "IN",
+"Emison": "IN",
+"Vincennes": "IN",
+"Decker": "IN",
+"Hazleton": "IN",
+"Patoka": "IN",
+"Princeton": "IN",
+"Fort Branch": "IN",
+"Haubstadt": "IN",
+"Evansville": "IN",
+"Owensville": "IN",
+"Cynthiana": "IN",
+"Poseyville": "IN",
+"Glover": "IL",
+"Villa Grove": "IL",
+"Tuscola": "IL",
+"Arthur": "IL",
+"Pana": "IL",
+"Nokomis": "IL",
+"Hillsboro": "IL",
+"Livingston": "IL",
+"Washington Avenue": "MO",
+"St. Louis": "MO",
+"Findlay": "IL",
+"Shelbyville": "IL",
+"Altamont": "IL",
+"St. Elmo": "IL",
+"Kinmundy": "IL",
+"Salem": "IL",
+"Mount Vernon": "IL",
+"Benton": "IL",
+"West Frankfort": "IL",
+"Johnston City": "IL",
+"Marion": "IL",
+"Goreville": "IL",
+"West Vienna": "IL",
+"Cypress": "IL",
+"Grape Creek": "IL",
+"Westville": "IL",
+"Indianola": "IL",
+"Sidell": "IL",
+"Allerton": "IL",
+"Broadlands": "IL",
+"Longview": "IL",
+"Fairland": "IL",
+"Bourbon": "IL",
+"Cadwell": "IL",
+"Mode": "IL",
+"St. James": "IL",
+"Loogootee": "IL",
+"St. Peter": "IL",
+"Cartter": "IL",
+"Kell": "IL",
+"Texico": "IL",
+"Bonnie": "IL",
+"Ina": "IL",
+"Whittington": "IL",
+"Neilson": "IL",
+"Ullin": "IL",
+"Tamms": "IL",
+"Olive Branch": "IL",
+"Thebes": "IL",
+"Karnak": "IL",
+"Boaz": "IL",
+"Joppa": "IL"
+},
+"states": {
+"t1": "IL IN",
+"t2": "IN",
+"t7": "IL MO",
+"t8": "IL",
+"t9": "IL",
+"t10": "IL"
+},
+"bases": {
+"t1": {
+"pt": {
+"Chicago Heights": [
+-87.633894,
+41.505509
+],
+"Momence": [
+-87.654381,
+41.165846
+],
+"Watseka": [
+-87.737977,
+40.775947
+],
+"Fort Branch": [
+-87.579922,
+38.250744
+]
+}
+},
+"t2": {
+"pt": {
+"Fort Branch": [
+-87.579922,
+38.250744
+]
+}
+},
+"t7": {
+"pt": {
+"Chicago Heights": [
+-87.633894,
+41.505509
+],
+"Watseka": [
+-87.737977,
+40.775947
+],
+"Villa Grove": [
+-88.159856,
+39.861567
+],
+"Sullivan (Ill.)": [
+-88.617984,
+39.600338
+]
+}
+},
+"t8": {
+"pt": {
+"Chicago Heights": [
+-87.633894,
+41.505509
+],
+"Momence": [
+-87.654381,
+41.165846
+],
+"Watseka": [
+-87.737977,
+40.775947
+],
+"Villa Grove": [
+-88.159856,
+39.861567
+],
+"Sullivan (Ill.)": [
+-88.617984,
+39.600338
+],
+"Findlay": [
+-88.749879,
+39.520122
+],
+"Shelbyville": [
+-88.789271,
+39.406123
+],
+"Altamont": [
+-88.751892,
+39.062123
+],
+"St. Elmo": [
+-88.847355,
+39.026996
+],
+"Kinmundy": [
+-88.854795,
+38.773534
+],
+"Salem": [
+-88.935759,
+38.626851
+],
+"Mount Vernon": [
+-88.892643,
+38.317216
+],
+"Benton": [
+-88.914632,
+37.997053
+],
+"West Frankfort": [
+-88.92839,
+37.898163
+],
+"Johnston City": [
+-88.927808,
+37.82122
+],
+"Marion": [
+-88.931691,
+37.730653
+],
+"Goreville": [
+-88.97053,
+37.555042
+]
+}
+},
+"t9": {
+"pt": {
+"Villa Grove": [
+-88.159856,
+39.861567
+],
+"Sullivan (Ill.)": [
+-88.617984,
+39.600338
+],
+"Findlay": [
+-88.749879,
+39.520122
+],
+"Shelbyville": [
+-88.789271,
+39.406123
+],
+"Altamont": [
+-88.751892,
+39.062123
+],
+"St. Elmo": [
+-88.847355,
+39.026996
+],
+"Kinmundy": [
+-88.854795,
+38.773534
+],
+"Salem": [
+-88.935759,
+38.626851
+],
+"Mount Vernon": [
+-88.892643,
+38.317216
+],
+"Benton": [
+-88.914632,
+37.997053
+],
+"West Frankfort": [
+-88.92839,
+37.898163
+],
+"Johnston City": [
+-88.927808,
+37.82122
+],
+"Marion": [
+-88.931691,
+37.730653
+],
+"Goreville": [
+-88.97053,
+37.555042
+]
+}
+},
+"t10": {
+"pt": {}
+}
+}
+}

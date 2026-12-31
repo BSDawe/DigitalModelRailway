@@ -1,0 +1,60 @@
+# The Chicago & Eastern Illinois, Official Guide, May 1948, pages 779 - 783 (tables of April 25, 1948). Central time. Freight service only: Tables 3 - 6, Thebes - Chaffee. Nos. 91 and 90 are winter trains.
+# Nos. 98 and 99, the Dixie Flagler, run every third day: from Chicago July 5, 8 and 11, from Miami July 3, 6 and 9 (Evansville the next day)
+# The mixed trains (Tables 2, 10) do not run on the Fourth of July, and when it falls on Sunday, as in 1948, not on Sunday or Monday: Tuesday to Saturday in the week of July 5
+= T1 Chicago - Danville - Terre Haute - Evansville
+!C
+0 Chicago;6.6 Englewood;13.7 Kensington;16.6 Dolton;19.5 South Holland;21.7 Thornton;26.6 Chicago Heights;28.8 Steger;30.4 Crete;34.2 Goodenow;37.6 Beecher;44.7 Grant Park;49.9 Momence;57.9 Wichert;60.1 St. Anne;64.2 Papineau;67.7 Martinton;71.5 Pittwood;77.5 Watseka;81.8 Woodland;88.1 Milford;94.2 Wellington;99.2 Hoopeston;105.2 Rossville;111.2 Alvin;114.3 Bismarck;123.3 Danville;131.0 Gessie;134.3 Perrysville;141.1 Cayuga;146.0 Newport;153.3 Montezuma;154.6 Hillsdale;162.9 Clinton;177.5 Terre Haute;192.9 Farmersburg;198.4 Shelburn;203.7 Sullivan (Ind.);213.3 Carlisle;220.0 Oaktown;224.7 Emison;234.7 Vincennes;246.4 Decker;248.8 Hazleton;255.5 Patoka;259.1 Princeton;266.7 Fort Branch;269.8 Haubstadt;287.3 Evansville
+> t1s
+1 D a: Chicago 7.15;Englewood 7.29;Kensington 7.42;Dolton 7.47;South Holland 7.54;Thornton 7.58;Chicago Heights 8.11;Steger 8.16;Crete 8.21;Goodenow 8.27;Beecher 8.32;Grant Park 8.42;Momence 8.52;Wichert f9.06;St. Anne 9.14;Papineau 9.21;Martinton 9.26;Pittwood 9.31;Watseka 9.41;Woodland 9.55;Milford 10.07;Wellington 10.17;Hoopeston 10.27;Rossville 10.37;Alvin 10.46;Bismarck 10.52;Danville 11.07/11.40;Gessie f11.55;Perrysville f11.59;Cayuga 12.11;Newport 12.18;Montezuma 12.26;Hillsdale 12.29;Clinton 12.38;Terre Haute 12.57/1.30;Sullivan (Ind.) 2.12;Carlisle f2.24;Vincennes 3.10;Princeton 3.54;Fort Branch f4.02;Evansville 4.30
+99 Mon,Thu,Sun a The Dixie Flagler: Chicago 8.10;Englewood 8.24;Chicago Heights 8.47;Danville 10.08/10.13;Terre Haute 11.15;Vincennes 12.08;Evansville 1.23
+93 D p The Dixie Limited: Chicago 2.05;Englewood 2.19;Watseka 3.31;Hoopeston 4.04;Danville 4.30/4.37;Clinton 5.19;Terre Haute 5.37/5.42;Vincennes 6.52;Princeton 7.30;Evansville 8.20
+3 D p The Whippoorwill: Chicago 5.30;Englewood 5.44;Chicago Heights 6.07;Milford 7.00;Hoopeston 7.13;Danville 7.38/7.43;Clinton 8.21;Terre Haute 8.43;Sullivan (Ind.) 9.08;Vincennes 9.38;Princeton 10.11;Evansville 10.50
+97 D p The Dixie Mail: Chicago 7.55;Englewood 8.09;Chicago Heights 8.36;Watseka 9.24;Hoopeston 9.52;Danville 10.17/10.24;Clinton 11.09;Terre Haute 11.27/11.41;Vincennes 12.51;Evansville 2.30
+95 D p The Dixie Flyer: Chicago 11.10;Englewood 11.24;Danville 1.34/1.41;Terre Haute 2.46/2.58;Vincennes 4.07;Evansville 5.45
+9-a D p The Silent Knight: Chicago 11.59;Englewood 12.13;Chicago Heights 12.45;Momence 1.13;St. Anne 1.26;Watseka 1.50;Milford 2.15;Hoopeston 2.32;Danville 3.00
+9-b D a: Danville 4.00;Cayuga f4.20;Clinton 4.46;Terre Haute 5.06/6.00;Farmersburg 6.19;Shelburn 6.26;Sullivan (Ind.) 6.39;Carlisle 6.57;Oaktown 7.06;Emison f7.13;Vincennes 7.55;Decker 8.13;Hazleton 8.20;Patoka 8.29;Princeton 9.01;Fort Branch 9.15;Haubstadt f9.21;Evansville 9.55
+> t1n up
+94 D p The Dixie Flyer: Chicago 5.10;Englewood 4.55;Chicago Heights 4.29;Danville 2.23/2.33;Terre Haute 12.42/1.04;Vincennes 11.39;Princeton 11.00;Evansville 10.20
+10-a D a The Silent Knight: Chicago 7.20;Englewood 7.05;South Holland f6.24;Thornton f6.16;Chicago Heights 6.05;Steger f5.49;Crete f5.44;Goodenow f5.32;Beecher f5.25;Grant Park f5.12;Momence 5.05;Wichert f4.50;St. Anne 4.44;Papineau f4.37;Martinton f4.30;Pittwood f4.23;Watseka 4.18;Woodland f4.03;Milford f3.52;Wellington f3.45;Hoopeston 3.39;Danville 3.05
+96 D a The Dixie Mail: Chicago 7.35;Englewood 7.20;Chicago Heights 6.53;Danville 4.55/5.11;Clinton 3.58;Terre Haute 3.26/3.36;Sullivan (Ind.) 2.45;Vincennes 2.13;Evansville 1.00
+4 D a The Whippoorwill: Chicago 12.20;Englewood 12.05;Chicago Heights 11.42;Watseka 10.57;Milford 10.45;Hoopeston 10.34;Danville 10.08/10.12;Clinton 9.24;Terre Haute 9.07;Sullivan (Ind.) 8.38;Vincennes 8.06;Princeton 7.34;Evansville 7.00
+92 D a The Dixie Limited: Chicago 12.45;Englewood 12.30;Chicago Heights 12.02;Danville 10.22/10.27;Terre Haute 9.17;Vincennes 7.49;Evansville 6.35
+8 D p The Chicago Express: Chicago 7.30;Englewood 7.15;Kensington 7.03;Chicago Heights 6.45;Momence 5.56;St. Anne 5.42;Watseka 5.23;Milford 5.03;Hoopeston 4.48;Rossville 4.36;Alvin f4.27;Danville 4.03/4.12;Cayuga f3.40;Clinton 3.08;Terre Haute 2.45/2.50;Sullivan (Ind.) 2.10;Carlisle f2.01;Vincennes 1.39;Princeton 1.07;Fort Branch 12.54;Evansville 12.25
+10-b D p: Danville 10.20;Cayuga 9.56;Newport f9.42;Montezuma f9.31;Clinton 9.18;Terre Haute 8.30/8.54;Sullivan (Ind.) 7.56;Carlisle f7.21;Oaktown f7.13;Vincennes 6.57;Princeton 6.01;Fort Branch f5.43;Evansville 5.15
+98 Wed,Sat p The Dixie Flagler: Chicago 10.55;Englewood 10.40;Chicago Heights 10.14;Danville 8.43/8.46;Terre Haute 7.43;Vincennes 6.44;Evansville 5.42
+= T2 Fort Branch - Mt. Vernon
+!C
+0 Fort Branch;7.4 Owensville;13.3 Cynthiana;17.7 Poseyville;38.0 Mt. Vernon (Ind.)
+> t2s
+M303 Tue,Wed,Thu,Fri,Sat p: @Fort Branch 12.50 f1.25 f1.37 f1.50 2.40
+> t2n up
+M302 Tue,Wed,Thu,Fri,Sat a: @Fort Branch 11.35 f11.17 f11.05 f10.50 10.00
+= T7 Chicago - Villa Grove - St. Louis
+!C
+0 Chicago;6.6 Englewood;26.6 Chicago Heights;77.5 Watseka;125.9 Glover;145.1 Villa Grove;153.4 Tuscola;164.7 Arthur;176.1 Sullivan (Ill.);205.1 Pana;218.2 Nokomis;232.4 Hillsboro;252.9 Livingston;288.9 Washington Avenue;296.4 St. Louis
+> t7s
+23 D a The Cardinal: @Chicago 9.15 9.29 9.54 10.39 11.27 11.46/11.52 12.03 12.16 12.29 1.03 1.16 1.30 1.47 2.34 2.45
+> t7n up
+24 D p The Cardinal: @Chicago 9.50 9.35 9.07 8.11 7.22 7.00/7.05 6.50 6.39 6.25 5.55 5.33 5.19 5.00 f4.23 4.15
+= T8 Chicago - Villa Grove - Cypress
+!C
+0 Chicago;6.6 Englewood;26.6 Chicago Heights;49.9 Momence;77.5 Watseka;125.9 Glover;145.1 Villa Grove;153.4 Tuscola;164.7 Arthur;176.1 Sullivan (Ill.);185.2 Findlay;193.9 Shelbyville;218.9 Altamont;224.6 St. Elmo;242.4 Kinmundy;253.8 Salem;275.7 Mount Vernon;298.0 Benton;305.0 West Frankfort;310.7 Johnston City;316.6 Marion;329.3 Goreville;339.7 West Vienna;345.3 Cypress
+> t8s
+25 D p The Meadowlark: @Chicago 5.10 5.24 5.50 6.12 6.39 7.22 7.41/7.48 7.59 8.13 8.26 8.36 8.46 f9.16 9.24 9.45 10.01 10.30 11.00 11.11 11.21 11.31 11.50 12.11 12.20
+> t8n up
+26 D a The Meadowlark: @Chicago 12.05 11.50 11.24 11.02 10.39 9.57 9.34/9.40 9.23 9.10 8.54 8.45 8.35 f8.03 7.57 7.37 7.23 6.54 6.24 6.13 6.03 5.53 5.32 5.15 5.05
+# Table 8 from Danville by Sidell; the miles run from Danville
+= T9 Danville - Villa Grove - Thebes
+!C
+0 Danville;5.6 Grape Creek;9.2 Westville;18.9 Indianola;23.3 Sidell;29.4 Allerton;32.5 Broadlands;36.5 Longview;39.7 Fairland;42.0 Villa Grove;50.3 Tuscola;56.3 Bourbon;61.6 Arthur;65.3 Cadwell;73.0 Sullivan (Ill.);82.1 Findlay;90.8 Shelbyville;101.4 Mode;115.8 Altamont;121.5 St. Elmo;126.6 St. James;130.1 Loogootee;132.6 St. Peter;139.3 Kinmundy;150.7 Salem;156.9 Cartter;160.2 Kell;164.1 Texico;172.6 Mount Vernon;180.6 Bonnie;184.1 Ina;188.6 Whittington;194.9 Benton;201.9 West Frankfort;207.6 Johnston City;213.5 Marion;220.9 Neilson;226.2 Goreville;236.6 West Vienna;242.2 Cypress;253.4 Ullin;259.7 Tamms;266.2 Olive Branch;274.9 Thebes
+> t9s
+123 D a The Silent Knight: @Danville 3.15 f3.30 f3.42 f3.56 f4.05 f4.13 f4.17 f4.22 f4.25 4.33/4.45 5.03 f5.11 5.20 f5.25 5.40 5.52 6.06 6.22 6.53 7.03 f7.11 f7.16 7.21 7.31 8.10 f8.20 8.26 f8.32 8.42 f9.04 9.10 9.17 9.27 9.55 10.07 10.25 f10.36 10.46 11.05 11.16 11.42 11.54 12.04 12.20
+> t9n up
+124 D p The Silent Knight: @Danville 2.40 f2.25 f2.14 f1.56 f1.49 f1.39 f1.35 f1.30 f1.26 1.10/1.20 12.58 f12.51 12.45 f12.41 12.32 12.14 12.01 11.42 11.14 11.06 f10.56 f10.52 10.47 10.37 10.10 f9.50 9.43 f9.35 9.23 f9.03 8.56 8.48 8.38 8.18 8.01 7.45 f7.28 7.20 6.54 6.45 6.14 6.00 5.45 5.30
+= T10 Cypress - Joppa
+!C
+0 Cypress;6.2 Karnak;10.2 Boaz;17.9 Joppa
+> t10s
+M181 Tue,Wed,Thu,Fri,Sat a: @Cypress 4.00 4.45 5.00 5.15
+> t10n up
+M180 Tue,Wed,Thu,Fri,Sat a: @Cypress 8.15 7.40 7.20 7.05

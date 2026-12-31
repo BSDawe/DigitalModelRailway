@@ -2571,6 +2571,78 @@
       "input_globs": [
         "timetables_mp/mp_*.csv"
       ]
+    },
+    {
+      "name": "tp_build",
+      "script": "tp_build.py",
+      "needs": [
+        "atsf_build",
+        "cbq_build",
+        "cga_build",
+        "gmo_build",
+        "ic_build",
+        "ln_build",
+        "milw_build",
+        "mkt_build",
+        "mp_build",
+        "nyc_build",
+        "ri_build",
+        "sal_build",
+        "shortlines_build",
+        "slsf_build",
+        "sou_build",
+        "sp_build",
+        "ssw_build"
+      ],
+      "inputs": [
+        "timetables_tp/specs.json",
+        "traces/tp/tp.geojson",
+        "traces/tp/tp_links.geojson",
+        "tp_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_tp/tp_*.csv"
+      ]
+    },
+    {
+      "name": "cei_build",
+      "script": "cei_build.py",
+      "needs": [
+        "atsf_build",
+        "bo_build",
+        "cbq_build",
+        "cwi_build",
+        "gmo_build",
+        "ic_build",
+        "ln_build",
+        "milw_build",
+        "mp_build",
+        "nyc_build",
+        "prr_build",
+        "ri_build",
+        "shortlines_build",
+        "slsf_build",
+        "sou_build",
+        "sp_build",
+        "ssw_build",
+        "tp_build",
+        "wab_build"
+      ],
+      "inputs": [
+        "timetables_cei/specs.json",
+        "traces/cei/cei.geojson",
+        "traces/cei/cei_links.geojson",
+        "cei_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_cei/cei_*.csv"
+      ]
     }
   ]
 }

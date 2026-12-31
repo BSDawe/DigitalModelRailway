@@ -1,0 +1,430 @@
+# written by tools/tp_gen/gen.py
+
+@table t1w T1 Texarkana - Marshall - Dallas - Fort Worth - El Paso
+@cols 237 7 11 201 1 15
+@days daily daily daily daily daily daily
+@start 4.00p 2.55p 9.00a 5.30a 5.10a 2.00a
+@name 7 The Southerner
+@name 11 The Sunshine Special
+@name 201 The Sunshine Special
+@name 1 The Sunshine Special
+@name 15 The Texan
+@section A C
+0.0 | Texarkana | 4.00 2.55 . 5.30 5.10 2.00
+21.2 | Queen City | f4.31 - . - - 2.26
+23.8 | Atlanta | 4.40 3.24 . - 5.37 2.30
+51.0 | Jefferson | 5.28 3.58 . - 6.10 3.05
+66.6 | Marshall ar | 5.50 4.20 . - - 3.25
+66.6 | Marshall lv | 6.01 4.35 9.00 7.00 6.34 3.35
+80.3 | Hallsville | f6.25 4.50 - - - 3.51
+89.6 | Longview | 6.50 5.05 9.30 7.35 7.10 4.10
+102.8 | Gladewater | . 5.20 9.47 . 7.26 4.26
+112.9 | Big Sandy | . 5.34 - . - 4.43
+118.6 | Hawkins | . 5.42 10.13 . - 4.50
+136.1 | Mineola | . 6.15 10.45 . 8.05 5.15
+149.1 | Grand Saline | . 6.35 11.03 . 8.19 5.33
+159.6 | Edgewood | . 6.47 - . - 5.47
+166.9 | Wills Point | . 7.01 11.31 . 8.43 6.02
+182.3 | Terrell | . 7.25 f11.51 . 9.02 6.23
+193.9 | Forney | . - 12.12 . - 6.43
+202.2 | Mesquite | . - - . - 6.54
+217.1 | Dallas ar | . 8.30 1.00 . 9.50 7.30
+217.1 | Dallas lv | . 9.15 1.30 . 10.00 7.45
+229.1 | Grand Prairie | . 9.31 1.46 . - 8.01
+235.4 | Arlington | . - - . - 8.08
+248.6 | Fort Worth ar | . 10.00 2.15 . 10.45 8.30
+248.6 | Fort Worth lv | . 10.40 3.00 . . .
+279.4 | Weatherford | . 11.25 3.45 . . .
+293.7 | Millsap | . 11.46 4.10 . . .
+324.5 | Mingus | . f12.31 - . . .
+329.0 | Strawn | . 12.38 5.05 . . .
+343.5 | Ranger | . 1.05 5.33 . . .
+353.5 | Eastland | . 1.23 5.50 . . .
+363.4 | Cisco | . 1.40 6.10 . . .
+388.5 | Baird | . 2.30 7.05 . . .
+394.8 | Clyde | . f2.45 - . . .
+409.3 | Abilene | . 3.05 7.40 . . .
+425.5 | Merkel | . 3.30 8.09 . . .
+432.1 | Trent | . f3.38 - . . .
+450.5 | Sweetwater ar | . 4.00 - . . .
+450.5 | Sweetwater lv | . 4.15 8.45 . . .
+458.5 | Roscoe | . f4.29 9.04 . . .
+469.3 | Loraine | . f4.42 9.17 . . .
+478.5 | Colorado City | . 4.59 9.33 . . .
+488.5 | Westbrook | . f5.13 - . . .
+505.6 | Coahoma | . f5.36 - . . .
+516.0 | Big Spring ar | . 6.00 10.30 . . .
+516.0 | Big Spring lv | . 6.20 10.50 . . .
+536.8 | Stanton | . 6.45 f11.15 . . .
+555.9 | Midland | . 7.15 11.45 . . .
+576.1 | Odessa | . 7.45 12.18 . . .
+612.0 | Monahans | . 8.38 1.16 . . .
+618.7 | Wickett | . f8.46 - . . .
+626.4 | Pyote | . f8.56 f1.36 . . .
+643.0 | Barstow | . f9.12 f1.55 . . .
+649.5 | Pecos | . 9.25 2.10 . . .
+668.7 | Toyah | . 10.05 2.50 . . .
+701.1 | Kent | . 10.55 - . . .
+738.0 | Van Horn | . 11.35 4.30 . . .
+771.1 | Sierra Blanca | . 12.25 f5.35 . . .
+834.0 | Fabens | . 2.01 - . . .
+@tz M
+850.8 | Ysleta | . - - . . .
+863.5 | El Paso | . 1.50 6.45 . . .
+
+@table t1e T1 Texarkana - Marshall - Dallas - Fort Worth - El Paso
+@cols 2 16 4 8 238 202
+@days daily daily daily daily daily daily
+@start 9.00p 4.50p 8.15p 12.10p 8.05a 5.55p
+@name 2 The Sunshine Special
+@name 16 The Texan
+@name 8 The Southerner
+@name 202 The Sunshine Special
+@section A M
+0.0 | El Paso | 9.00 . . 12.10 . .
+@tz C
+12.7 | Ysleta | - . . - . .
+29.5 | Fabens | - . . 2.01 . .
+92.4 | Sierra Blanca | f12.10 . . 3.40 . .
+125.5 | Van Horn | 12.55 . . 4.30 . .
+162.4 | Kent | - . . 5.18 . .
+194.8 | Toyah | 2.40 . . 6.20 . .
+214.0 | Pecos | 3.10 . . 6.45 . .
+220.5 | Barstow | f3.20 . . f6.54 . .
+237.1 | Pyote | f3.39 . . f7.15 . .
+244.8 | Wickett | - . . f7.25 . .
+251.5 | Monahans | 4.10 . . 7.42 . .
+287.4 | Odessa | 5.00 . . 8.35 . .
+307.6 | Midland | 5.28 . . 9.05 . .
+326.7 | Stanton | f6.00 . . 9.30 . .
+347.5 | Big Spring ar | 6.45 . . 10.05 . .
+347.5 | Big Spring lv | 7.10 . . 10.25 . .
+357.9 | Coahoma | 7.25 . . f10.46 . .
+375.0 | Westbrook | - . . f11.11 . .
+385.0 | Colorado City | 8.00 . . 11.25 . .
+394.2 | Loraine | 8.18 . . f11.40 . .
+405.0 | Roscoe | 8.33 . . f11.54 . .
+413.0 | Sweetwater ar | - . . 12.10 . .
+413.0 | Sweetwater lv | 8.45 . . 12.45 . .
+431.4 | Trent | - . . - . .
+438.0 | Merkel | 9.20 . . 1.13 . .
+454.2 | Abilene | 9.45 . . 1.35 . .
+468.7 | Clyde | - . . 2.10 . .
+475.0 | Baird | 10.40 . . 2.45 . .
+500.1 | Cisco | 11.18 . . 3.20 . .
+510.0 | Eastland | 11.33 . . 3.32 . .
+520.0 | Ranger | 11.50 . . 3.50 . .
+534.5 | Strawn | 12.18 . . 4.16 . .
+539.0 | Mingus | - . . - . .
+569.8 | Millsap | 1.10 . . 5.03 . .
+584.1 | Weatherford | 1.40 . . 5.30 . .
+614.9 | Fort Worth ar | 2.30 . . 6.15 . .
+614.9 | Fort Worth lv | 3.15 4.50 8.15 7.10 . .
+628.1 | Arlington | - - 8.34 - . .
+634.4 | Grand Prairie | - - - - . .
+646.4 | Dallas ar | 4.00 5.45 9.05 7.50 . .
+646.4 | Dallas lv | 4.15 6.00 9.45 8.00 . .
+661.3 | Mesquite | - - - - . .
+669.6 | Forney | - f6.39 10.24 - . .
+681.2 | Terrell | - 6.55 10.44 f8.46 . .
+696.6 | Wills Point | 5.17 7.19 11.10 f9.07 . .
+703.9 | Edgewood | - - 11.19 - . .
+714.4 | Grand Saline | - 7.43 11.37 - . .
+727.4 | Mineola | 5.52 8.03 12.01 f9.41 . .
+744.9 | Hawkins | - f8.25 12.22 - . .
+750.6 | Big Sandy | - 8.33 12.29 - . .
+760.7 | Gladewater | 6.26 8.48 12.49 10.17 . .
+773.9 | Longview | 6.47 9.10 1.23 10.40 8.05 5.55
+783.2 | Hallsville | - - - - 8.20 -
+796.9 | Marshall ar | - 9.40 1.55 - - -
+796.9 | Marshall lv | 7.20 9.50 2.20 11.15 8.45 6.30
+812.5 | Jefferson | 7.39 f10.09 2.43 - 9.12 -
+839.7 | Atlanta | - 10.43 3.20 - 10.05 -
+842.3 | Queen City | - - 3.25 - f10.12 -
+863.5 | Texarkana | 8.43 11.15 3.55 12.40 11.05 8.00
+
+@table t2w T2 New Orleans - Alexandria - Shreveport - Marshall
+@cols 715 23 21
+@days daily daily daily
+@start 8.30p 4.45p 11.00p
+@name 23 Texas Limited
+@name 21 Louisiana Limited
+@section A C
+0.0 | New Orleans | 8.30 4.45 11.00
+17.0 | Avondale | 9.25 5.40 11.55
+18.0 | Waggaman | - - -
+27.7 | Luling | - - -
+31.4 | Hahnville | - - -
+36.4 | Killona | - - -
+40.8 | Edgard | - - -
+51.1 | Vacherie | 10.05 f6.18 -
+57.7 | St. James | 10.13 - -
+70.3 | Donaldsonville | f10.30 6.42 12.55
+73.8 | McCall | - - -
+80.9 | White Castle | f10.43 6.57 1.09
+84.4 | Bayou Goula | - - -
+91.0 | Plaquemine | f11.00 7.14 1.27
+95.7 | Addis | f11.13 7.25 1.38
+107.3 | Grosse Tete | - f7.40 -
+110.3 | Rosedale | - f7.45 -
+114.9 | Maringouin | - f7.54 -
+119.9 | Livonia | - f8.01 -
+123.9 | Fordoche | - f8.07 -
+134.5 | Melville | f12.02 8.25 2.26
+144.7 | Palmetto | - f8.37 -
+151.4 | Rosa | - 8.45 -
+158.1 | Morrows | - f8.53 -
+168.7 | Bunkie | f12.45 9.18 3.10
+176.0 | Cheneyville | - 9.28 -
+184.2 | Lecompte | - 9.40 -
+200.2 | Alexandria ar | 1.35 10.10 4.00
+200.2 | Alexandria lv | . 10.25 4.15
+214.4 | Boyce | . 10.45 -
+228.4 | Chopin | . 11.04 -
+234.1 | Derry | . f11.11 -
+241.6 | Cypress | . 11.26 -
+246.5 | Natchez | . f11.32 -
+253.2 | Natchitoches | . 11.45 5.30
+264.5 | Powhatan | . f11.59 -
+271.4 | Lake End | . f12.07 -
+275.1 | Hanna | . f12.12 -
+281.7 | Gahagan | . f12.21 6.02
+283.9 | Harmon | . f12.25 -
+286.6 | Grand Bayou | . f12.29 -
+302.7 | Caspiana | . - -
+308.4 | Gayles | . - -
+327.4 | Shreveport ar | . 1.45 7.15
+327.4 | Shreveport lv | . 2.00 7.35
+369.8 | Marshall | . 3.00 8.40
+
+@table t2e T2 New Orleans - Alexandria - Shreveport - Marshall
+@cols 26 24 716
+@days daily daily daily
+@start 10.00p 2.20a 2.55a
+@name 26 Louisiana Limited
+@section A C
+0.0 | Marshall | 10.00 2.20 .
+42.4 | Shreveport ar | 11.00 3.30 .
+42.4 | Shreveport lv | 11.15 3.45 .
+61.4 | Gayles | - f4.17 .
+67.1 | Caspiana | - f4.24 .
+83.2 | Grand Bayou | - f4.44 .
+85.9 | Harmon | - f4.48 .
+88.1 | Gahagan | 12.21 f4.52 .
+94.7 | Hanna | - f4.59 .
+98.4 | Lake End | - f5.04 .
+105.3 | Powhatan | - f5.13 .
+116.6 | Natchitoches | 12.57 5.30 .
+123.3 | Natchez | - 5.45 .
+128.2 | Cypress | - 6.00 .
+135.7 | Derry | - f6.10 .
+141.4 | Chopin | - f6.19 .
+155.4 | Boyce | - 6.38 .
+169.6 | Alexandria ar | 2.15 7.10 .
+169.6 | Alexandria lv | 2.25 7.25 2.55
+185.6 | Lecompte | - 7.50 -
+193.8 | Cheneyville | - 8.00 -
+201.1 | Bunkie | 3.10 8.20 f3.42
+211.7 | Morrows | - f8.34 -
+218.4 | Rosa | - f8.43 -
+225.1 | Palmetto | - f8.52 -
+235.3 | Melville | 3.49 9.03 f4.23
+245.9 | Fordoche | - 9.21 -
+249.9 | Livonia | - f9.26 -
+254.9 | Maringouin | - f9.33 -
+259.5 | Rosedale | - f9.40 -
+262.5 | Grosse Tete | - f9.46 -
+274.1 | Addis | 4.40 10.10 f5.18
+278.8 | Plaquemine | 4.50 10.20 f5.28
+285.4 | Bayou Goula | - 10.28 -
+288.9 | White Castle | 5.03 10.35 f5.41
+296.0 | McCall | - 10.43 -
+299.5 | Donaldsonville | 5.16 10.53 f5.55
+312.1 | St. James | - 11.07 6.08
+318.7 | Vacherie | - 11.14 6.15
+329.0 | Edgard | - 11.28 -
+333.4 | Killona | - 11.33 -
+338.4 | Hahnville | - 11.38 -
+342.1 | Luling | - 11.42 -
+351.8 | Waggaman | - 11.52 -
+352.8 | Avondale | 6.13 11.55 6.55
+369.8 | New Orleans | 7.15 1.00 7.59
+
+@table t4w T4 Alexandria - Pleasant Hill - Shreveport - Marshall
+@cols 27
+@days daily
+@start 7.35a
+@section A C
+0.0 | Alexandria | 7.35
+9.0 | Rapides | f7.47
+14.2 | Boyce | 7.57
+19.3 | Rock | f8.07
+25.0 | Galbraith | f8.17
+28.2 | Chopin | 8.22
+33.9 | Derry | 8.33
+41.4 | Cypress | 8.55
+44.9 | Weaver | f9.00
+51.7 | Provencal | 9.12
+58.5 | Robeline | 9.25
+64.7 | Marthaville | 9.38
+74.3 | Pleasant Hill | 10.00
+80.4 | Pelican | 10.10
+83.5 | Oxford (La.) | 10.18
+92.9 | South Mansfield | 10.32
+100.0 | Grand Cane | 10.50
+107.9 | Gloster | 11.05
+114.3 | Stonewall | 11.20
+117.9 | Keithville | 11.27
+131.9 | Shreveport ar | 12.01
+131.9 | Shreveport lv | 2.45
+149.5 | Greenwood (La.) | 3.18
+155.0 | Waskom | 3.26
+158.4 | Jonesville | 3.32
+166.5 | Scottsville | 3.45
+174.3 | Marshall | 4.00
+
+@table t4e T4 Alexandria - Pleasant Hill - Shreveport - Marshall
+@cols 20
+@days daily
+@start 11.35a
+@section A C
+0.0 | Marshall | 11.35
+7.8 | Scottsville | 11.50
+15.9 | Jonesville | 12.01
+19.3 | Waskom | 12.08
+24.8 | Greenwood (La.) | 12.17
+42.4 | Shreveport ar | 12.55
+42.4 | Shreveport lv | 4.20
+56.4 | Keithville | 4.52
+60.0 | Stonewall | 4.58
+66.4 | Gloster | 5.13
+74.3 | Grand Cane | 5.28
+81.4 | South Mansfield | 5.47
+90.8 | Oxford (La.) | 6.03
+93.9 | Pelican | 6.11
+100.0 | Pleasant Hill | 6.27
+109.6 | Marthaville | 6.47
+115.8 | Robeline | 7.02
+122.6 | Provencal | 7.17
+129.4 | Weaver | f7.29
+132.9 | Cypress ar | 7.40
+132.9 | Cypress lv | 7.45
+140.4 | Derry | 7.57
+146.1 | Chopin | 8.09
+149.3 | Galbraith | f8.14
+155.0 | Rock | f8.24
+160.1 | Boyce | 8.31
+165.3 | Rapides | f8.41
+174.3 | Alexandria | 9.00
+
+@table t3w T3 Texarkana - Paris - Sherman - Fort Worth
+@cols 31
+@days daily
+@start 3.00p
+@section A C
+0.0 | Texarkana | 3.00
+14.8 | Hooks | 3.21
+16.9 | Red River | f3.26
+22.1 | New Boston | 3.35
+34.2 | De Kalb | 3.55
+44.5 | Avery | 4.10
+52.5 | Annona | 4.20
+61.0 | Clarksville | 4.35
+68.1 | Bagwells | f4.45
+74.2 | Detroit | 5.00
+81.0 | Blossom | 5.09
+91.1 | Paris | 5.30
+99.7 | Brookston | 5.48
+106.1 | Petty | f5.57
+112.1 | Honey Grove | 6.10
+117.2 | Windom | f6.18
+121.8 | Dodds | f6.25
+128.1 | Bonham | 6.45
+133.7 | Ector | f6.53
+139.2 | Savoy | f7.01
+141.8 | Bells | 7.09
+154.6 | Sherman | 7.45
+165.0 | Southmayde | f8.01
+173.2 | Whitesboro | 8.20
+179.5 | Collinsville | f8.28
+186.1 | Tioga | f8.37
+191.5 | Pilot Point | f8.47
+198.4 | Aubrey | f8.56
+209.1 | Denton | 9.15
+225.4 | Roanoke | f9.41
+230.3 | Keller | f9.51
+244.9 | Fort Worth | 10.20
+
+@table t3e T3 Texarkana - Paris - Sherman - Fort Worth
+@cols 32
+@days daily
+@start 12.30p
+@section A C
+0.0 | Fort Worth | 12.30
+14.6 | Keller | f12.52
+19.5 | Roanoke | f1.00
+35.8 | Denton | 1.30
+46.5 | Aubrey | f1.45
+53.4 | Pilot Point | 1.55
+58.8 | Tioga | f2.02
+65.4 | Collinsville | f2.10
+71.7 | Whitesboro | 2.30
+79.9 | Southmayde | f2.43
+90.3 | Sherman | 3.15
+103.1 | Bells | 3.37
+105.7 | Savoy | f3.42
+111.2 | Ector | f3.50
+116.8 | Bonham | 4.10
+123.1 | Dodds | f4.19
+127.7 | Windom | f4.26
+132.8 | Honey Grove | 4.38
+138.8 | Petty | f4.46
+145.2 | Brookston | 4.55
+153.8 | Paris | 5.30
+163.9 | Blossom | 5.43
+170.7 | Detroit | 5.53
+176.8 | Bagwells | f6.01
+183.9 | Clarksville | 6.15
+192.4 | Annona | 6.26
+200.4 | Avery | 6.38
+210.7 | De Kalb | 6.54
+222.8 | New Boston | 7.11
+228.0 | Red River | f7.19
+230.1 | Hooks | 7.30
+244.9 | Texarkana | 8.00
+
+@table t5s T5 Texarkana - Shreveport
+@cols M49
+@days Mon,Wed,Fri
+@start 8.00a
+@section A C
+0.0 | Texarkana | 8.00
+9.7 | Boyd | f8.30
+16.2 | Fouke | f9.00
+28.8 | Doddridge | f9.40
+34.7 | Ida | f10.00
+39.3 | Mira | f10.20
+43.6 | Hosston | f10.45
+48.3 | Gilliam | f11.05
+53.5 | Belcher | f11.30
+57.5 | Dixie | f11.50
+64.3 | Cash Point | f12.15
+73.1 | Shreveport Texas Avenue | 1.15
+
+@table t5n T5 Texarkana - Shreveport
+@cols M48
+@days Tue,Thu,Sat
+@start 8.15a
+@section A C
+0.0 | Shreveport Texas Avenue | 8.15
+8.8 | Cash Point | f9.15
+15.6 | Dixie | f9.40
+19.6 | Belcher | f10.00
+24.8 | Gilliam | f10.25
+29.5 | Hosston | f10.50
+33.8 | Mira | f11.15
+38.4 | Ida | f11.35
+44.3 | Doddridge | f11.55
+56.9 | Fouke | f12.35
+63.4 | Boyd | f1.00
+73.1 | Texarkana | 1.30

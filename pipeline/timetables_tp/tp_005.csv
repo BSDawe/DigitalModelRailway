@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/tp_lines.py (the notes are with the transcriptions, timetables_tp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=49 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=48 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Texarkana, Tex.|SSW_TEXARKANA_UNION_STATION_TX",1,E,9.00a,2.30p
+9.7,"Boyd, Ark.|TP_BOYD_AR",0,E,f9.30a,f2.00p
+16.2,"Fouke, Ark.|TP_FOUKE_AR",0,E,f10.00a,f1.35p
+28.8,"Doddridge, Ark.|TP_DODDRIDGE_AR",0,E,f10.40a,f12.55p
+34.7,"Ida, La.|TP_IDA_LA",0,E,f11.00a,f12.35p
+39.3,"Mira, La.|TP_MIRA_LA",0,E,f11.20a,f12.15p
+43.6,"Hosston, La.|TP_HOSSTON_LA",0,E,f11.45a,f11.50a
+48.3,"Gilliam, La.|TP_GILLIAM_LA",0,E,f12.05p,f11.25a
+53.5,"Belcher, La.|TP_BELCHER_LA",0,E,f12.30p,f11.00a
+57.5,"Dixie, La.|TP_DIXIE_LA",0,E,f12.50p,f10.40a
+64.3,"Cash Point, La.|TP_CASH_POINT_LA",0,E,f1.15p,f10.15a
+73.1,"Shreveport Texas Avenue, La.|TP_SHREVEPORT_TEXAS_AVENUE_LA",1,E,2.15p,9.15a

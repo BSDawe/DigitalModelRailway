@@ -1,0 +1,384 @@
+# written by tools/cei_gen/gen.py
+
+@table t1s T1 Chicago - Danville - Terre Haute - Evansville
+@cols 1 99 93 3 97 95 9-a 9-b
+@days daily Mon,Thu,Sun daily daily daily daily daily daily
+@start 7.15a 8.10a 2.05p 5.30p 7.55p 11.10p 11.59p 4.00a
+@name 99 The Dixie Flagler
+@name 93 The Dixie Limited
+@name 3 The Whippoorwill
+@name 97 The Dixie Mail
+@name 95 The Dixie Flyer
+@name 9-a The Silent Knight
+@section A C
+0.0 | Chicago | 7.15 8.10 2.05 5.30 7.55 11.10 11.59 .
+6.6 | Englewood | 7.29 8.24 2.19 5.44 8.09 11.24 12.13 .
+13.7 | Kensington | 7.42 - - - - - - .
+16.6 | Dolton | 7.47 - - - - - - .
+19.5 | South Holland | 7.54 - - - - - - .
+21.7 | Thornton | 7.58 - - - - - - .
+26.6 | Chicago Heights | 8.11 8.47 - 6.07 8.36 - 12.45 .
+28.8 | Steger | 8.16 - - - - - - .
+30.4 | Crete | 8.21 - - - - - - .
+34.2 | Goodenow | 8.27 - - - - - - .
+37.6 | Beecher | 8.32 - - - - - - .
+44.7 | Grant Park | 8.42 - - - - - - .
+49.9 | Momence | 8.52 - - - - - 1.13 .
+57.9 | Wichert | f9.06 - - - - - - .
+60.1 | St. Anne | 9.14 - - - - - 1.26 .
+64.2 | Papineau | 9.21 - - - - - - .
+67.7 | Martinton | 9.26 - - - - - - .
+71.5 | Pittwood | 9.31 - - - - - - .
+77.5 | Watseka | 9.41 - 3.31 - 9.24 - 1.50 .
+81.8 | Woodland | 9.55 - - - - - - .
+88.1 | Milford | 10.07 - - 7.00 - - 2.15 .
+94.2 | Wellington | 10.17 - - - - - - .
+99.2 | Hoopeston | 10.27 - 4.04 7.13 9.52 - 2.32 .
+105.2 | Rossville | 10.37 - - - - - - .
+111.2 | Alvin | 10.46 - - - - - - .
+114.3 | Bismarck | 10.52 - - - - - - .
+123.3 | Danville ar | 11.07 10.08 4.30 7.38 10.17 1.34 3.00 .
+123.3 | Danville lv | 11.40 10.13 4.37 7.43 10.24 1.41 . 4.00
+131.0 | Gessie | f11.55 - - - - - . -
+134.3 | Perrysville | f11.59 - - - - - . -
+141.1 | Cayuga | 12.11 - - - - - . f4.20
+146.0 | Newport | 12.18 - - - - - . -
+153.3 | Montezuma | 12.26 - - - - - . -
+154.6 | Hillsdale | 12.29 - - - - - . -
+162.9 | Clinton | 12.38 - 5.19 8.21 11.09 - . 4.46
+177.5 | Terre Haute ar | 12.57 - 5.37 - 11.27 2.46 . 5.06
+177.5 | Terre Haute lv | 1.30 11.15 5.42 8.43 11.41 2.58 . 6.00
+192.9 | Farmersburg | - - - - - - . 6.19
+198.4 | Shelburn | - - - - - - . 6.26
+203.7 | Sullivan (Ind.) | 2.12 - - 9.08 - - . 6.39
+213.3 | Carlisle | f2.24 - - - - - . 6.57
+220.0 | Oaktown | - - - - - - . 7.06
+224.7 | Emison | - - - - - - . f7.13
+234.7 | Vincennes | 3.10 12.08 6.52 9.38 12.51 4.07 . 7.55
+246.4 | Decker | - - - - - - . 8.13
+248.8 | Hazleton | - - - - - - . 8.20
+255.5 | Patoka | - - - - - - . 8.29
+259.1 | Princeton | 3.54 - 7.30 10.11 - - . 9.01
+266.7 | Fort Branch | f4.02 - - - - - . 9.15
+269.8 | Haubstadt | - - - - - - . f9.21
+287.3 | Evansville | 4.30 1.23 8.20 10.50 2.30 5.45 . 9.55
+
+@table t1n T1 Chicago - Danville - Terre Haute - Evansville
+@cols 94 10-a 96 4 92 8 10-b 98
+@days daily daily daily daily daily daily daily Wed,Sat
+@start 10.20p 3.05a 1.00a 7.00a 6.35a 12.25p 5.15p 5.42p
+@name 94 The Dixie Flyer
+@name 10-a The Silent Knight
+@name 96 The Dixie Mail
+@name 4 The Whippoorwill
+@name 92 The Dixie Limited
+@name 8 The Chicago Express
+@name 98 The Dixie Flagler
+@section A C
+0.0 | Evansville | 10.20 . 1.00 7.00 6.35 12.25 5.15 5.42
+17.5 | Haubstadt | - . - - - - - -
+20.6 | Fort Branch | - . - - - 12.54 f5.43 -
+28.2 | Princeton | 11.00 . - 7.34 - 1.07 6.01 -
+31.8 | Patoka | - . - - - - - -
+38.5 | Hazleton | - . - - - - - -
+40.9 | Decker | - . - - - - - -
+52.6 | Vincennes | 11.39 . 2.13 8.06 7.49 1.39 6.57 6.44
+62.6 | Emison | - . - - - - - -
+67.3 | Oaktown | - . - - - - f7.13 -
+74.0 | Carlisle | - . - - - f2.01 f7.21 -
+83.6 | Sullivan (Ind.) | - . 2.45 8.38 - 2.10 7.56 -
+88.9 | Shelburn | - . - - - - - -
+94.4 | Farmersburg | - . - - - - - -
+109.8 | Terre Haute ar | 12.42 . 3.26 - - 2.45 8.30 -
+109.8 | Terre Haute lv | 1.04 . 3.36 9.07 9.17 2.50 8.54 7.43
+124.4 | Clinton | - . 3.58 9.24 - 3.08 9.18 -
+132.7 | Hillsdale | - . - - - - - -
+134.0 | Montezuma | - . - - - - f9.31 -
+141.3 | Newport | - . - - - - f9.42 -
+146.2 | Cayuga | - . - - - f3.40 9.56 -
+153.0 | Perrysville | - . - - - - - -
+156.3 | Gessie | - . - - - - - -
+164.0 | Danville ar | 2.23 . 4.55 10.08 10.22 4.03 10.20 8.43
+164.0 | Danville lv | 2.33 3.05 5.11 10.12 10.27 4.12 . 8.46
+173.0 | Bismarck | - - - - - - . -
+176.1 | Alvin | - - - - - f4.27 . -
+182.1 | Rossville | - - - - - 4.36 . -
+188.1 | Hoopeston | - 3.39 - 10.34 - 4.48 . -
+193.1 | Wellington | - f3.45 - - - - . -
+199.2 | Milford | - f3.52 - 10.45 - 5.03 . -
+205.5 | Woodland | - f4.03 - - - - . -
+209.8 | Watseka | - 4.18 - 10.57 - 5.23 . -
+215.8 | Pittwood | - f4.23 - - - - . -
+219.6 | Martinton | - f4.30 - - - - . -
+223.1 | Papineau | - f4.37 - - - - . -
+227.2 | St. Anne | - 4.44 - - - 5.42 . -
+229.4 | Wichert | - f4.50 - - - - . -
+237.4 | Momence | - 5.05 - - - 5.56 . -
+242.6 | Grant Park | - f5.12 - - - - . -
+249.7 | Beecher | - f5.25 - - - - . -
+253.1 | Goodenow | - f5.32 - - - - . -
+256.9 | Crete | - f5.44 - - - - . -
+258.5 | Steger | - f5.49 - - - - . -
+260.7 | Chicago Heights | 4.29 6.05 6.53 11.42 12.02 6.45 . 10.14
+265.6 | Thornton | - f6.16 - - - - . -
+267.8 | South Holland | - f6.24 - - - - . -
+270.7 | Dolton | - - - - - - . -
+273.6 | Kensington | - - - - - 7.03 . -
+280.7 | Englewood | 4.55 7.05 7.20 12.05 12.30 7.15 . 10.40
+287.3 | Chicago | 5.10 7.20 7.35 12.20 12.45 7.30 . 10.55
+
+@table t2s T2 Fort Branch - Mt. Vernon
+@cols M303
+@days Tue,Wed,Thu,Fri,Sat
+@start 12.50p
+@section A C
+0.0 | Fort Branch | 12.50
+7.4 | Owensville | f1.25
+13.3 | Cynthiana | f1.37
+17.7 | Poseyville | f1.50
+38.0 | Mt. Vernon (Ind.) | 2.40
+
+@table t2n T2 Fort Branch - Mt. Vernon
+@cols M302
+@days Tue,Wed,Thu,Fri,Sat
+@start 10.00a
+@section A C
+0.0 | Mt. Vernon (Ind.) | 10.00
+20.3 | Poseyville | f10.50
+24.7 | Cynthiana | f11.05
+30.6 | Owensville | f11.17
+38.0 | Fort Branch | 11.35
+
+@table t7s T7 Chicago - Villa Grove - St. Louis
+@cols 23
+@days daily
+@start 9.15a
+@name 23 The Cardinal
+@section A C
+0.0 | Chicago | 9.15
+6.6 | Englewood | 9.29
+26.6 | Chicago Heights | 9.54
+77.5 | Watseka | 10.39
+125.9 | Glover | 11.27
+145.1 | Villa Grove ar | 11.46
+145.1 | Villa Grove lv | 11.52
+153.4 | Tuscola | 12.03
+164.7 | Arthur | 12.16
+176.1 | Sullivan (Ill.) | 12.29
+205.1 | Pana | 1.03
+218.2 | Nokomis | 1.16
+232.4 | Hillsboro | 1.30
+252.9 | Livingston | 1.47
+288.9 | Washington Avenue | 2.34
+296.4 | St. Louis | 2.45
+
+@table t7n T7 Chicago - Villa Grove - St. Louis
+@cols 24
+@days daily
+@start 4.15p
+@name 24 The Cardinal
+@section A C
+0.0 | St. Louis | 4.15
+7.5 | Washington Avenue | f4.23
+43.5 | Livingston | 5.00
+64.0 | Hillsboro | 5.19
+78.2 | Nokomis | 5.33
+91.3 | Pana | 5.55
+120.3 | Sullivan (Ill.) | 6.25
+131.7 | Arthur | 6.39
+143.0 | Tuscola | 6.50
+151.3 | Villa Grove ar | 7.00
+151.3 | Villa Grove lv | 7.05
+170.5 | Glover | 7.22
+218.9 | Watseka | 8.11
+269.8 | Chicago Heights | 9.07
+289.8 | Englewood | 9.35
+296.4 | Chicago | 9.50
+
+@table t8s T8 Chicago - Villa Grove - Cypress
+@cols 25
+@days daily
+@start 5.10p
+@name 25 The Meadowlark
+@section A C
+0.0 | Chicago | 5.10
+6.6 | Englewood | 5.24
+26.6 | Chicago Heights | 5.50
+49.9 | Momence | 6.12
+77.5 | Watseka | 6.39
+125.9 | Glover | 7.22
+145.1 | Villa Grove ar | 7.41
+145.1 | Villa Grove lv | 7.48
+153.4 | Tuscola | 7.59
+164.7 | Arthur | 8.13
+176.1 | Sullivan (Ill.) | 8.26
+185.2 | Findlay | 8.36
+193.9 | Shelbyville | 8.46
+218.9 | Altamont | f9.16
+224.6 | St. Elmo | 9.24
+242.4 | Kinmundy | 9.45
+253.8 | Salem | 10.01
+275.7 | Mount Vernon | 10.30
+298.0 | Benton | 11.00
+305.0 | West Frankfort | 11.11
+310.7 | Johnston City | 11.21
+316.6 | Marion | 11.31
+329.3 | Goreville | 11.50
+339.7 | West Vienna | 12.11
+345.3 | Cypress | 12.20
+
+@table t8n T8 Chicago - Villa Grove - Cypress
+@cols 26
+@days daily
+@start 5.05a
+@name 26 The Meadowlark
+@section A C
+0.0 | Cypress | 5.05
+5.6 | West Vienna | 5.15
+16.0 | Goreville | 5.32
+28.7 | Marion | 5.53
+34.6 | Johnston City | 6.03
+40.3 | West Frankfort | 6.13
+47.3 | Benton | 6.24
+69.6 | Mount Vernon | 6.54
+91.5 | Salem | 7.23
+102.9 | Kinmundy | 7.37
+120.7 | St. Elmo | 7.57
+126.4 | Altamont | f8.03
+151.4 | Shelbyville | 8.35
+160.1 | Findlay | 8.45
+169.2 | Sullivan (Ill.) | 8.54
+180.6 | Arthur | 9.10
+191.9 | Tuscola | 9.23
+200.2 | Villa Grove ar | 9.34
+200.2 | Villa Grove lv | 9.40
+219.4 | Glover | 9.57
+267.8 | Watseka | 10.39
+295.4 | Momence | 11.02
+318.7 | Chicago Heights | 11.24
+338.7 | Englewood | 11.50
+345.3 | Chicago | 12.05
+
+@table t9s T9 Danville - Villa Grove - Thebes
+@cols 123
+@days daily
+@start 3.15a
+@name 123 The Silent Knight
+@section A C
+0.0 | Danville | 3.15
+5.6 | Grape Creek | f3.30
+9.2 | Westville | f3.42
+18.9 | Indianola | f3.56
+23.3 | Sidell | f4.05
+29.4 | Allerton | f4.13
+32.5 | Broadlands | f4.17
+36.5 | Longview | f4.22
+39.7 | Fairland | f4.25
+42.0 | Villa Grove ar | 4.33
+42.0 | Villa Grove lv | 4.45
+50.3 | Tuscola | 5.03
+56.3 | Bourbon | f5.11
+61.6 | Arthur | 5.20
+65.3 | Cadwell | f5.25
+73.0 | Sullivan (Ill.) | 5.40
+82.1 | Findlay | 5.52
+90.8 | Shelbyville | 6.06
+101.4 | Mode | 6.22
+115.8 | Altamont | 6.53
+121.5 | St. Elmo | 7.03
+126.6 | St. James | f7.11
+130.1 | Loogootee | f7.16
+132.6 | St. Peter | 7.21
+139.3 | Kinmundy | 7.31
+150.7 | Salem | 8.10
+156.9 | Cartter | f8.20
+160.2 | Kell | 8.26
+164.1 | Texico | f8.32
+172.6 | Mount Vernon | 8.42
+180.6 | Bonnie | f9.04
+184.1 | Ina | 9.10
+188.6 | Whittington | 9.17
+194.9 | Benton | 9.27
+201.9 | West Frankfort | 9.55
+207.6 | Johnston City | 10.07
+213.5 | Marion | 10.25
+220.9 | Neilson | f10.36
+226.2 | Goreville | 10.46
+236.6 | West Vienna | 11.05
+242.2 | Cypress | 11.16
+253.4 | Ullin | 11.42
+259.7 | Tamms | 11.54
+266.2 | Olive Branch | 12.04
+274.9 | Thebes | 12.20
+
+@table t9n T9 Danville - Villa Grove - Thebes
+@cols 124
+@days daily
+@start 5.30p
+@name 124 The Silent Knight
+@section A C
+0.0 | Thebes | 5.30
+8.7 | Olive Branch | 5.45
+15.2 | Tamms | 6.00
+21.5 | Ullin | 6.14
+32.7 | Cypress | 6.45
+38.3 | West Vienna | 6.54
+48.7 | Goreville | 7.20
+54.0 | Neilson | f7.28
+61.4 | Marion | 7.45
+67.3 | Johnston City | 8.01
+73.0 | West Frankfort | 8.18
+80.0 | Benton | 8.38
+86.3 | Whittington | 8.48
+90.8 | Ina | 8.56
+94.3 | Bonnie | f9.03
+102.3 | Mount Vernon | 9.23
+110.8 | Texico | f9.35
+114.7 | Kell | 9.43
+118.0 | Cartter | f9.50
+124.2 | Salem | 10.10
+135.6 | Kinmundy | 10.37
+142.3 | St. Peter | 10.47
+144.8 | Loogootee | f10.52
+148.3 | St. James | f10.56
+153.4 | St. Elmo | 11.06
+159.1 | Altamont | 11.14
+173.5 | Mode | 11.42
+184.1 | Shelbyville | 12.01
+192.8 | Findlay | 12.14
+201.9 | Sullivan (Ill.) | 12.32
+209.6 | Cadwell | f12.41
+213.3 | Arthur | 12.45
+218.6 | Bourbon | f12.51
+224.6 | Tuscola | 12.58
+232.9 | Villa Grove ar | 1.10
+232.9 | Villa Grove lv | 1.20
+235.2 | Fairland | f1.26
+238.4 | Longview | f1.30
+242.4 | Broadlands | f1.35
+245.5 | Allerton | f1.39
+251.6 | Sidell | f1.49
+256.0 | Indianola | f1.56
+265.7 | Westville | f2.14
+269.3 | Grape Creek | f2.25
+274.9 | Danville | 2.40
+
+@table t10s T10 Cypress - Joppa
+@cols M181
+@days Tue,Wed,Thu,Fri,Sat
+@start 4.00a
+@section A C
+0.0 | Cypress | 4.00
+6.2 | Karnak | 4.45
+10.2 | Boaz | 5.00
+17.9 | Joppa | 5.15
+
+@table t10n T10 Cypress - Joppa
+@cols M180
+@days Tue,Wed,Thu,Fri,Sat
+@start 7.05a
+@section A C
+0.0 | Joppa | 7.05
+7.7 | Boaz | 7.20
+11.7 | Karnak | 7.40
+17.9 | Cypress | 8.15

@@ -1,0 +1,52 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/tp_lines.py (the notes are with the transcriptions, timetables_tp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=23 dir=down days="daily" kind=passenger name="Texas Limited"
+#train col=c1 num=21 dir=down days="daily" kind=passenger name="Louisiana Limited"
+#train col=c2 num=26 dir=up days="daily" kind=passenger name="Louisiana Limited"
+#train col=c3 num=24 dir=up days="daily" kind=passenger
+#train col=c4 num=715 dir=down days="daily" kind=passenger
+#train col=c5 num=716 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"New Orleans, La.|TP_NEW_ORLEANS_LA",1,E,5.45p,12.00a,8.15a,2.00p,9.30p,8.59a
+17.0,"Avondale, La.|TP_AVONDALE_LA",1,E,6.40p,12.55a,7.13a,12.55p,10.25p,7.55a
+18.0,"Waggaman, La.|TP_WAGGAMAN_LA",1,E,,,,12.52p,,
+27.7,"Luling, La.|TP_LULING_LA",1,E,,,,12.42p,,
+31.4,"Hahnville, La.|TP_HAHNVILLE_LA",1,E,,,,12.38p,,
+36.4,"Killona, La.|TP_KILLONA_LA",0,E,,,,12.33p,,
+40.8,"Edgard, La.|TP_EDGARD_LA",0,E,,,,12.28p,,
+51.1,"Vacherie, La.|TP_VACHERIE_LA",0,E,f7.18p,,,12.14p,11.05p,7.15a
+57.7,"St. James, La.|TP_ST_JAMES_LA",0,E,,,,12.07p,11.13p,7.08a
+70.3,"Donaldsonville, La.|TP_DONALDSONVILLE_LA",1,E,7.42p,1.55a,6.16a,11.53a,f11.30p,f6.55a
+73.8,"McCall, La.|TP_MCCALL_LA",0,E,,,,11.43a,,
+80.9,"White Castle, La.|TP_WHITE_CASTLE_LA",0,E,7.57p,2.09a,6.03a,11.35a,f11.43p,f6.41a
+84.4,"Bayou Goula, La.|TP_BAYOU_GOULA_LA",0,E,,,,11.28a,,
+91.0,"Plaquemine, La.|TP_PLAQUEMINE_LA",1,E,8.14p,2.27a,5.50a,11.20a,f12.00a,f6.28a
+95.7,"Addis, La.|TP_ADDIS_LA",1,E,8.25p,2.38a,5.40a,11.10a,f12.13a,f6.18a
+107.3,"Grosse Tete, La.|TP_GROSSE_TETE_LA",0,E,f8.40p,,,f10.46a,,
+110.3,"Rosedale, La.|TP_ROSEDALE_LA",0,E,f8.45p,,,f10.40a,,
+114.9,"Maringouin, La.|TP_MARINGOUIN_LA",0,E,f8.54p,,,f10.33a,,
+119.9,"Livonia, La.|TP_LIVONIA_LA",0,E,f9.01p,,,f10.26a,,
+123.9,"Fordoche, La.|TP_FORDOCHE_LA",0,E,f9.07p,,,10.21a,,
+134.5,"Melville, La.|TP_MELVILLE_LA",0,E,9.25p,3.26a,4.49a,10.03a,f1.02a,f5.23a
+144.7,"Palmetto, La.|TP_PALMETTO_LA",0,E,f9.37p,,,f9.52a,,
+151.4,"Rosa, La.|TP_ROSA_LA",0,E,9.45p,,,f9.43a,,
+158.1,"Morrows, La.|TP_MORROWS_LA",0,E,f9.53p,,,f9.34a,,
+168.7,"Bunkie, La.|TP_BUNKIE_LA",1,E,10.18p,4.10a,4.10a,9.20a,f1.45a,f4.42a
+176.0,"Cheneyville, La.|TP_CHENEYVILLE_LA",0,E,10.28p,,,9.00a,,
+184.2,"Lecompte, La.|TP_LECOMPTE_LA",0,E,10.40p,,,8.50a,,
+200.2,"Alexandria, La.|RI_ALEXANDRIA_LA",1,E,ar 11.10p / lv 11.25p,ar 5.00a / lv 5.15a,ar 3.15a / lv 3.25a,ar 8.10a / lv 8.25a,2.35a,3.55a
+214.4,"Boyce, La.|TP_BOYCE_LA",0,E,11.45p,,,7.38a,,
+228.4,"Chopin, La.|TP_CHOPIN_LA",0,E,12.04a,,,f7.19a,,
+234.1,"Derry, La.|TP_DERRY_LA",0,E,f12.11a,,,f7.10a,,
+241.6,"Cypress, La.|TP_CYPRESS_LA",1,E,12.26a,,,7.00a,,
+246.5,"Natchez, La.|TP_NATCHEZ_LA",0,E,f12.32a,,,6.45a,,
+253.2,"Natchitoches, La.|TP_NATCHITOCHES_LA",1,E,12.45a,6.30a,1.57a,6.30a,,
+264.5,"Powhatan, La.|TP_POWHATAN_LA",0,E,f12.59a,,,f6.13a,,
+271.4,"Lake End, La.|TP_LAKE_END_LA",0,E,f1.07a,,,f6.04a,,
+275.1,"Hanna, La.|TP_HANNA_LA",0,E,f1.12a,,,f5.59a,,
+281.7,"Gahagan, La.|TP_GAHAGAN_LA",0,E,f1.21a,7.02a,1.21a,f5.52a,,
+283.9,"Harmon, La.|TP_HARMON_LA",0,E,f1.25a,,,f5.48a,,
+286.6,"Grand Bayou, La.|TP_GRAND_BAYOU_LA",0,E,f1.29a,,,f5.44a,,
+302.7,"Caspiana, La.|TP_CASPIANA_LA",0,E,,,,f5.24a,,
+308.4,"Gayles, La.|TP_GAYLES_LA",0,E,,,,f5.17a,,
+327.4,"Shreveport, La.|TP_SHREVEPORT_LA",1,E,ar 2.45a / lv 3.00a,ar 8.15a / lv 8.35a,ar 12.00a / lv 12.15a,ar 4.30a / lv 4.45a,,
+369.8,"Marshall, Tex.|TP_MARSHALL_TX",1,E,4.00a,9.40a,11.00p,3.20a,,

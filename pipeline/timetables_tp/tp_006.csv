@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/tp_lines.py (the notes are with the transcriptions, timetables_tp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=1 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Lufkin, Tex.|SP_LUFKIN_TX",1,E,8.00a,12.30p
+2.2,"Prosser, Tex.|TP_PROSSER_TX",1,E,8.10a,12.15p
+4.4,"Herty, Tex.|TP_HERTY_TX",0,E,8.17a,12.00p
+8.4,"Dunagan, Tex.|TP_DUNAGAN_TX",0,E,8.30a,11.40a
+16.5,"Ewing, Tex.|TP_EWING_TX",0,E,9.00a,11.15a
+20.4,"Etoile, Tex.|TP_ETOILE_TX",0,E,9.20a,10.55a
+30.0,"Chireno, Tex.|TP_CHIRENO_TX",1,E,10.00a,10.30a

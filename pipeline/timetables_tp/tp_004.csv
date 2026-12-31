@@ -1,0 +1,30 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/tp_lines.py (the notes are with the transcriptions, timetables_tp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=27 dir=down days="daily" kind=passenger
+#train col=c1 num=20 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Alexandria, La.|RI_ALEXANDRIA_LA",1,E,8.35a,10.00p
+9.0,"Rapides, La.|TP_RAPIDES_LA",0,E,f8.47a,f9.41p
+14.2,"Boyce, La.|TP_BOYCE_LA",0,E,8.57a,9.31p
+19.3,"Rock, La.|TP_ROCK_LA",0,E,f9.07a,f9.24p
+25.0,"Galbraith, La.|TP_GALBRAITH_LA",0,E,f9.17a,f9.14p
+28.2,"Chopin, La.|TP_CHOPIN_LA",0,E,9.22a,9.09p
+33.9,"Derry, La.|TP_DERRY_LA",0,E,9.33a,8.57p
+41.4,"Cypress, La.|TP_CYPRESS_LA",1,E,9.55a,ar 8.40p / lv 8.45p
+44.9,"Weaver, La.|TP_WEAVER_LA",0,E,f10.00a,f8.29p
+51.7,"Provencal, La.|TP_PROVENCAL_LA",0,E,10.12a,8.17p
+58.5,"Robeline, La.|TP_ROBELINE_LA",0,E,10.25a,8.02p
+64.7,"Marthaville, La.|TP_MARTHAVILLE_LA",0,E,10.38a,7.47p
+74.3,"Pleasant Hill, La.|TP_PLEASANT_HILL_LA",0,E,11.00a,7.27p
+80.4,"Pelican, La.|TP_PELICAN_LA",0,E,11.10a,7.11p
+83.5,"Oxford, La.|TP_OXFORD_LA",0,E,11.18a,7.03p
+92.9,"South Mansfield, La.|TP_SOUTH_MANSFIELD_LA",0,E,11.32a,6.47p
+100.0,"Grand Cane, La.|TP_GRAND_CANE_LA",0,E,11.50a,6.28p
+107.9,"Gloster, La.|TP_GLOSTER_LA",0,E,12.05p,6.13p
+114.3,"Stonewall, La.|TP_STONEWALL_LA",0,E,12.20p,5.58p
+117.9,"Keithville, La.|TP_KEITHVILLE_LA",0,E,12.27p,5.52p
+131.9,"Shreveport, La.|TP_SHREVEPORT_LA",1,E,ar 1.01p / lv 3.45p,ar 1.55p / lv 5.20p
+149.5,"Greenwood, La.|TP_GREENWOOD_LA",1,E,4.18p,1.17p
+155.0,"Waskom, Tex.|TP_WASKOM_TX",0,E,4.26p,1.08p
+158.4,"Jonesville, Tex.|TP_JONESVILLE_TX",0,E,4.32p,1.01p
+166.5,"Scottsville, Tex.|TP_SCOTTSVILLE_TX",0,E,4.45p,12.50p
+174.3,"Marshall, Tex.|TP_MARSHALL_TX",1,E,5.00p,12.35p

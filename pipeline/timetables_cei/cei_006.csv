@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/cei_lines.py (the notes are with the transcriptions, timetables_cei/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=181 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=mixed
+#train col=c1 num=180 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Cypress, Ill.|CEI_CYPRESS_IL",1,E,5.00a,9.15a
+6.2,"Karnak, Ill.|CEI_KARNAK_IL",0,E,5.45a,8.40a
+10.2,"Boaz, Ill.|CEI_BOAZ_IL",0,E,6.00a,8.20a
+17.9,"Joppa, Ill.|CEI_JOPPA_IL",1,E,6.15a,8.05a

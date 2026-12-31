@@ -1,0 +1,52 @@
+# Small railways sent with the Texas & Pacific (Official Guide, May 1948)
+# The Angelina & Neches River (page 765, January 1945). It runs to Lufkin and back out by Prosser: the miles run on
+= T101 Keltys - Lufkin
+!C
+0 Keltys;2.6 Prosser;4.8 Lufkin
+> t101e
+2-a S a: Keltys 5.40;Prosser 6.05;Lufkin 6.20
+> t101w up
+1-a S a: Keltys 12.15;Prosser 12.05;Lufkin 11.35
+= T102 Lufkin - Chireno
+!C
+0 Lufkin;2.2 Prosser;4.4 Herty;8.4 Dunagan;16.5 Ewing;20.4 Etoile;30.0 Chireno
+> t102e
+2-b S a: Lufkin 7.00;Prosser 7.10;Herty 7.17;Dunagan 7.30;Ewing 8.00;Etoile 8.20;Chireno 9.00
+> t102w up
+1-b S a: Lufkin 11.30;Prosser 11.15;Herty 11.00;Dunagan 10.40;Ewing 10.15;Etoile 9.55;Chireno 9.30
+# The Warren & Ouachita Valley (March 1948)
+= T103 Warren - Tinsman
+!C
+0 Warren;16 Banks;22 Tinsman
+> t103w
+1 D a: Warren 9.50;Banks 10.55;Tinsman 11.16
+> t103e up
+2 D a: Warren 12.45;Banks 12.01;Tinsman 11.40
+# The Manitou & Pike's Peak, the cog railway (summer timetable, March 1948), Mountain time
+= T104 Manitou - Summit
+!M
+0 Manitou;1.84 Minnehaha;2.63 Half-Way House;4.62 Mountain View;6.65 Windy Point;8.90 Summit
+> t104w
+12 D a: @Manitou 9.00 9.18 9.25 9.37 10.00 10.20
+14 D p: @Manitou 2.00 2.18 2.25 2.37 3.00 3.20
+> t104e up
+11 D a: @Manitou 12.10 11.56 11.50 11.38 11.18 11.00
+13 D p: @Manitou 5.10 4.56 4.50 4.38 4.18 4.00
+# The Ferdinand Railroad (March 1948); trains without numbers
+= T105 Huntingburg - Ferdinand
+!C
+0 Huntingburg;7.38 Ferdinand
+> t105s
+X1 S a: Huntingburg 7.40;Ferdinand 8.00
+X2 S p: Huntingburg 2.45;Ferdinand 3.30
+> t105n up
+X3 S a: Huntingburg 7.20;Ferdinand 7.00
+X4 S p: Huntingburg 2.25;Ferdinand 1.55
+# The Louisville, New Albany & Corydon (April 1948); trains without numbers
+= T106 Corydon Junction - Corydon
+!C
+0 Corydon Junction;7.7 Corydon
+> t106s
+X1 S a: Corydon Junction 9.20;Corydon 10.00
+> t106n up
+X2 S a: Corydon Junction 9.10;Corydon 8.30

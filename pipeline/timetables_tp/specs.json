@@ -1,0 +1,1391 @@
+{
+"lines": [
+{
+"key": "tp_001",
+"road": "tp",
+"ends": [
+"Texarkana",
+"El Paso"
+],
+"src": [
+"t1"
+],
+"n": 12
+},
+{
+"key": "tp_002",
+"road": "tp",
+"ends": [
+"New Orleans",
+"Marshall"
+],
+"src": [
+"t2"
+],
+"n": 6
+},
+{
+"key": "tp_003",
+"road": "tp",
+"ends": [
+"Texarkana",
+"Fort Worth"
+],
+"src": [
+"t3"
+],
+"n": 2
+},
+{
+"key": "tp_004",
+"road": "tp",
+"ends": [
+"Alexandria",
+"Marshall"
+],
+"src": [
+"t4"
+],
+"n": 2
+},
+{
+"key": "tp_005",
+"road": "tp",
+"ends": [
+"Texarkana",
+"Shreveport Texas Avenue"
+],
+"src": [
+"t5"
+],
+"n": 2
+},
+{
+"key": "tp_006",
+"road": "anr",
+"ends": [
+"Lufkin",
+"Chireno"
+],
+"src": [
+"t102"
+],
+"n": 2
+},
+{
+"key": "tp_007",
+"road": "mpp",
+"ends": [
+"Summit",
+"Manitou"
+],
+"src": [
+"t104"
+],
+"n": 4
+},
+{
+"key": "tp_008",
+"road": "wov",
+"ends": [
+"Warren",
+"Tinsman"
+],
+"src": [
+"t103"
+],
+"n": 2
+},
+{
+"key": "tp_009",
+"road": "anr",
+"ends": [
+"Keltys",
+"Lufkin"
+],
+"src": [
+"t101"
+],
+"n": 2
+},
+{
+"key": "tp_010",
+"road": "fer",
+"ends": [
+"Huntingburg",
+"Ferdinand"
+],
+"src": [
+"t105"
+],
+"n": 4
+},
+{
+"key": "tp_011",
+"road": "lnac",
+"ends": [
+"Corydon Junction",
+"Corydon"
+],
+"src": [
+"t106"
+],
+"n": 2
+}
+],
+"stations": {
+"SSW_TEXARKANA_UNION_STATION_TX": {
+"name": "Texarkana, Tex.",
+"p": [
+-94.04189,
+33.41829
+]
+},
+"TP_QUEEN_CITY_TX": {
+"name": "Queen City, Tex.",
+"p": [
+-94.151673,
+33.149533
+]
+},
+"TP_ATLANTA_TX": {
+"name": "Atlanta, Tex.",
+"p": [
+-94.165469,
+33.114688
+]
+},
+"TP_JEFFERSON_TX": {
+"name": "Jefferson, Tex.",
+"p": [
+-94.351926,
+32.765502
+]
+},
+"TP_MARSHALL_TX": {
+"name": "Marshall, Tex.",
+"p": [
+-94.367387,
+32.551695
+]
+},
+"TP_HALLSVILLE_TX": {
+"name": "Hallsville, Tex.",
+"p": [
+-94.573568,
+32.503928
+]
+},
+"MP_LONGVIEW_TX": {
+"name": "Longview, Tex.",
+"p": [
+-94.73081,
+32.493672
+]
+},
+"TP_GLADEWATER_TX": {
+"name": "Gladewater, Tex.",
+"p": [
+-94.944419,
+32.534607
+]
+},
+"SSW_BIG_SANDY_TX": {
+"name": "Big Sandy, Tex.",
+"p": [
+-95.110422,
+32.581572
+]
+},
+"TP_HAWKINS_TX": {
+"name": "Hawkins, Tex.",
+"p": [
+-95.207354,
+32.587092
+]
+},
+"TP_MINEOLA_TX": {
+"name": "Mineola, Tex.",
+"p": [
+-95.488532,
+32.662062
+]
+},
+"TP_GRAND_SALINE_TX": {
+"name": "Grand Saline, Tex.",
+"p": [
+-95.708729,
+32.672346
+]
+},
+"TP_EDGEWOOD_TX": {
+"name": "Edgewood, Tex.",
+"p": [
+-95.885471,
+32.69791
+]
+},
+"TP_WILLS_POINT_TX": {
+"name": "Wills Point, Tex.",
+"p": [
+-96.008195,
+32.707901
+]
+},
+"TP_TERRELL_TX": {
+"name": "Terrell, Tex.",
+"p": [
+-96.275077,
+32.735359
+]
+},
+"TP_FORNEY_TX": {
+"name": "Forney, Tex.",
+"p": [
+-96.471593,
+32.748806
+]
+},
+"TP_MESQUITE_TX": {
+"name": "Mesquite, Tex.",
+"p": [
+-96.598899,
+32.76748
+]
+},
+"SP_DALLAS_UNION_STATION_TX": {
+"name": "Dallas, Tex.",
+"p": [
+-96.80849,
+32.77604
+]
+},
+"TP_GRAND_PRAIRIE_TX": {
+"name": "Grand Prairie, Tex.",
+"p": [
+-96.997389,
+32.744989
+]
+},
+"TP_ARLINGTON_TX": {
+"name": "Arlington, Tex.",
+"p": [
+-97.108159,
+32.737282
+]
+},
+"RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX": {
+"name": "Fort Worth, Tex.",
+"p": [
+-97.3262,
+32.7462
+]
+},
+"TP_WEATHERFORD_TX": {
+"name": "Weatherford, Tex.",
+"p": [
+-97.794793,
+32.761651
+]
+},
+"TP_MILLSAP_TX": {
+"name": "Millsap, Tex.",
+"p": [
+-98.00992,
+32.747437
+]
+},
+"TP_MINGUS_TX": {
+"name": "Mingus, Tex.",
+"p": [
+-98.421029,
+32.543464
+]
+},
+"TP_STRAWN_TX": {
+"name": "Strawn, Tex.",
+"p": [
+-98.49753,
+32.550995
+]
+},
+"TP_RANGER_TX": {
+"name": "Ranger, Tex.",
+"p": [
+-98.67919,
+32.470529
+]
+},
+"TP_EASTLAND_TX": {
+"name": "Eastland, Tex.",
+"p": [
+-98.816218,
+32.406127
+]
+},
+"TP_CISCO_TX": {
+"name": "Cisco, Tex.",
+"p": [
+-98.978198,
+32.392162
+]
+},
+"TP_BAIRD_TX": {
+"name": "Baird, Tex.",
+"p": [
+-99.394779,
+32.390604
+]
+},
+"TP_CLYDE_TX": {
+"name": "Clyde, Tex.",
+"p": [
+-99.493009,
+32.405897
+]
+},
+"TP_ABILENE_TX": {
+"name": "Abilene, Tex.",
+"p": [
+-99.732978,
+32.448972
+]
+},
+"TP_MERKEL_TX": {
+"name": "Merkel, Tex.",
+"p": [
+-100.013106,
+32.47036
+]
+},
+"TP_TRENT_TX": {
+"name": "Trent, Tex.",
+"p": [
+-100.122877,
+32.488344
+]
+},
+"TP_SWEETWATER_TX": {
+"name": "Sweetwater, Tex.",
+"p": [
+-100.404937,
+32.470317
+]
+},
+"TP_ROSCOE_TX": {
+"name": "Roscoe, Tex.",
+"p": [
+-100.538864,
+32.44709
+]
+},
+"TP_LORAINE_TX": {
+"name": "Loraine, Tex.",
+"p": [
+-100.713288,
+32.412147
+]
+},
+"TP_COLORADO_CITY_TX": {
+"name": "Colorado City, Tex.",
+"p": [
+-100.865149,
+32.38698
+]
+},
+"TP_WESTBROOK_TX": {
+"name": "Westbrook, Tex.",
+"p": [
+-101.0231,
+32.350858
+]
+},
+"TP_COAHOMA_TX": {
+"name": "Coahoma, Tex.",
+"p": [
+-101.305794,
+32.295434
+]
+},
+"TP_BIG_SPRING_TX": {
+"name": "Big Spring, Tex.",
+"p": [
+-101.480442,
+32.253895
+]
+},
+"TP_STANTON_TX": {
+"name": "Stanton, Tex.",
+"p": [
+-101.787875,
+32.129523
+]
+},
+"TP_MIDLAND_TX": {
+"name": "Midland, Tex.",
+"p": [
+-102.075436,
+31.994923
+]
+},
+"TP_ODESSA_TX": {
+"name": "Odessa, Tex.",
+"p": [
+-102.366582,
+31.844544
+]
+},
+"TP_MONAHANS_TX": {
+"name": "Monahans, Tex.",
+"p": [
+-102.893406,
+31.59492
+]
+},
+"TP_WICKETT_TX": {
+"name": "Wickett, Tex.",
+"p": [
+-102.999227,
+31.566071
+]
+},
+"TP_PYOTE_TX": {
+"name": "Pyote, Tex.",
+"p": [
+-103.124171,
+31.531949
+]
+},
+"TP_BARSTOW_TX": {
+"name": "Barstow, Tex.",
+"p": [
+-103.391222,
+31.458327
+]
+},
+"ATSF_PECOS_TX": {
+"name": "Pecos, Tex.",
+"p": [
+-103.495588,
+31.428043
+]
+},
+"TP_TOYAH_TX": {
+"name": "Toyah, Tex.",
+"p": [
+-103.790221,
+31.313723
+]
+},
+"TP_KENT_TX": {
+"name": "Kent, Tex.",
+"p": [
+-104.215936,
+31.067772
+]
+},
+"TP_VAN_HORN_TX": {
+"name": "Van Horn, Tex.",
+"p": [
+-104.831348,
+31.040605
+]
+},
+"SP_SIERRA_BLANCA_TX": {
+"name": "Sierra Blanca, Tex.",
+"p": [
+-105.33864,
+31.167782
+]
+},
+"SP_FABENS_TX": {
+"name": "Fabens, Tex.",
+"p": [
+-106.157466,
+31.502977
+]
+},
+"TP_YSLETA_TX": {
+"name": "Ysleta, Tex.",
+"p": [
+-106.323654,
+31.697921
+]
+},
+"SP_EL_PASO_UNION_STATION_TX": {
+"name": "El Paso, Tex.",
+"p": [
+-106.494617,
+31.758012
+]
+},
+"TP_NEW_ORLEANS_LA": {
+"name": "New Orleans, La.",
+"p": [
+-90.068131,
+29.93746
+]
+},
+"TP_AVONDALE_LA": {
+"name": "Avondale, La.",
+"p": [
+-90.203102,
+29.918276
+]
+},
+"TP_WAGGAMAN_LA": {
+"name": "Waggaman, La.",
+"p": [
+-90.219032,
+29.921607
+]
+},
+"TP_LULING_LA": {
+"name": "Luling, La.",
+"p": [
+-90.366884,
+29.931998
+]
+},
+"TP_HAHNVILLE_LA": {
+"name": "Hahnville, La.",
+"p": [
+-90.420446,
+29.958885
+]
+},
+"TP_KILLONA_LA": {
+"name": "Killona, La.",
+"p": [
+-90.490983,
+29.998381
+]
+},
+"TP_EDGARD_LA": {
+"name": "Edgard, La.",
+"p": [
+-90.558243,
+30.021187
+]
+},
+"TP_VACHERIE_LA": {
+"name": "Vacherie, La.",
+"p": [
+-90.726682,
+29.997136
+]
+},
+"TP_ST_JAMES_LA": {
+"name": "St. James, La.",
+"p": [
+-90.831483,
+29.981438
+]
+},
+"TP_DONALDSONVILLE_LA": {
+"name": "Donaldsonville, La.",
+"p": [
+-90.994524,
+30.099703
+]
+},
+"TP_MCCALL_LA": {
+"name": "McCall, La.",
+"p": [
+-91.047477,
+30.117542
+]
+},
+"TP_WHITE_CASTLE_LA": {
+"name": "White Castle, La.",
+"p": [
+-91.147097,
+30.170077
+]
+},
+"TP_BAYOU_GOULA_LA": {
+"name": "Bayou Goula, La.",
+"p": [
+-91.184939,
+30.204539
+]
+},
+"TP_PLAQUEMINE_LA": {
+"name": "Plaquemine, La.",
+"p": [
+-91.235679,
+30.289009
+]
+},
+"TP_ADDIS_LA": {
+"name": "Addis, La.",
+"p": [
+-91.266283,
+30.35214
+]
+},
+"TP_GROSSE_TETE_LA": {
+"name": "Grosse Tete, La.",
+"p": [
+-91.434222,
+30.409542
+]
+},
+"TP_ROSEDALE_LA": {
+"name": "Rosedale, La.",
+"p": [
+-91.47127,
+30.439871
+]
+},
+"TP_MARINGOUIN_LA": {
+"name": "Maringouin, La.",
+"p": [
+-91.52052,
+30.491156
+]
+},
+"TP_LIVONIA_LA": {
+"name": "Livonia, La.",
+"p": [
+-91.573837,
+30.549612
+]
+},
+"TP_FORDOCHE_LA": {
+"name": "Fordoche, La.",
+"p": [
+-91.61669,
+30.596593
+]
+},
+"TP_MELVILLE_LA": {
+"name": "Melville, La.",
+"p": [
+-91.744018,
+30.691598
+]
+},
+"TP_PALMETTO_LA": {
+"name": "Palmetto, La.",
+"p": [
+-91.909061,
+30.717822
+]
+},
+"TP_ROSA_LA": {
+"name": "Rosa, La.",
+"p": [
+-92.008368,
+30.756414
+]
+},
+"TP_MORROWS_LA": {
+"name": "Morrows, La.",
+"p": [
+-92.082842,
+30.827384
+]
+},
+"TP_BUNKIE_LA": {
+"name": "Bunkie, La.",
+"p": [
+-92.182778,
+30.953644
+]
+},
+"TP_CHENEYVILLE_LA": {
+"name": "Cheneyville, La.",
+"p": [
+-92.290223,
+31.010204
+]
+},
+"TP_LECOMPTE_LA": {
+"name": "Lecompte, La.",
+"p": [
+-92.40006,
+31.094801
+]
+},
+"RI_ALEXANDRIA_LA": {
+"name": "Alexandria, La.",
+"p": [
+-92.444,
+31.308
+]
+},
+"TP_BOYCE_LA": {
+"name": "Boyce, La.",
+"p": [
+-92.670052,
+31.387827
+]
+},
+"TP_CHOPIN_LA": {
+"name": "Chopin, La.",
+"p": [
+-92.859727,
+31.497025
+]
+},
+"TP_DERRY_LA": {
+"name": "Derry, La.",
+"p": [
+-92.946134,
+31.532604
+]
+},
+"TP_CYPRESS_LA": {
+"name": "Cypress, La.",
+"p": [
+-93.039393,
+31.605625
+]
+},
+"TP_NATCHEZ_LA": {
+"name": "Natchez, La.",
+"p": [
+-93.045066,
+31.674861
+]
+},
+"TP_NATCHITOCHES_LA": {
+"name": "Natchitoches, La.",
+"p": [
+-93.094152,
+31.761327
+]
+},
+"TP_POWHATAN_LA": {
+"name": "Powhatan, La.",
+"p": [
+-93.20255,
+31.874034
+]
+},
+"TP_LAKE_END_LA": {
+"name": "Lake End, La.",
+"p": [
+-93.304935,
+31.922
+]
+},
+"TP_HANNA_LA": {
+"name": "Hanna, La.",
+"p": [
+-93.346805,
+31.962033
+]
+},
+"TP_GAHAGAN_LA": {
+"name": "Gahagan, La.",
+"p": [
+-93.408614,
+32.04211
+]
+},
+"TP_HARMON_LA": {
+"name": "Harmon, La.",
+"p": [
+-93.431498,
+32.06627
+]
+},
+"TP_GRAND_BAYOU_LA": {
+"name": "Grand Bayou, La.",
+"p": [
+-93.472528,
+32.085084
+]
+},
+"TP_CASPIANA_LA": {
+"name": "Caspiana, La.",
+"p": [
+-93.558019,
+32.290194
+]
+},
+"TP_GAYLES_LA": {
+"name": "Gayles, La.",
+"p": [
+-93.62739,
+32.349075
+]
+},
+"TP_SHREVEPORT_LA": {
+"name": "Shreveport, La.",
+"p": [
+-93.757469,
+32.51298
+]
+},
+"TP_RAPIDES_LA": {
+"name": "Rapides, La.",
+"p": [
+-92.582572,
+31.36331
+]
+},
+"TP_ROCK_LA": {
+"name": "Rock, La.",
+"p": [
+-92.730454,
+31.434199
+]
+},
+"TP_GALBRAITH_LA": {
+"name": "Galbraith, La.",
+"p": [
+-92.810008,
+31.479627
+]
+},
+"TP_WEAVER_LA": {
+"name": "Weaver, La.",
+"p": [
+-93.098771,
+31.614516
+]
+},
+"TP_PROVENCAL_LA": {
+"name": "Provencal, La.",
+"p": [
+-93.202972,
+31.652943
+]
+},
+"TP_ROBELINE_LA": {
+"name": "Robeline, La.",
+"p": [
+-93.304918,
+31.693347
+]
+},
+"TP_MARTHAVILLE_LA": {
+"name": "Marthaville, La.",
+"p": [
+-93.395711,
+31.738562
+]
+},
+"TP_PLEASANT_HILL_LA": {
+"name": "Pleasant Hill, La.",
+"p": [
+-93.514301,
+31.82004
+]
+},
+"TP_PELICAN_LA": {
+"name": "Pelican, La.",
+"p": [
+-93.587109,
+31.883273
+]
+},
+"TP_OXFORD_LA": {
+"name": "Oxford, La.",
+"p": [
+-93.620465,
+31.916477
+]
+},
+"TP_SOUTH_MANSFIELD_LA": {
+"name": "South Mansfield, La.",
+"p": [
+-93.72282,
+32.01409
+]
+},
+"TP_GRAND_CANE_LA": {
+"name": "Grand Cane, La.",
+"p": [
+-93.809134,
+32.084001
+]
+},
+"TP_GLOSTER_LA": {
+"name": "Gloster, La.",
+"p": [
+-93.817261,
+32.190558
+]
+},
+"TP_STONEWALL_LA": {
+"name": "Stonewall, La.",
+"p": [
+-93.824466,
+32.282241
+]
+},
+"TP_KEITHVILLE_LA": {
+"name": "Keithville, La.",
+"p": [
+-93.835741,
+32.33387
+]
+},
+"TP_GREENWOOD_LA": {
+"name": "Greenwood, La.",
+"p": [
+-93.97171,
+32.447994
+]
+},
+"TP_WASKOM_TX": {
+"name": "Waskom, Tex.",
+"p": [
+-94.057538,
+32.479203
+]
+},
+"TP_JONESVILLE_TX": {
+"name": "Jonesville, Tex.",
+"p": [
+-94.109593,
+32.497519
+]
+},
+"TP_SCOTTSVILLE_TX": {
+"name": "Scottsville, Tex.",
+"p": [
+-94.238098,
+32.537215
+]
+},
+"TP_HOOKS_TX": {
+"name": "Hooks, Tex.",
+"p": [
+-94.288037,
+33.466117
+]
+},
+"TP_RED_RIVER_TX": {
+"name": "Red River, Tex.",
+"p": [
+-94.324891,
+33.464159
+]
+},
+"TP_NEW_BOSTON_TX": {
+"name": "New Boston, Tex.",
+"p": [
+-94.41536,
+33.45927
+]
+},
+"TP_DE_KALB_TX": {
+"name": "De Kalb, Tex.",
+"p": [
+-94.616832,
+33.508536
+]
+},
+"TP_AVERY_TX": {
+"name": "Avery, Tex.",
+"p": [
+-94.781449,
+33.549594
+]
+},
+"TP_ANNONA_TX": {
+"name": "Annona, Tex.",
+"p": [
+-94.909979,
+33.580258
+]
+},
+"TP_CLARKSVILLE_TX": {
+"name": "Clarksville, Tex.",
+"p": [
+-95.050407,
+33.616467
+]
+},
+"TP_BAGWELLS_TX": {
+"name": "Bagwells, Tex.",
+"p": [
+-95.160604,
+33.662668
+]
+},
+"TP_DETROIT_TX": {
+"name": "Detroit, Tex.",
+"p": [
+-95.267109,
+33.662131
+]
+},
+"TP_BLOSSOM_TX": {
+"name": "Blossom, Tex.",
+"p": [
+-95.385027,
+33.660578
+]
+},
+"TP_PARIS_TX": {
+"name": "Paris, Tex.",
+"p": [
+-95.557703,
+33.650077
+]
+},
+"TP_BROOKSTON_TX": {
+"name": "Brookston, Tex.",
+"p": [
+-95.702344,
+33.622167
+]
+},
+"TP_PETTY_TX": {
+"name": "Petty, Tex.",
+"p": [
+-95.810344,
+33.59953
+]
+},
+"TP_HONEY_GROVE_TX": {
+"name": "Honey Grove, Tex.",
+"p": [
+-95.91068,
+33.579898
+]
+},
+"TP_WINDOM_TX": {
+"name": "Windom, Tex.",
+"p": [
+-95.997082,
+33.565672
+]
+},
+"TP_DODDS_TX": {
+"name": "Dodds, Tex.",
+"p": [
+-96.075312,
+33.575209
+]
+},
+"TP_BONHAM_TX": {
+"name": "Bonham, Tex.",
+"p": [
+-96.178651,
+33.573298
+]
+},
+"TP_ECTOR_TX": {
+"name": "Ector, Tex.",
+"p": [
+-96.273471,
+33.578672
+]
+},
+"TP_SAVOY_TX": {
+"name": "Savoy, Tex.",
+"p": [
+-96.365482,
+33.60098
+]
+},
+"TP_BELLS_TX": {
+"name": "Bells, Tex.",
+"p": [
+-96.408886,
+33.612905
+]
+},
+"TP_SHERMAN_TX": {
+"name": "Sherman, Tex.",
+"p": [
+-96.609613,
+33.640583
+]
+},
+"TP_SOUTHMAYDE_TX": {
+"name": "Southmayde, Tex.",
+"p": [
+-96.774354,
+33.629293
+]
+},
+"MKT_WHITESBORO_TX": {
+"name": "Whitesboro, Tex.",
+"p": [
+-96.904182,
+33.651107
+]
+},
+"MKT_COLLINSVILLE_TX": {
+"name": "Collinsville, Tex.",
+"p": [
+-96.912826,
+33.561748
+]
+},
+"MKT_TIOGA_TX": {
+"name": "Tioga, Tex.",
+"p": [
+-96.9197,
+33.466913
+]
+},
+"MKT_PILOT_POINT_TX": {
+"name": "Pilot Point, Tex.",
+"p": [
+-96.962881,
+33.401794
+]
+},
+"MKT_AUBREY_TX": {
+"name": "Aubrey, Tex.",
+"p": [
+-96.984227,
+33.303868
+]
+},
+"MKT_DENTON_TX": {
+"name": "Denton, Tex.",
+"p": [
+-97.127541,
+33.212908
+]
+},
+"MKT_ROANOKE_TX": {
+"name": "Roanoke, Tex.",
+"p": [
+-97.227764,
+33.004444
+]
+},
+"MKT_KELLER_TX": {
+"name": "Keller, Tex.",
+"p": [
+-97.25474,
+32.937763
+]
+},
+"TP_BOYD_AR": {
+"name": "Boyd, Ark.",
+"p": [
+-93.927944,
+33.342178
+]
+},
+"TP_FOUKE_AR": {
+"name": "Fouke, Ark.",
+"p": [
+-93.887332,
+33.26153
+]
+},
+"TP_DODDRIDGE_AR": {
+"name": "Doddridge, Ark.",
+"p": [
+-93.906073,
+33.090708
+]
+},
+"TP_IDA_LA": {
+"name": "Ida, La.",
+"p": [
+-93.89422,
+33.006689
+]
+},
+"TP_MIRA_LA": {
+"name": "Mira, La.",
+"p": [
+-93.891811,
+32.943879
+]
+},
+"TP_HOSSTON_LA": {
+"name": "Hosston, La.",
+"p": [
+-93.875409,
+32.886016
+]
+},
+"TP_GILLIAM_LA": {
+"name": "Gilliam, La.",
+"p": [
+-93.845063,
+32.825612
+]
+},
+"TP_BELCHER_LA": {
+"name": "Belcher, La.",
+"p": [
+-93.834451,
+32.751892
+]
+},
+"TP_DIXIE_LA": {
+"name": "Dixie, La.",
+"p": [
+-93.834592,
+32.692944
+]
+},
+"TP_CASH_POINT_LA": {
+"name": "Cash Point, La.",
+"p": [
+-93.769974,
+32.615391
+]
+},
+"TP_SHREVEPORT_TEXAS_AVENUE_LA": {
+"name": "Shreveport Texas Avenue, La.",
+"p": [
+-93.759478,
+32.493102
+]
+},
+"TP_KELTYS_TX": {
+"name": "Keltys, Tex.",
+"p": [
+-94.756001,
+31.365752
+]
+},
+"TP_PROSSER_TX": {
+"name": "Prosser, Tex.",
+"p": [
+-94.71507,
+31.366846
+]
+},
+"SP_LUFKIN_TX": {
+"name": "Lufkin, Tex.",
+"p": [
+-94.731918,
+31.335089
+]
+},
+"TP_HERTY_TX": {
+"name": "Herty, Tex.",
+"p": [
+-94.681614,
+31.356096
+]
+},
+"TP_DUNAGAN_TX": {
+"name": "Dunagan, Tex.",
+"p": [
+-94.614663,
+31.348752
+]
+},
+"TP_EWING_TX": {
+"name": "Ewing, Tex.",
+"p": [
+-94.489023,
+31.373134
+]
+},
+"TP_ETOILE_TX": {
+"name": "Etoile, Tex.",
+"p": [
+-94.429781,
+31.388369
+]
+},
+"TP_CHIRENO_TX": {
+"name": "Chireno, Tex.",
+"p": [
+-94.352818,
+31.500506
+]
+},
+"TP_WARREN_AR": {
+"name": "Warren, Ark.",
+"p": [
+-92.068761,
+33.615234
+]
+},
+"TP_BANKS_AR": {
+"name": "Banks, Ark.",
+"p": [
+-92.271083,
+33.57706
+]
+},
+"RI_TINSMAN_AR": {
+"name": "Tinsman, Ark.",
+"p": [
+-92.35118,
+33.62453
+]
+},
+"TP_MANITOU_CO": {
+"name": "Manitou, Colo.",
+"p": [
+-104.931051,
+38.856044
+]
+},
+"TP_MINNEHAHA_CO": {
+"name": "Minnehaha, Colo.",
+"p": [
+-104.95912,
+38.849422
+]
+},
+"TP_HALF_WAY_HOUSE_CO": {
+"name": "Half-Way House, Colo.",
+"p": [
+-104.971743,
+38.844016
+]
+},
+"TP_MOUNTAIN_VIEW_CO": {
+"name": "Mountain View, Colo.",
+"p": [
+-105.000517,
+38.832472
+]
+},
+"TP_WINDY_POINT_CO": {
+"name": "Windy Point, Colo.",
+"p": [
+-105.024302,
+38.818004
+]
+},
+"TP_SUMMIT_CO": {
+"name": "Summit, Colo.",
+"p": [
+-105.042362,
+38.840773
+]
+},
+"SOU_HUNTINGBURG_IN": {
+"name": "Huntingburg, Ind.",
+"p": [
+-86.952756,
+38.299175
+]
+},
+"TP_FERDINAND_IN": {
+"name": "Ferdinand, Ind.",
+"p": [
+-86.865687,
+38.221342
+]
+},
+"SOU_CORYDON_JUNCTION_IN": {
+"name": "Corydon Junction, Ind.",
+"p": [
+-86.099416,
+38.30298
+]
+},
+"TP_CORYDON_IN": {
+"name": "Corydon, Ind.",
+"p": [
+-86.128241,
+38.212503
+]
+}
+}
+}

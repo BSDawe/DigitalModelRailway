@@ -1,0 +1,119 @@
+# written by tools/tp_gen/gen.py
+
+@table t101e T101 Keltys - Lufkin
+@cols 2-a
+@days exSun
+@start 5.40a
+@section A C
+0.0 | Keltys | 5.40
+2.6 | Prosser | 6.05
+4.8 | Lufkin | 6.20
+
+@table t101w T101 Keltys - Lufkin
+@cols 1-a
+@days exSun
+@start 11.35a
+@section A C
+0.0 | Lufkin | 11.35
+2.2 | Prosser | 12.05
+4.8 | Keltys | 12.15
+
+@table t102e T102 Lufkin - Chireno
+@cols 2-b
+@days exSun
+@start 7.00a
+@section A C
+0.0 | Lufkin | 7.00
+2.2 | Prosser | 7.10
+4.4 | Herty | 7.17
+8.4 | Dunagan | 7.30
+16.5 | Ewing | 8.00
+20.4 | Etoile | 8.20
+30.0 | Chireno | 9.00
+
+@table t102w T102 Lufkin - Chireno
+@cols 1-b
+@days exSun
+@start 9.30a
+@section A C
+0.0 | Chireno | 9.30
+9.6 | Etoile | 9.55
+13.5 | Ewing | 10.15
+21.6 | Dunagan | 10.40
+25.6 | Herty | 11.00
+27.8 | Prosser | 11.15
+30.0 | Lufkin | 11.30
+
+@table t103w T103 Warren - Tinsman
+@cols 1
+@days daily
+@start 9.50a
+@section A C
+0.0 | Warren | 9.50
+16.0 | Banks | 10.55
+22.0 | Tinsman | 11.16
+
+@table t103e T103 Warren - Tinsman
+@cols 2
+@days daily
+@start 11.40a
+@section A C
+0.0 | Tinsman | 11.40
+6.0 | Banks | 12.01
+22.0 | Warren | 12.45
+
+@table t104w T104 Manitou - Summit
+@cols 12 14
+@days daily daily
+@start 9.00a 2.00p
+@section A M
+0.0 | Manitou | 9.00 2.00
+1.8 | Minnehaha | 9.18 2.18
+2.6 | Half-Way House | 9.25 2.25
+4.6 | Mountain View | 9.37 2.37
+6.7 | Windy Point | 10.00 3.00
+8.9 | Summit | 10.20 3.20
+
+@table t104e T104 Manitou - Summit
+@cols 11 13
+@days daily daily
+@start 11.00a 4.00p
+@section A M
+0.0 | Summit | 11.00 4.00
+2.2 | Windy Point | 11.18 4.18
+4.3 | Mountain View | 11.38 4.38
+6.3 | Half-Way House | 11.50 4.50
+7.1 | Minnehaha | 11.56 4.56
+8.9 | Manitou | 12.10 5.10
+
+@table t105s T105 Huntingburg - Ferdinand
+@cols t105s_1x t105s_2x
+@days exSun exSun
+@start 7.40a 2.45p
+@section A C
+0.0 | Huntingburg | 7.40 2.45
+7.4 | Ferdinand | 8.00 3.30
+
+@table t105n T105 Huntingburg - Ferdinand
+@cols t105n_3x t105n_4x
+@days exSun exSun
+@start 7.00a 1.55p
+@section A C
+0.0 | Ferdinand | 7.00 1.55
+7.4 | Huntingburg | 7.20 2.25
+
+@table t106s T106 Corydon Junction - Corydon
+@cols t106s_1x
+@days exSun
+@start 9.20a
+@section A C
+0.0 | Corydon Junction | 9.20
+7.7 | Corydon | 10.00
+
+@table t106n T106 Corydon Junction - Corydon
+@cols t106n_2x
+@days exSun
+@start 8.30a
+@section A C
+0.0 | Corydon | 8.30
+7.7 | Corydon Junction | 9.10

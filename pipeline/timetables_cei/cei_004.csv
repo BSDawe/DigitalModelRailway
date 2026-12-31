@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/cei_lines.py (the notes are with the transcriptions, timetables_cei/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=23 dir=down days="daily" kind=passenger name="The Cardinal"
+#train col=c1 num=24 dir=up days="daily" kind=passenger name="The Cardinal"
+mile,station,principal,tz,c0,c1
+0.0,"Chicago, Ill.|CN_CHICAGO_DEARBORN_ILL",1,E,10.15a,10.50p
+6.6,"Englewood, Ill.|WAB_ENGLEWOOD_63D_ST_IL",1,E,10.29a,10.35p
+26.6,"Chicago Heights, Ill.|CEI_CHICAGO_HEIGHTS_IL",1,E,10.54a,10.07p
+77.5,"Watseka, Ill.|CEI_WATSEKA_IL",1,E,11.39a,9.11p
+125.9,"Glover, Ill.|CEI_GLOVER_IL",0,E,12.27p,8.22p
+145.1,"Villa Grove, Ill.|CEI_VILLA_GROVE_IL",0,E,ar 12.46p / lv 12.52p,ar 8.00p / lv 8.05p
+153.4,"Tuscola, Ill.|BO_TUSCOLA_IL",1,E,1.03p,7.50p
+164.7,"Arthur, Ill.|PRR_ARTHUR_IL",1,E,1.16p,7.39p
+176.1,"Sullivan, Ill.|CEI_SULLIVAN_IL",1,E,1.29p,7.25p
+205.1,"Pana, Ill.|CEI_PANA_IL",1,E,2.03p,6.55p
+218.2,"Nokomis, Ill.|NYC_NOKOMIS_ILL",1,E,2.16p,6.33p
+232.4,"Hillsboro, Ill.|NYC_HILLSBORO_ILL",1,E,2.30p,6.19p
+252.9,"Livingston, Ill.|NYC_LIVINGSTON_ILL",1,E,2.47p,6.00p
+288.9,"Washington Avenue, Mo.|NYC_WASHINGTON_AVENUE_MO",1,E,3.34p,f5.23p
+291.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,3.45p,5.15p

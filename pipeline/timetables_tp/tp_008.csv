@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/tp_lines.py (the notes are with the transcriptions, timetables_tp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=2 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Warren, Ark.|TP_WARREN_AR",1,E,10.50a,1.45p
+16.0,"Banks, Ark.|TP_BANKS_AR",1,E,11.55a,1.01p
+22.0,"Tinsman, Ark.|RI_TINSMAN_AR",1,E,12.16p,12.40p

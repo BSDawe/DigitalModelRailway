@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/tp_lines.py (the notes are with the transcriptions, timetables_tp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t106s_1x num= dir=down days="ex Sun" kind=passenger
+#train col=t106n_2x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t106s_1x,t106n_2x
+0.0,"Corydon Junction, Ind.|SOU_CORYDON_JUNCTION_IN",1,E,10.20a,10.10a
+7.7,"Corydon, Ind.|TP_CORYDON_IN",1,E,11.00a,9.30a

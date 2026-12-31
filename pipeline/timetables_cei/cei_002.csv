@@ -1,0 +1,48 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/cei_lines.py (the notes are with the transcriptions, timetables_cei/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=123 dir=down days="daily" kind=passenger name="The Silent Knight"
+#train col=c1 num=124 dir=up days="daily" kind=passenger name="The Silent Knight"
+mile,station,principal,tz,c0,c1
+0.0,"Danville, Ill.|WAB_DANVILLE_IL",1,E,4.15a,3.40a
+5.6,"Grape Creek, Ill.|CEI_GRAPE_CREEK_IL",0,E,f4.30a,f3.25a
+9.2,"Westville, Ill.|CEI_WESTVILLE_IL",1,E,f4.42a,f3.14a
+18.9,"Indianola, Ill.|CEI_INDIANOLA_IL",0,E,f4.56a,f2.56a
+23.3,"Sidell, Ill.|CEI_SIDELL_IL",0,E,f5.05a,f2.49a
+29.4,"Allerton, Ill.|CEI_ALLERTON_IL",0,E,f5.13a,f2.39a
+32.5,"Broadlands, Ill.|CEI_BROADLANDS_IL",0,E,f5.17a,f2.35a
+36.5,"Longview, Ill.|CEI_LONGVIEW_IL",0,E,f5.22a,f2.30a
+39.7,"Fairland, Ill.|CEI_FAIRLAND_IL",0,E,f5.25a,f2.26a
+42.0,"Villa Grove, Ill.|CEI_VILLA_GROVE_IL",0,E,ar 5.33a / lv 5.45a,ar 2.10a / lv 2.20a
+50.3,"Tuscola, Ill.|BO_TUSCOLA_IL",1,E,6.03a,1.58a
+56.3,"Bourbon, Ill.|CEI_BOURBON_IL",0,E,f6.11a,f1.51a
+61.6,"Arthur, Ill.|PRR_ARTHUR_IL",1,E,6.20a,1.45a
+65.3,"Cadwell, Ill.|CEI_CADWELL_IL",0,E,f6.25a,f1.41a
+73.0,"Sullivan, Ill.|CEI_SULLIVAN_IL",1,E,6.40a,1.32a
+82.1,"Findlay, Ill.|CEI_FINDLAY_IL",0,E,6.52a,1.14a
+90.8,"Shelbyville, Ill.|CEI_SHELBYVILLE_IL",1,E,7.06a,1.01a
+101.4,"Mode, Ill.|CEI_MODE_IL",0,E,7.22a,12.42a
+115.8,"Altamont, Ill.|CEI_ALTAMONT_IL",0,E,7.53a,12.14a
+121.5,"St. Elmo, Ill.|CEI_ST_ELMO_IL",0,E,8.03a,12.06a
+126.6,"St. James, Ill.|CEI_ST_JAMES_IL",0,E,f8.11a,f11.56p
+130.1,"Loogootee, Ill.|CEI_LOOGOOTEE_IL",0,E,f8.16a,f11.52p
+132.6,"St. Peter, Ill.|CEI_ST_PETER_IL",0,E,8.21a,11.47p
+139.3,"Kinmundy, Ill.|CEI_KINMUNDY_IL",0,E,8.31a,11.37p
+150.7,"Salem, Ill.|CEI_SALEM_IL",1,E,9.10a,11.10p
+156.9,"Cartter, Ill.|CEI_CARTTER_IL",0,E,f9.20a,f10.50p
+160.2,"Kell, Ill.|CEI_KELL_IL",0,E,9.26a,10.43p
+164.1,"Texico, Ill.|CEI_TEXICO_IL",0,E,f9.32a,f10.35p
+172.6,"Mount Vernon, Ill.|CEI_MOUNT_VERNON_IL",1,E,9.42a,10.23p
+180.6,"Bonnie, Ill.|CEI_BONNIE_IL",0,E,f10.04a,f10.03p
+184.1,"Ina, Ill.|CEI_INA_IL",0,E,10.10a,9.56p
+188.6,"Whittington, Ill.|CEI_WHITTINGTON_IL",0,E,10.17a,9.48p
+194.9,"Benton, Ill.|CEI_BENTON_IL",1,E,10.27a,9.38p
+201.9,"West Frankfort, Ill.|CEI_WEST_FRANKFORT_IL",1,E,10.55a,9.18p
+207.6,"Johnston City, Ill.|CEI_JOHNSTON_CITY_IL",1,E,11.07a,9.01p
+213.5,"Marion, Ill.|CEI_MARION_IL",1,E,11.25a,8.45p
+220.9,"Neilson, Ill.|CEI_NEILSON_IL",0,E,f11.36a,f8.28p
+226.2,"Goreville, Ill.|CEI_GOREVILLE_IL",0,E,11.46a,8.20p
+236.6,"West Vienna, Ill.|CEI_WEST_VIENNA_IL",0,E,12.05p,7.54p
+242.2,"Cypress, Ill.|CEI_CYPRESS_IL",1,E,12.16p,7.45p
+253.4,"Ullin, Ill.|CEI_ULLIN_IL",0,E,12.42p,7.14p
+259.7,"Tamms, Ill.|CEI_TAMMS_IL",0,E,12.54p,7.00p
+266.2,"Olive Branch, Ill.|CEI_OLIVE_BRANCH_IL",0,E,1.04p,6.45p
+274.9,"Thebes, Ill.|CEI_THEBES_IL",1,E,1.20p,6.30p

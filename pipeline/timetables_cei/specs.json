@@ -1,0 +1,820 @@
+{
+"lines": [
+{
+"key": "cei_001",
+"road": "cei",
+"ends": [
+"Chicago",
+"Evansville"
+],
+"src": [
+"t1"
+],
+"n": 16
+},
+{
+"key": "cei_002",
+"road": "cei",
+"ends": [
+"Danville",
+"Thebes"
+],
+"src": [
+"t9"
+],
+"n": 2
+},
+{
+"key": "cei_003",
+"road": "cei",
+"ends": [
+"Chicago",
+"Cypress"
+],
+"src": [
+"t8"
+],
+"n": 2
+},
+{
+"key": "cei_004",
+"road": "cei",
+"ends": [
+"Chicago",
+"St. Louis"
+],
+"src": [
+"t7"
+],
+"n": 2
+},
+{
+"key": "cei_005",
+"road": "cei",
+"ends": [
+"Fort Branch",
+"Mt. Vernon"
+],
+"src": [
+"t2"
+],
+"n": 2
+},
+{
+"key": "cei_006",
+"road": "cei",
+"ends": [
+"Cypress",
+"Joppa"
+],
+"src": [
+"t10"
+],
+"n": 2
+}
+],
+"stations": {
+"CN_CHICAGO_DEARBORN_ILL": {
+"name": "Chicago, Ill.",
+"p": [
+-87.629207,
+41.87167
+]
+},
+"WAB_ENGLEWOOD_63D_ST_IL": {
+"name": "Englewood, Ill.",
+"p": [
+-87.639635,
+41.77985
+]
+},
+"CWI_KENSINGTON_IL": {
+"name": "Kensington, Ill.",
+"p": [
+-87.620231,
+41.68281
+]
+},
+"CWI_DOLTON_IL": {
+"name": "Dolton, Ill.",
+"p": [
+-87.612228,
+41.642832
+]
+},
+"CEI_SOUTH_HOLLAND_IL": {
+"name": "South Holland, Ill.",
+"p": [
+-87.612175,
+41.601918
+]
+},
+"CEI_THORNTON_IL": {
+"name": "Thornton, Ill.",
+"p": [
+-87.612401,
+41.570622
+]
+},
+"CEI_CHICAGO_HEIGHTS_IL": {
+"name": "Chicago Heights, Ill.",
+"p": [
+-87.633894,
+41.505509
+]
+},
+"CEI_STEGER_IL": {
+"name": "Steger, Ill.",
+"p": [
+-87.634551,
+41.472663
+]
+},
+"CEI_CRETE_IL": {
+"name": "Crete, Ill.",
+"p": [
+-87.633925,
+41.447992
+]
+},
+"CEI_GOODENOW_IL": {
+"name": "Goodenow, Ill.",
+"p": [
+-87.636417,
+41.389916
+]
+},
+"CEI_BEECHER_IL": {
+"name": "Beecher, Ill.",
+"p": [
+-87.629687,
+41.339203
+]
+},
+"CEI_GRANT_PARK_IL": {
+"name": "Grant Park, Ill.",
+"p": [
+-87.644404,
+41.240358
+]
+},
+"CEI_MOMENCE_IL": {
+"name": "Momence, Ill.",
+"p": [
+-87.654381,
+41.165846
+]
+},
+"CEI_WICHERT_IL": {
+"name": "Wichert, Ill.",
+"p": [
+-87.701683,
+41.054597
+]
+},
+"NYC_ST_ANNE_ILL": {
+"name": "St. Anne, Ill.",
+"p": [
+-87.713214,
+41.023989
+]
+},
+"CEI_PAPINEAU_IL": {
+"name": "Papineau, Ill.",
+"p": [
+-87.71758,
+40.965671
+]
+},
+"CEI_MARTINTON_IL": {
+"name": "Martinton, Ill.",
+"p": [
+-87.723883,
+40.915628
+]
+},
+"CEI_PITTWOOD_IL": {
+"name": "Pittwood, Ill.",
+"p": [
+-87.730817,
+40.861214
+]
+},
+"CEI_WATSEKA_IL": {
+"name": "Watseka, Ill.",
+"p": [
+-87.737977,
+40.775947
+]
+},
+"CEI_WOODLAND_IL": {
+"name": "Woodland, Ill.",
+"p": [
+-87.731232,
+40.713396
+]
+},
+"CEI_MILFORD_IL": {
+"name": "Milford, Ill.",
+"p": [
+-87.694653,
+40.627846
+]
+},
+"CEI_WELLINGTON_IL": {
+"name": "Wellington, Ill.",
+"p": [
+-87.681579,
+40.539765
+]
+},
+"CEI_HOOPESTON_IL": {
+"name": "Hoopeston, Ill.",
+"p": [
+-87.670864,
+40.467006
+]
+},
+"CEI_ROSSVILLE_IL": {
+"name": "Rossville, Ill.",
+"p": [
+-87.664238,
+40.381138
+]
+},
+"CEI_ALVIN_IL": {
+"name": "Alvin, Ill.",
+"p": [
+-87.607216,
+40.307924
+]
+},
+"CEI_BISMARCK_IL": {
+"name": "Bismarck, Ill.",
+"p": [
+-87.605983,
+40.263512
+]
+},
+"WAB_DANVILLE_IL": {
+"name": "Danville, Ill.",
+"p": [
+-87.617603,
+40.136353
+]
+},
+"CEI_GESSIE_IN": {
+"name": "Gessie, Ind.",
+"p": [
+-87.501653,
+40.085557
+]
+},
+"CEI_PERRYSVILLE_IN": {
+"name": "Perrysville, Ind.",
+"p": [
+-87.45702,
+40.049561
+]
+},
+"CEI_CAYUGA_IN": {
+"name": "Cayuga, Ind.",
+"p": [
+-87.462533,
+39.94789
+]
+},
+"CEI_NEWPORT_IN": {
+"name": "Newport, Ind.",
+"p": [
+-87.403656,
+39.893486
+]
+},
+"CEI_MONTEZUMA_IN": {
+"name": "Montezuma, Ind.",
+"p": [
+-87.386383,
+39.794198
+]
+},
+"CEI_HILLSDALE_IN": {
+"name": "Hillsdale, Ind.",
+"p": [
+-87.385567,
+39.775684
+]
+},
+"CEI_CLINTON_IN": {
+"name": "Clinton, Ind.",
+"p": [
+-87.395644,
+39.659759
+]
+},
+"CEI_TERRE_HAUTE_IN": {
+"name": "Terre Haute, Ind.",
+"p": [
+-87.402581,
+39.473881
+]
+},
+"CEI_FARMERSBURG_IN": {
+"name": "Farmersburg, Ind.",
+"p": [
+-87.379625,
+39.248437
+]
+},
+"CEI_SHELBURN_IN": {
+"name": "Shelburn, Ind.",
+"p": [
+-87.395603,
+39.170951
+]
+},
+"CEI_SULLIVAN_IN": {
+"name": "Sullivan, Ind.",
+"p": [
+-87.401011,
+39.09637
+]
+},
+"CEI_CARLISLE_IN": {
+"name": "Carlisle, Ind.",
+"p": [
+-87.395363,
+38.96807
+]
+},
+"CEI_OAKTOWN_IN": {
+"name": "Oaktown, Ind.",
+"p": [
+-87.439942,
+38.871144
+]
+},
+"CEI_EMISON_IN": {
+"name": "Emison, Ind.",
+"p": [
+-87.456446,
+38.804949
+]
+},
+"CEI_VINCENNES_IN": {
+"name": "Vincennes, Ind.",
+"p": [
+-87.516816,
+38.682148
+]
+},
+"CEI_DECKER_IN": {
+"name": "Decker, Ind.",
+"p": [
+-87.526561,
+38.521191
+]
+},
+"CEI_HAZLETON_IN": {
+"name": "Hazleton, Ind.",
+"p": [
+-87.54021,
+38.49052
+]
+},
+"CEI_PATOKA_IN": {
+"name": "Patoka, Ind.",
+"p": [
+-87.58586,
+38.40733
+]
+},
+"CEI_PRINCETON_IN": {
+"name": "Princeton, Ind.",
+"p": [
+-87.57888,
+38.358081
+]
+},
+"CEI_FORT_BRANCH_IN": {
+"name": "Fort Branch, Ind.",
+"p": [
+-87.579922,
+38.250744
+]
+},
+"CEI_HAUBSTADT_IN": {
+"name": "Haubstadt, Ind.",
+"p": [
+-87.574469,
+38.206362
+]
+},
+"LN_EVANSVILLE_IN": {
+"name": "Evansville, Ind.",
+"p": [
+-87.577864,
+37.976598
+]
+},
+"CEI_OWENSVILLE_IN": {
+"name": "Owensville, Ind.",
+"p": [
+-87.687308,
+38.269117
+]
+},
+"CEI_CYNTHIANA_IN": {
+"name": "Cynthiana, Ind.",
+"p": [
+-87.708033,
+38.190087
+]
+},
+"CEI_POSEYVILLE_IN": {
+"name": "Poseyville, Ind.",
+"p": [
+-87.781552,
+38.1704
+]
+},
+"CEI_MT_VERNON_IN": {
+"name": "Mt. Vernon, Ind.",
+"p": [
+-87.895971,
+37.928863
+]
+},
+"CEI_GLOVER_IL": {
+"name": "Glover, Ill.",
+"p": [
+-88.012812,
+40.114167
+]
+},
+"CEI_VILLA_GROVE_IL": {
+"name": "Villa Grove, Ill.",
+"p": [
+-88.159856,
+39.861567
+]
+},
+"BO_TUSCOLA_IL": {
+"name": "Tuscola, Ill.",
+"p": [
+-88.28764,
+39.798768
+]
+},
+"PRR_ARTHUR_IL": {
+"name": "Arthur, Ill.",
+"p": [
+-88.472416,
+39.717603
+]
+},
+"CEI_SULLIVAN_IL": {
+"name": "Sullivan, Ill.",
+"p": [
+-88.617984,
+39.600338
+]
+},
+"CEI_PANA_IL": {
+"name": "Pana, Ill.",
+"p": [
+-89.079947,
+39.392863
+]
+},
+"NYC_NOKOMIS_ILL": {
+"name": "Nokomis, Ill.",
+"p": [
+-89.283937,
+39.302954
+]
+},
+"NYC_HILLSBORO_ILL": {
+"name": "Hillsboro, Ill.",
+"p": [
+-89.470884,
+39.160697
+]
+},
+"NYC_LIVINGSTON_ILL": {
+"name": "Livingston, Ill.",
+"p": [
+-89.76461,
+38.969135
+]
+},
+"NYC_WASHINGTON_AVENUE_MO": {
+"name": "Washington Avenue, Mo.",
+"p": [
+-90.182473,
+38.62919
+]
+},
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis, Mo.",
+"p": [
+-90.207959,
+38.629009
+]
+},
+"CEI_FINDLAY_IL": {
+"name": "Findlay, Ill.",
+"p": [
+-88.749879,
+39.520122
+]
+},
+"CEI_SHELBYVILLE_IL": {
+"name": "Shelbyville, Ill.",
+"p": [
+-88.789271,
+39.406123
+]
+},
+"CEI_ALTAMONT_IL": {
+"name": "Altamont, Ill.",
+"p": [
+-88.751892,
+39.062123
+]
+},
+"CEI_ST_ELMO_IL": {
+"name": "St. Elmo, Ill.",
+"p": [
+-88.847355,
+39.026996
+]
+},
+"CEI_KINMUNDY_IL": {
+"name": "Kinmundy, Ill.",
+"p": [
+-88.854795,
+38.773534
+]
+},
+"CEI_SALEM_IL": {
+"name": "Salem, Ill.",
+"p": [
+-88.935759,
+38.626851
+]
+},
+"CEI_MOUNT_VERNON_IL": {
+"name": "Mount Vernon, Ill.",
+"p": [
+-88.892643,
+38.317216
+]
+},
+"CEI_BENTON_IL": {
+"name": "Benton, Ill.",
+"p": [
+-88.914632,
+37.997053
+]
+},
+"CEI_WEST_FRANKFORT_IL": {
+"name": "West Frankfort, Ill.",
+"p": [
+-88.92839,
+37.898163
+]
+},
+"CEI_JOHNSTON_CITY_IL": {
+"name": "Johnston City, Ill.",
+"p": [
+-88.927808,
+37.82122
+]
+},
+"CEI_MARION_IL": {
+"name": "Marion, Ill.",
+"p": [
+-88.931691,
+37.730653
+]
+},
+"CEI_GOREVILLE_IL": {
+"name": "Goreville, Ill.",
+"p": [
+-88.97053,
+37.555042
+]
+},
+"CEI_WEST_VIENNA_IL": {
+"name": "West Vienna, Ill.",
+"p": [
+-88.968978,
+37.429276
+]
+},
+"CEI_CYPRESS_IL": {
+"name": "Cypress, Ill.",
+"p": [
+-89.015503,
+37.364127
+]
+},
+"CEI_GRAPE_CREEK_IL": {
+"name": "Grape Creek, Ill.",
+"p": [
+-87.598153,
+40.067481
+]
+},
+"CEI_WESTVILLE_IL": {
+"name": "Westville, Ill.",
+"p": [
+-87.638148,
+40.041255
+]
+},
+"CEI_INDIANOLA_IL": {
+"name": "Indianola, Ill.",
+"p": [
+-87.743605,
+39.929609
+]
+},
+"CEI_SIDELL_IL": {
+"name": "Sidell, Ill.",
+"p": [
+-87.822195,
+39.910803
+]
+},
+"CEI_ALLERTON_IL": {
+"name": "Allerton, Ill.",
+"p": [
+-87.936921,
+39.908992
+]
+},
+"CEI_BROADLANDS_IL": {
+"name": "Broadlands, Ill.",
+"p": [
+-87.994885,
+39.908789
+]
+},
+"CEI_LONGVIEW_IL": {
+"name": "Longview, Ill.",
+"p": [
+-88.06162,
+39.885273
+]
+},
+"CEI_FAIRLAND_IL": {
+"name": "Fairland, Ill.",
+"p": [
+-88.120139,
+39.871893
+]
+},
+"CEI_BOURBON_IL": {
+"name": "Bourbon, Ill.",
+"p": [
+-88.378315,
+39.747394
+]
+},
+"CEI_CADWELL_IL": {
+"name": "Cadwell, Ill.",
+"p": [
+-88.520653,
+39.68081
+]
+},
+"CEI_MODE_IL": {
+"name": "Mode, Ill.",
+"p": [
+-88.736573,
+39.267249
+]
+},
+"CEI_ST_JAMES_IL": {
+"name": "St. James, Ill.",
+"p": [
+-88.853037,
+38.955201
+]
+},
+"CEI_LOOGOOTEE_IL": {
+"name": "Loogootee, Ill.",
+"p": [
+-88.853534,
+38.904818
+]
+},
+"CEI_ST_PETER_IL": {
+"name": "St. Peter, Ill.",
+"p": [
+-88.853858,
+38.869019
+]
+},
+"CEI_CARTTER_IL": {
+"name": "Cartter, Ill.",
+"p": [
+-88.907646,
+38.541358
+]
+},
+"CEI_KELL_IL": {
+"name": "Kell, Ill.",
+"p": [
+-88.907202,
+38.49282
+]
+},
+"CEI_TEXICO_IL": {
+"name": "Texico, Ill.",
+"p": [
+-88.897627,
+38.438417
+]
+},
+"CEI_BONNIE_IL": {
+"name": "Bonnie, Ill.",
+"p": [
+-88.90308,
+38.201745
+]
+},
+"CEI_INA_IL": {
+"name": "Ina, Ill.",
+"p": [
+-88.903623,
+38.150775
+]
+},
+"CEI_WHITTINGTON_IL": {
+"name": "Whittington, Ill.",
+"p": [
+-88.903096,
+38.085829
+]
+},
+"CEI_NEILSON_IL": {
+"name": "Neilson, Ill.",
+"p": [
+-88.960347,
+37.629456
+]
+},
+"CEI_ULLIN_IL": {
+"name": "Ullin, Ill.",
+"p": [
+-89.173591,
+37.284904
+]
+},
+"CEI_TAMMS_IL": {
+"name": "Tamms, Ill.",
+"p": [
+-89.269724,
+37.235901
+]
+},
+"CEI_OLIVE_BRANCH_IL": {
+"name": "Olive Branch, Ill.",
+"p": [
+-89.352108,
+37.168683
+]
+},
+"CEI_THEBES_IL": {
+"name": "Thebes, Ill.",
+"p": [
+-89.462202,
+37.217173
+]
+},
+"CEI_KARNAK_IL": {
+"name": "Karnak, Ill.",
+"p": [
+-88.978859,
+37.296642
+]
+},
+"CEI_BOAZ_IL": {
+"name": "Boaz, Ill.",
+"p": [
+-88.905696,
+37.29072
+]
+},
+"CEI_JOPPA_IL": {
+"name": "Joppa, Ill.",
+"p": [
+-88.84448,
+37.201957
+]
+}
+}
+}

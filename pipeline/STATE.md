@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 December 2026 (Version 584). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 31 December 2026 (Version 585). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -168,6 +168,8 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | `slsf_build` | slsf_001 ... slsf_027 (St. Louis-San Francisco, the Frisco; Quanah, Acme & Pacific) | atsf_build, ri_build, ssw_build, cbq_build, gmo_build, sal_build, ln_build, sou_build, ic_build, cga_build | tools/slsf_gen/tables1 - 2.txt > gen.py > pts.py (hand.json) > make_lines.py > tools/slsf_lines.py > timetables_slsf/; traces/slsf/ (tools/slsf_import.py, tools/slsf_hosts.py) |
 | `mkt_build` | mkt_001 ... mkt_031 (Katy; Kansas City Southern, Louisiana & Arkansas; Nacogdoches & Southeastern, Louisiana & North West, Mississippi & Skuna Valley, Kansas, Oklahoma & Gulf) | slsf_build and its needs, shortlines_build | tools/mkt_gen/tables1 - 3.txt > gen.py > pts.py (hand.json) > make_lines.py > tools/mkt_lines.py > timetables_mkt/; traces/mkt/ (tools/mkt_import.py, tools/mkt_hosts.py). A place two of its railways serve at two stations gets a suffix in the table, as Muskogee (KOG) |
 | `mp_build` | mp_001 ... mp_069 (Missouri Pacific Lines; Missouri-Illinois; Doniphan, Kensett & Searcy; Rio Grande Southern); takes the place of ic_t040gcl (held in ic_build) | mkt_build and its needs, drg_build | tools/mp_gen/tables1 - 3.txt > gen.py > pts.py (hand.json) > make_lines.py > tools/mp_lines.py; track tools/mp_import.py, tools/mp_hosts.py |
+| `tp_build` | tp_001 ... tp_011 (Texas & Pacific; Angelina & Neches River, Warren & Ouachita Valley, Manitou & Pike's Peak, Ferdinand, Louisville, New Albany & Corydon) | mp_build and its needs | tools/tp_gen/tables1 - 2.txt > gen.py > pts.py (shared.json, shared_gid.json) > make_lines.py > tools/tp_lines.py; track tools/tp_import.py, tools/tp_hosts.py |
+| `cei_build` | cei_001 ... cei_006 (Chicago & Eastern Illinois) | tp_build, ln_build, cwi_build, nyc_build ... (steps.json) | tools/cei_gen/tables1.txt > the same chain, tools/cei_lines.py; the shortest railway to copy |
 | `gmo_build` | gmo_001 ... gmo_013 (Gulf, Mobile & Ohio; gmo_013 Chicago & Illinois Midland) | sal_build, cbq_build, wab_build, nc_build, prr_build, atsf_build, sou_build, ln_build ... (steps.json) | tools/gmo_gen/tables1 - 2.txt > gen.py > pts.py (points.json, principal.txt; hand.json) > make_lines.py > tools/gmo_lines.py > timetables_gmo/; traces/gmo/ (tools/gmo_import.py KMZs, tools/gmo_hosts.py) |
 | `sal_build` | sal_001 ... sal_031 (Seaboard Air Line; Macon, Dublin & Savannah, Savannah & Atlanta, Aberdeen & Rockfish, Cadiz, Smoky Mountain, Fernwood, Columbia & Gulf, Rockdale, Sandow & Southern, Alabama, Tennessee & Northern, Tennessee Railroad) | rfp_build, wpr_build, nw_build, co_build, cofg_build, sou_build, acl_build, ln_build | tools/sal_gen/tables1 - 3.txt > gen.py > pts.py (points.json, principal.txt; hand.json) > make_lines.py > tools/sal_lines.py > timetables_sal/; traces/sal/ (tools/sal_import.py KMZs, tools/sal_hosts.py) |
 | `cnw_build` | cnw_001 ... cnw_101 (Chicago & North Western; Chicago, St. Paul, Minneapolis & Omaha), kind x | up_build, sk_build, cbq_build, milw_build, ri_build, gnmw_build, wab_build | tools/cnw_gen/tables1 - 8.txt > gen.py > pts.py (points.json, principal.txt; hand.json: points by hand, 'base|station' for one table) > make_lines.py > tools/cnw_lines.py > timetables_cnw/; traces/cnw/system/ (tools/cnw_sys_import.py KMZ, tools/cnw_hosts.py) |
@@ -512,6 +514,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 585: the Texas & Pacific with five small railways (tp_build), the Chicago & Eastern Illinois (cei_build); the Sunshine Special, the Texan and the Colorado Eagle whole.
 - 584: the Houston - Baytown electric line under the name Beaumont, Sour Lake & Western.
 - 583: the Missouri Pacific's Texas trains by Tower Grove and Davis Junction, St. Louis.
 - 582: the Missouri Pacific, the Missouri-Illinois, the Doniphan, Kensett & Searcy and the Rio Grande Southern (mp_build); the Kansas City-Florida Special whole.

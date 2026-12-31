@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/cei_lines.py (the notes are with the transcriptions, timetables_cei/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=25 dir=down days="daily" kind=passenger name="The Meadowlark"
+#train col=c1 num=26 dir=up days="daily" kind=passenger name="The Meadowlark"
+mile,station,principal,tz,c0,c1
+0.0,"Chicago, Ill.|CN_CHICAGO_DEARBORN_ILL",1,E,6.10p,1.05p
+6.6,"Englewood, Ill.|WAB_ENGLEWOOD_63D_ST_IL",1,E,6.24p,12.50p
+26.6,"Chicago Heights, Ill.|CEI_CHICAGO_HEIGHTS_IL",1,E,6.50p,12.24p
+49.9,"Momence, Ill.|CEI_MOMENCE_IL",1,E,7.12p,12.02p
+77.5,"Watseka, Ill.|CEI_WATSEKA_IL",1,E,7.39p,11.39a
+125.9,"Glover, Ill.|CEI_GLOVER_IL",0,E,8.22p,10.57a
+145.1,"Villa Grove, Ill.|CEI_VILLA_GROVE_IL",0,E,ar 8.41p / lv 8.48p,ar 10.34a / lv 10.40a
+153.4,"Tuscola, Ill.|BO_TUSCOLA_IL",1,E,8.59p,10.23a
+164.7,"Arthur, Ill.|PRR_ARTHUR_IL",1,E,9.13p,10.10a
+176.1,"Sullivan, Ill.|CEI_SULLIVAN_IL",1,E,9.26p,9.54a
+185.2,"Findlay, Ill.|CEI_FINDLAY_IL",0,E,9.36p,9.45a
+193.9,"Shelbyville, Ill.|CEI_SHELBYVILLE_IL",1,E,9.46p,9.35a
+218.9,"Altamont, Ill.|CEI_ALTAMONT_IL",0,E,f10.16p,f9.03a
+224.6,"St. Elmo, Ill.|CEI_ST_ELMO_IL",0,E,10.24p,8.57a
+242.4,"Kinmundy, Ill.|CEI_KINMUNDY_IL",0,E,10.45p,8.37a
+253.8,"Salem, Ill.|CEI_SALEM_IL",1,E,11.01p,8.23a
+275.7,"Mount Vernon, Ill.|CEI_MOUNT_VERNON_IL",1,E,11.30p,7.54a
+298.0,"Benton, Ill.|CEI_BENTON_IL",1,E,12.00a,7.24a
+305.0,"West Frankfort, Ill.|CEI_WEST_FRANKFORT_IL",1,E,12.11a,7.13a
+310.7,"Johnston City, Ill.|CEI_JOHNSTON_CITY_IL",1,E,12.21a,7.03a
+316.6,"Marion, Ill.|CEI_MARION_IL",1,E,12.31a,6.53a
+329.3,"Goreville, Ill.|CEI_GOREVILLE_IL",0,E,12.50a,6.32a
+339.7,"West Vienna, Ill.|CEI_WEST_VIENNA_IL",0,E,1.11a,6.15a
+345.3,"Cypress, Ill.|CEI_CYPRESS_IL",1,E,1.20a,6.05a

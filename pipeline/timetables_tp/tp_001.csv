@@ -1,0 +1,68 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/tp_lines.py (the notes are with the transcriptions, timetables_tp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=7 dir=down days="daily" kind=passenger name="The Southerner"
+#train col=c1 num=2 dir=up days="daily" kind=passenger name="The Sunshine Special"
+#train col=c2 num=8 dir=up days="daily" kind=passenger name="The Southerner"
+#train col=c3 num=11 dir=down days="daily" kind=passenger name="The Sunshine Special"
+#train col=c4 num=1 dir=down days="daily" kind=passenger name="The Sunshine Special"
+#train col=c5 num=15 dir=down days="daily" kind=passenger name="The Texan"
+#train col=c6 num=16 dir=up days="daily" kind=passenger name="The Texan"
+#train col=c7 num=4 dir=up days="daily" kind=passenger
+#train col=c8 num=237 dir=down days="daily" kind=passenger
+#train col=c9 num=201 dir=down days="daily" kind=passenger name="The Sunshine Special"
+#train col=c10 num=238 dir=up days="daily" kind=passenger
+#train col=c11 num=202 dir=up days="daily" kind=passenger name="The Sunshine Special"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11
+0.0,"Texarkana, Tex.|SSW_TEXARKANA_UNION_STATION_TX",1,E,3.55p,9.43p,1.40p,,6.10a,3.00a,12.15a,4.55a,5.00p,6.30a,12.05p,9.00p
+21.2,"Queen City, Tex.|TP_QUEEN_CITY_TX",0,E,,,,,,3.26a,,4.25a,f5.31p,,f11.12a,
+23.8,"Atlanta, Tex.|TP_ATLANTA_TX",1,E,4.24p,,,,6.37a,3.30a,11.43p,4.20a,5.40p,,11.05a,
+51.0,"Jefferson, Tex.|TP_JEFFERSON_TX",0,E,4.58p,8.39p,,,7.10a,4.05a,f11.09p,3.43a,6.28p,,10.12a,
+66.6,"Marshall, Tex.|TP_MARSHALL_TX",1,E,ar 5.20p / lv 5.35p,8.20p,12.15p,10.00a,7.34a,ar 4.25a / lv 4.35a,ar 10.40p / lv 10.50p,ar 2.55a / lv 3.20a,ar 6.50p / lv 7.01p,8.00a,9.45a,7.30p
+80.3,"Hallsville, Tex.|TP_HALLSVILLE_TX",1,E,5.50p,,,,,4.51a,,,f7.25p,,9.20a,
+89.6,"Longview, Tex.|MP_LONGVIEW_TX",1,E,6.05p,7.47p,11.40a,10.30a,8.10a,5.10a,10.10p,2.23a,7.50p,8.35a,9.05a,6.55p
+102.8,"Gladewater, Tex.|TP_GLADEWATER_TX",1,E,6.20p,7.26p,11.17a,10.47a,8.26a,5.26a,9.48p,1.49a,,,,
+112.9,"Big Sandy, Tex.|SSW_BIG_SANDY_TX",1,E,6.34p,,,,,5.43a,9.33p,1.29a,,,,
+118.6,"Hawkins, Tex.|TP_HAWKINS_TX",0,E,6.42p,,,11.13a,,5.50a,f9.25p,1.22a,,,,
+136.1,"Mineola, Tex.|TP_MINEOLA_TX",1,E,7.15p,6.52p,f10.41a,11.45a,9.05a,6.15a,9.03p,1.01a,,,,
+149.1,"Grand Saline, Tex.|TP_GRAND_SALINE_TX",1,E,7.35p,,,12.03p,9.19a,6.33a,8.43p,12.37a,,,,
+159.6,"Edgewood, Tex.|TP_EDGEWOOD_TX",0,E,7.47p,,,,,6.47a,,12.19a,,,,
+166.9,"Wills Point, Tex.|TP_WILLS_POINT_TX",1,E,8.01p,6.17p,f10.07a,12.31p,9.43a,7.02a,8.19p,12.10a,,,,
+182.3,"Terrell, Tex.|TP_TERRELL_TX",1,E,8.25p,,f9.46a,f12.51p,10.02a,7.23a,7.55p,11.44p,,,,
+193.9,"Forney, Tex.|TP_FORNEY_TX",1,E,,,,1.12p,,7.43a,f7.39p,11.24p,,,,
+202.2,"Mesquite, Tex.|TP_MESQUITE_TX",1,E,,,,,,7.54a,,,,,,
+217.1,"Dallas, Tex.|SP_DALLAS_UNION_STATION_TX",1,E,ar 9.30p / lv 10.15p,ar 5.00p / lv 5.15p,ar 8.50a / lv 9.00a,ar 2.00p / lv 2.30p,ar 10.50a / lv 11.00a,ar 8.30a / lv 8.45a,ar 6.45p / lv 7.00p,ar 10.05p / lv 10.45p,,,,
+229.1,"Grand Prairie, Tex.|TP_GRAND_PRAIRIE_TX",1,E,10.31p,,,2.46p,,9.01a,,,,,,
+235.4,"Arlington, Tex.|TP_ARLINGTON_TX",1,E,,,,,,9.08a,,9.34p,,,,
+248.6,"Fort Worth, Tex.|RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX",1,E,ar 11.00p / lv 11.40p,ar 3.30p / lv 4.15p,ar 7.15a / lv 8.10a,ar 3.15p / lv 4.00p,11.45a,9.30a,5.50p,9.15p,,,,
+279.4,"Weatherford, Tex.|TP_WEATHERFORD_TX",1,E,12.25a,2.40p,6.30a,4.45p,,,,,,,,
+293.7,"Millsap, Tex.|TP_MILLSAP_TX",0,E,12.46a,2.10p,6.03a,5.10p,,,,,,,,
+324.5,"Mingus, Tex.|TP_MINGUS_TX",0,E,f1.31a,,,,,,,,,,,
+329.0,"Strawn, Tex.|TP_STRAWN_TX",0,E,1.38a,1.18p,5.16a,6.05p,,,,,,,,
+343.5,"Ranger, Tex.|TP_RANGER_TX",0,E,2.05a,12.50p,4.50a,6.33p,,,,,,,,
+353.5,"Eastland, Tex.|TP_EASTLAND_TX",1,E,2.23a,12.33p,4.32a,6.50p,,,,,,,,
+363.4,"Cisco, Tex.|TP_CISCO_TX",1,E,2.40a,12.18p,4.20a,7.10p,,,,,,,,
+388.5,"Baird, Tex.|TP_BAIRD_TX",0,E,3.30a,11.40a,3.45a,8.05p,,,,,,,,
+394.8,"Clyde, Tex.|TP_CLYDE_TX",1,E,f3.45a,,3.10a,,,,,,,,,
+409.3,"Abilene, Tex.|TP_ABILENE_TX",1,E,4.05a,10.45a,2.35a,8.40p,,,,,,,,
+425.5,"Merkel, Tex.|TP_MERKEL_TX",1,E,4.30a,10.20a,2.13a,9.09p,,,,,,,,
+432.1,"Trent, Tex.|TP_TRENT_TX",0,E,f4.38a,,,,,,,,,,,
+450.5,"Sweetwater, Tex.|TP_SWEETWATER_TX",1,E,ar 5.00a / lv 5.15a,9.45a,ar 1.10a / lv 1.45a,9.45p,,,,,,,,
+458.5,"Roscoe, Tex.|TP_ROSCOE_TX",0,E,f5.29a,9.33a,f12.54a,10.04p,,,,,,,,
+469.3,"Loraine, Tex.|TP_LORAINE_TX",0,E,f5.42a,9.18a,f12.40a,10.17p,,,,,,,,
+478.5,"Colorado City, Tex.|TP_COLORADO_CITY_TX",1,E,5.59a,9.00a,12.25a,10.33p,,,,,,,,
+488.5,"Westbrook, Tex.|TP_WESTBROOK_TX",0,E,f6.13a,,f12.11a,,,,,,,,,
+505.6,"Coahoma, Tex.|TP_COAHOMA_TX",0,E,f6.36a,8.25a,f11.46p,,,,,,,,,
+516.0,"Big Spring, Tex.|TP_BIG_SPRING_TX",1,E,ar 7.00a / lv 7.20a,ar 7.45a / lv 8.10a,ar 11.05p / lv 11.25p,ar 11.30p / lv 11.50p,,,,,,,,
+536.8,"Stanton, Tex.|TP_STANTON_TX",1,E,7.45a,f7.00a,10.30p,f12.15a,,,,,,,,
+555.9,"Midland, Tex.|TP_MIDLAND_TX",1,E,8.15a,6.28a,10.05p,12.45a,,,,,,,,
+576.1,"Odessa, Tex.|TP_ODESSA_TX",1,E,8.45a,6.00a,9.35p,1.18a,,,,,,,,
+612.0,"Monahans, Tex.|TP_MONAHANS_TX",1,E,9.38a,5.10a,8.42p,2.16a,,,,,,,,
+618.7,"Wickett, Tex.|TP_WICKETT_TX",0,E,f9.46a,,f8.25p,,,,,,,,,
+626.4,"Pyote, Tex.|TP_PYOTE_TX",0,E,f9.56a,f4.39a,f8.15p,f2.36a,,,,,,,,
+643.0,"Barstow, Tex.|TP_BARSTOW_TX",0,E,f10.12a,f4.20a,f7.54p,f2.55a,,,,,,,,
+649.5,"Pecos, Tex.|ATSF_PECOS_TX",1,E,10.25a,4.10a,7.45p,3.10a,,,,,,,,
+668.7,"Toyah, Tex.|TP_TOYAH_TX",0,E,11.05a,3.40a,7.20p,3.50a,,,,,,,,
+701.1,"Kent, Tex.|TP_KENT_TX",0,E,11.55a,,6.18p,,,,,,,,,
+738.0,"Van Horn, Tex.|TP_VAN_HORN_TX",0,E,12.35p,1.55a,5.30p,5.30a,,,,,,,,
+771.1,"Sierra Blanca, Tex.|SP_SIERRA_BLANCA_TX",1,E,1.25p,f1.10a,4.40p,f6.35a,,,,,,,,
+834.0,"Fabens, Tex.|SP_FABENS_TX",1,E,3.01p,,3.01p,,,,,,,,,
+863.5,"El Paso, Tex.|SP_EL_PASO_UNION_STATION_TX",1,E,3.50p,11.00p,2.10p,8.45a,,,,,,,,

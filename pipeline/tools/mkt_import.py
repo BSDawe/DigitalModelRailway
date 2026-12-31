@@ -16,7 +16,7 @@ def add(fn, tag, keep):
     for i, own in keep.items():
         n, c = O[i]; c = [p for k, p in enumerate(c) if not k or p != c[k - 1]]; F.append(dict(type='Feature', properties=dict(name=f'{n} #{tag}{i}', own=own), geometry=dict(type='LineString', coordinates=c)))
 K_ = (0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 23, 24, 25, 26, 31, 32, 33, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 55, 60, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 87, 90)
-add('Missouri_Kansas_Texas.kmz', 'K', {i: 'atsf' if i == 47 else 'mkt' for i in K_})
+add('Missouri_Kansas_Texas.kmz', 'K', {i: 'atsf' if i == 47 else 'tp' if i == 31 else 'mkt'       for i in K_})
 add('Kansas_City_Southern.kmz', 'S', {i: 'lna' if i in (0, 1, 21, 22) else 'kcs' for i in (0, 1, 21, 22, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 56)})
 add('Louisiana_Arkansas.kmz', 'A', {i: 'lna' for i in (4, 5, 6, 8, 11, 15, 16, 17, 21)})
 add('Texas_State_Map.kmz', 'X', {987: 'mp', 988: 'mp', 1058: 'union', 1323: 'nse', 1325: 'nse'})

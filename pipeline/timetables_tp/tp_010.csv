@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/tp_lines.py (the notes are with the transcriptions, timetables_tp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t105s_1x num= dir=down days="ex Sun" kind=passenger
+#train col=t105s_2x num= dir=down days="ex Sun" kind=passenger
+#train col=t105n_3x num= dir=up days="ex Sun" kind=passenger
+#train col=t105n_4x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t105s_1x,t105s_2x,t105n_3x,t105n_4x
+0.0,"Huntingburg, Ind.|SOU_HUNTINGBURG_IN",1,E,8.40a,3.45p,8.20a,3.25p
+7.4,"Ferdinand, Ind.|TP_FERDINAND_IN",1,E,9.00a,4.30p,8.00a,2.55p

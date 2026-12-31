@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/tp_lines.py (the notes are with the transcriptions, timetables_tp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="daily" kind=passenger
+#train col=c1 num=12 dir=up days="daily" kind=passenger
+#train col=c2 num=14 dir=up days="daily" kind=passenger
+#train col=c3 num=13 dir=down days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Summit, Colo.|TP_SUMMIT_CO",1,E,1.00p,12.20p,5.20p,6.00p
+2.2,"Windy Point, Colo.|TP_WINDY_POINT_CO",0,E,1.18p,12.00p,5.00p,6.18p
+4.3,"Mountain View, Colo.|TP_MOUNTAIN_VIEW_CO",0,E,1.38p,11.37a,4.37p,6.38p
+6.3,"Half-Way House, Colo.|TP_HALF_WAY_HOUSE_CO",0,E,1.50p,11.25a,4.25p,6.50p
+7.1,"Minnehaha, Colo.|TP_MINNEHAHA_CO",0,E,1.56p,11.18a,4.18p,6.56p
+8.9,"Manitou, Colo.|TP_MANITOU_CO",1,E,2.10p,11.00a,4.00p,7.10p

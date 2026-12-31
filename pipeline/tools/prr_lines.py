@@ -41,8 +41,8 @@ STN = {}                                                          # (base, name)
 INFO = {}
 AB = {'CH': 'Chih.', 'SI': 'Sin.', 'IA': 'Iowa', 'KS': 'Kan.', 'CO': 'Colo.', 'NM': 'N. Mex.', 'AZ': 'Ariz.', 'CA': 'Calif.', 'OK': 'Okla.', 'TX': 'Tex.', 'NE': 'Nebr.', 'LA': 'La.', **({'MN': 'Minn.', 'SD': 'S. Dak.', 'AR': 'Ark.', 'TN': 'Tenn.'} if PP.SYS == 'ri' else {})} if PP.SYS in ('atsf', 'ri') else {}
 AB |= {'IA': 'Iowa', 'KS': 'Kan.', 'CO': 'Colo.', 'NM': 'N. Mex.', 'TX': 'Tex.', 'NE': 'Nebr.', 'MN': 'Minn.', 'SD': 'S. Dak.', 'WI': 'Wis.', 'WY': 'Wyo.', 'MT': 'Mont.', 'MO': 'Mo.', 'IL': 'Ill.'} if PP.SYS == 'cbq' else {}
-AB |= {'LA': 'La.', 'GA': 'Ga.', 'SC': 'S.C.', 'AL': 'Ala.', 'MS': 'Miss.', 'FL': 'Fla.', 'TN': 'Tenn.'} if PP.SYS in ('sou', 'ln', 'nc', 'wpr', 'acl', 'cnw', 'sal', 'gmo', 'cga', 'slsf', 'mkt', 'mp') else {}; AB['TX'] = 'Tex.'
-if PP.SYS in ('slsf', 'mkt', 'mp'): AB |= {'KS': 'Kan.', 'OK': 'Okla.', 'AR': 'Ark.', 'MO': 'Mo.', **({'NE': 'Nebr.', 'IL': 'Ill.', 'CO': 'Colo.'} if PP.SYS == 'mp' else {})}
+AB |= {'LA': 'La.', 'GA': 'Ga.', 'SC': 'S.C.', 'AL': 'Ala.', 'MS': 'Miss.', 'FL': 'Fla.', 'TN': 'Tenn.'} if PP.SYS in ('sou', 'ln', 'nc', 'wpr', 'acl', 'cnw', 'sal', 'gmo', 'cga', 'slsf', 'mkt', 'mp', 'tp', 'cei') else {}; AB['TX'] = 'Tex.'
+if PP.SYS in ('slsf', 'mkt', 'mp', 'tp', 'cei'): AB |= {'KS': 'Kan.', 'OK': 'Okla.', 'AR': 'Ark.', 'MO': 'Mo.', **({'NE': 'Nebr.', 'IL': 'Ill.', 'CO': 'Colo.', 'IN': 'Ind.'} if PP.SYS in ('mp', 'tp', 'cei') else {})}
 AB |= {'IA': 'Iowa', 'WI': 'Wis.', 'IL': 'Ill.', 'MN': 'Minn.', 'MI': 'Mich.', 'SD': 'S. Dak.', 'ND': 'N. Dak.', 'NE': 'Nebr.', 'WY': 'Wyo.'} if PP.SYS == 'cnw' else {}
 AB |= dict(AGU='Ags.', CAM='Camp.', CHP='Chis.', CHH='Chih.', COA='Coah.', COL='Col.', DIF='D.F.', DUR='Dgo.', GUA='Gto.', GRO='Gro.', HID='Hgo.', JAL='Jal.', MEX='Mex.', MIC='Mich.', MOR='Mor.', NAY='Nay.', NLE='N.L.', OAX='Oax.', PUE='Pue.', QUE='Qro.', SLP='S.L.P.', SIN='Sin.', SON='Son.', TAB='Tab.', TAM='Tamps.', TLA='Tlax.', VER='Ver.', ZAC='Zac.', TX='Tex.') if PP.SYS == 'ndm' else {}
 AB |= {'NC': 'N.C.', 'PA': 'Pa.', 'NJ': 'N.J.', 'NY': 'N.Y.', 'DE': 'Del.', 'MD': 'Md.', 'VA': 'Va.', 'WV': 'W. Va.', 'DC': 'D.C.', 'OH': 'Ohio', 'IN': 'Ind.', 'IL': 'Ill.', 'MI': 'Mich.', 'KY': 'Ky.', 'MO': 'Mo.'}
@@ -79,7 +79,7 @@ if PP.SYS == 'erie':                                              # stations it 
     GID = {'Jersey City': 'ERIE_JERSEY_CITY_N_J', 'Susquehanna Transfer': 'NYSW_SUSQUEHANNA_TRANSFER_N_J', 'Elmira': 'PRR_ELMIRA_NY', 'Buffalo (Lehigh Valley Terminal)': 'CN_BUFFALO_LEHIGH_VALLEY_N_Y', 'Youngstown': 'NYC_YOUNGSTOWN_OHIO', 'Cleveland': 'BO_CLEVELAND_ERIE_STATION_OH',
            'East 93d Street': 'BO_CLEVELAND_93D_STREET_OH', 'Akron': 'PRR_AKRON_OH', 'Marion': 'NYC_MARION_OHIO', 'Englewood': 'WAB_ENGLEWOOD_63D_ST_IL', 'Chicago (Dearborn Station)': 'CN_CHICAGO_DEARBORN_ILL'}
     NAMEFIX = {'Jersey City': 'Pavonia Terminal', 'Cleveland': 'Erie Station, Cleveland', 'East 93d Street': '93d Street, Cleveland', 'East 55th Street': '55th Street, Cleveland', 'Hohokus': 'Ho-Ho-Kus', 'Youngstown': 'Youngstown', 'Buffalo (Lehigh Valley Terminal)': 'Buffalo', 'Portage-Letchworth Park': 'Portage'}
-if PP.SYS in ('nw', 'nkp', 'atsf', 'co', 'ri', 'sou', 'cbq', 'ndm', 'ln', 'nc', 'wpr', 'acl', 'cnw', 'sal', 'gmo', 'cga', 'slsf', 'mkt', 'mp'):                                       # the newer railways keep their own in lines.json: _gid (shared stations), _names, _st (a station's state)
+if PP.SYS in ('nw', 'nkp', 'atsf', 'co', 'ri', 'sou', 'cbq', 'ndm', 'ln', 'nc', 'wpr', 'acl', 'cnw', 'sal', 'gmo', 'cga', 'slsf', 'mkt', 'mp', 'tp', 'cei'):                                       # the newer railways keep their own in lines.json: _gid (shared stations), _names, _st (a station's state)
     _X = json.load(open(os.path.join(H, 'timetables_' + PP.SYS, 'lines.json'))); GID, NAMEFIX, HANDX = _X.get('_gid', {}), _X.get('_names', {}), _X.get('_st', {})
 def station(b, n):
     if (b, n) in STN: return STN[b, n]
@@ -95,15 +95,15 @@ def station(b, n):
         best = max(((len(PL[x]), p) for p, a, x in pos.get(n, []) if km(p, here[0]) < 6), default=(0, None))[1]
         if best: here = (best, True)
     st = HANDST.get(n) if PP.SYS == 'prr' and n in HANDST and not (n == 'Frankford' and here[0][1] < 39) and not (n == 'Trenton' and km(here[0], PT['Trenton']) > 6) else None
-    if PP.SYS in ('nw', 'nkp', 'atsf', 'co', 'ri', 'sou', 'cbq', 'ndm', 'ln', 'nc', 'wpr', 'acl', 'cnw', 'sal', 'gmo', 'cga', 'slsf', 'mkt', 'mp'): ok = set(ED[b]['states'].split()); st = HANDX.get(n) or ([*ok][0] if len(ok) == 1 else None) or min((c for c in ALLC if c[2] in ok), key=lambda c: (c[0] - here[0][0]) ** 2 * .59 + (c[1] - here[0][1]) ** 2)[2]
+    if PP.SYS in ('nw', 'nkp', 'atsf', 'co', 'ri', 'sou', 'cbq', 'ndm', 'ln', 'nc', 'wpr', 'acl', 'cnw', 'sal', 'gmo', 'cga', 'slsf', 'mkt', 'mp', 'tp', 'cei'): ok = set(ED[b]['states'].split()); st = HANDX.get(n) or ([*ok][0] if len(ok) == 1 else None) or min((c for c in ALLC if c[2] in ok), key=lambda c: (c[0] - here[0][0]) ** 2 * .59 + (c[1] - here[0][1]) ** 2)[2]
     if PP.SYS in ('bo', 'erie'):                                  # only the states the table runs through; the Ohio River lines by the bank
         ok = set(ED[b]['states'].split()); st = (HANDBO if PP.SYS == 'bo' else {'Sharon': 'PA', 'Sparrowbush': 'NY', 'Mill Rift': 'PA', 'Shohola': 'PA', 'Pond Eddy': 'PA', 'Westcolang Park': 'PA', 'Skinners': 'NY', 'Cochecton': 'NY', 'Lordville': 'NY', 'Gulf Summit': 'NY', 'Sparkill': 'NY', 'Pearl River': 'NY', 'Northvale': 'NJ'}).get(n) or min((c for c in ALLC if not ok or c[2] in ok), key=lambda c: (c[0] - here[0][0]) ** 2 * .59 + (c[1] - here[0][1]) ** 2)[2]
     st = st or state(here[0]); nm = NAMEFIX.get(n, n); nm = re.sub(r', (Pa|O|Ohio|Ind|Ill|Mich|W\. Va|Md|Del|N\. Y)\.?$', '', nm)
     near_pt = n in PT and km(PT[n], here[0]) < 6
     if n == 'Trenton (Clinton St.)': s = 'NH_TRENTON_N_J'
-    elif n in GID and (near_pt or PP.SYS in ('cnj', 'bo', 'erie', 'nw', 'nkp', 'atsf', 'co', 'ri', 'sou', 'cbq', 'ndm', 'ln', 'nc', 'wpr', 'acl', 'cnw', 'sal', 'gmo', 'cga', 'slsf', 'mkt', 'mp') or n in ('East St. Louis', 'Delaware')): s = GID[n]
+    elif n in GID and (near_pt or PP.SYS in ('cnj', 'bo', 'erie', 'nw', 'nkp', 'atsf', 'co', 'ri', 'sou', 'cbq', 'ndm', 'ln', 'nc', 'wpr', 'acl', 'cnw', 'sal', 'gmo', 'cga', 'slsf', 'mkt', 'mp', 'tp', 'cei') or n in ('East St. Louis', 'Delaware')): s = GID[n]
     elif n == 'Broadway (Gary)': s = 'PRR_GARY_IN'
-    else: s = ('RDG_' if PP.SYS == 'rdg' else 'CNJ_' if PP.SYS == 'cnj' else 'BO_' if PP.SYS == 'bo' else 'ERIE_' if PP.SYS == 'erie' else 'KCMO_' if st in ('CH', 'SI') else PP.SYS.upper() + '_' if PP.SYS in ('nw', 'nkp', 'atsf', 'co', 'ri', 'sou', 'cbq', 'ndm', 'ln', 'nc', 'wpr', 'acl', 'cnw', 'sal', 'gmo', 'cga', 'slsf', 'mkt', 'mp') else 'LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
+    else: s = ('RDG_' if PP.SYS == 'rdg' else 'CNJ_' if PP.SYS == 'cnj' else 'BO_' if PP.SYS == 'bo' else 'ERIE_' if PP.SYS == 'erie' else 'KCMO_' if st in ('CH', 'SI') else PP.SYS.upper() + '_' if PP.SYS in ('nw', 'nkp', 'atsf', 'co', 'ri', 'sou', 'cbq', 'ndm', 'ln', 'nc', 'wpr', 'acl', 'cnw', 'sal', 'gmo', 'cga', 'slsf', 'mkt', 'mp', 'tp', 'cei') else 'LIRR_' if b[0] == 'l' else 'PRR_') + re.sub(r'\W+', '_', nm.replace("'", '').upper()).strip('_') + '_' + st
     node = NODES[TREE.query(fwd(*here[0]))[1]]
     if s in INFO and km(INFO[s]['p'], here[0]) > 6: s += '_2'
     if s not in INFO: INFO[s] = dict(raw=n, name=nm + ', ' + AB[st], p=tuple(round(x, 6) for x in inv(*node)), node=node)

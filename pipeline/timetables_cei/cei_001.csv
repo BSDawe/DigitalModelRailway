@@ -1,0 +1,67 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/cei_lines.py (the notes are with the transcriptions, timetables_cei/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=99 dir=down days="Mon,Thu,Sun" kind=passenger name="The Dixie Flagler"
+#train col=c2 num=93 dir=down days="daily" kind=passenger name="The Dixie Limited"
+#train col=c3 num=3 dir=down days="daily" kind=passenger name="The Whippoorwill"
+#train col=c4 num=97 dir=down days="daily" kind=passenger name="The Dixie Mail"
+#train col=c5 num=95 dir=down days="daily" kind=passenger name="The Dixie Flyer"
+#train col=c6 num=94 dir=up days="daily" kind=passenger name="The Dixie Flyer"
+#train col=c7 num=96 dir=up days="daily" kind=passenger name="The Dixie Mail"
+#train col=c8 num=4 dir=up days="daily" kind=passenger name="The Whippoorwill"
+#train col=c9 num=92 dir=up days="daily" kind=passenger name="The Dixie Limited"
+#train col=c10 num=8 dir=up days="daily" kind=passenger name="The Chicago Express"
+#train col=c11 num=98 dir=up days="Wed,Sat" kind=passenger name="The Dixie Flagler"
+#train col=c12 num=9 dir=down days="daily" kind=passenger name="The Silent Knight"
+#train col=c13 num=10 dir=up days="daily" kind=passenger name="The Silent Knight"
+#train col=c14 num=9 dir=down days="daily" kind=passenger
+#train col=c15 num=10 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15
+0.0,"Chicago, Ill.|CN_CHICAGO_DEARBORN_ILL",1,E,8.15a,9.10a,3.05p,6.30p,8.55p,12.10a,6.10a,8.35a,1.20p,1.45p,8.30p,11.55p,12.59a,8.20a,,
+6.6,"Englewood, Ill.|WAB_ENGLEWOOD_63D_ST_IL",1,E,8.29a,9.24a,3.19p,6.44p,9.09p,12.24a,5.55a,8.20a,1.05p,1.30p,8.15p,11.40p,1.13a,8.05a,,
+13.7,"Kensington, Ill.|CWI_KENSINGTON_IL",1,E,8.42a,,,,,,,,,,8.03p,,,,,
+16.6,"Dolton, Ill.|CWI_DOLTON_IL",1,E,8.47a,,,,,,,,,,,,,,,
+19.5,"South Holland, Ill.|CEI_SOUTH_HOLLAND_IL",1,E,8.54a,,,,,,,,,,,,,f7.24a,,
+21.7,"Thornton, Ill.|CEI_THORNTON_IL",0,E,8.58a,,,,,,,,,,,,,f7.16a,,
+26.6,"Chicago Heights, Ill.|CEI_CHICAGO_HEIGHTS_IL",1,E,9.11a,9.47a,,7.07p,9.36p,,5.29a,7.53a,12.42p,1.02p,7.45p,11.14p,1.45a,7.05a,,
+28.8,"Steger, Ill.|CEI_STEGER_IL",1,E,9.16a,,,,,,,,,,,,,f6.49a,,
+30.4,"Crete, Ill.|CEI_CRETE_IL",1,E,9.21a,,,,,,,,,,,,,f6.44a,,
+34.2,"Goodenow, Ill.|CEI_GOODENOW_IL",0,E,9.27a,,,,,,,,,,,,,f6.32a,,
+37.6,"Beecher, Ill.|CEI_BEECHER_IL",1,E,9.32a,,,,,,,,,,,,,f6.25a,,
+44.7,"Grant Park, Ill.|CEI_GRANT_PARK_IL",0,E,9.42a,,,,,,,,,,,,,f6.12a,,
+49.9,"Momence, Ill.|CEI_MOMENCE_IL",1,E,9.52a,,,,,,,,,,6.56p,,2.13a,6.05a,,
+57.9,"Wichert, Ill.|CEI_WICHERT_IL",0,E,f10.06a,,,,,,,,,,,,,f5.50a,,
+60.1,"St. Anne, Ill.|NYC_ST_ANNE_ILL",1,E,10.14a,,,,,,,,,,6.42p,,2.26a,5.44a,,
+64.2,"Papineau, Ill.|CEI_PAPINEAU_IL",0,E,10.21a,,,,,,,,,,,,,f5.37a,,
+67.7,"Martinton, Ill.|CEI_MARTINTON_IL",0,E,10.26a,,,,,,,,,,,,,f5.30a,,
+71.5,"Pittwood, Ill.|CEI_PITTWOOD_IL",0,E,10.31a,,,,,,,,,,,,,f5.23a,,
+77.5,"Watseka, Ill.|CEI_WATSEKA_IL",1,E,10.41a,,4.31p,,10.24p,,,,11.57a,,6.23p,,2.50a,5.18a,,
+81.8,"Woodland, Ill.|CEI_WOODLAND_IL",0,E,10.55a,,,,,,,,,,,,,f5.03a,,
+88.1,"Milford, Ill.|CEI_MILFORD_IL",0,E,11.07a,,,8.00p,,,,,11.45a,,6.03p,,3.15a,f4.52a,,
+94.2,"Wellington, Ill.|CEI_WELLINGTON_IL",0,E,11.17a,,,,,,,,,,,,,f4.45a,,
+99.2,"Hoopeston, Ill.|CEI_HOOPESTON_IL",1,E,11.27a,,5.04p,8.13p,10.52p,,,,11.34a,,5.48p,,3.32a,4.39a,,
+105.2,"Rossville, Ill.|CEI_ROSSVILLE_IL",0,E,11.37a,,,,,,,,,,5.36p,,,,,
+111.2,"Alvin, Ill.|CEI_ALVIN_IL",0,E,11.46a,,,,,,,,,,f5.27p,,,,,
+114.3,"Bismarck, Ill.|CEI_BISMARCK_IL",0,E,11.52a,,,,,,,,,,,,,,,
+123.3,"Danville, Ill.|WAB_DANVILLE_IL",1,E,ar 12.07p / lv 12.40p,ar 11.08a / lv 11.13a,ar 5.30p / lv 5.37p,ar 8.38p / lv 8.43p,ar 11.17p / lv 11.24p,ar 2.34a / lv 2.41a,ar 3.23a / lv 3.33a,ar 5.55a / lv 6.11a,ar 11.08a / lv 11.12a,ar 11.22a / lv 11.27a,ar 5.03p / lv 5.12p,ar 9.43p / lv 9.46p,4.00a,4.05a,5.00a,11.20p
+131.0,"Gessie, Ind.|CEI_GESSIE_IN",0,E,f12.55p,,,,,,,,,,,,,,,
+134.3,"Perrysville, Ind.|CEI_PERRYSVILLE_IN",0,E,f12.59p,,,,,,,,,,,,,,,
+141.1,"Cayuga, Ind.|CEI_CAYUGA_IN",0,E,1.11p,,,,,,,,,,f4.40p,,,,f5.20a,10.56p
+146.0,"Newport, Ind.|CEI_NEWPORT_IN",0,E,1.18p,,,,,,,,,,,,,,,f10.42p
+153.3,"Montezuma, Ind.|CEI_MONTEZUMA_IN",0,E,1.26p,,,,,,,,,,,,,,,f10.31p
+154.6,"Hillsdale, Ind.|CEI_HILLSDALE_IN",0,E,1.29p,,,,,,,,,,,,,,,
+162.9,"Clinton, Ind.|CEI_CLINTON_IN",1,E,1.38p,,6.19p,9.21p,12.09a,,,4.58a,10.24a,,4.08p,,,,5.46a,10.18p
+177.5,"Terre Haute, Ind.|CEI_TERRE_HAUTE_IN",1,E,ar 1.57p / lv 2.30p,12.15p,ar 6.37p / lv 6.42p,9.43p,ar 12.27a / lv 12.41a,ar 3.46a / lv 3.58a,ar 1.42a / lv 2.04a,ar 4.26a / lv 4.36a,10.07a,10.17a,ar 3.45p / lv 3.50p,8.43p,,,ar 6.06a / lv 7.00a,ar 9.30p / lv 9.54p
+192.9,"Farmersburg, Ind.|CEI_FARMERSBURG_IN",0,E,,,,,,,,,,,,,,,7.19a,
+198.4,"Shelburn, Ind.|CEI_SHELBURN_IN",0,E,,,,,,,,,,,,,,,7.26a,
+203.7,"Sullivan, Ind.|CEI_SULLIVAN_IN",1,E,3.12p,,,10.08p,,,,3.45a,9.38a,,3.10p,,,,7.39a,8.56p
+213.3,"Carlisle, Ind.|CEI_CARLISLE_IN",0,E,f3.24p,,,,,,,,,,f3.01p,,,,7.57a,f8.21p
+220.0,"Oaktown, Ind.|CEI_OAKTOWN_IN",0,E,,,,,,,,,,,,,,,8.06a,f8.13p
+224.7,"Emison, Ind.|CEI_EMISON_IN",0,E,,,,,,,,,,,,,,,f8.13a,
+234.7,"Vincennes, Ind.|CEI_VINCENNES_IN",1,E,4.10p,1.08p,7.52p,10.38p,1.51a,5.07a,12.39a,3.13a,9.06a,8.49a,2.39p,7.44p,,,8.55a,7.57p
+246.4,"Decker, Ind.|CEI_DECKER_IN",0,E,,,,,,,,,,,,,,,9.13a,
+248.8,"Hazleton, Ind.|CEI_HAZLETON_IN",0,E,,,,,,,,,,,,,,,9.20a,
+255.5,"Patoka, Ind.|CEI_PATOKA_IN",0,E,,,,,,,,,,,,,,,9.29a,
+259.1,"Princeton, Ind.|CEI_PRINCETON_IN",1,E,4.54p,,8.30p,11.11p,,,12.00a,,8.34a,,2.07p,,,,10.01a,7.01p
+266.7,"Fort Branch, Ind.|CEI_FORT_BRANCH_IN",1,E,f5.02p,,,,,,,,,,1.54p,,,,10.15a,f6.43p
+269.8,"Haubstadt, Ind.|CEI_HAUBSTADT_IN",0,E,,,,,,,,,,,,,,,f10.21a,
+287.3,"Evansville, Ind.|LN_EVANSVILLE_IN",1,E,5.30p,2.23p,9.20p,11.50p,3.30a,6.45a,11.20p,2.00a,8.00a,7.35a,1.25p,6.42p,,,10.55a,6.15p

@@ -1,0 +1,411 @@
+{
+"_pt": {
+"Texarkana": [
+-94.04189,
+33.41829
+],
+"Longview": [
+-94.73079,
+32.49325
+],
+"Marshall": [
+-94.3675,
+32.55194
+],
+"Dallas": [
+-96.80849,
+32.77604
+],
+"Fort Worth": [
+-97.3262,
+32.7462
+],
+"Sierra Blanca": [
+-105.33864,
+31.16778
+],
+"El Paso": [
+-106.49462,
+31.75801
+],
+"New Orleans": [
+-90.068131,
+29.93746
+],
+"Alexandria": [
+-92.444,
+31.308
+],
+"Shreveport": [
+-93.7575,
+32.513
+],
+"Shreveport Texas Avenue": [
+-93.7595,
+32.4931
+],
+"Tinsman": [
+-92.35118,
+33.62453
+],
+"Warren": [
+-92.068761,
+33.615234
+],
+"Huntingburg": [
+-86.952756,
+38.299175
+],
+"Corydon Junction": [
+-86.099416,
+38.30298
+],
+"Lufkin": [
+-94.73192,
+31.33509
+],
+"Keltys": [
+-94.756,
+31.365752
+],
+"Manitou": [
+-104.931051,
+38.856044
+],
+"Summit": [
+-105.042362,
+38.840773
+],
+"Chireno": [
+-94.352818,
+31.500506
+],
+"Ferdinand": [
+-86.865687,
+38.221342
+],
+"Corydon": [
+-86.128242,
+38.212503
+],
+"Banks": [
+-92.271083,
+33.57706
+],
+"Prosser": [
+-94.71507,
+31.366846
+],
+"Big Sandy": [
+-95.10988,
+32.581227
+],
+"Pecos": [
+-103.495848,
+31.428113
+],
+"Fabens": [
+-106.157466,
+31.502977
+],
+"Whitesboro": [
+-96.904535,
+33.651799
+],
+"Collinsville": [
+-96.912826,
+33.561748
+],
+"Tioga": [
+-96.9197,
+33.466913
+],
+"Pilot Point": [
+-96.962881,
+33.401794
+],
+"Aubrey": [
+-96.984227,
+33.303868
+],
+"Denton": [
+-97.12754,
+33.212907
+],
+"Roanoke": [
+-97.227764,
+33.004444
+],
+"Keller": [
+-97.25474,
+32.937764
+]
+},
+"_gid": {
+"Texarkana": "SSW_TEXARKANA_UNION_STATION_TX",
+"Longview": "MP_LONGVIEW_TX",
+"Dallas": "SP_DALLAS_UNION_STATION_TX",
+"Fort Worth": "RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX",
+"Sierra Blanca": "SP_SIERRA_BLANCA_TX",
+"El Paso": "SP_EL_PASO_UNION_STATION_TX",
+"Alexandria": "RI_ALEXANDRIA_LA",
+"Tinsman": "RI_TINSMAN_AR",
+"Huntingburg": "SOU_HUNTINGBURG_IN",
+"Corydon Junction": "SOU_CORYDON_JUNCTION_IN",
+"Lufkin": "SP_LUFKIN_TX",
+"Big Sandy": "SSW_BIG_SANDY_TX",
+"Pecos": "ATSF_PECOS_TX",
+"Fabens": "SP_FABENS_TX",
+"Whitesboro": "MKT_WHITESBORO_TX",
+"Collinsville": "MKT_COLLINSVILLE_TX",
+"Tioga": "MKT_TIOGA_TX",
+"Pilot Point": "MKT_PILOT_POINT_TX",
+"Aubrey": "MKT_AUBREY_TX",
+"Denton": "MKT_DENTON_TX",
+"Roanoke": "MKT_ROANOKE_TX",
+"Keller": "MKT_KELLER_TX"
+},
+"_names": {
+"Oxford (La.)": "Oxford",
+"Greenwood (La.)": "Greenwood"
+},
+"_st": {
+"Oxford (La.)": "LA",
+"Greenwood (La.)": "LA",
+"Texarkana": "TX",
+"Queen City": "TX",
+"Atlanta": "TX",
+"Jefferson": "TX",
+"Marshall": "TX",
+"Hallsville": "TX",
+"Longview": "TX",
+"Gladewater": "TX",
+"Big Sandy": "TX",
+"Hawkins": "TX",
+"Mineola": "TX",
+"Grand Saline": "TX",
+"Edgewood": "TX",
+"Wills Point": "TX",
+"Terrell": "TX",
+"Forney": "TX",
+"Mesquite": "TX",
+"Dallas": "TX",
+"Grand Prairie": "TX",
+"Arlington": "TX",
+"Fort Worth": "TX",
+"Weatherford": "TX",
+"Millsap": "TX",
+"Mingus": "TX",
+"Strawn": "TX",
+"Ranger": "TX",
+"Eastland": "TX",
+"Cisco": "TX",
+"Baird": "TX",
+"Clyde": "TX",
+"Abilene": "TX",
+"Merkel": "TX",
+"Trent": "TX",
+"Sweetwater": "TX",
+"Roscoe": "TX",
+"Loraine": "TX",
+"Colorado City": "TX",
+"Westbrook": "TX",
+"Coahoma": "TX",
+"Big Spring": "TX",
+"Stanton": "TX",
+"Midland": "TX",
+"Odessa": "TX",
+"Monahans": "TX",
+"Wickett": "TX",
+"Pyote": "TX",
+"Barstow": "TX",
+"Pecos": "TX",
+"Toyah": "TX",
+"Kent": "TX",
+"Van Horn": "TX",
+"Sierra Blanca": "TX",
+"Fabens": "TX",
+"Ysleta": "TX",
+"El Paso": "TX",
+"New Orleans": "LA",
+"Avondale": "LA",
+"Waggaman": "LA",
+"Luling": "LA",
+"Hahnville": "LA",
+"Killona": "LA",
+"Edgard": "LA",
+"Vacherie": "LA",
+"St. James": "LA",
+"Donaldsonville": "LA",
+"McCall": "LA",
+"White Castle": "LA",
+"Bayou Goula": "LA",
+"Plaquemine": "LA",
+"Addis": "LA",
+"Grosse Tete": "LA",
+"Rosedale": "LA",
+"Maringouin": "LA",
+"Livonia": "LA",
+"Fordoche": "LA",
+"Melville": "LA",
+"Palmetto": "LA",
+"Rosa": "LA",
+"Morrows": "LA",
+"Bunkie": "LA",
+"Cheneyville": "LA",
+"Lecompte": "LA",
+"Alexandria": "LA",
+"Boyce": "LA",
+"Chopin": "LA",
+"Derry": "LA",
+"Cypress": "LA",
+"Natchez": "LA",
+"Natchitoches": "LA",
+"Powhatan": "LA",
+"Lake End": "LA",
+"Hanna": "LA",
+"Gahagan": "LA",
+"Harmon": "LA",
+"Grand Bayou": "LA",
+"Caspiana": "LA",
+"Gayles": "LA",
+"Shreveport": "LA",
+"Rapides": "LA",
+"Rock": "LA",
+"Galbraith": "LA",
+"Weaver": "LA",
+"Provencal": "LA",
+"Robeline": "LA",
+"Marthaville": "LA",
+"Pleasant Hill": "LA",
+"Pelican": "LA",
+"South Mansfield": "LA",
+"Grand Cane": "LA",
+"Gloster": "LA",
+"Stonewall": "LA",
+"Keithville": "LA",
+"Waskom": "TX",
+"Jonesville": "TX",
+"Scottsville": "TX",
+"Hooks": "TX",
+"Red River": "TX",
+"New Boston": "TX",
+"De Kalb": "TX",
+"Avery": "TX",
+"Annona": "TX",
+"Clarksville": "TX",
+"Bagwells": "TX",
+"Detroit": "TX",
+"Blossom": "TX",
+"Paris": "TX",
+"Brookston": "TX",
+"Petty": "TX",
+"Honey Grove": "TX",
+"Windom": "TX",
+"Dodds": "TX",
+"Bonham": "TX",
+"Ector": "TX",
+"Savoy": "TX",
+"Bells": "TX",
+"Sherman": "TX",
+"Southmayde": "TX",
+"Whitesboro": "TX",
+"Collinsville": "TX",
+"Tioga": "TX",
+"Pilot Point": "TX",
+"Aubrey": "TX",
+"Denton": "TX",
+"Roanoke": "TX",
+"Keller": "TX",
+"Boyd": "AR",
+"Fouke": "AR",
+"Doddridge": "AR",
+"Ida": "LA",
+"Mira": "LA",
+"Hosston": "LA",
+"Gilliam": "LA",
+"Belcher": "LA",
+"Dixie": "LA",
+"Cash Point": "LA",
+"Shreveport Texas Avenue": "LA",
+"Keltys": "TX",
+"Prosser": "TX",
+"Lufkin": "TX",
+"Herty": "TX",
+"Dunagan": "TX",
+"Ewing": "TX",
+"Etoile": "TX",
+"Chireno": "TX",
+"Warren": "AR",
+"Banks": "AR",
+"Tinsman": "AR",
+"Manitou": "CO",
+"Minnehaha": "CO",
+"Half-Way House": "CO",
+"Mountain View": "CO",
+"Windy Point": "CO",
+"Summit": "CO",
+"Huntingburg": "IN",
+"Ferdinand": "IN",
+"Corydon Junction": "IN",
+"Corydon": "IN"
+},
+"states": {
+"t1": "TX",
+"t2": "LA TX",
+"t3": "TX",
+"t4": "LA TX",
+"t5": "TX AR LA",
+"t101": "TX",
+"t102": "TX",
+"t103": "AR",
+"t104": "CO",
+"t105": "IN",
+"t106": "IN"
+},
+"bases": {
+"t1": {
+"pt": {}
+},
+"t2": {
+"pt": {
+"Boyce": [
+-92.670052,
+31.387827
+]
+}
+},
+"t4": {
+"pt": {
+"Boyce": [
+-92.670052,
+31.387827
+]
+}
+},
+"t3": {
+"pt": {}
+},
+"t5": {
+"pt": {}
+},
+"t101": {
+"pt": {}
+},
+"t102": {
+"pt": {}
+},
+"t103": {
+"pt": {}
+},
+"t104": {
+"pt": {}
+},
+"t105": {
+"pt": {}
+},
+"t106": {
+"pt": {}
+}
+}
+}

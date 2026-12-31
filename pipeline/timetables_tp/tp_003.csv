@@ -1,0 +1,36 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/tp_lines.py (the notes are with the transcriptions, timetables_tp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=31 dir=down days="daily" kind=passenger
+#train col=c1 num=32 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Texarkana, Tex.|SSW_TEXARKANA_UNION_STATION_TX",1,E,4.00p,9.00p
+14.8,"Hooks, Tex.|TP_HOOKS_TX",1,E,4.21p,8.30p
+16.9,"Red River, Tex.|TP_RED_RIVER_TX",0,E,f4.26p,f8.19p
+22.1,"New Boston, Tex.|TP_NEW_BOSTON_TX",1,E,4.35p,8.11p
+34.2,"De Kalb, Tex.|TP_DE_KALB_TX",0,E,4.55p,7.54p
+44.5,"Avery, Tex.|TP_AVERY_TX",0,E,5.10p,7.38p
+52.5,"Annona, Tex.|TP_ANNONA_TX",0,E,5.20p,7.26p
+61.0,"Clarksville, Tex.|TP_CLARKSVILLE_TX",1,E,5.35p,7.15p
+68.1,"Bagwells, Tex.|TP_BAGWELLS_TX",0,E,f5.45p,f7.01p
+74.2,"Detroit, Tex.|TP_DETROIT_TX",0,E,6.00p,6.53p
+81.0,"Blossom, Tex.|TP_BLOSSOM_TX",0,E,6.09p,6.43p
+91.1,"Paris, Tex.|TP_PARIS_TX",1,E,6.30p,6.30p
+99.7,"Brookston, Tex.|TP_BROOKSTON_TX",0,E,6.48p,5.55p
+106.1,"Petty, Tex.|TP_PETTY_TX",0,E,f6.57p,f5.46p
+112.1,"Honey Grove, Tex.|TP_HONEY_GROVE_TX",0,E,7.10p,5.38p
+117.2,"Windom, Tex.|TP_WINDOM_TX",0,E,f7.18p,f5.26p
+121.8,"Dodds, Tex.|TP_DODDS_TX",0,E,f7.25p,f5.19p
+128.1,"Bonham, Tex.|TP_BONHAM_TX",1,E,7.45p,5.10p
+133.7,"Ector, Tex.|TP_ECTOR_TX",0,E,f7.53p,f4.50p
+139.2,"Savoy, Tex.|TP_SAVOY_TX",0,E,f8.01p,f4.42p
+141.8,"Bells, Tex.|TP_BELLS_TX",0,E,8.09p,4.37p
+154.6,"Sherman, Tex.|TP_SHERMAN_TX",1,E,8.45p,4.15p
+165.0,"Southmayde, Tex.|TP_SOUTHMAYDE_TX",0,E,f9.01p,f3.43p
+173.2,"Whitesboro, Tex.|MKT_WHITESBORO_TX",1,E,9.20p,3.30p
+179.5,"Collinsville, Tex.|MKT_COLLINSVILLE_TX",1,E,f9.28p,f3.10p
+186.1,"Tioga, Tex.|MKT_TIOGA_TX",1,E,f9.37p,f3.02p
+191.5,"Pilot Point, Tex.|MKT_PILOT_POINT_TX",1,E,f9.47p,2.55p
+198.4,"Aubrey, Tex.|MKT_AUBREY_TX",1,E,f9.56p,f2.45p
+209.1,"Denton, Tex.|MKT_DENTON_TX",1,E,10.15p,2.30p
+225.4,"Roanoke, Tex.|MKT_ROANOKE_TX",1,E,f10.41p,f2.00p
+230.3,"Keller, Tex.|MKT_KELLER_TX",1,E,f10.51p,f1.52p
+244.9,"Fort Worth, Tex.|RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX",1,E,11.20p,1.30p

@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/cei_lines.py (the notes are with the transcriptions, timetables_cei/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=303 dir=down days="Tue,Wed,Thu,Fri,Sat" kind=mixed
+#train col=c1 num=302 dir=up days="Tue,Wed,Thu,Fri,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Fort Branch, Ind.|CEI_FORT_BRANCH_IN",1,E,1.50p,12.35p
+7.4,"Owensville, Ind.|CEI_OWENSVILLE_IN",0,E,f2.25p,f12.17p
+13.3,"Cynthiana, Ind.|CEI_CYNTHIANA_IN",0,E,f2.37p,f12.05p
+17.7,"Poseyville, Ind.|CEI_POSEYVILLE_IN",0,E,f2.50p,f11.50a
+38.0,"Mt. Vernon, Ind.|CEI_MT_VERNON_IN",1,E,3.40p,11.00a
