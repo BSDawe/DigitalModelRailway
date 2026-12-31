@@ -63,6 +63,7 @@ Claude's proposal, not built:
 - **Through train** (the train itself goes on): one train on the map, one name, the whole run's ends. Evidence wanted: one printed column through, or the same name on both railways' pages, or the page says so.
 - **Through cars** (only a sleeper or coach goes on, in another railway's train): each train ends where it ends; the card says "Through cars to ... by the ... No. n"; the planner counts it as no change of train. Never changes the other train's name or ends.
 - **Connection** (heading or note only): two trains; the planner shows a change.
+- What decides, in order: the Guide's own through-train and sleeping-car lists (his rule, 21 Nov 2026; pages 168 - 176 wanted), the railway's equipment list, the train name, one column printed through. A heading alone never.
 - Every join in both directions or neither, unless the page shows a difference; the evidence kept beside each join in one table (now spread over NUM_JOINS, JOINT, CARS, NO_JOINS, SPLIT_OFF, PUT_ON in real_ends.py and handoffs.py).
 - To review: 269 joins between railways, 54 pairs: 125 with one number, 78 with one name, 66 with neither exactly (some only spell the name differently); eight trains that take in a second railway's train. Known uneven: T. & P. 7, 8, 11, 2 and 21 are shown to or from Los Angeles as whole trains though only cars go on over the S.P. (S.P. 1 and 2 stay New Orleans - Los Angeles); trains that only give off or take on cars elsewhere keep their own ends (V580).
 
