@@ -1,0 +1,29 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/cgw_lines.py (the notes are with the transcriptions, timetables_cgw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=25 dir=down days="daily" kind=passenger
+#train col=c1 num=24 dir=up days="daily" kind=passenger
+#train col=c2 num=41 dir=down days="daily" kind=passenger
+#train col=c3 num=42 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Oelwein, Iowa|CGW_OELWEIN_IA",1,E,1.01p,9.00p,,
+7.3,"Westgate, Iowa|CGW_WESTGATE_IA",0,E,1.16p,,,
+15.0,"Sumner, Iowa|CGW_SUMNER_IA",1,E,1.30p,8.38p,,
+24.9,"Fredericksburg, Iowa|CGW_FREDERICKSBURG_IA",0,E,1.48p,,,
+29.5,"Boyd, Iowa|CGW_BOYD_IA",0,E,f1.56p,,,
+33.6,"New Hampton, Iowa|CGW_NEW_HAMPTON_IA",1,E,2.10p,8.10p,,
+38.4,"Devon, Iowa|CGW_DEVON_IA",0,E,f2.20p,,,
+44.6,"Alta Vista, Iowa|CGW_ALTA_VISTA_IA",0,E,2.30p,,,
+48.0,"Elma, Iowa|CGW_ELMA_IA",0,E,2.38p,,,
+53.5,"Acme, Iowa|CGW_ACME_IA",0,E,f2.47p,,,
+58.4,"Riceville, Iowa|CGW_RICEVILLE_IA",0,E,2.55p,,,
+64.0,"McIntire, Iowa|CGW_MCINTIRE_IA",0,E,ar 3.05p / lv 3.10p,7.27p,5.50a,10.45p
+71.1,"Le Roy, Minn.|CGW_LE_ROY_MN",0,E,f3.24p,7.12p,6.10a,10.30p
+79.2,"Ostrander, Minn.|CGW_OSTRANDER_MN",0,E,f3.41p,,6.28a,10.12p
+84.8,"Spring Valley, Minn.|CGW_SPRING_VALLEY_MN",0,E,f3.53p,,6.43a,9.58p
+92.5,"Racine, Minn.|CGW_RACINE_MN",0,E,f4.08p,,7.01a,9.40p
+97.9,"Stewartville, Minn.|CGW_STEWARTVILLE_MN",1,E,f4.20p,,7.20a,9.27p
+105.2,"Simpson, Minn.|CGW_SIMPSON_MN",0,E,f4.35p,,7.38a,9.10p
+112.8,"Rochester, Minn.|CGW_ROCHESTER_MN",1,E,ar 5.00p / lv 5.20p,ar 5.30p / lv 5.50p,8.00a,8.50p
+132.8,"Dodge Center, Minn.|CGW_DODGE_CENTER_MN",1,E,5.55p,4.55p,,
+171.5,"Randolph, Minn.|CGW_RANDOLPH_MN",1,E,,3.53p,,
+204.3,"St. Paul, Minn.|CP_ST_PAUL",1,E,8.00p,3.00p,,
+214.9,"Minneapolis, Minn.|GN_MINNEAPOLIS",1,E,8.40p,2.20p,,

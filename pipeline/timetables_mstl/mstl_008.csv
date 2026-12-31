@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/mstl_lines.py (the notes are with the transcriptions, timetables_mstl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=372 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=371 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Newton, Iowa|MSTL_NEWTON_IA",1,E,11.15a,10.15a
+10.2,"Killduff, Iowa|MSTL_KILLDUFF_IA",0,E,11.50a,9.45a
+13.7,"Sully, Iowa|MSTL_SULLY_IA",0,E,12.10p,9.30a
+23.3,"Taintor, Iowa|MSTL_TAINTOR_IA",0,E,12.45p,9.00a
+30.2,"New Sharon, Iowa|MSTL_NEW_SHARON_IA",0,E,1.15p,8.40a
+42.3,"Oskaloosa, Iowa|MSTL_OSKALOOSA_IA",1,E,2.10p,8.10a

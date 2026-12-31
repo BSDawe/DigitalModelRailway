@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=2 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Camden, Tex.|SLR_CAMDEN_TX",1,E,11.40a,1.25p
+3.0,"Hanner, Tex.|SLR_HANNER_TX",0,E,f11.55a,f1.10p
+7.0,"Moscow, Tex.|SLR_MOSCOW_TX",1,E,12.10p,12.55p

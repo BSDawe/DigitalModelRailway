@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="Sun" kind=motor
+#train col=c1 num=2 dir=up days="Sun" kind=motor
+#train col=c2 num=10 dir=up days="ex Sun" kind=mixed
+#train col=c3 num=9 dir=down days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"De Queen, Ark.|MKT_DE_QUEEN_AR",1,E,1.30p,6.15p,7.30p,9.00a
+16.0,"Eagletown, Okla.|SLR_EAGLETOWN_OK",0,E,2.05p,5.30p,6.45p,9.50a
+26.0,"Broken Bow, Okla.|SLR_BROKEN_BOW_OK",1,E,2.45p,5.10p,6.05p,11.15a
+32.0,"Oak Hill, Okla.|SLR_OAK_HILL_OK",0,E,2.55p,4.55p,5.30p,11.30a
+36.0,"Golden, Mich.|SLR_GOLDEN_MI_2",0,E,3.05p,4.45p,5.15p,11.40a
+42.0,"Wright City, Okla.|SLR_WRIGHT_CITY_OK",0,E,3.25p,4.30p,5.00p,12.45p
+50.0,"Valliant, Okla.|SLR_VALLIANT_OK",1,E,3.45p,4.10p,4.15p,1.15p

@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=5 dir=down days="daily" kind=mixed
+#train col=c1 num=6 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Roscoe, Tex.|TP_ROSCOE_TX",1,E,10.25a,3.10p
+8.0,"Wastella, Tex.|SLR_WASTELLA_TX",0,E,f10.44a,f2.47p
+10.8,"Inadale, Tex.|SLR_INADALE_TX",0,E,f10.51a,f2.40p
+18.9,"Hermleigh, Tex.|SLR_HERMLEIGH_TX",0,E,11.11a,2.20p
+30.4,"Snyder, Tex.|SLR_SNYDER_TX",1,E,11.50a,1.45p

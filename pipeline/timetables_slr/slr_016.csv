@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 16 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t215s_1x num= dir=down days="ex Sun" kind=passenger
+#train col=t215n_2x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t215s_1x,t215n_2x
+0.0,"Trinity, Tex.|SLR_TRINITY_TX",1,E,11.01a,4.23p
+32.8,"Livingston, Tex.|SLR_LIVINGSTON_TX",1,E,1.26p,2.01p

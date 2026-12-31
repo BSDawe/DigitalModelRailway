@@ -1,0 +1,54 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/mstl_lines.py (the notes are with the transcriptions, timetables_mstl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=4 dir=down days="daily" kind=passenger
+#train col=c1 num=3 dir=up days="daily" kind=passenger
+#train col=c2 num=2 dir=down days="ex Sun" kind=passenger
+#train col=c3 num=1 dir=up days="ex Sun" kind=passenger
+#train col=c4 num=50 dir=down days="ex Sun" kind=mixed
+#train col=c5 num=51 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Minneapolis, Minn.|GN_MINNEAPOLIS",1,E,9.35p,7.55a,10.10a,7.25p,,
+8.0,"Hopkins, Minn.|MSTL_HOPKINS_MN",1,E,9.57p,f7.32a,10.28a,7.02p,,
+15.0,"Eden Prairie, Minn.|MSTL_EDEN_PRAIRIE_MN",1,E,f10.08p,,,,,
+23.0,"Chaska, Minn.|MSTL_CHASKA_MN",1,E,10.19p,f7.07a,10.50a,6.29p,,
+25.0,"Carver, Minn.|MSTL_CARVER_MN",1,E,10.27p,f7.02a,10.56a,6.24p,,
+27.0,"Merriam, Minn.|MSTL_MERRIAM_MN",0,E,f10.32p,,f11.01a,f6.20p,,
+32.0,"Jordan, Minn.|MSTL_JORDAN_MN",1,E,10.41p,f6.47a,11.12a,6.11p,,
+42.0,"New Prague, Minn.|MSTL_NEW_PRAGUE_MN",1,E,11.02p,6.28a,11.30a,5.54p,,
+50.0,"Montgomery, Minn.|MSTL_MONTGOMERY_MN",1,E,11.18p,6.15a,11.45a,5.42p,,
+54.0,"Doyle, Minn.|MSTL_DOYLE_MN",0,E,f11.25p,,f11.52a,f5.32p,,
+58.0,"Kilkenny, Minn.|MSTL_KILKENNY_MN",0,E,11.32p,f5.58a,12.00p,5.26p,,
+65.0,"Waterville, Minn.|MSTL_WATERVILLE_MN",0,E,11.45p,5.45a,12.12p,5.13p,,
+76.0,"Waseca, Minn.|MSTL_WASECA_MN",1,E,12.09a,5.26a,12.33p,4.54p,,
+83.0,"Otisco, Minn.|MSTL_OTISCO_MN",0,E,f12.20a,,12.44p,4.42p,,
+89.0,"New Richland, Minn.|MSTL_NEW_RICHLAND_MN",0,E,12.32a,f5.03a,12.54p,4.32p,,
+95.0,"Hartland, Minn.|MSTL_HARTLAND_MN",0,E,12.43a,f4.52a,1.05p,4.21p,,
+101.0,"Manchester, Minn.|MSTL_MANCHESTER_MN",1,E,f12.54a,,1.15p,4.11p,,
+107.0,"Albert Lea, Minn.|MSTL_ALBERT_LEA_MN",1,E,ar 1.10a / lv 1.20a,ar 4.20a / lv 4.30a,1.30p,4.00p,8.00a,4.15p
+115.0,"Twin Lakes, Minn.|MSTL_TWIN_LAKES_MN",0,E,1.35a,f3.57a,,,f8.20a,f3.50p
+120.0,"Emmons, Minn.|MSTL_EMMONS_MN",0,E,1.50a,3.45a,,,8.40a,3.30p
+127.0,"Lake Mills, Iowa|MSTL_LAKE_MILLS_IA",0,E,2.02a,3.31a,,,9.05a,3.10p
+136.0,"Leland, Iowa|MSTL_LELAND_IA",0,E,2.18a,3.13a,,,9.30a,2.45p
+141.0,"Forest City, Iowa|MSTL_FOREST_CITY_IA",1,E,2.30a,3.01a,,,9.50a,2.30p
+147.0,"Hawley, Iowa|MSTL_HAWLEY_IA",0,E,,,,,f10.05a,f2.10p
+156.0,"Britt, Iowa|MSTL_BRITT_IA",0,E,3.10a,2.30a,,,10.30a,1.45p
+167.0,"Corwith, Iowa|MSTL_CORWITH_IA",1,E,3.28a,1.58a,,,11.10a,1.15p
+175.0,"Lu Verne, Iowa|MSTL_LU_VERNE_IA",0,E,3.46a,1.41a,,,11.40a,12.25p
+181.0,"Livermore, Iowa|MSTL_LIVERMORE_IA",0,E,3.58a,1.30a,,,12.00p,12.00p
+192.0,"Humboldt, Iowa|MSTL_HUMBOLDT_IA",1,E,4.18a,1.04a,,,12.45p,10.55a
+201.0,"Badger, Iowa|MSTL_BADGER_IA",0,E,4.37a,12.47a,,,1.25p,10.10a
+210.0,"Fort Dodge, Iowa|MSTL_FORT_DODGE_IA",1,E,ar 5.05a / lv 5.25a,ar 12.00a / lv 12.25a,,,2.10p,9.30a
+215.0,"Tara, Iowa|MSTL_TARA_IA",1,E,5.40a,11.40p,,,,
+219.0,"Moorland, Iowa|MSTL_MOORLAND_IA",0,E,5.50a,f11.28p,,,,
+225.0,"Callender, Iowa|MSTL_CALLENDER_IA",0,E,6.02a,11.18p,,,,
+230.0,"Gowrie, Iowa|MSTL_GOWRIE_IA",0,E,6.15a,11.08p,,,,
+239.0,"Paton, Iowa|MSTL_PATON_IA",0,E,6.32a,10.52p,,,,
+243.0,"Dana, Iowa|MSTL_DANA_IA",0,E,6.40a,10.44p,,,,
+249.0,"Grand Junction, Iowa|MSTL_GRAND_JUNCTION_IA",0,E,6.52a,10.35p,,,,
+256.0,"Rippey, Iowa|MSTL_RIPPEY_IA",0,E,7.05a,10.23p,,,,
+261.0,"Angus, Iowa|MSTL_ANGUS_IA",0,E,f7.13a,10.14p,,,,
+265.0,"Perry, Iowa|MSTL_PERRY_IA",1,E,7.25a,10.05p,,,,
+272.0,"Minburn, Iowa|MSTL_MINBURN_IA",0,E,7.40a,9.54p,,,,
+278.0,"Dallas Center, Iowa|MSTL_DALLAS_CENTER_IA",0,E,7.55a,9.44p,,,,
+284.0,"Waukee, Iowa|MSTL_WAUKEE_IA",1,E,8.10a,9.32p,,,,
+294.0,"West Des Moines, Iowa|MSTL_WEST_DES_MOINES_IA",1,E,8.30a,9.15p,,,,
+299.0,"Des Moines, Iowa|MILW_DES_MOINES_IA",1,E,8.55a,9.00p,,,,

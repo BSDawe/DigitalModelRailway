@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t202e_1x num= dir=down days="ex Sun" kind=passenger
+#train col=t202w_2x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t202e_1x,t202w_2x
+0.0,"Valier, Mont.|SLR_VALIER_MT",1,E,8.55a,1.30p
+17.1,"Conrad, Mont.|GN_CONRAD_MT",1,E,10.15a,12.15p

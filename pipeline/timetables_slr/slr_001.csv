@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=2 dir=up days="ex Sun" kind=mixed
+#train col=c2 num=3 dir=down days="ex Sun" kind=motor
+#train col=c3 num=4 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Wells, Mich.|SLR_WELLS_MI",1,E,6.00p,2.00a,9.35a,4.00p
+4.0,"Escanaba, Mich.|SLR_ESCANABA_MI",1,E,6.30p,1.40a,10.00a,3.35p
+9.5,"Flatrock Switch, Mich.|SLR_FLATROCK_SWITCH_MI",0,E,f6.45p,f1.20a,f10.10a,f3.25p
+10.0,"Groos, Mich.|SLR_GROOS_MI",0,E,f6.55p,f1.10a,f10.11a,f3.24p
+13.5,"Lambert, Mich.|SLR_LAMBERT_MI",0,E,f7.03p,f1.01a,f10.17a,f3.18p
+17.5,"Chandler, Mich.|SLR_CHANDLER_MI",0,E,f7.11p,f12.53a,f10.26a,f3.09p
+20.0,"Salva, Mich.|SLR_SALVA_MI",0,E,f7.16p,f12.48a,f10.30a,f3.03p
+21.5,"Cornell, Mich.|SLR_CORNELL_MI",0,E,f7.19p,f12.45a,10.33a,3.02p
+26.0,"Woodlawn, Mich.|SLR_WOODLAWN_MI",0,E,f7.26p,f12.36a,f10.43a,f2.52p
+29.0,"Hendricks Tank, Mich.|SLR_HENDRICKS_TANK_MI",0,E,f7.40p,f12.30a,f10.52a,f2.43p
+30.0,"Hendricks, Mich.|SLR_HENDRICKS_MI",0,E,f7.45p,f12.28a,f10.55a,f2.40p
+34.0,"Watson, Mich.|SLR_WATSON_MI",0,E,f8.00p,f12.20a,f11.05a,f2.30p
+37.5,"Mashek, Mich.|SLR_MASHEK_MI",0,E,f8.10p,f12.13a,f11.12a,f2.23p
+38.5,"Arnold, Mich.|SLR_ARNOLD_MI",0,E,,,11.17a,2.17p
+41.5,"Reade, Mich.|SLR_READE_MI",0,E,f8.20p,f12.03a,f11.23a,f2.12p
+44.0,"Northland, Mich.|SLR_NORTHLAND_MI",0,E,f8.25p,f11.58p,11.29a,2.06p
+46.5,"Alfred, Mich.|SLR_ALFRED_MI",0,E,f8.30p,f11.53p,f11.34a,f2.01p
+49.5,"Savards, Mich.|SLR_SAVARDS_MI",0,E,f8.40p,f11.47p,f11.41a,f1.54p
+54.5,"Ralph, Mich.|SLR_RALPH_MI",0,E,f8.55p,f11.37p,11.50a,1.45p
+60.5,"Turner, Mich.|SLR_TURNER_MI",0,E,f9.07p,f11.25p,,
+67.0,"Golden, Mich.|SLR_GOLDEN_MI",0,E,f9.22p,f11.10p,,
+71.5,"Channing, Mich.|SLR_CHANNING_MI",1,E,9.35p,11.00p,,

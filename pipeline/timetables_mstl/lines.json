@@ -1,0 +1,461 @@
+{
+"_pt": {
+"Chicago": [
+-87.63416,
+41.87401
+],
+"Forest Park": [
+-87.80257,
+41.87296
+],
+"Sycamore": [
+-88.689,
+41.993
+],
+"Galena Junction": [
+-90.441,
+42.372
+],
+"Dubuque": [
+-90.657,
+42.501
+],
+"Oelwein": [
+-91.915,
+42.675
+],
+"St. Paul": [
+-93.08499,
+44.94703
+],
+"Minneapolis": [
+-93.26798,
+44.98601
+],
+"Hayfield": [
+-92.85,
+43.891
+],
+"Des Moines": [
+-93.62288,
+41.58378
+],
+"t305|Des Moines": [
+-93.6221,
+41.5824
+],
+"St. Joseph": [
+-94.8521,
+39.7588
+],
+"Leavenworth": [
+-94.90879,
+39.31869
+],
+"Kansas City": [
+-94.58572,
+39.08571
+],
+"Omaha": [
+-95.9297,
+41.2506
+],
+"Council Bluffs": [
+-95.86,
+41.253
+],
+"Rochester": [
+-92.462,
+44.025
+],
+"Red Wing": [
+-92.537,
+44.565
+],
+"Oskaloosa": [
+-92.6508,
+41.2948
+],
+"Keithsburg": [
+-90.948,
+41.107
+],
+"Peoria": [
+-89.621,
+40.669
+],
+"Albert Lea": [
+-93.37,
+43.639
+],
+"Albia": [
+-92.80765,
+41.03278
+],
+"Marshalltown": [
+-92.906,
+42.043
+],
+"Watertown": [
+-97.113,
+44.903
+],
+"Tara": [
+-94.295,
+42.5
+],
+"t304|Fort Dodge": [
+-94.1925,
+42.4999
+],
+"t305|Fort Dodge": [
+-94.1925,
+42.4999
+],
+"Newton": [
+-93.045,
+41.702
+],
+"Story City": [
+-93.601,
+42.184
+],
+"Leola": [
+-98.9506,
+45.7242
+],
+"Conde": [
+-98.1007,
+45.16
+]
+},
+"_gid": {
+"Chicago": "CP_CHICAGO_GRAND_CENTRAL_ILL",
+"Forest Park": "CP_FOREST_PARK_ILL",
+"St. Paul": "CP_ST_PAUL",
+"Minneapolis": "GN_MINNEAPOLIS",
+"Des Moines": "MILW_DES_MOINES_IA",
+"St. Joseph": "ATSF_ST_JOSEPH_MO",
+"Kansas City": "MILW_KANSAS_CITY_MO",
+"Omaha": "CBQ_OMAHA_BURLINGTON_STATION_NE",
+"Albia": "WAB_ALBIA_IA"
+},
+"_names": {},
+"_st": {
+"Oskaloosa": "IA",
+"Wright": "IA",
+"Fremont": "IA",
+"Hedrick": "IA",
+"Martinsburg": "IA",
+"Pekin": "IA",
+"Linby": "IA",
+"Packwood": "IA",
+"Woolson": "IA",
+"Brighton": "IA",
+"Wayland": "IA",
+"Olds": "IA",
+"Winfield": "IA",
+"Marsh": "IA",
+"Morning Sun": "IA",
+"Newport": "IA",
+"Oakville": "IA",
+"Keithsburg": "IL",
+"Seaton": "IL",
+"Little York": "IL",
+"Eleanor": "IL",
+"Monmouth": "IL",
+"Nemo": "IL",
+"Berwick": "IL",
+"Abingdon": "IL",
+"Hermon": "IL",
+"London Mills": "IL",
+"Rapatee": "IL",
+"Middle Grove": "IL",
+"Farmington": "IL",
+"Cramers": "IL",
+"Trivoli": "IL",
+"Hanna": "IL",
+"Maxwell": "IL",
+"Peoria": "IL",
+"Albert Lea": "MN",
+"Glenville": "MN",
+"Gordon": "MN",
+"Northwood": "IA",
+"Kensett": "IA",
+"Manly": "IA",
+"Mason City": "IA",
+"Mason City Junction": "IA",
+"Rockwell": "IA",
+"Sheffield": "IA",
+"Chapin": "IA",
+"Hampton": "IA",
+"Geneva": "IA",
+"Faulkner": "IA",
+"Ackley": "IA",
+"Abbott Crossing": "IA",
+"Abbott": "IA",
+"Steamboat Rock": "IA",
+"Eldora": "IA",
+"Gifford": "IA",
+"Union": "IA",
+"Liscomb": "IA",
+"Albion": "IA",
+"Marshalltown": "IA",
+"Dillon": "IA",
+"Pickering": "IA",
+"Gilman": "IA",
+"Newburg": "IA",
+"Grinnell": "IA",
+"Searsboro": "IA",
+"New Sharon": "IA",
+"Eddyville": "IA",
+"Albia": "IA",
+"Minneapolis": "MN",
+"Hopkins": "MN",
+"Deephaven": "MN",
+"Excelsior": "MN",
+"Zumbra Heights": "MN",
+"Victoria": "MN",
+"Waconia": "MN",
+"Young America": "MN",
+"Norwood": "MN",
+"Hamburg": "MN",
+"Green Isle": "MN",
+"Arlington": "MN",
+"Gaylord": "MN",
+"Winthrop": "MN",
+"Gibbon": "MN",
+"Fairfax": "MN",
+"Franklin": "MN",
+"Morton": "MN",
+"Redwood": "MN",
+"Delhi": "MN",
+"Belview": "MN",
+"Echo": "MN",
+"Wood Lake": "MN",
+"Hanley Falls": "MN",
+"Hazel Run": "MN",
+"Clarkfield": "MN",
+"Boyd": "MN",
+"Dawson": "MN",
+"Madison": "MN",
+"Haydenville": "MN",
+"Marietta": "MN",
+"Revillo": "SD",
+"Strandburg": "SD",
+"Troy": "SD",
+"Waverly": "SD",
+"Watertown": "SD",
+"Eden Prairie": "MN",
+"Chaska": "MN",
+"Carver": "MN",
+"Merriam": "MN",
+"Jordan": "MN",
+"New Prague": "MN",
+"Montgomery": "MN",
+"Doyle": "MN",
+"Kilkenny": "MN",
+"Waterville": "MN",
+"Waseca": "MN",
+"Otisco": "MN",
+"New Richland": "MN",
+"Hartland": "MN",
+"Manchester": "MN",
+"Twin Lakes": "MN",
+"Emmons": "MN",
+"Lake Mills": "IA",
+"Leland": "IA",
+"Forest City": "IA",
+"Hawley": "IA",
+"Britt": "IA",
+"Corwith": "IA",
+"Lu Verne": "IA",
+"Livermore": "IA",
+"Humboldt": "IA",
+"Badger": "IA",
+"Fort Dodge": "IA",
+"Tara": "IA",
+"Moorland": "IA",
+"Callender": "IA",
+"Gowrie": "IA",
+"Paton": "IA",
+"Dana": "IA",
+"Grand Junction": "IA",
+"Rippey": "IA",
+"Angus": "IA",
+"Perry": "IA",
+"Minburn": "IA",
+"Dallas Center": "IA",
+"Waukee": "IA",
+"West Des Moines": "IA",
+"Des Moines": "IA",
+"Estherville": "IA",
+"Terril": "IA",
+"Langdon": "IA",
+"Spencer": "IA",
+"Ruthven": "IA",
+"Ayrshire": "IA",
+"Curlew": "IA",
+"Mallard": "IA",
+"Plover": "IA",
+"Rolfe": "IA",
+"Gilmore City": "IA",
+"Pioneer": "IA",
+"Clare": "IA",
+"Latimer": "IA",
+"Alexander": "IA",
+"Belmond": "IA",
+"Kanawha": "IA",
+"Story City": "IA",
+"Roland": "IA",
+"McCallsburg": "IA",
+"Zearing": "IA",
+"St. Anthony": "IA",
+"Clemons Grove": "IA",
+"Minerva": "IA",
+"Newton": "IA",
+"Killduff": "IA",
+"Sully": "IA",
+"Lynnville": "IA",
+"Taintor": "IA",
+"Florence": "SD",
+"Wallace": "SD",
+"Bradley": "SD",
+"Crocker": "SD",
+"Crandall": "SD",
+"Conde": "SD",
+"Randolph": "SD",
+"Stratford": "SD",
+"Nahon": "SD",
+"Aberdeen": "SD",
+"Richmond": "SD",
+"Wetonka": "SD",
+"Leola": "SD"
+},
+"t301": {
+"tables": [
+"t301e",
+"t301w"
+],
+"states": "IA IL",
+"pt": {}
+},
+"t302": {
+"tables": [
+"t302s",
+"t302n"
+],
+"states": "MN IA",
+"pt": {
+"Hampton": [
+-93.215423,
+42.748768
+],
+"New Sharon": [
+-92.651674,
+41.470142
+]
+}
+},
+"t303": {
+"tables": [
+"t303w",
+"t303e"
+],
+"states": "MN SD",
+"pt": {
+"Hopkins": [
+-93.402145,
+44.922662
+]
+}
+},
+"t304": {
+"tables": [
+"t304s",
+"t304n"
+],
+"states": "IA",
+"pt": {
+"Estherville": [
+-94.829731,
+43.402303
+],
+"Fort Dodge": [
+-94.1925,
+42.4999
+]
+}
+},
+"t305": {
+"tables": [
+"t305s",
+"t305n"
+],
+"states": "MN IA",
+"pt": {
+"Hopkins": [
+-93.402145,
+44.922662
+],
+"Corwith": [
+-93.9638,
+42.9869
+],
+"Fort Dodge": [
+-94.1925,
+42.4999
+]
+}
+},
+"t307": {
+"tables": [
+"t307w",
+"t307e"
+],
+"states": "IA",
+"pt": {
+"Hampton": [
+-93.215423,
+42.748768
+],
+"Belmond": [
+-93.605582,
+42.842419
+],
+"Corwith": [
+-93.9638,
+42.9869
+]
+}
+},
+"t308": {
+"tables": [
+"t308e",
+"t308w"
+],
+"states": "IA",
+"pt": {}
+},
+"t309": {
+"tables": [
+"t309e",
+"t309w"
+],
+"states": "IA",
+"pt": {
+"New Sharon": [
+-92.651674,
+41.470142
+]
+}
+},
+"t310": {
+"tables": [
+"t310w",
+"t310e"
+],
+"states": "SD",
+"pt": {}
+}
+}

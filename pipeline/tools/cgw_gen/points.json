@@ -1,0 +1,498 @@
+{
+"_pt": {
+"Chicago": [
+-87.63416,
+41.87401
+],
+"Forest Park": [
+-87.80257,
+41.87296
+],
+"Sycamore": [
+-88.689,
+41.993
+],
+"Galena Junction": [
+-90.441,
+42.372
+],
+"Dubuque": [
+-90.657,
+42.501
+],
+"Oelwein": [
+-91.915,
+42.675
+],
+"St. Paul": [
+-93.08499,
+44.94703
+],
+"Minneapolis": [
+-93.26798,
+44.98601
+],
+"Hayfield": [
+-92.85,
+43.891
+],
+"Des Moines": [
+-93.62288,
+41.58378
+],
+"t305|Des Moines": [
+-93.6221,
+41.5824
+],
+"St. Joseph": [
+-94.8521,
+39.7588
+],
+"Leavenworth": [
+-94.90879,
+39.31869
+],
+"Kansas City": [
+-94.58572,
+39.08571
+],
+"Omaha": [
+-95.9297,
+41.2506
+],
+"Council Bluffs": [
+-95.86,
+41.253
+],
+"Rochester": [
+-92.462,
+44.025
+],
+"Red Wing": [
+-92.537,
+44.565
+],
+"Oskaloosa": [
+-92.6508,
+41.2948
+],
+"Keithsburg": [
+-90.948,
+41.107
+],
+"Peoria": [
+-89.621,
+40.669
+],
+"Albert Lea": [
+-93.37,
+43.639
+],
+"Albia": [
+-92.80765,
+41.03278
+],
+"Marshalltown": [
+-92.906,
+42.043
+],
+"Watertown": [
+-97.113,
+44.903
+],
+"Tara": [
+-94.295,
+42.5
+],
+"t304|Fort Dodge": [
+-94.1925,
+42.4999
+],
+"t305|Fort Dodge": [
+-94.1925,
+42.4999
+],
+"Newton": [
+-93.045,
+41.702
+],
+"Story City": [
+-93.601,
+42.184
+],
+"Leola": [
+-98.9506,
+45.7242
+],
+"Conde": [
+-98.1007,
+45.16
+]
+},
+"_gid": {
+"Chicago": "CP_CHICAGO_GRAND_CENTRAL_ILL",
+"Forest Park": "CP_FOREST_PARK_ILL",
+"St. Paul": "CP_ST_PAUL",
+"Minneapolis": "GN_MINNEAPOLIS",
+"Des Moines": "MILW_DES_MOINES_IA",
+"St. Joseph": "ATSF_ST_JOSEPH_MO",
+"Kansas City": "MILW_KANSAS_CITY_MO",
+"Omaha": "CBQ_OMAHA_BURLINGTON_STATION_NE",
+"Albia": "WAB_ALBIA_IA"
+},
+"_names": {
+"Hampton (Minn.)": "Hampton",
+"Kansas City (Kan.)": "Kansas City"
+},
+"_st": {
+"Hampton (Minn.)": "MN",
+"Kansas City (Kan.)": "KS",
+"Chicago": "IL",
+"Forest Park": "IL",
+"Maywood": "IL",
+"Bellwood": "IL",
+"Elmhurst": "IL",
+"Villa Park": "IL",
+"Lombard": "IL",
+"Ingalton": "IL",
+"St. Charles": "IL",
+"Wasco": "IL",
+"Lily Lake": "IL",
+"Virgil": "IL",
+"Richardson": "IL",
+"Sycamore": "IL",
+"Wilkinson": "IL",
+"Clare": "IL",
+"Esmond": "IL",
+"Lindenwood": "IL",
+"Holcomb": "IL",
+"Stillman Valley": "IL",
+"Byron": "IL",
+"Myrtle": "IL",
+"Egan": "IL",
+"German Valley": "IL",
+"South Freeport": "IL",
+"Bolton": "IL",
+"Pearl City": "IL",
+"Kent": "IL",
+"Stockton": "IL",
+"Woodbine": "IL",
+"Elizabeth": "IL",
+"North Hanover": "IL",
+"Galena Junction": "IL",
+"Dubuque": "IA",
+"Durango": "IA",
+"Kidder": "IA",
+"Farley": "IA",
+"Dyersville": "IA",
+"Petersburg": "IA",
+"Almoral": "IA",
+"Oneida": "IA",
+"Thorpe": "IA",
+"Dundee": "IA",
+"Lamont": "IA",
+"Aurora": "IA",
+"Stanley": "IA",
+"Oelwein": "IA",
+"Westgate": "IA",
+"Sumner": "IA",
+"Fredericksburg": "IA",
+"Boyd": "IA",
+"New Hampton": "IA",
+"Devon": "IA",
+"Alta Vista": "IA",
+"Elma": "IA",
+"Acme": "IA",
+"Riceville": "IA",
+"McIntire": "IA",
+"Bailey": "IA",
+"Taopi": "MN",
+"Elkton": "MN",
+"Renova": "MN",
+"Sargeant": "MN",
+"Hayfield": "MN",
+"Dodge Center": "MN",
+"Eden": "MN",
+"West Concord": "MN",
+"Skyburg": "MN",
+"Kenyon": "MN",
+"Nerstrand": "MN",
+"Dennison": "MN",
+"Stanton": "MN",
+"Randolph": "MN",
+"Rosemount": "MN",
+"Rich Valley": "MN",
+"South St. Paul": "MN",
+"St. Paul": "MN",
+"Minneapolis": "MN",
+"Fairbank": "IA",
+"Dunkerton": "IA",
+"Dewar": "IA",
+"Waterloo": "IA",
+"Cedar Falls Junction": "IA",
+"Hudson": "IA",
+"Hicks": "IA",
+"Reinbeck": "IA",
+"Lincoln": "IA",
+"Gladbrook": "IA",
+"Green Mountain": "IA",
+"Marshalltown": "IA",
+"Luray": "IA",
+"Melbourne": "IA",
+"Baxter": "IA",
+"Ira": "IA",
+"Mingo": "IA",
+"Valeria": "IA",
+"Bondurant": "IA",
+"Berwick": "IA",
+"Norwood": "IA",
+"Des Moines": "IA",
+"Orillia": "IA",
+"Cumming": "IA",
+"Lida": "IA",
+"Churchville": "IA",
+"Martensdale": "IA",
+"Conger": "IA",
+"Hanley": "IA",
+"Peru": "IA",
+"Barney": "IA",
+"Lorimor": "IA",
+"Monette": "IA",
+"Talmage": "IA",
+"Arispe": "IA",
+"Shannon City": "IA",
+"Diagonal": "IA",
+"Benton": "IA",
+"Maloy": "IA",
+"Blockton": "IA",
+"Athelstan": "IA",
+"Sheridan": "MO",
+"Parnell": "MO",
+"Ravenwood": "MO",
+"Conception": "MO",
+"Guilford": "MO",
+"Cawood": "MO",
+"Rea": "MO",
+"Wyeth": "MO",
+"Savannah": "MO",
+"Dean": "MO",
+"St. Joseph": "MO",
+"Bee Creek": "MO",
+"Willow Brook": "MO",
+"Faucett": "MO",
+"Dearborn": "MO",
+"New Market": "MO",
+"Woodruff": "MO",
+"West Platte": "MO",
+"Leavenworth": "KS",
+"Kansas City": "MO",
+"Waltham": "MN",
+"Mayville": "MN",
+"Austin": "MN",
+"Lyle": "MN",
+"Meltonville": "IA",
+"Bolan": "IA",
+"Manly": "IA",
+"Freeman": "IA",
+"Mason City": "IA",
+"Clear Lake Junction": "IA",
+"Burchinal": "IA",
+"Swaledale": "IA",
+"Thornton": "IA",
+"Meservey": "IA",
+"Palsville": "IA",
+"Belmond": "IA",
+"Cornelia": "IA",
+"Clarion": "IA",
+"Eagle Grove": "IA",
+"Vincent": "IA",
+"Industry": "IA",
+"Fort Dodge": "IA",
+"Moorland": "IA",
+"Somers": "IA",
+"Rinard": "IA",
+"Lohrville": "IA",
+"Wightman": "IA",
+"Lanesboro": "IA",
+"Lidderdale": "IA",
+"Carroll": "IA",
+"Halbur": "IA",
+"Manning": "IA",
+"Botna": "IA",
+"Irwin": "IA",
+"Kirkman": "IA",
+"Harlan": "IA",
+"Tennant": "IA",
+"Magill": "IA",
+"Minden": "IA",
+"Bentley": "IA",
+"McClelland": "IA",
+"Gilliat": "IA",
+"Council Bluffs": "IA",
+"Omaha": "NE",
+"Oran": "IA",
+"Readlyn": "IA",
+"Denver Junction": "IA",
+"Waverly": "IA",
+"Shell Rock": "IA",
+"Clarksville": "IA",
+"Allison": "IA",
+"Bristow": "IA",
+"Dumont": "IA",
+"Hansell": "IA",
+"Hampton": "IA",
+"Coulter": "IA",
+"Rowan": "IA",
+"Solberg": "IA",
+"Le Roy": "MN",
+"Ostrander": "MN",
+"Spring Valley": "MN",
+"Racine": "MN",
+"Stewartville": "MN",
+"Simpson": "MN",
+"Rochester": "MN",
+"Cannon Falls": "MN",
+"Welch": "MN",
+"Red Wing": "MN",
+"Trout Brook": "MN",
+"Claybank": "MN",
+"Goodhue": "MN",
+"Zumbrota": "MN",
+"Pine Island": "MN",
+"Douglas": "MN"
+},
+"states": {
+"t1": "IL IA MN",
+"t2": "IA MO KS",
+"t3": "MN IA NE",
+"t6": "IA",
+"t8": "IA MN",
+"t9": "MN",
+"t301": "IA IL",
+"t302": "MN IA",
+"t303": "MN SD",
+"t304": "IA",
+"t305": "MN IA",
+"t307": "IA",
+"t308": "IA",
+"t309": "IA",
+"t310": "SD"
+},
+"bases": {
+"t1": {
+"pt": {
+"Sumner": [
+-92.091586,
+42.848029
+],
+"Fredericksburg": [
+-92.203897,
+42.965362
+],
+"New Hampton": [
+-92.311815,
+43.059033
+],
+"Elma": [
+-92.437204,
+43.24684
+],
+"Riceville": [
+-92.552524,
+43.364225
+],
+"McIntire": [
+-92.591942,
+43.439421
+],
+"Dodge Center": [
+-92.848395,
+44.027766
+],
+"Randolph": [
+-93.016823,
+44.524591
+]
+}
+},
+"t2": {
+"pt": {}
+},
+"t3": {
+"pt": {
+"Mason City": [
+-93.217,
+43.135
+],
+"Belmond": [
+-93.619677,
+42.847613
+],
+"Clarion": [
+-93.737226,
+42.732482
+],
+"Fort Dodge": [
+-94.177,
+42.494
+]
+}
+},
+"t6": {
+"pt": {
+"Hampton": [
+-93.21547,
+42.74878
+],
+"Clarion": [
+-93.737226,
+42.732482
+]
+}
+},
+"t8": {
+"pt": {
+"Sumner": [
+-92.091586,
+42.848029
+],
+"Fredericksburg": [
+-92.203897,
+42.965362
+],
+"New Hampton": [
+-92.311815,
+43.059033
+],
+"Elma": [
+-92.437204,
+43.24684
+],
+"Riceville": [
+-92.552524,
+43.364225
+],
+"McIntire": [
+-92.591942,
+43.439421
+],
+"Dodge Center": [
+-92.848395,
+44.027766
+],
+"Randolph": [
+-93.016823,
+44.524591
+]
+}
+},
+"t9": {
+"pt": {
+"Randolph": [
+-93.016823,
+44.524591
+]
+}
+}
+}
+}

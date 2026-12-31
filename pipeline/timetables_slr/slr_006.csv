@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=2 dir=down days="daily" kind=passenger
+#train col=c1 num=1 dir=up days="Sun" kind=passenger
+#train col=c2 num=1 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Wesson, Ark.|SLR_WESSON_AR",1,E,7.45a,3.45p,6.45p
+3.2,"Edgar, Ark.|SLR_EDGAR_AR",0,E,7.55a,3.35p,6.35p
+4.7,"Newell, Ark.|SLR_NEWELL_AR",0,E,8.05a,3.25p,6.25p
+5.5,"Morgan, Ark.|SLR_MORGAN_AR",0,E,8.10a,3.20p,6.20p
+7.1,"Oil Hill, Ark.|SLR_OIL_HILL_AR",0,E,8.15a,3.15p,6.15p
+9.2,"Pearson, Ark.|SLR_PEARSON_AR",0,E,8.25a,3.05p,6.05p
+10.2,"El Dorado, Ark.|SLR_EL_DORADO_AR",1,E,8.30a,3.00p,6.00p

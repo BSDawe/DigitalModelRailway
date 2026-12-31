@@ -1,0 +1,73 @@
+# The Minneapolis & St. Louis, Official Guide, May 1948, pages 1012 and 1013 (tables of December 28, 1947). Central time. Its trains end at Minneapolis: the St. Paul times are other railways' trains, and the Wabash carries on at Albia with its own.
+# Freight service only: Table 6, Tracy - Des Moines; the Laurel branch (Table 12) has an irregular service. Nos. 50 and 51 are local freight trains that carry passengers
+= T301 Oskaloosa - Monmouth - Peoria
+!C
+0 Oskaloosa;8.0 Wright;13.2 Fremont;20.4 Hedrick;23.7 Martinsburg;28.7 Pekin;29.9 Linby;33.1 Packwood;38.6 Woolson;47.7 Brighton;57.7 Wayland;64.0 Olds;69.9 Winfield;74.7 Marsh;80.3 Morning Sun;84.1 Newport;91.9 Oakville;97.9 Keithsburg;105.1 Seaton;112.4 Little York;116.3 Eleanor;123.0 Monmouth;127.3 Nemo;132.5 Berwick;140.2 Abingdon;146.3 Hermon;151.2 London Mills;156.9 Rapatee;160.3 Middle Grove;165.4 Farmington;168.5 Cramers;171.5 Trivoli;176.5 Hanna;181.4 Maxwell;185.7 Peoria
+> t301e
+M10 S a: @Oskaloosa 8.00 8.15 8.30 8.55 9.05 f9.15 9.35 9.50 10.00 10.35 11.00 11.30 11.50 - 12.40 f12.48 1.10 1.30 1.50 2.30 f2.45 3.30/6.00 - 7.15 7.40 7.52 8.15 - 9.00 9.20 f9.30 9.36 9.45 - 10.45
+> t301w up
+M9 S a: @Oskaloosa 8.30 7.55 7.45 7.30 7.17 f7.07 7.05 6.55 6.40 6.20 5.50 5.20 4.45 - 4.15 f3.45 3.30 3.10 2.50 2.30 f2.12 1.00/2.00 - 11.50 11.30 10.55 10.45 - 10.10 9.40 9.30 9.20 9.10 - 8.35
+= T302 Albert Lea - Marshalltown - Albia
+!C
+0 Albert Lea;6.9 Glenville;11.6 Gordon;16.7 Northwood;23.0 Kensett;27.8 Manly;36.9 Mason City;37.9 Mason City Junction;48.7 Rockwell;55.2 Sheffield;59.3 Chapin;65.7 Hampton;72.4 Geneva;77.2 Faulkner;81.6 Ackley;86.1 Abbott Crossing;86.7 Abbott;93.5 Steamboat Rock;97.8 Eldora;103.3 Gifford;107.0 Union;112.0 Liscomb;117.5 Albion;124.7 Marshalltown;131.8 Dillon;134.3 Pickering;138.9 Gilman;143.4 Newburg;149.8 Grinnell;161.3 Searsboro;170.0 New Sharon;182.1 Oskaloosa;192.3 Eddyville;205.6 Albia
+> t302s
+8 D p: @Albert Lea 4.00 4.14 f4.20 4.28 4.37 4.45 5.05 - 5.27 5.37 5.42 5.55 6.07 6.15 6.30 - f6.39 6.50 7.00 7.10 7.20 7.30 7.40 8.00/8.10 f8.22 f8.25 8.32 8.40 8.55 9.12 9.27 9.50/10.00 10.20 10.55
+> t302n up
+7 D a: @Albert Lea 10.40 10.24 f10.10 10.02 9.53 9.45 9.20 - 8.50 - 8.30 8.18 8.03 7.55 7.45 - f7.34 7.22 7.15 7.00 6.53 6.43 6.33 6.10/6.20 f5.50 f5.47 5.40 5.33 5.20 5.00 4.48 4.25/4.30 4.05 3.45
+= T303 Minneapolis - Watertown
+!C
+12 Minneapolis;20 Hopkins;27 Deephaven;30 Excelsior;35 Zumbra Heights;36 Victoria;43 Waconia;51 Young America;52 Norwood;55 Hamburg;60 Green Isle;66 Arlington;74 Gaylord;81 Winthrop;89 Gibbon;99 Fairfax;107 Franklin;112 Morton;118 Redwood;125 Delhi;130 Belview;135 Echo;141 Wood Lake;146 Hanley Falls;152 Hazel Run;157 Clarkfield;164 Boyd;173 Dawson;182 Madison;187 Haydenville;193 Marietta;201 Revillo;211 Strandburg;217 Troy;224 Waverly;235 Watertown
+> t303w
+13 S p: @Minneapolis 9.45 10.06 f10.17 10.27 - 10.39 10.53 11.09 11.13 11.20 11.30 11.43 11.59 12.25 12.41 12.59 1.14 1.30 1.48 2.05 2.15 2.24 2.34 2.47 2.59 3.10 3.22 3.42 4.01 f4.10 4.23 4.38 5.08 5.25 5.42 6.15
+> t303e up
+14 S p: @Minneapolis 6.15 5.50 f5.36 5.31 - 5.17 5.05 4.50 4.46 4.36 4.27 4.12 3.58 3.45 3.23 3.08 2.55 2.40 2.19 2.05 1.51 1.39 1.26 1.14 1.01 12.50 12.38 12.20 12.02 f11.50 11.38 11.23 11.03 10.51 10.39 10.10
+= T304 Estherville - Fort Dodge
+!C
+0 Estherville;14 Terril;23 Langdon;29 Spencer;41 Ruthven;49 Ayrshire;55 Curlew;59 Mallard;64 Plover;71 Rolfe;78 Gilmore City;84 Pioneer;89 Clare;96 Tara;101 Fort Dodge
+> t304s
+18 S p: @Estherville 12.45 1.15 1.32 1.44 2.14 2.29 2.41 2.50 3.00 3.13 3.25 3.37 3.48 4.02 4.20
+> t304n up
+17 S a: @Estherville 11.00 10.24 10.08 9.55 9.20 9.00 8.47 8.36 8.24 8.10 7.55 7.42 7.30 7.15 7.00
+= T305 Minneapolis - Albert Lea - Fort Dodge - Des Moines
+!C
+12 Minneapolis;20 Hopkins;27 Eden Prairie;35 Chaska;37 Carver;39 Merriam;44 Jordan;54 New Prague;62 Montgomery;66 Doyle;70 Kilkenny;77 Waterville;88 Waseca;95 Otisco;101 New Richland;107 Hartland;113 Manchester;119 Albert Lea;127 Twin Lakes;132 Emmons;139 Lake Mills;148 Leland;153 Forest City;159 Hawley;168 Britt;179 Corwith;187 Lu Verne;193 Livermore;204 Humboldt;213 Badger;222 Fort Dodge;227 Tara;231 Moorland;237 Callender;242 Gowrie;251 Paton;255 Dana;261 Grand Junction;268 Rippey;273 Angus;277 Perry;284 Minburn;290 Dallas Center;296 Waukee;306 West Des Moines;311 Des Moines
+> t305s
+4 D p: @Minneapolis 8.35 8.57 f9.08 9.19 9.27 f9.32 9.41 10.02 10.18 f10.25 10.32 10.45 11.09 f11.20 11.32 11.43 f11.54 12.10/12.20 12.35 12.50 1.02 1.18 1.30 - 2.10 2.28 2.46 2.58 3.18 3.37 4.05/4.25 4.40 4.50 5.02 5.15 5.32 5.40 5.52 6.05 f6.13 6.25 6.40 6.55 7.10 7.30 7.55
+2 S a: @Minneapolis 9.10 9.28 - 9.50 9.56 f10.01 10.12 10.30 10.45 f10.52 11.00 11.12 11.33 11.44 11.54 12.05 12.15 12.30
+M50 S a: @Albert Lea 7.00 f7.20 7.40 8.05 8.30 8.50 f9.05 9.30 10.10 10.40 11.00 11.45 12.25 1.10
+> t305n up
+1 S p: @Minneapolis 6.25 6.02 - 5.29 5.24 f5.20 5.11 4.54 4.42 f4.32 4.26 4.13 3.54 3.42 3.32 3.21 3.11 3.00
+3 D p: @Minneapolis 6.55 f6.32 - f6.07 f6.02 - f5.47 5.28 5.15 - f4.58 4.45 4.26 - f4.03 f3.52 - 3.20/3.30 f2.57 2.45 2.31 2.13 2.01 - 1.30 12.58 12.41 12.30 12.04 11.47 11.00/11.25 10.40 f10.28 10.18 10.08 9.52 9.44 9.35 9.23 9.14 9.05 8.54 8.44 8.32 8.15 8.00
+M51 S a: @Albert Lea 3.15 f2.50 2.30 2.10 1.45 1.30 f1.10 12.45 12.15 11.25 11.00 9.55 9.10 8.30
+= T307 Hampton - Belmond - Corwith
+!C
+0 Hampton;8.5 Latimer;14.8 Alexander;22.2 Belmond;34.6 Kanawha;44.1 Corwith
+> t307w
+M391 A a: Hampton 8.30;Corwith 12.10
+M491 B a: Hampton 8.30;Belmond 10.20
+> t307e up
+M390 A p: Hampton 4.00;Corwith 12.45
+M490 B a: Hampton 12.45;Belmond 11.15
+= T308 Story City - Marshalltown
+!C
+0 Story City;5.3 Roland;11.0 McCallsburg;15.9 Zearing;21.5 St. Anthony;23.2 Clemons Grove;26.9 Minerva;38.3 Marshalltown
+> t308e
+M342 A a: @Story City 8.30 8.55 9.20 9.50 10.15 10.30 10.45 11.45
+> t308w up
+M341 A a: @Story City 8.00 7.30 7.00 6.30 6.05 5.50 5.35 5.00
+= T309 Newton - New Sharon - Oskaloosa
+!C
+0 Newton;10.2 Killduff;13.7 Sully;16.7 Lynnville;23.3 Taintor;30.2 New Sharon;42.3 Oskaloosa
+> t309e
+M372 A a: @Newton 10.15 10.50 11.10 - 11.45 12.15 1.10
+> t309w up
+M371 A a: @Newton 9.15 8.45 8.30 - 8.00 7.40 7.10
+= T310 Watertown - Aberdeen - Leola
+!C
+0 Watertown;15 Florence;23 Wallace;31 Bradley;39 Crocker;49 Crandall;56 Conde;64 Randolph;71 Stratford;78 Nahon;85 Aberdeen;93 Richmond;103 Wetonka;114 Leola
+> t310w
+M115 S a: @Watertown 6.45 7.25 7.50 8.10 8.30 8.55 9.30 9.50 10.10 f10.30 11.20
+M215 Fri p: @Aberdeen 1.15 f1.40 2.10 2.45
+> t310e up
+M116 S p: @Watertown 5.15 4.30 4.00 3.30 3.05 2.30 2.05 1.25 1.05 f12.45 12.30
+M216 Sat a: @Aberdeen 10.00 f9.35 9.05 8.30

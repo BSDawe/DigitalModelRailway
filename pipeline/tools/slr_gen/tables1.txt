@@ -1,0 +1,134 @@
+# Short lines, second lot (Official Guide, May 1948; Brendan's images, 30 Dec 2026). Flag stops without a time are left out
+# The Escanaba & Lake Superior (October 1947). It runs Wells - Escanaba and back out: the miles run on
+= T201 Wells - Escanaba - Channing
+!C
+0 Wells;4.0 Escanaba;9.5 Flatrock Switch;10.0 Groos;13.5 Lambert;17.5 Chandler;20.0 Salva;21.5 Cornell;26.0 Woodlawn;29.0 Hendricks Tank;30.0 Hendricks;34.0 Watson;37.5 Mashek;38.5 Arnold;41.5 Reade;44.0 Northland;46.5 Alfred;49.5 Savards;54.5 Ralph;60.5 Turner;67.0 Golden;71.5 Channing
+> t201w
+M1 S p: @Wells 5.00 5.30 f5.45 f5.55 f6.03 f6.11 f6.16 f6.19 f6.26 f6.40 f6.45 f7.00 f7.10 - f7.20 f7.25 f7.30 f7.40 f7.55 f8.07 f8.22 8.35
+3 S a motor: @Wells 8.35 9.00 f9.10 f9.11 f9.17 f9.26 f9.30 9.33 f9.43 f9.52 f9.55 f10.05 f10.12 10.17 f10.23 10.29 f10.34 f10.41 10.50
+> t201e up
+4 S p motor: @Wells 3.00 2.35 f2.25 f2.24 f2.18 f2.09 f2.03 2.02 f1.52 f1.43 f1.40 f1.30 f1.23 1.17 f1.12 1.06 f1.01 f12.54 12.45
+M2 S p: @Wells 1.00 12.40 f12.20 f12.10 f12.01 f11.53 f11.48 f11.45 f11.36 f11.30 f11.28 f11.20 f11.13 - f11.03 f10.58 f10.53 f10.47 f10.37 f10.25 f10.10 10.00
+# The Montana Western (March 1948), Mountain time; trains without numbers
+= T202 Valier - Conrad
+!M
+0 Valier;20.2 Conrad
+> t202e
+X1 S a: Valier 6.55;Conrad 8.15
+> t202w up
+X2 S a: Conrad 10.15;Valier 11.30
+# The Rock Island Southern (March 1948): freight trains that carry passengers in the caboose
+= T203 Rock Island - Gilchrist - Aledo
+!C
+0 Rock Island;5.5 Milan;9.1 Blackhawk;13.3 Taylor Ridge;17.5 Reynolds;20.4 Southern Junction;25.1 Matherville;29.0 Gilchrist;35.3 Aledo
+> t203s
+M700 S a: @Rock Island 7.00 7.20 7.30 7.50 8.10 8.20 8.35 8.55 9.20
+> t203n up
+M701 S a: @Rock Island 12.30 12.00 11.45 11.30 11.15 10.35 10.20 9.50/10.00 9.30
+= T204 Monmouth - Galesburg
+!C
+0 Monmouth;1.0 Brick City;4.8 Sullivan;5.8 Butler;7.8 Cameron;11.5 Cones;11.8 Gales;18.3 Galesburg
+> t204e
+M600 S a: @Monmouth 7.00 7.05 7.21 7.25 7.33 7.47 7.49 8.15
+> t204w up
+M601 S a: @Monmouth 10.15 10.10 9.54 9.50 9.42 9.28 9.26 9.00
+# The Wichita Falls & Southern (March 1948)
+= T205 Wichita Falls - Breckenridge - Dublin
+!C
+0 Wichita Falls;25.8 Archer City;43.7 Olney;55.9 New Castle;67.8 Graham;103.4 Breckenridge;131.5 Ranger;169.0 Dublin
+> t205s
+M41 A a: Wichita Falls 10.00;Archer City 12.00;Olney 2.00;New Castle 3.00;Graham 3.30;Breckenridge 6.30
+M43 B a: Breckenridge 10.30;Ranger 1.30;Dublin 4.30
+> t205n up
+M42 B a: Breckenridge 9.30;Graham 11.30;New Castle 12.30;Olney 2.30;Archer City 4.00;Wichita Falls 5.30
+M44 A a: Dublin 9.30;Ranger 12.01;Breckenridge 4.00
+# The Roscoe, Snyder & Pacific (March 1948)
+= T206 Roscoe - Snyder
+!C
+0 Roscoe;8.0 Wastella;10.8 Inadale;18.9 Hermleigh;30.4 Snyder
+> t206w
+M5 D a: @Roscoe 9.25 f9.44 f9.51 10.11 10.50
+> t206e up
+M6 D p: @Roscoe 2.10 f1.47 f1.40 1.20 12.45
+# The Dardanelle & Russellville (March 1948)
+= T207 Russellville - Dardanelle
+!C
+0 Russellville;1.2 Oakland Heights;2.6 Bernice;4.8 North Dardanelle;5.0 Dardanelle
+> t207s
+1 D p: @Russellville 1.10 f1.16 f1.20 1.25 1.39
+> t207n up
+2 D p: @Russellville 12.35 f12.29 f12.26 12.20 12.15
+# The El Dorado & Wesson (April 1948): No. 1 leaves at 2.00 on Sundays, at 5.00 on other days
+= T208 El Dorado - Wesson
+!C
+0 El Dorado;1.0 Pearson;3.1 Oil Hill;4.7 Morgan;5.5 Newell;7.0 Edgar;10.2 Wesson
+> t208s
+1-a N p: @El Dorado 2.00 2.05 2.15 2.20 2.25 2.35 2.45
+1-b S p: @El Dorado 5.00 5.05 5.15 5.20 5.25 5.35 5.45
+> t208n up
+2 D a: @El Dorado 7.30 7.25 7.15 7.10 7.05 6.55 6.45
+# The Moscow, Camden & San Augustine (March 1948)
+= T209 Camden - Moscow
+!C
+0 Camden;3 Hanner;7 Moscow
+> t209w
+M1 S a: @Camden 10.40 f10.55 11.10
+> t209e up
+M2 S a: @Camden 12.25 f12.10 11.55
+# The Apache Railway (March 1948), Mountain time; mixed trains without numbers
+= T210 Holbrook - McNary
+!M
+0 Holbrook;34.8 Snowflake;72.0 McNary
+> t210s
+MX1 A p: Holbrook 1.30;Snowflake 4.30;McNary 7.00
+> t210n up
+MX2 A a: Holbrook 12.15;Snowflake 10.30;McNary 7.15
+# The Paris & Mt. Pleasant (March 1948); Nos. 3 and 4 are freight only
+= T211 Paris - Mt. Pleasant
+!C
+0 Paris;4.2 Ragland;7.5 Mayer;10.8 Pattonville;16.7 Deport;20.0 Rugby;23.6 Bogata;27.9 Johntown;30.1 Mobberly;31.2 Sulphur;33.4 Talco;37.6 Eickhoff;42.6 Ripley;44.9 Wilder;50.9 Mt. Pleasant
+> t211s
+1 D p motor: @Paris 3.15 3.25 3.32 3.41 3.58 4.05 4.16 4.26 4.31 4.33 4.43 4.53 5.04 5.08 5.25
+> t211n up
+2 D a motor: @Paris 9.45 9.35 9.31 9.20 9.07 8.55 8.45 8.33 8.29 8.27 8.20 8.04 7.52 7.46 7.30
+# The Texas, Oklahoma & Eastern and the De Queen & Eastern, one management (March 1948); the companies meet at the state line
+= T212 Valliant - De Queen
+!C
+0 Valliant;8 Wright City;14 Golden;18 Oak Hill;24 Broken Bow;34 Eagletown;50 De Queen
+> t212e
+M10 S p: @Valliant 3.15 4.00 4.15 4.30 5.05 5.45 6.30
+2 N p motor: @Valliant 3.10 3.30 3.45 3.55 4.10 4.30 5.15
+> t212w up
+M9 S a: @Valliant 12.15 11.45 10.40 10.30 10.15 8.50 8.00
+1 N p motor: @Valliant 2.45 2.25 2.05 1.55 1.45 1.05 12.30
+= T213 De Queen - Dierks
+!C
+0 De Queen;11 Lockesburg;18 Provo;26 Dierks
+> t213e
+6 S p motor: @De Queen 1.00 1.35 1.50 2.10
+> t213w up
+7 S p motor: @De Queen 4.45 4.15 3.55 3.40
+# The Nezperce Railroad (March 1948), Pacific time; trains without numbers
+= T214 Nezperce - Craigmont
+!P
+0 Nezperce;13.8 Craigmont
+> t214w
+X1 D a: Nezperce 9.45;Craigmont 10.15
+> t214e up
+X2 D a: Craigmont 11.00;Nezperce 11.45
+# The Waco, Beaumont, Trinity & Sabine (March 1948); trains without numbers
+= T215 Trinity - Livingston
+!C
+0 Trinity;32.8 Livingston
+> t215s
+X1 S a: Trinity 10.01;Livingston 12.26
+> t215n up
+X2 S p: Livingston 1.01;Trinity 3.23
+# The Western Railway of Mexico (December 1947), Central time; no time printed at Navolato
+= T216 Culiacan - Limoncito
+!C
+0 Culiacan;22 Limoncito
+> t216w
+X1 S a: Culiacan 9.00;Limoncito 10.20
+> t216e up
+X2 S p: Limoncito 4.15;Culiacan 5.55

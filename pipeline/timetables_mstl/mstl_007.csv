@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/mstl_lines.py (the notes are with the transcriptions, timetables_mstl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=342 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=341 dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Story City, Iowa|MSTL_STORY_CITY_IA",1,E,9.30a,9.00a
+5.3,"Roland, Iowa|MSTL_ROLAND_IA",0,E,9.55a,8.30a
+11.0,"McCallsburg, Iowa|MSTL_MCCALLSBURG_IA",0,E,10.20a,8.00a
+15.9,"Zearing, Iowa|MSTL_ZEARING_IA",0,E,10.50a,7.30a
+21.5,"St. Anthony, Iowa|MSTL_ST_ANTHONY_IA",0,E,11.15a,7.05a
+23.2,"Clemons Grove, Iowa|MSTL_CLEMONS_GROVE_IA",0,E,11.30a,6.50a
+26.9,"Minerva, Iowa|MSTL_MINERVA_IA",0,E,11.45a,6.35a
+38.3,"Marshalltown, Iowa|MSTL_MARSHALLTOWN_IA",1,E,12.45p,6.00a

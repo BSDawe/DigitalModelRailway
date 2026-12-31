@@ -89,6 +89,9 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track
+- [ ] V586: the Montana Western (Valier - Conrad) and the Rock Island Southern (Rock Island - Milan - Reynolds - Aledo, Monmouth - Galesburg) are straight dashed lines: neither is on the state maps.
+- [ ] Northern Railway of Costa Rica (Brendan's image, 30 Dec 2026, private scans/og1948_slr/costa_rica_nicaragua.png): times in hand (Limon - San Jose), no track.
+- [ ] Toluca & Zitacuaro: Zitacuaro - Los Cedros, 15 miles, except Sunday 7.00 - 9.40 a.m., back 4.00 - 6.20 p.m. Potosi & Rio Verde: San Luis Potosi - Canon Verde, 36 miles, Wednesday 6.00 - 9.15 a.m., back 9.45 a.m. - 1.00 p.m. Times in hand, no track, places not found.
 - [ ] Junctions with a curve probably missing: tools/junctions_v558.kml (sent 28 Dec 2026; the same numbers as the Version 524 list, whose copies are still good), 757 pins J007 - J848 in four folders by how sure it is: 1 trains go round the corner without a stop (220); 2 the printed miles leave no room for the
   run in and back (98); 3 trains stop there and may have backed (245); 4 real or probably real (194). 24 done from his first return (V524), 43 more from his second (V558). To confirm: J346 South Portage and J629 Brighton (sketch taken out, no note), read as no curve. When a file comes back: put the new traces in traces/junctions/, run tools/junction_traces.py --write on a
   viz_data.json without them, add the numbers to tools/junctions_done.json, assemble, tools/track_review/raw.py and run.sh, then tools/junction_list.py for the next file. Doubtful long runs in and back kept for now: Kennewick 1.65 km, Prinham,
@@ -107,6 +110,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Central Pacific trace at Wells (he will correct it). Detroit River Tunnel portals and the electrification limit at Windsor Towers 2 and 3. CN Turcot yard limit.
 
 ## Wanted from Brendan: stations (placed by Claude, by miles or trace ends)
+- [ ] V586, the Minneapolis & St. Louis: Des Moines is put at the Union Station, Peoria at the end of its track by Adams Street (not the Union Station), Minneapolis at the Great Northern Station (the page says "U. D.").
 - [ ] Washington & Old Dominion (V547): check the stations placed by miles (Thrifton, Falls Church, West End, Dunn Loring, Vienna, Leesburg, Clarkes Gap ...) against the station table in Wikipedia's article, once a session can open it (blocked 27 Dec 2026).
 - [ ] Short lines of V545: the Maryland & Pennsylvania's York station (by the printed miles); the Live Oak, Perry & Gulf's Foley and its mile-long spur (dashed, Claude's) and Mayo (by miles).
 - [ ] Western Maryland: Hillen Station and the last 300 m into it, Cumberland (its own station, placed by the miles or trace ends), Elkins. Was the number changed 3 / 9 and 10 / 2 at
@@ -126,6 +130,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Rodas, Cuba (4.6 km), Stuyvesant and Newton Hook, N.Y. (3 km), East Chatham, N.Y. (3 km), Wallula, Wash. (2.3 km), Bank Street, Ottawa (2.2 km).
 
 ## Wanted from Brendan: timetables
+- [ ] Pacific Railway of Costa Rica, Pacific Railways of Nicaragua: the Guide prints no times (Brendan's image, 30 Dec 2026).
 - [ ] Tremont & Gulf (V546): times for the mixed train Menefee Junction - Rochelle - Grandstaff (19 miles, except Sunday; the Guide prints none). Track is on file.
 - [ ] Long Island folders of summer 1948 (Brooklyn, Rockaway Park, Port Washington, Long Beach, Hempstead, Babylon, Montauk, Oyster Bay, Port Jefferson). C.N.J. Tables 5, 9 - 12. P.R.R. pages 289 - 291.
 - [ ] New Haven folders (April 1949, "Suburban Trains" April 28, 1948), Boston & Albany 1948; Massachusetts Steamship Lines, summer 1948. H.&M. 1948.
@@ -153,8 +158,9 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] CP / CN Maritimes, Ontario and Quebec readings and mile gaps (about 40, all small): the archive's "Questions: readings to check" and "Mileage to review".
 
 ## Interurbans
+- [ ] Milwaukee Electric (Brendan, 30 Dec 2026, a to-do): the Guide, page 1192, gives Milwaukee - 84th Street (5 miles) - West Junction (8) - Hales Corners (13), 18 trains a day each way on weekdays, 8 on Sundays, no times. The other lines on its map (Waukesha, Port Washington) are the Kenosha Motor Coach Lines': did they run in July 1948? Could be simulated from the frequency, or a timetable found. Lakeside line: freight only.
 - [ ] Salt Lake, Garfield & Western (Brendan, 30 Dec 2026: it ran passenger service; to be figured out, a to-do for now). The Guide (April 1948) gives only: Salt Lake City - Saltair Beach, 15 miles, operated by electricity, connections with the U.P., D.&R.G.W., W.P. and Bamberger; no times. Wanted: a timetable or a Saltair season advertisement (Salt Lake Tribune, Deseret News, July 1948), the track.
-- [ ] To add when material is in hand: Red Arrow lines, West Penn, Pittsburgh Railways (Washington, Charleroi), Milwaukee Electric (Hales Corners, Waukesha), Denver & Intermountain (Golden), Scope calls: Shaker Heights, Sand Springs.
+- [ ] To add when material is in hand: Red Arrow lines, West Penn, Pittsburgh Railways (Washington, Charleroi), Denver & Intermountain (Golden), Scope calls: Shaker Heights, Sand Springs.
 - [ ] Did they run in July 1948, and in scope? North Yonge, Sudbury - Copper Cliff, Montreal Tramways suburban routes, Mexico City lines, Torreon - Lerdo, Tampico - Miramar, Kingston (Jamaica), Port of
   Spain, Youngstown & Suburban, Arkansas Valley, San Mateo line.
 

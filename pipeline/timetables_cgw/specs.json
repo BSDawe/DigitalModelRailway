@@ -1,0 +1,1595 @@
+{
+"lines": [
+{
+"key": "cgw_001",
+"road": "cgw",
+"ends": [
+"Oelwein",
+"Kansas City"
+],
+"src": [
+"t2"
+],
+"n": 4
+},
+{
+"key": "cgw_002",
+"road": "cgw",
+"ends": [
+"Chicago",
+"Oelwein"
+],
+"src": [
+"t1"
+],
+"n": 4
+},
+{
+"key": "cgw_003",
+"road": "cgw",
+"ends": [
+"Hayfield",
+"Omaha"
+],
+"src": [
+"t3"
+],
+"n": 4
+},
+{
+"key": "cgw_004",
+"road": "cgw",
+"ends": [
+"Oelwein",
+"Minneapolis"
+],
+"src": [
+"t1"
+],
+"n": 6
+},
+{
+"key": "cgw_005",
+"road": "cgw",
+"ends": [
+"Oelwein",
+"Minneapolis"
+],
+"src": [
+"t8"
+],
+"n": 4
+},
+{
+"key": "cgw_006",
+"road": "cgw",
+"ends": [
+"Oelwein",
+"Clarion"
+],
+"src": [
+"t6"
+],
+"n": 2
+},
+{
+"key": "cgw_007",
+"road": "cgw",
+"ends": [
+"Randolph",
+"Rochester"
+],
+"src": [
+"t9"
+],
+"n": 2
+}
+],
+"stations": {
+"CP_CHICAGO_GRAND_CENTRAL_ILL": {
+"name": "Chicago, Ill.",
+"p": [
+-87.63416,
+41.87401
+]
+},
+"CP_FOREST_PARK_ILL": {
+"name": "Forest Park, Ill.",
+"p": [
+-87.802567,
+41.872959
+]
+},
+"CGW_MAYWOOD_IL": {
+"name": "Maywood, Ill.",
+"p": [
+-87.828401,
+41.875517
+]
+},
+"CGW_BELLWOOD_IL": {
+"name": "Bellwood, Ill.",
+"p": [
+-87.857136,
+41.877757
+]
+},
+"CGW_ELMHURST_IL": {
+"name": "Elmhurst, Ill.",
+"p": [
+-87.928768,
+41.883811
+]
+},
+"CGW_VILLA_PARK_IL": {
+"name": "Villa Park, Ill.",
+"p": [
+-87.963409,
+41.886715
+]
+},
+"CGW_LOMBARD_IL": {
+"name": "Lombard, Ill.",
+"p": [
+-88.010364,
+41.890636
+]
+},
+"CGW_INGALTON_IL": {
+"name": "Ingalton, Ill.",
+"p": [
+-88.201129,
+41.906173
+]
+},
+"CGW_ST_CHARLES_IL": {
+"name": "St. Charles, Ill.",
+"p": [
+-88.303156,
+41.916111
+]
+},
+"CGW_WASCO_IL": {
+"name": "Wasco, Ill.",
+"p": [
+-88.403491,
+41.939351
+]
+},
+"CGW_LILY_LAKE_IL": {
+"name": "Lily Lake, Ill.",
+"p": [
+-88.483234,
+41.943551
+]
+},
+"CGW_VIRGIL_IL": {
+"name": "Virgil, Ill.",
+"p": [
+-88.53912,
+41.956565
+]
+},
+"CGW_RICHARDSON_IL": {
+"name": "Richardson, Ill.",
+"p": [
+-88.59034,
+41.968227
+]
+},
+"CGW_SYCAMORE_IL": {
+"name": "Sycamore, Ill.",
+"p": [
+-88.689619,
+41.99341
+]
+},
+"CGW_WILKINSON_IL": {
+"name": "Wilkinson, Ill.",
+"p": [
+-88.788414,
+42.007655
+]
+},
+"CGW_CLARE_IL": {
+"name": "Clare, Ill.",
+"p": [
+-88.831929,
+42.015044
+]
+},
+"CGW_ESMOND_IL": {
+"name": "Esmond, Ill.",
+"p": [
+-88.939383,
+42.033601
+]
+},
+"CGW_LINDENWOOD_IL": {
+"name": "Lindenwood, Ill.",
+"p": [
+-89.033559,
+42.053023
+]
+},
+"CGW_HOLCOMB_IL": {
+"name": "Holcomb, Ill.",
+"p": [
+-89.097156,
+42.069849
+]
+},
+"CGW_STILLMAN_VALLEY_IL": {
+"name": "Stillman Valley, Ill.",
+"p": [
+-89.180713,
+42.105616
+]
+},
+"CGW_BYRON_IL": {
+"name": "Byron, Ill.",
+"p": [
+-89.258952,
+42.130338
+]
+},
+"CGW_MYRTLE_IL": {
+"name": "Myrtle, Ill.",
+"p": [
+-89.358791,
+42.168084
+]
+},
+"CGW_EGAN_IL": {
+"name": "Egan, Ill.",
+"p": [
+-89.406917,
+42.189402
+]
+},
+"CGW_GERMAN_VALLEY_IL": {
+"name": "German Valley, Ill.",
+"p": [
+-89.478891,
+42.214145
+]
+},
+"CGW_SOUTH_FREEPORT_IL": {
+"name": "South Freeport, Ill.",
+"p": [
+-89.582375,
+42.241631
+]
+},
+"CGW_BOLTON_IL": {
+"name": "Bolton, Ill.",
+"p": [
+-89.723698,
+42.241907
+]
+},
+"CGW_PEARL_CITY_IL": {
+"name": "Pearl City, Ill.",
+"p": [
+-89.824915,
+42.265876
+]
+},
+"CGW_KENT_IL": {
+"name": "Kent, Ill.",
+"p": [
+-89.901163,
+42.307578
+]
+},
+"CGW_STOCKTON_IL": {
+"name": "Stockton, Ill.",
+"p": [
+-90.007769,
+42.348683
+]
+},
+"CGW_WOODBINE_IL": {
+"name": "Woodbine, Ill.",
+"p": [
+-90.146703,
+42.343613
+]
+},
+"CGW_ELIZABETH_IL": {
+"name": "Elizabeth, Ill.",
+"p": [
+-90.220807,
+42.317798
+]
+},
+"CGW_NORTH_HANOVER_IL": {
+"name": "North Hanover, Ill.",
+"p": [
+-90.278685,
+42.29408
+]
+},
+"CGW_GALENA_JUNCTION_IL": {
+"name": "Galena Junction, Ill.",
+"p": [
+-90.441401,
+42.372211
+]
+},
+"CGW_DUBUQUE_IA": {
+"name": "Dubuque, Iowa",
+"p": [
+-90.657092,
+42.500918
+]
+},
+"CGW_DURANGO_IA": {
+"name": "Durango, Iowa",
+"p": [
+-90.77057,
+42.561053
+]
+},
+"CGW_KIDDER_IA": {
+"name": "Kidder, Iowa",
+"p": [
+-90.926458,
+42.465709
+]
+},
+"CGW_FARLEY_IA": {
+"name": "Farley, Iowa",
+"p": [
+-91.004375,
+42.457343
+]
+},
+"CGW_DYERSVILLE_IA": {
+"name": "Dyersville, Iowa",
+"p": [
+-91.123135,
+42.486707
+]
+},
+"CGW_PETERSBURG_IA": {
+"name": "Petersburg, Iowa",
+"p": [
+-91.21582,
+42.504239
+]
+},
+"CGW_ALMORAL_IA": {
+"name": "Almoral, Iowa",
+"p": [
+-91.273916,
+42.516046
+]
+},
+"CGW_ONEIDA_IA": {
+"name": "Oneida, Iowa",
+"p": [
+-91.354134,
+42.542426
+]
+},
+"CGW_THORPE_IA": {
+"name": "Thorpe, Iowa",
+"p": [
+-91.449057,
+42.562015
+]
+},
+"CGW_DUNDEE_IA": {
+"name": "Dundee, Iowa",
+"p": [
+-91.543214,
+42.577999
+]
+},
+"CGW_LAMONT_IA": {
+"name": "Lamont, Iowa",
+"p": [
+-91.639684,
+42.597535
+]
+},
+"CGW_AURORA_IA": {
+"name": "Aurora, Iowa",
+"p": [
+-91.725661,
+42.619131
+]
+},
+"CGW_STANLEY_IA": {
+"name": "Stanley, Iowa",
+"p": [
+-91.80968,
+42.640124
+]
+},
+"CGW_OELWEIN_IA": {
+"name": "Oelwein, Iowa",
+"p": [
+-91.914894,
+42.674914
+]
+},
+"CGW_WESTGATE_IA": {
+"name": "Westgate, Iowa",
+"p": [
+-91.992565,
+42.763506
+]
+},
+"CGW_SUMNER_IA": {
+"name": "Sumner, Iowa",
+"p": [
+-92.091586,
+42.848029
+]
+},
+"CGW_FREDERICKSBURG_IA": {
+"name": "Fredericksburg, Iowa",
+"p": [
+-92.203897,
+42.965362
+]
+},
+"CGW_BOYD_IA": {
+"name": "Boyd, Iowa",
+"p": [
+-92.263211,
+43.013573
+]
+},
+"CGW_NEW_HAMPTON_IA": {
+"name": "New Hampton, Iowa",
+"p": [
+-92.311815,
+43.059033
+]
+},
+"CGW_DEVON_IA": {
+"name": "Devon, Iowa",
+"p": [
+-92.357499,
+43.120011
+]
+},
+"CGW_ALTA_VISTA_IA": {
+"name": "Alta Vista, Iowa",
+"p": [
+-92.415998,
+43.199879
+]
+},
+"CGW_ELMA_IA": {
+"name": "Elma, Iowa",
+"p": [
+-92.437204,
+43.24684
+]
+},
+"CGW_ACME_IA": {
+"name": "Acme, Iowa",
+"p": [
+-92.488583,
+43.314049
+]
+},
+"CGW_RICEVILLE_IA": {
+"name": "Riceville, Iowa",
+"p": [
+-92.552524,
+43.364225
+]
+},
+"CGW_MCINTIRE_IA": {
+"name": "McIntire, Iowa",
+"p": [
+-92.591942,
+43.439421
+]
+},
+"CGW_BAILEY_IA": {
+"name": "Bailey, Iowa",
+"p": [
+-92.608386,
+43.465949
+]
+},
+"CGW_TAOPI_MN": {
+"name": "Taopi, Minn.",
+"p": [
+-92.646612,
+43.557351
+]
+},
+"CGW_ELKTON_MN": {
+"name": "Elkton, Minn.",
+"p": [
+-92.70872,
+43.661587
+]
+},
+"CGW_RENOVA_MN": {
+"name": "Renova, Minn.",
+"p": [
+-92.764783,
+43.73864
+]
+},
+"CGW_SARGEANT_MN": {
+"name": "Sargeant, Minn.",
+"p": [
+-92.805734,
+43.806617
+]
+},
+"CGW_HAYFIELD_MN": {
+"name": "Hayfield, Minn.",
+"p": [
+-92.849652,
+43.890649
+]
+},
+"CGW_DODGE_CENTER_MN": {
+"name": "Dodge Center, Minn.",
+"p": [
+-92.848395,
+44.027766
+]
+},
+"CGW_EDEN_MN": {
+"name": "Eden, Minn.",
+"p": [
+-92.882608,
+44.0856
+]
+},
+"CGW_WEST_CONCORD_MN": {
+"name": "West Concord, Minn.",
+"p": [
+-92.897629,
+44.153315
+]
+},
+"CGW_SKYBURG_MN": {
+"name": "Skyburg, Minn.",
+"p": [
+-92.932352,
+44.212968
+]
+},
+"CGW_KENYON_MN": {
+"name": "Kenyon, Minn.",
+"p": [
+-92.982866,
+44.273107
+]
+},
+"CGW_NERSTRAND_MN": {
+"name": "Nerstrand, Minn.",
+"p": [
+-93.067199,
+44.343247
+]
+},
+"CGW_DENNISON_MN": {
+"name": "Dennison, Minn.",
+"p": [
+-93.041923,
+44.410582
+]
+},
+"CGW_STANTON_MN": {
+"name": "Stanton, Minn.",
+"p": [
+-93.021193,
+44.476935
+]
+},
+"CGW_RANDOLPH_MN": {
+"name": "Randolph, Minn.",
+"p": [
+-93.016823,
+44.524591
+]
+},
+"CGW_HAMPTON_MN": {
+"name": "Hampton, Minn.",
+"p": [
+-92.998723,
+44.610948
+]
+},
+"CGW_ROSEMOUNT_MN": {
+"name": "Rosemount, Minn.",
+"p": [
+-93.035883,
+44.715682
+]
+},
+"CGW_RICH_VALLEY_MN": {
+"name": "Rich Valley, Minn.",
+"p": [
+-93.045011,
+44.74748
+]
+},
+"CGW_SOUTH_ST_PAUL_MN": {
+"name": "South St. Paul, Minn.",
+"p": [
+-93.037279,
+44.897017
+]
+},
+"CP_ST_PAUL": {
+"name": "St. Paul, Minn.",
+"p": [
+-93.084991,
+44.947033
+]
+},
+"GN_MINNEAPOLIS": {
+"name": "Minneapolis, Minn.",
+"p": [
+-93.267869,
+44.986257
+]
+},
+"CGW_FAIRBANK_IA": {
+"name": "Fairbank, Iowa",
+"p": [
+-92.045685,
+42.638354
+]
+},
+"CGW_DUNKERTON_IA": {
+"name": "Dunkerton, Iowa",
+"p": [
+-92.164764,
+42.57321
+]
+},
+"CGW_DEWAR_IA": {
+"name": "Dewar, Iowa",
+"p": [
+-92.225552,
+42.524102
+]
+},
+"CGW_WATERLOO_IA": {
+"name": "Waterloo, Iowa",
+"p": [
+-92.341864,
+42.493635
+]
+},
+"CGW_CEDAR_FALLS_JUNCTION_IA": {
+"name": "Cedar Falls Junction, Iowa",
+"p": [
+-92.418707,
+42.44514
+]
+},
+"CGW_HUDSON_IA": {
+"name": "Hudson, Iowa",
+"p": [
+-92.456756,
+42.407555
+]
+},
+"CGW_HICKS_IA": {
+"name": "Hicks, Iowa",
+"p": [
+-92.535397,
+42.364936
+]
+},
+"CGW_REINBECK_IA": {
+"name": "Reinbeck, Iowa",
+"p": [
+-92.598648,
+42.327234
+]
+},
+"CGW_LINCOLN_IA": {
+"name": "Lincoln, Iowa",
+"p": [
+-92.692597,
+42.262923
+]
+},
+"CGW_GLADBROOK_IA": {
+"name": "Gladbrook, Iowa",
+"p": [
+-92.71668,
+42.190149
+]
+},
+"CGW_GREEN_MOUNTAIN_IA": {
+"name": "Green Mountain, Iowa",
+"p": [
+-92.824504,
+42.096883
+]
+},
+"CGW_MARSHALLTOWN_IA": {
+"name": "Marshalltown, Iowa",
+"p": [
+-92.906048,
+42.043283
+]
+},
+"CGW_LURAY_IA": {
+"name": "Luray, Iowa",
+"p": [
+-92.994744,
+41.99044
+]
+},
+"CGW_MELBOURNE_IA": {
+"name": "Melbourne, Iowa",
+"p": [
+-93.09874,
+41.941458
+]
+},
+"CGW_BAXTER_IA": {
+"name": "Baxter, Iowa",
+"p": [
+-93.152491,
+41.826298
+]
+},
+"CGW_IRA_IA": {
+"name": "Ira, Iowa",
+"p": [
+-93.209125,
+41.775477
+]
+},
+"CGW_MINGO_IA": {
+"name": "Mingo, Iowa",
+"p": [
+-93.285087,
+41.769298
+]
+},
+"CGW_VALERIA_IA": {
+"name": "Valeria, Iowa",
+"p": [
+-93.327273,
+41.729269
+]
+},
+"CGW_BONDURANT_IA": {
+"name": "Bondurant, Iowa",
+"p": [
+-93.463029,
+41.701088
+]
+},
+"CGW_BERWICK_IA": {
+"name": "Berwick, Iowa",
+"p": [
+-93.546488,
+41.666616
+]
+},
+"CGW_NORWOOD_IA": {
+"name": "Norwood, Iowa",
+"p": [
+-93.566225,
+41.649039
+]
+},
+"MILW_DES_MOINES_IA": {
+"name": "Des Moines, Iowa",
+"p": [
+-93.622879,
+41.583775
+]
+},
+"CGW_ORILLIA_IA": {
+"name": "Orillia, Iowa",
+"p": [
+-93.728707,
+41.512524
+]
+},
+"CGW_CUMMING_IA": {
+"name": "Cumming, Iowa",
+"p": [
+-93.763049,
+41.487183
+]
+},
+"CGW_LIDA_IA": {
+"name": "Lida, Iowa",
+"p": [
+-93.746221,
+41.432933
+]
+},
+"CGW_CHURCHVILLE_IA": {
+"name": "Churchville, Iowa",
+"p": [
+-93.753997,
+41.399639
+]
+},
+"CGW_MARTENSDALE_IA": {
+"name": "Martensdale, Iowa",
+"p": [
+-93.745271,
+41.376129
+]
+},
+"CGW_CONGER_IA": {
+"name": "Conger, Iowa",
+"p": [
+-93.755016,
+41.354142
+]
+},
+"CGW_HANLEY_IA": {
+"name": "Hanley, Iowa",
+"p": [
+-93.835739,
+41.29237
+]
+},
+"CGW_PERU_IA": {
+"name": "Peru, Iowa",
+"p": [
+-93.922351,
+41.22726
+]
+},
+"CGW_BARNEY_IA": {
+"name": "Barney, Iowa",
+"p": [
+-94.001495,
+41.16558
+]
+},
+"CGW_LORIMOR_IA": {
+"name": "Lorimor, Iowa",
+"p": [
+-94.051885,
+41.128249
+]
+},
+"CGW_MONETTE_IA": {
+"name": "Monette, Iowa",
+"p": [
+-94.072765,
+41.081333
+]
+},
+"CGW_TALMAGE_IA": {
+"name": "Talmage, Iowa",
+"p": [
+-94.113237,
+41.028661
+]
+},
+"CGW_ARISPE_IA": {
+"name": "Arispe, Iowa",
+"p": [
+-94.222009,
+40.950724
+]
+},
+"CGW_SHANNON_CITY_IA": {
+"name": "Shannon City, Iowa",
+"p": [
+-94.262333,
+40.898145
+]
+},
+"CGW_DIAGONAL_IA": {
+"name": "Diagonal, Iowa",
+"p": [
+-94.337363,
+40.805702
+]
+},
+"CGW_BENTON_IA": {
+"name": "Benton, Iowa",
+"p": [
+-94.356308,
+40.70293
+]
+},
+"CGW_MALOY_IA": {
+"name": "Maloy, Iowa",
+"p": [
+-94.409497,
+40.67492
+]
+},
+"CGW_BLOCKTON_IA": {
+"name": "Blockton, Iowa",
+"p": [
+-94.480614,
+40.61719
+]
+},
+"CGW_ATHELSTAN_IA": {
+"name": "Athelstan, Iowa",
+"p": [
+-94.537245,
+40.57056
+]
+},
+"CGW_SHERIDAN_MO": {
+"name": "Sheridan, Mo.",
+"p": [
+-94.610676,
+40.518194
+]
+},
+"CGW_PARNELL_MO": {
+"name": "Parnell, Mo.",
+"p": [
+-94.624673,
+40.439503
+]
+},
+"CGW_RAVENWOOD_MO": {
+"name": "Ravenwood, Mo.",
+"p": [
+-94.674703,
+40.351798
+]
+},
+"CGW_CONCEPTION_MO": {
+"name": "Conception, Mo.",
+"p": [
+-94.692448,
+40.270778
+]
+},
+"CGW_GUILFORD_MO": {
+"name": "Guilford, Mo.",
+"p": [
+-94.738168,
+40.16848
+]
+},
+"CGW_CAWOOD_MO": {
+"name": "Cawood, Mo.",
+"p": [
+-94.749135,
+40.112708
+]
+},
+"CGW_REA_MO": {
+"name": "Rea, Mo.",
+"p": [
+-94.76568,
+40.062943
+]
+},
+"CGW_WYETH_MO": {
+"name": "Wyeth, Mo.",
+"p": [
+-94.802805,
+40.025791
+]
+},
+"CGW_SAVANNAH_MO": {
+"name": "Savannah, Mo.",
+"p": [
+-94.827551,
+39.942057
+]
+},
+"CGW_DEAN_MO": {
+"name": "Dean, Mo.",
+"p": [
+-94.832097,
+39.872621
+]
+},
+"ATSF_ST_JOSEPH_MO": {
+"name": "St. Joseph, Mo.",
+"p": [
+-94.8521,
+39.7588
+]
+},
+"CGW_BEE_CREEK_MO": {
+"name": "Bee Creek, Mo.",
+"p": [
+-94.792803,
+39.662551
+]
+},
+"CGW_WILLOW_BROOK_MO": {
+"name": "Willow Brook, Mo.",
+"p": [
+-94.797861,
+39.632975
+]
+},
+"CGW_FAUCETT_MO": {
+"name": "Faucett, Mo.",
+"p": [
+-94.799692,
+39.60155
+]
+},
+"CGW_DEARBORN_MO": {
+"name": "Dearborn, Mo.",
+"p": [
+-94.774774,
+39.523275
+]
+},
+"CGW_NEW_MARKET_MO": {
+"name": "New Market, Mo.",
+"p": [
+-94.800756,
+39.500551
+]
+},
+"CGW_WOODRUFF_MO": {
+"name": "Woodruff, Mo.",
+"p": [
+-94.816579,
+39.442067
+]
+},
+"CGW_WEST_PLATTE_MO": {
+"name": "West Platte, Mo.",
+"p": [
+-94.840348,
+39.38995
+]
+},
+"CGW_LEAVENWORTH_KS": {
+"name": "Leavenworth, Kan.",
+"p": [
+-94.908792,
+39.31869
+]
+},
+"CGW_KANSAS_CITY_KS": {
+"name": "Kansas City, Kan.",
+"p": [
+-94.611743,
+39.111399
+]
+},
+"MILW_KANSAS_CITY_MO": {
+"name": "Kansas City, Mo.",
+"p": [
+-94.585725,
+39.085712
+]
+},
+"CGW_WALTHAM_MN": {
+"name": "Waltham, Minn.",
+"p": [
+-92.878264,
+43.821243
+]
+},
+"CGW_MAYVILLE_MN": {
+"name": "Mayville, Minn.",
+"p": [
+-92.910544,
+43.761513
+]
+},
+"CGW_AUSTIN_MN": {
+"name": "Austin, Minn.",
+"p": [
+-92.971335,
+43.666866
+]
+},
+"CGW_LYLE_MN": {
+"name": "Lyle, Minn.",
+"p": [
+-92.945722,
+43.504863
+]
+},
+"CGW_MELTONVILLE_IA": {
+"name": "Meltonville, Iowa",
+"p": [
+-93.025351,
+43.447277
+]
+},
+"CGW_BOLAN_IA": {
+"name": "Bolan, Iowa",
+"p": [
+-93.118468,
+43.371788
+]
+},
+"CGW_MANLY_IA": {
+"name": "Manly, Iowa",
+"p": [
+-93.203594,
+43.287232
+]
+},
+"CGW_FREEMAN_IA": {
+"name": "Freeman, Iowa",
+"p": [
+-93.203902,
+43.201833
+]
+},
+"CGW_MASON_CITY_IA": {
+"name": "Mason City, Iowa",
+"p": [
+-93.216372,
+43.135187
+]
+},
+"CGW_CLEAR_LAKE_JUNCTION_IA": {
+"name": "Clear Lake Junction, Iowa",
+"p": [
+-93.235635,
+43.120786
+]
+},
+"CGW_BURCHINAL_IA": {
+"name": "Burchinal, Iowa",
+"p": [
+-93.288632,
+43.050103
+]
+},
+"CGW_SWALEDALE_IA": {
+"name": "Swaledale, Iowa",
+"p": [
+-93.3174,
+42.967593
+]
+},
+"CGW_THORNTON_IA": {
+"name": "Thornton, Iowa",
+"p": [
+-93.389852,
+42.939831
+]
+},
+"CGW_MESERVEY_IA": {
+"name": "Meservey, Iowa",
+"p": [
+-93.481207,
+42.910328
+]
+},
+"CGW_PALSVILLE_IA": {
+"name": "Palsville, Iowa",
+"p": [
+-93.539784,
+42.879757
+]
+},
+"CGW_BELMOND_IA": {
+"name": "Belmond, Iowa",
+"p": [
+-93.619528,
+42.847894
+]
+},
+"CGW_CORNELIA_IA": {
+"name": "Cornelia, Iowa",
+"p": [
+-93.683177,
+42.791183
+]
+},
+"CGW_CLARION_IA": {
+"name": "Clarion, Iowa",
+"p": [
+-93.737226,
+42.732482
+]
+},
+"CGW_EAGLE_GROVE_IA": {
+"name": "Eagle Grove, Iowa",
+"p": [
+-93.897831,
+42.663917
+]
+},
+"CGW_VINCENT_IA": {
+"name": "Vincent, Iowa",
+"p": [
+-94.022105,
+42.591888
+]
+},
+"CGW_INDUSTRY_IA": {
+"name": "Industry, Iowa",
+"p": [
+-94.09477,
+42.554384
+]
+},
+"CGW_FORT_DODGE_IA": {
+"name": "Fort Dodge, Iowa",
+"p": [
+-94.177472,
+42.493845
+]
+},
+"CGW_MOORLAND_IA": {
+"name": "Moorland, Iowa",
+"p": [
+-94.318799,
+42.432021
+]
+},
+"CGW_SOMERS_IA": {
+"name": "Somers, Iowa",
+"p": [
+-94.453551,
+42.369377
+]
+},
+"CGW_RINARD_IA": {
+"name": "Rinard, Iowa",
+"p": [
+-94.497474,
+42.326817
+]
+},
+"CGW_LOHRVILLE_IA": {
+"name": "Lohrville, Iowa",
+"p": [
+-94.561756,
+42.257981
+]
+},
+"CGW_WIGHTMAN_IA": {
+"name": "Wightman, Iowa",
+"p": [
+-94.616941,
+42.22702
+]
+},
+"CGW_LANESBORO_IA": {
+"name": "Lanesboro, Iowa",
+"p": [
+-94.694594,
+42.179799
+]
+},
+"CGW_LIDDERDALE_IA": {
+"name": "Lidderdale, Iowa",
+"p": [
+-94.784499,
+42.121523
+]
+},
+"CGW_CARROLL_IA": {
+"name": "Carroll, Iowa",
+"p": [
+-94.868398,
+42.063929
+]
+},
+"CGW_HALBUR_IA": {
+"name": "Halbur, Iowa",
+"p": [
+-94.972341,
+42.008626
+]
+},
+"CGW_MANNING_IA": {
+"name": "Manning, Iowa",
+"p": [
+-95.067647,
+41.911118
+]
+},
+"CGW_BOTNA_IA": {
+"name": "Botna, Iowa",
+"p": [
+-95.133081,
+41.857573
+]
+},
+"CGW_IRWIN_IA": {
+"name": "Irwin, Iowa",
+"p": [
+-95.204564,
+41.790197
+]
+},
+"CGW_KIRKMAN_IA": {
+"name": "Kirkman, Iowa",
+"p": [
+-95.263748,
+41.729016
+]
+},
+"CGW_HARLAN_IA": {
+"name": "Harlan, Iowa",
+"p": [
+-95.315962,
+41.653577
+]
+},
+"CGW_TENNANT_IA": {
+"name": "Tennant, Iowa",
+"p": [
+-95.447041,
+41.594271
+]
+},
+"CGW_MAGILL_IA": {
+"name": "Magill, Iowa",
+"p": [
+-95.507581,
+41.517139
+]
+},
+"CGW_MINDEN_IA": {
+"name": "Minden, Iowa",
+"p": [
+-95.539303,
+41.46582
+]
+},
+"CGW_BENTLEY_IA": {
+"name": "Bentley, Iowa",
+"p": [
+-95.625489,
+41.376589
+]
+},
+"CGW_MCCLELLAND_IA": {
+"name": "McClelland, Iowa",
+"p": [
+-95.685371,
+41.328578
+]
+},
+"CGW_GILLIAT_IA": {
+"name": "Gilliat, Iowa",
+"p": [
+-95.763327,
+41.287459
+]
+},
+"CGW_COUNCIL_BLUFFS_IA": {
+"name": "Council Bluffs, Iowa",
+"p": [
+-95.860049,
+41.253092
+]
+},
+"CBQ_OMAHA_BURLINGTON_STATION_NE": {
+"name": "Omaha, Nebr.",
+"p": [
+-95.9297,
+41.2506
+]
+},
+"CGW_ORAN_IA": {
+"name": "Oran, Iowa",
+"p": [
+-92.072786,
+42.700019
+]
+},
+"CGW_READLYN_IA": {
+"name": "Readlyn, Iowa",
+"p": [
+-92.22558,
+42.700096
+]
+},
+"CGW_DENVER_JUNCTION_IA": {
+"name": "Denver Junction, Iowa",
+"p": [
+-92.366099,
+42.700427
+]
+},
+"CGW_WAVERLY_IA": {
+"name": "Waverly, Iowa",
+"p": [
+-92.470038,
+42.72984
+]
+},
+"CGW_SHELL_ROCK_IA": {
+"name": "Shell Rock, Iowa",
+"p": [
+-92.576511,
+42.722229
+]
+},
+"CGW_CLARKSVILLE_IA": {
+"name": "Clarksville, Iowa",
+"p": [
+-92.667083,
+42.780091
+]
+},
+"CGW_ALLISON_IA": {
+"name": "Allison, Iowa",
+"p": [
+-92.794176,
+42.751301
+]
+},
+"CGW_BRISTOW_IA": {
+"name": "Bristow, Iowa",
+"p": [
+-92.908807,
+42.771094
+]
+},
+"CGW_DUMONT_IA": {
+"name": "Dumont, Iowa",
+"p": [
+-92.975963,
+42.748982
+]
+},
+"CGW_HANSELL_IA": {
+"name": "Hansell, Iowa",
+"p": [
+-93.108325,
+42.755998
+]
+},
+"CGW_HAMPTON_IA": {
+"name": "Hampton, Iowa",
+"p": [
+-93.21547,
+42.74878
+]
+},
+"CGW_COULTER_IA": {
+"name": "Coulter, Iowa",
+"p": [
+-93.375417,
+42.738158
+]
+},
+"CGW_ROWAN_IA": {
+"name": "Rowan, Iowa",
+"p": [
+-93.554489,
+42.738447
+]
+},
+"CGW_SOLBERG_IA": {
+"name": "Solberg, Iowa",
+"p": [
+-93.620829,
+42.738774
+]
+},
+"CGW_LE_ROY_MN": {
+"name": "Le Roy, Minn.",
+"p": [
+-92.508494,
+43.511836
+]
+},
+"CGW_OSTRANDER_MN": {
+"name": "Ostrander, Minn.",
+"p": [
+-92.431041,
+43.612514
+]
+},
+"CGW_SPRING_VALLEY_MN": {
+"name": "Spring Valley, Minn.",
+"p": [
+-92.397614,
+43.688098
+]
+},
+"CGW_RACINE_MN": {
+"name": "Racine, Minn.",
+"p": [
+-92.48402,
+43.775271
+]
+},
+"CGW_STEWARTVILLE_MN": {
+"name": "Stewartville, Minn.",
+"p": [
+-92.486306,
+43.85253
+]
+},
+"CGW_SIMPSON_MN": {
+"name": "Simpson, Minn.",
+"p": [
+-92.414701,
+43.925628
+]
+},
+"CGW_ROCHESTER_MN": {
+"name": "Rochester, Minn.",
+"p": [
+-92.462284,
+44.024907
+]
+},
+"CGW_CANNON_FALLS_MN": {
+"name": "Cannon Falls, Minn.",
+"p": [
+-92.904286,
+44.512164
+]
+},
+"CGW_WELCH_MN": {
+"name": "Welch, Minn.",
+"p": [
+-92.737435,
+44.563261
+]
+},
+"CGW_RED_WING_MN": {
+"name": "Red Wing, Minn.",
+"p": [
+-92.537135,
+44.565499
+]
+},
+"CGW_TROUT_BROOK_MN": {
+"name": "Trout Brook, Minn.",
+"p": [
+-92.569024,
+44.548426
+]
+},
+"CGW_CLAYBANK_MN": {
+"name": "Claybank, Minn.",
+"p": [
+-92.631866,
+44.444226
+]
+},
+"CGW_GOODHUE_MN": {
+"name": "Goodhue, Minn.",
+"p": [
+-92.622689,
+44.400675
+]
+},
+"CGW_ZUMBROTA_MN": {
+"name": "Zumbrota, Minn.",
+"p": [
+-92.668629,
+44.295184
+]
+},
+"CGW_PINE_ISLAND_MN": {
+"name": "Pine Island, Minn.",
+"p": [
+-92.643086,
+44.203221
+]
+},
+"CGW_DOUGLAS_MN": {
+"name": "Douglas, Minn.",
+"p": [
+-92.571722,
+44.108918
+]
+}
+}
+}

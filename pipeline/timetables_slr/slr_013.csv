@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=Mt210s_1x num= dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=Mt210n_2x num= dir=up days="Mon,Wed,Fri" kind=mixed
+mile,station,principal,tz,Mt210s_1x,Mt210n_2x
+0.0,"Holbrook, Ariz.|SLR_HOLBROOK_AZ",1,E,3.30p,2.15p
+34.8,"Snowflake, Ariz.|SLR_SNOWFLAKE_AZ",1,E,6.30p,12.30p
+72.0,"McNary, Ariz.|SLR_MCNARY_AZ",1,E,9.00p,9.15a

@@ -1,0 +1,410 @@
+# written by tools/slr_gen/gen.py
+
+@table t201w T201 Wells - Escanaba - Channing
+@cols M1 3
+@days exSun exSun
+@start 5.00p 8.35a
+@note motor 3
+@section A C
+0.0 | Wells | 5.00 8.35
+4.0 | Escanaba | 5.30 9.00
+9.5 | Flatrock Switch | f5.45 f9.10
+10.0 | Groos | f5.55 f9.11
+13.5 | Lambert | f6.03 f9.17
+17.5 | Chandler | f6.11 f9.26
+20.0 | Salva | f6.16 f9.30
+21.5 | Cornell | f6.19 9.33
+26.0 | Woodlawn | f6.26 f9.43
+29.0 | Hendricks Tank | f6.40 f9.52
+30.0 | Hendricks | f6.45 f9.55
+34.0 | Watson | f7.00 f10.05
+37.5 | Mashek | f7.10 f10.12
+38.5 | Arnold | - 10.17
+41.5 | Reade | f7.20 f10.23
+44.0 | Northland | f7.25 10.29
+46.5 | Alfred | f7.30 f10.34
+49.5 | Savards | f7.40 f10.41
+54.5 | Ralph | f7.55 10.50
+60.5 | Turner | f8.07 .
+67.0 | Golden | f8.22 .
+71.5 | Channing | 8.35 .
+
+@table t201e T201 Wells - Escanaba - Channing
+@cols 4 M2
+@days exSun exSun
+@start 12.45p 10.00p
+@note motor 4
+@section A C
+0.0 | Channing | . 10.00
+4.5 | Golden | . f10.10
+11.0 | Turner | . f10.25
+17.0 | Ralph | 12.45 f10.37
+22.0 | Savards | f12.54 f10.47
+25.0 | Alfred | f1.01 f10.53
+27.5 | Northland | 1.06 f10.58
+30.0 | Reade | f1.12 f11.03
+33.0 | Arnold | 1.17 -
+34.0 | Mashek | f1.23 f11.13
+37.5 | Watson | f1.30 f11.20
+41.5 | Hendricks | f1.40 f11.28
+42.5 | Hendricks Tank | f1.43 f11.30
+45.5 | Woodlawn | f1.52 f11.36
+50.0 | Cornell | 2.02 f11.45
+51.5 | Salva | f2.03 f11.48
+54.0 | Chandler | f2.09 f11.53
+58.0 | Lambert | f2.18 f12.01
+61.5 | Groos | f2.24 f12.10
+62.0 | Flatrock Switch | f2.25 f12.20
+67.5 | Escanaba | 2.35 12.40
+71.5 | Wells | 3.00 1.00
+
+@table t202e T202 Valier - Conrad
+@cols t202e_1x
+@days exSun
+@start 6.55a
+@section A M
+0.0 | Valier | 6.55
+20.2 | Conrad | 8.15
+
+@table t202w T202 Valier - Conrad
+@cols t202w_2x
+@days exSun
+@start 10.15a
+@section A M
+0.0 | Conrad | 10.15
+20.2 | Valier | 11.30
+
+@table t203s T203 Rock Island - Gilchrist - Aledo
+@cols M700
+@days exSun
+@start 7.00a
+@section A C
+0.0 | Rock Island | 7.00
+5.5 | Milan | 7.20
+9.1 | Blackhawk | 7.30
+13.3 | Taylor Ridge | 7.50
+17.5 | Reynolds | 8.10
+20.4 | Southern Junction | 8.20
+25.1 | Matherville | 8.35
+29.0 | Gilchrist | 8.55
+35.3 | Aledo | 9.20
+
+@table t203n T203 Rock Island - Gilchrist - Aledo
+@cols M701
+@days exSun
+@start 9.30a
+@section A C
+0.0 | Aledo | 9.30
+6.3 | Gilchrist ar | 9.50
+6.3 | Gilchrist lv | 10.00
+10.2 | Matherville | 10.20
+14.9 | Southern Junction | 10.35
+17.8 | Reynolds | 11.15
+22.0 | Taylor Ridge | 11.30
+26.2 | Blackhawk | 11.45
+29.8 | Milan | 12.00
+35.3 | Rock Island | 12.30
+
+@table t204e T204 Monmouth - Galesburg
+@cols M600
+@days exSun
+@start 7.00a
+@section A C
+0.0 | Monmouth | 7.00
+1.0 | Brick City | 7.05
+4.8 | Sullivan | 7.21
+5.8 | Butler | 7.25
+7.8 | Cameron | 7.33
+11.5 | Cones | 7.47
+11.8 | Gales | 7.49
+18.3 | Galesburg | 8.15
+
+@table t204w T204 Monmouth - Galesburg
+@cols M601
+@days exSun
+@start 9.00a
+@section A C
+0.0 | Galesburg | 9.00
+6.5 | Gales | 9.26
+6.8 | Cones | 9.28
+10.5 | Cameron | 9.42
+12.5 | Butler | 9.50
+13.5 | Sullivan | 9.54
+17.3 | Brick City | 10.10
+18.3 | Monmouth | 10.15
+
+@table t205s T205 Wichita Falls - Breckenridge - Dublin
+@cols M41 M43
+@days Mon,Wed,Fri Tue,Thu,Sat
+@start 10.00a 10.30a
+@section A C
+0.0 | Wichita Falls | 10.00 .
+25.8 | Archer City | 12.00 .
+43.7 | Olney | 2.00 .
+55.9 | New Castle | 3.00 .
+67.8 | Graham | 3.30 .
+103.4 | Breckenridge | 6.30 10.30
+131.5 | Ranger | . 1.30
+169.0 | Dublin | . 4.30
+
+@table t205n T205 Wichita Falls - Breckenridge - Dublin
+@cols M42 M44
+@days Tue,Thu,Sat Mon,Wed,Fri
+@start 9.30a 9.30a
+@section A C
+0.0 | Dublin | . 9.30
+37.5 | Ranger | . 12.01
+65.6 | Breckenridge | 9.30 4.00
+101.2 | Graham | 11.30 .
+113.1 | New Castle | 12.30 .
+125.3 | Olney | 2.30 .
+143.2 | Archer City | 4.00 .
+169.0 | Wichita Falls | 5.30 .
+
+@table t206w T206 Roscoe - Snyder
+@cols M5
+@days daily
+@start 9.25a
+@section A C
+0.0 | Roscoe | 9.25
+8.0 | Wastella | f9.44
+10.8 | Inadale | f9.51
+18.9 | Hermleigh | 10.11
+30.4 | Snyder | 10.50
+
+@table t206e T206 Roscoe - Snyder
+@cols M6
+@days daily
+@start 12.45p
+@section A C
+0.0 | Snyder | 12.45
+11.5 | Hermleigh | 1.20
+19.6 | Inadale | f1.40
+22.4 | Wastella | f1.47
+30.4 | Roscoe | 2.10
+
+@table t207s T207 Russellville - Dardanelle
+@cols 1
+@days daily
+@start 1.10p
+@section A C
+0.0 | Russellville | 1.10
+1.2 | Oakland Heights | f1.16
+2.6 | Bernice | f1.20
+4.8 | North Dardanelle | 1.25
+5.0 | Dardanelle | 1.39
+
+@table t207n T207 Russellville - Dardanelle
+@cols 2
+@days daily
+@start 12.15p
+@section A C
+0.0 | Dardanelle | 12.15
+0.2 | North Dardanelle | 12.20
+2.4 | Bernice | f12.26
+3.8 | Oakland Heights | f12.29
+5.0 | Russellville | 12.35
+
+@table t208s T208 El Dorado - Wesson
+@cols 1-a 1-b
+@days Sun exSun
+@start 2.00p 5.00p
+@section A C
+0.0 | El Dorado | 2.00 5.00
+1.0 | Pearson | 2.05 5.05
+3.1 | Oil Hill | 2.15 5.15
+4.7 | Morgan | 2.20 5.20
+5.5 | Newell | 2.25 5.25
+7.0 | Edgar | 2.35 5.35
+10.2 | Wesson | 2.45 5.45
+
+@table t208n T208 El Dorado - Wesson
+@cols 2
+@days daily
+@start 6.45a
+@section A C
+0.0 | Wesson | 6.45
+3.2 | Edgar | 6.55
+4.7 | Newell | 7.05
+5.5 | Morgan | 7.10
+7.1 | Oil Hill | 7.15
+9.2 | Pearson | 7.25
+10.2 | El Dorado | 7.30
+
+@table t209w T209 Camden - Moscow
+@cols M1
+@days exSun
+@start 10.40a
+@section A C
+0.0 | Camden | 10.40
+3.0 | Hanner | f10.55
+7.0 | Moscow | 11.10
+
+@table t209e T209 Camden - Moscow
+@cols M2
+@days exSun
+@start 11.55a
+@section A C
+0.0 | Moscow | 11.55
+4.0 | Hanner | f12.10
+7.0 | Camden | 12.25
+
+@table t210s T210 Holbrook - McNary
+@cols Mt210s_1x
+@days Mon,Wed,Fri
+@start 1.30p
+@section A M
+0.0 | Holbrook | 1.30
+34.8 | Snowflake | 4.30
+72.0 | McNary | 7.00
+
+@table t210n T210 Holbrook - McNary
+@cols Mt210n_2x
+@days Mon,Wed,Fri
+@start 7.15a
+@section A M
+0.0 | McNary | 7.15
+37.2 | Snowflake | 10.30
+72.0 | Holbrook | 12.15
+
+@table t211s T211 Paris - Mt. Pleasant
+@cols 1
+@days daily
+@start 3.15p
+@note motor 1
+@section A C
+0.0 | Paris | 3.15
+4.2 | Ragland | 3.25
+7.5 | Mayer | 3.32
+10.8 | Pattonville | 3.41
+16.7 | Deport | 3.58
+20.0 | Rugby | 4.05
+23.6 | Bogata | 4.16
+27.9 | Johntown | 4.26
+30.1 | Mobberly | 4.31
+31.2 | Sulphur | 4.33
+33.4 | Talco | 4.43
+37.6 | Eickhoff | 4.53
+42.6 | Ripley | 5.04
+44.9 | Wilder | 5.08
+50.9 | Mt. Pleasant | 5.25
+
+@table t211n T211 Paris - Mt. Pleasant
+@cols 2
+@days daily
+@start 7.30a
+@note motor 2
+@section A C
+0.0 | Mt. Pleasant | 7.30
+6.0 | Wilder | 7.46
+8.3 | Ripley | 7.52
+13.3 | Eickhoff | 8.04
+17.5 | Talco | 8.20
+19.7 | Sulphur | 8.27
+20.8 | Mobberly | 8.29
+23.0 | Johntown | 8.33
+27.3 | Bogata | 8.45
+30.9 | Rugby | 8.55
+34.2 | Deport | 9.07
+40.1 | Pattonville | 9.20
+43.4 | Mayer | 9.31
+46.7 | Ragland | 9.35
+50.9 | Paris | 9.45
+
+@table t212e T212 Valliant - De Queen
+@cols M10 2
+@days exSun Sun
+@start 3.15p 3.10p
+@note motor 2
+@section A C
+0.0 | Valliant | 3.15 3.10
+8.0 | Wright City | 4.00 3.30
+14.0 | Golden | 4.15 3.45
+18.0 | Oak Hill | 4.30 3.55
+24.0 | Broken Bow | 5.05 4.10
+34.0 | Eagletown | 5.45 4.30
+50.0 | De Queen | 6.30 5.15
+
+@table t212w T212 Valliant - De Queen
+@cols M9 1
+@days exSun Sun
+@start 8.00a 12.30p
+@note motor 1
+@section A C
+0.0 | De Queen | 8.00 12.30
+16.0 | Eagletown | 8.50 1.05
+26.0 | Broken Bow | 10.15 1.45
+32.0 | Oak Hill | 10.30 1.55
+36.0 | Golden | 10.40 2.05
+42.0 | Wright City | 11.45 2.25
+50.0 | Valliant | 12.15 2.45
+
+@table t213e T213 De Queen - Dierks
+@cols 6
+@days exSun
+@start 1.00p
+@note motor 6
+@section A C
+0.0 | De Queen | 1.00
+11.0 | Lockesburg | 1.35
+18.0 | Provo | 1.50
+26.0 | Dierks | 2.10
+
+@table t213w T213 De Queen - Dierks
+@cols 7
+@days exSun
+@start 3.40p
+@note motor 7
+@section A C
+0.0 | Dierks | 3.40
+8.0 | Provo | 3.55
+15.0 | Lockesburg | 4.15
+26.0 | De Queen | 4.45
+
+@table t214w T214 Nezperce - Craigmont
+@cols t214w_1x
+@days daily
+@start 9.45a
+@section A P
+0.0 | Nezperce | 9.45
+13.8 | Craigmont | 10.15
+
+@table t214e T214 Nezperce - Craigmont
+@cols t214e_2x
+@days daily
+@start 11.00a
+@section A P
+0.0 | Craigmont | 11.00
+13.8 | Nezperce | 11.45
+
+@table t215s T215 Trinity - Livingston
+@cols t215s_1x
+@days exSun
+@start 10.01a
+@section A C
+0.0 | Trinity | 10.01
+32.8 | Livingston | 12.26
+
+@table t215n T215 Trinity - Livingston
+@cols t215n_2x
+@days exSun
+@start 1.01p
+@section A C
+0.0 | Livingston | 1.01
+32.8 | Trinity | 3.23
+
+@table t216w T216 Culiacan - Limoncito
+@cols t216w_1x
+@days exSun
+@start 9.00a
+@section A C
+0.0 | Culiacan | 9.00
+22.0 | Limoncito | 10.20
+
+@table t216e T216 Culiacan - Limoncito
+@cols t216e_2x
+@days exSun
+@start 4.15p
+@section A C
+0.0 | Limoncito | 4.15
+22.0 | Culiacan | 5.55

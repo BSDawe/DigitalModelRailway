@@ -1,0 +1,415 @@
+{
+"_pt": {
+"Wells": [
+-87.063853,
+45.773194
+],
+"Escanaba": [
+-87.077316,
+45.754228
+],
+"Channing": [
+-88.095293,
+46.146446
+],
+"Valier": [
+-112.2498,
+48.3078
+],
+"Conrad": [
+-111.94145,
+48.1746
+],
+"Rock Island": [
+-90.57476,
+41.5123
+],
+"Milan": [
+-90.5721,
+41.4531
+],
+"Taylor Ridge": [
+-90.669,
+41.3806
+],
+"Reynolds": [
+-90.672,
+41.332
+],
+"Matherville": [
+-90.608,
+41.26
+],
+"Gilchrist": [
+-90.62681,
+41.20352
+],
+"Aledo": [
+-90.74946,
+41.20067
+],
+"Monmouth": [
+-90.6479,
+40.90649
+],
+"Cameron": [
+-90.52356,
+40.8894
+],
+"Galesburg": [
+-90.36403,
+40.94385
+],
+"Wichita Falls": [
+-98.49073,
+33.91593
+],
+"Graham": [
+-98.5963,
+33.1095
+],
+"Breckenridge": [
+-98.875806,
+32.723257
+],
+"Dublin": [
+-98.34325,
+32.08334
+],
+"Roscoe": [
+-100.53886,
+32.44709
+],
+"Snyder": [
+-100.923014,
+32.73753
+],
+"Russellville": [
+-93.123482,
+35.276828
+],
+"Dardanelle": [
+-93.147213,
+35.225486
+],
+"El Dorado": [
+-92.663185,
+33.204881
+],
+"Wesson": [
+-92.763143,
+33.117066
+],
+"Camden": [
+-94.733411,
+30.915295
+],
+"Moscow": [
+-94.831765,
+30.922408
+],
+"Holbrook": [
+-110.165291,
+34.900914
+],
+"McNary": [
+-109.857571,
+34.061703
+],
+"Snowflake": [
+-110.097915,
+34.513482
+],
+"Paris": [
+-95.569175,
+33.646123
+],
+"Mt. Pleasant": [
+-94.967624,
+33.156498
+],
+"Valliant": [
+-95.103148,
+34.002646
+],
+"De Queen": [
+-94.337,
+34.03641
+],
+"Dierks": [
+-94.001684,
+34.115135
+],
+"Nezperce": [
+-116.238294,
+46.231036
+],
+"Craigmont": [
+-116.466791,
+46.239548
+],
+"Trinity": [
+-95.372614,
+30.941528
+],
+"Livingston": [
+-94.932159,
+30.7102
+],
+"Culiacan": [
+-107.407341,
+24.802832
+],
+"Limoncito": [
+-107.738603,
+24.754414
+]
+},
+"_gid": {
+"Conrad": "GN_CONRAD_MT",
+"Rock Island": "CBQ_ROCK_ISLAND_IL",
+"Gilchrist": "CBQ_GILCHRIST_IL",
+"Aledo": "CBQ_ALEDO_IL",
+"Monmouth": "CBQ_MONMOUTH_IL",
+"Cameron": "CBQ_CAMERON_IL",
+"Galesburg": "CBQ_GALESBURG_IL",
+"Wichita Falls": "CBQ_WICHITA_FALLS_TX",
+"Dublin": "MKT_DUBLIN_TX",
+"Roscoe": "TP_ROSCOE_TX",
+"De Queen": "MKT_DE_QUEEN_AR",
+"Culiacan": "SP_CULIACAN_SIN"
+},
+"_names": {},
+"_st": {
+"Wells": "MI",
+"Escanaba": "MI",
+"Flatrock Switch": "MI",
+"Groos": "MI",
+"Lambert": "MI",
+"Chandler": "MI",
+"Salva": "MI",
+"Cornell": "MI",
+"Woodlawn": "MI",
+"Hendricks Tank": "MI",
+"Hendricks": "MI",
+"Watson": "MI",
+"Mashek": "MI",
+"Arnold": "MI",
+"Reade": "MI",
+"Northland": "MI",
+"Alfred": "MI",
+"Savards": "MI",
+"Ralph": "MI",
+"Turner": "MI",
+"Golden": "MI",
+"Channing": "MI",
+"Valier": "MT",
+"Conrad": "MT",
+"Rock Island": "IL",
+"Milan": "IL",
+"Blackhawk": "IL",
+"Taylor Ridge": "IL",
+"Reynolds": "IL",
+"Southern Junction": "IL",
+"Matherville": "IL",
+"Gilchrist": "IL",
+"Aledo": "IL",
+"Monmouth": "IL",
+"Brick City": "IL",
+"Sullivan": "IL",
+"Butler": "IL",
+"Cameron": "IL",
+"Cones": "IL",
+"Gales": "IL",
+"Galesburg": "IL",
+"Wichita Falls": "TX",
+"Archer City": "TX",
+"Olney": "TX",
+"New Castle": "TX",
+"Graham": "TX",
+"Breckenridge": "TX",
+"Ranger": "TX",
+"Dublin": "TX",
+"Roscoe": "TX",
+"Wastella": "TX",
+"Inadale": "TX",
+"Hermleigh": "TX",
+"Snyder": "TX",
+"Russellville": "AR",
+"Oakland Heights": "AR",
+"Bernice": "AR",
+"North Dardanelle": "AR",
+"Dardanelle": "AR",
+"El Dorado": "AR",
+"Pearson": "AR",
+"Oil Hill": "AR",
+"Morgan": "AR",
+"Newell": "AR",
+"Edgar": "AR",
+"Wesson": "AR",
+"Camden": "TX",
+"Hanner": "TX",
+"Moscow": "TX",
+"Holbrook": "AZ",
+"Snowflake": "AZ",
+"McNary": "AZ",
+"Paris": "TX",
+"Ragland": "TX",
+"Mayer": "TX",
+"Pattonville": "TX",
+"Deport": "TX",
+"Rugby": "TX",
+"Bogata": "TX",
+"Johntown": "TX",
+"Mobberly": "TX",
+"Sulphur": "TX",
+"Talco": "TX",
+"Eickhoff": "TX",
+"Ripley": "TX",
+"Wilder": "TX",
+"Mt. Pleasant": "TX",
+"De Queen": "AR",
+"Lockesburg": "AR",
+"Provo": "AR",
+"Dierks": "AR",
+"Nezperce": "ID",
+"Craigmont": "ID",
+"Trinity": "TX",
+"Livingston": "TX",
+"Culiacan": "SIN",
+"Limoncito": "SIN",
+"Valliant": "OK",
+"Wright City": "OK",
+"Oak Hill": "OK",
+"Broken Bow": "OK",
+"Eagletown": "OK"
+},
+"t201": {
+"tables": [
+"t201w",
+"t201e"
+],
+"states": "MI",
+"pt": {}
+},
+"t202": {
+"tables": [
+"t202e",
+"t202w"
+],
+"states": "MT",
+"pt": {}
+},
+"t203": {
+"tables": [
+"t203s",
+"t203n"
+],
+"states": "IL",
+"pt": {}
+},
+"t204": {
+"tables": [
+"t204e",
+"t204w"
+],
+"states": "IL",
+"pt": {}
+},
+"t205": {
+"tables": [
+"t205s",
+"t205n"
+],
+"states": "TX",
+"pt": {}
+},
+"t206": {
+"tables": [
+"t206w",
+"t206e"
+],
+"states": "TX",
+"pt": {}
+},
+"t207": {
+"tables": [
+"t207s",
+"t207n"
+],
+"states": "AR",
+"pt": {}
+},
+"t208": {
+"tables": [
+"t208s",
+"t208n"
+],
+"states": "AR",
+"pt": {}
+},
+"t209": {
+"tables": [
+"t209w",
+"t209e"
+],
+"states": "TX",
+"pt": {}
+},
+"t210": {
+"tables": [
+"t210s",
+"t210n"
+],
+"states": "AZ",
+"pt": {}
+},
+"t211": {
+"tables": [
+"t211s",
+"t211n"
+],
+"states": "TX",
+"pt": {}
+},
+"t212": {
+"tables": [
+"t212e",
+"t212w"
+],
+"states": "OK AR",
+"pt": {}
+},
+"t213": {
+"tables": [
+"t213e",
+"t213w"
+],
+"states": "AR",
+"pt": {}
+},
+"t214": {
+"tables": [
+"t214w",
+"t214e"
+],
+"states": "ID",
+"pt": {}
+},
+"t215": {
+"tables": [
+"t215s",
+"t215n"
+],
+"states": "TX",
+"pt": {}
+},
+"t216": {
+"tables": [
+"t216w",
+"t216e"
+],
+"states": "SIN",
+"pt": {}
+}
+}

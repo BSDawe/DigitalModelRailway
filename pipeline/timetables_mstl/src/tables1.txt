@@ -1,0 +1,521 @@
+# written by tools/mstl_gen/gen.py
+
+@table t301e T301 Oskaloosa - Monmouth - Peoria
+@cols M10
+@days exSun
+@start 8.00a
+@section A C
+0.0 | Oskaloosa | 8.00
+8.0 | Wright | 8.15
+13.2 | Fremont | 8.30
+20.4 | Hedrick | 8.55
+23.7 | Martinsburg | 9.05
+28.7 | Pekin | f9.15
+29.9 | Linby | 9.35
+33.1 | Packwood | 9.50
+38.6 | Woolson | 10.00
+47.7 | Brighton | 10.35
+57.7 | Wayland | 11.00
+64.0 | Olds | 11.30
+69.9 | Winfield | 11.50
+74.7 | Marsh | -
+80.3 | Morning Sun | 12.40
+84.1 | Newport | f12.48
+91.9 | Oakville | 1.10
+97.9 | Keithsburg | 1.30
+105.1 | Seaton | 1.50
+112.4 | Little York | 2.30
+116.3 | Eleanor | f2.45
+123.0 | Monmouth ar | 3.30
+123.0 | Monmouth lv | 6.00
+127.3 | Nemo | -
+132.5 | Berwick | 7.15
+140.2 | Abingdon | 7.40
+146.3 | Hermon | 7.52
+151.2 | London Mills | 8.15
+156.9 | Rapatee | -
+160.3 | Middle Grove | 9.00
+165.4 | Farmington | 9.20
+168.5 | Cramers | f9.30
+171.5 | Trivoli | 9.36
+176.5 | Hanna | 9.45
+181.4 | Maxwell | -
+185.7 | Peoria | 10.45
+
+@table t301w T301 Oskaloosa - Monmouth - Peoria
+@cols M9
+@days exSun
+@start 8.35a
+@section A C
+0.0 | Peoria | 8.35
+4.3 | Maxwell | -
+9.2 | Hanna | 9.10
+14.2 | Trivoli | 9.20
+17.2 | Cramers | 9.30
+20.3 | Farmington | 9.40
+25.4 | Middle Grove | 10.10
+28.8 | Rapatee | -
+34.5 | London Mills | 10.45
+39.4 | Hermon | 10.55
+45.5 | Abingdon | 11.30
+53.2 | Berwick | 11.50
+58.4 | Nemo | -
+62.7 | Monmouth ar | 1.00
+62.7 | Monmouth lv | 2.00
+69.4 | Eleanor | f2.12
+73.3 | Little York | 2.30
+80.6 | Seaton | 2.50
+87.8 | Keithsburg | 3.10
+93.8 | Oakville | 3.30
+101.6 | Newport | f3.45
+105.4 | Morning Sun | 4.15
+111.0 | Marsh | -
+115.8 | Winfield | 4.45
+121.7 | Olds | 5.20
+128.0 | Wayland | 5.50
+138.0 | Brighton | 6.20
+147.1 | Woolson | 6.40
+152.6 | Packwood | 6.55
+155.8 | Linby | 7.05
+157.0 | Pekin | f7.07
+162.0 | Martinsburg | 7.17
+165.3 | Hedrick | 7.30
+172.5 | Fremont | 7.45
+177.7 | Wright | 7.55
+185.7 | Oskaloosa | 8.30
+
+@table t302s T302 Albert Lea - Marshalltown - Albia
+@cols 8
+@days daily
+@start 4.00p
+@section A C
+0.0 | Albert Lea | 4.00
+6.9 | Glenville | 4.14
+11.6 | Gordon | f4.20
+16.7 | Northwood | 4.28
+23.0 | Kensett | 4.37
+27.8 | Manly | 4.45
+36.9 | Mason City | 5.05
+37.9 | Mason City Junction | -
+48.7 | Rockwell | 5.27
+55.2 | Sheffield | 5.37
+59.3 | Chapin | 5.42
+65.7 | Hampton | 5.55
+72.4 | Geneva | 6.07
+77.2 | Faulkner | 6.15
+81.6 | Ackley | 6.30
+86.1 | Abbott Crossing | -
+86.7 | Abbott | f6.39
+93.5 | Steamboat Rock | 6.50
+97.8 | Eldora | 7.00
+103.3 | Gifford | 7.10
+107.0 | Union | 7.20
+112.0 | Liscomb | 7.30
+117.5 | Albion | 7.40
+124.7 | Marshalltown ar | 8.00
+124.7 | Marshalltown lv | 8.10
+131.8 | Dillon | f8.22
+134.3 | Pickering | f8.25
+138.9 | Gilman | 8.32
+143.4 | Newburg | 8.40
+149.8 | Grinnell | 8.55
+161.3 | Searsboro | 9.12
+170.0 | New Sharon | 9.27
+182.1 | Oskaloosa ar | 9.50
+182.1 | Oskaloosa lv | 10.00
+192.3 | Eddyville | 10.20
+205.6 | Albia | 10.55
+
+@table t302n T302 Albert Lea - Marshalltown - Albia
+@cols 7
+@days daily
+@start 3.45a
+@section A C
+0.0 | Albia | 3.45
+13.3 | Eddyville | 4.05
+23.5 | Oskaloosa ar | 4.25
+23.5 | Oskaloosa lv | 4.30
+35.6 | New Sharon | 4.48
+44.3 | Searsboro | 5.00
+55.8 | Grinnell | 5.20
+62.2 | Newburg | 5.33
+66.7 | Gilman | 5.40
+71.3 | Pickering | f5.47
+73.8 | Dillon | f5.50
+80.9 | Marshalltown ar | 6.10
+80.9 | Marshalltown lv | 6.20
+88.1 | Albion | 6.33
+93.6 | Liscomb | 6.43
+98.6 | Union | 6.53
+102.3 | Gifford | 7.00
+107.8 | Eldora | 7.15
+112.1 | Steamboat Rock | 7.22
+118.9 | Abbott | f7.34
+119.5 | Abbott Crossing | -
+124.0 | Ackley | 7.45
+128.4 | Faulkner | 7.55
+133.2 | Geneva | 8.03
+139.9 | Hampton | 8.18
+146.3 | Chapin | 8.30
+150.4 | Sheffield | -
+156.9 | Rockwell | 8.50
+167.7 | Mason City Junction | -
+168.7 | Mason City | 9.20
+177.8 | Manly | 9.45
+182.6 | Kensett | 9.53
+188.9 | Northwood | 10.02
+194.0 | Gordon | f10.10
+198.7 | Glenville | 10.24
+205.6 | Albert Lea | 10.40
+
+@table t303w T303 Minneapolis - Watertown
+@cols 13
+@days exSun
+@start 9.45p
+@section A C
+0.0 | Minneapolis | 9.45
+8.0 | Hopkins | 10.06
+15.0 | Deephaven | f10.17
+18.0 | Excelsior | 10.27
+23.0 | Zumbra Heights | -
+24.0 | Victoria | 10.39
+31.0 | Waconia | 10.53
+39.0 | Young America | 11.09
+40.0 | Norwood | 11.13
+43.0 | Hamburg | 11.20
+48.0 | Green Isle | 11.30
+54.0 | Arlington | 11.43
+62.0 | Gaylord | 11.59
+69.0 | Winthrop | 12.25
+77.0 | Gibbon | 12.41
+87.0 | Fairfax | 12.59
+95.0 | Franklin | 1.14
+100.0 | Morton | 1.30
+106.0 | Redwood | 1.48
+113.0 | Delhi | 2.05
+118.0 | Belview | 2.15
+123.0 | Echo | 2.24
+129.0 | Wood Lake | 2.34
+134.0 | Hanley Falls | 2.47
+140.0 | Hazel Run | 2.59
+145.0 | Clarkfield | 3.10
+152.0 | Boyd | 3.22
+161.0 | Dawson | 3.42
+170.0 | Madison | 4.01
+175.0 | Haydenville | f4.10
+181.0 | Marietta | 4.23
+189.0 | Revillo | 4.38
+199.0 | Strandburg | 5.08
+205.0 | Troy | 5.25
+212.0 | Waverly | 5.42
+223.0 | Watertown | 6.15
+
+@table t303e T303 Minneapolis - Watertown
+@cols 14
+@days exSun
+@start 10.10p
+@section A C
+0.0 | Watertown | 10.10
+11.0 | Waverly | 10.39
+18.0 | Troy | 10.51
+24.0 | Strandburg | 11.03
+34.0 | Revillo | 11.23
+42.0 | Marietta | 11.38
+48.0 | Haydenville | f11.50
+53.0 | Madison | 12.02
+62.0 | Dawson | 12.20
+71.0 | Boyd | 12.38
+78.0 | Clarkfield | 12.50
+83.0 | Hazel Run | 1.01
+89.0 | Hanley Falls | 1.14
+94.0 | Wood Lake | 1.26
+100.0 | Echo | 1.39
+105.0 | Belview | 1.51
+110.0 | Delhi | 2.05
+117.0 | Redwood | 2.19
+123.0 | Morton | 2.40
+128.0 | Franklin | 2.55
+136.0 | Fairfax | 3.08
+146.0 | Gibbon | 3.23
+154.0 | Winthrop | 3.45
+161.0 | Gaylord | 3.58
+169.0 | Arlington | 4.12
+175.0 | Green Isle | 4.27
+180.0 | Hamburg | 4.36
+183.0 | Norwood | 4.46
+184.0 | Young America | 4.50
+192.0 | Waconia | 5.05
+199.0 | Victoria | 5.17
+200.0 | Zumbra Heights | -
+205.0 | Excelsior | 5.31
+208.0 | Deephaven | f5.36
+215.0 | Hopkins | 5.50
+223.0 | Minneapolis | 6.15
+
+@table t304s T304 Estherville - Fort Dodge
+@cols 18
+@days exSun
+@start 12.45p
+@section A C
+0.0 | Estherville | 12.45
+14.0 | Terril | 1.15
+23.0 | Langdon | 1.32
+29.0 | Spencer | 1.44
+41.0 | Ruthven | 2.14
+49.0 | Ayrshire | 2.29
+55.0 | Curlew | 2.41
+59.0 | Mallard | 2.50
+64.0 | Plover | 3.00
+71.0 | Rolfe | 3.13
+78.0 | Gilmore City | 3.25
+84.0 | Pioneer | 3.37
+89.0 | Clare | 3.48
+96.0 | Tara | 4.02
+101.0 | Fort Dodge | 4.20
+
+@table t304n T304 Estherville - Fort Dodge
+@cols 17
+@days exSun
+@start 7.00a
+@section A C
+0.0 | Fort Dodge | 7.00
+5.0 | Tara | 7.15
+12.0 | Clare | 7.30
+17.0 | Pioneer | 7.42
+23.0 | Gilmore City | 7.55
+30.0 | Rolfe | 8.10
+37.0 | Plover | 8.24
+42.0 | Mallard | 8.36
+46.0 | Curlew | 8.47
+52.0 | Ayrshire | 9.00
+60.0 | Ruthven | 9.20
+72.0 | Spencer | 9.55
+78.0 | Langdon | 10.08
+87.0 | Terril | 10.24
+101.0 | Estherville | 11.00
+
+@table t305s T305 Minneapolis - Albert Lea - Fort Dodge - Des Moines
+@cols 4 2 M50
+@days daily exSun exSun
+@start 8.35p 9.10a 7.00a
+@section A C
+0.0 | Minneapolis | 8.35 9.10 .
+8.0 | Hopkins | 8.57 9.28 .
+15.0 | Eden Prairie | f9.08 - .
+23.0 | Chaska | 9.19 9.50 .
+25.0 | Carver | 9.27 9.56 .
+27.0 | Merriam | f9.32 f10.01 .
+32.0 | Jordan | 9.41 10.12 .
+42.0 | New Prague | 10.02 10.30 .
+50.0 | Montgomery | 10.18 10.45 .
+54.0 | Doyle | f10.25 f10.52 .
+58.0 | Kilkenny | 10.32 11.00 .
+65.0 | Waterville | 10.45 11.12 .
+76.0 | Waseca | 11.09 11.33 .
+83.0 | Otisco | f11.20 11.44 .
+89.0 | New Richland | 11.32 11.54 .
+95.0 | Hartland | 11.43 12.05 .
+101.0 | Manchester | f11.54 12.15 .
+107.0 | Albert Lea ar | 12.10 12.30 .
+107.0 | Albert Lea lv | 12.20 . 7.00
+115.0 | Twin Lakes | 12.35 . f7.20
+120.0 | Emmons | 12.50 . 7.40
+127.0 | Lake Mills | 1.02 . 8.05
+136.0 | Leland | 1.18 . 8.30
+141.0 | Forest City | 1.30 . 8.50
+147.0 | Hawley | - . f9.05
+156.0 | Britt | 2.10 . 9.30
+167.0 | Corwith | 2.28 . 10.10
+175.0 | Lu Verne | 2.46 . 10.40
+181.0 | Livermore | 2.58 . 11.00
+192.0 | Humboldt | 3.18 . 11.45
+201.0 | Badger | 3.37 . 12.25
+210.0 | Fort Dodge ar | 4.05 . 1.10
+210.0 | Fort Dodge lv | 4.25 . .
+215.0 | Tara | 4.40 . .
+219.0 | Moorland | 4.50 . .
+225.0 | Callender | 5.02 . .
+230.0 | Gowrie | 5.15 . .
+239.0 | Paton | 5.32 . .
+243.0 | Dana | 5.40 . .
+249.0 | Grand Junction | 5.52 . .
+256.0 | Rippey | 6.05 . .
+261.0 | Angus | f6.13 . .
+265.0 | Perry | 6.25 . .
+272.0 | Minburn | 6.40 . .
+278.0 | Dallas Center | 6.55 . .
+284.0 | Waukee | 7.10 . .
+294.0 | West Des Moines | 7.30 . .
+299.0 | Des Moines | 7.55 . .
+
+@table t305n T305 Minneapolis - Albert Lea - Fort Dodge - Des Moines
+@cols 1 3 M51
+@days exSun daily exSun
+@start 3.00p 8.00p 8.30a
+@section A C
+0.0 | Des Moines | . 8.00 .
+5.0 | West Des Moines | . 8.15 .
+15.0 | Waukee | . 8.32 .
+21.0 | Dallas Center | . 8.44 .
+27.0 | Minburn | . 8.54 .
+34.0 | Perry | . 9.05 .
+38.0 | Angus | . 9.14 .
+43.0 | Rippey | . 9.23 .
+50.0 | Grand Junction | . 9.35 .
+56.0 | Dana | . 9.44 .
+60.0 | Paton | . 9.52 .
+69.0 | Gowrie | . 10.08 .
+74.0 | Callender | . 10.18 .
+80.0 | Moorland | . f10.28 .
+84.0 | Tara | . 10.40 .
+89.0 | Fort Dodge ar | . 11.00 .
+89.0 | Fort Dodge lv | . 11.25 8.30
+98.0 | Badger | . 11.47 9.10
+107.0 | Humboldt | . 12.04 9.55
+118.0 | Livermore | . 12.30 11.00
+124.0 | Lu Verne | . 12.41 11.25
+132.0 | Corwith | . 12.58 12.15
+143.0 | Britt | . 1.30 12.45
+152.0 | Hawley | . - f1.10
+158.0 | Forest City | . 2.01 1.30
+163.0 | Leland | . 2.13 1.45
+172.0 | Lake Mills | . 2.31 2.10
+179.0 | Emmons | . 2.45 2.30
+184.0 | Twin Lakes | . f2.57 f2.50
+192.0 | Albert Lea ar | . 3.20 3.15
+192.0 | Albert Lea lv | 3.00 3.30 .
+198.0 | Manchester | 3.11 - .
+204.0 | Hartland | 3.21 f3.52 .
+210.0 | New Richland | 3.32 f4.03 .
+216.0 | Otisco | 3.42 - .
+223.0 | Waseca | 3.54 4.26 .
+234.0 | Waterville | 4.13 4.45 .
+241.0 | Kilkenny | 4.26 f4.58 .
+245.0 | Doyle | f4.32 - .
+249.0 | Montgomery | 4.42 5.15 .
+257.0 | New Prague | 4.54 5.28 .
+267.0 | Jordan | 5.11 f5.47 .
+272.0 | Merriam | f5.20 - .
+274.0 | Carver | 5.24 f6.02 .
+276.0 | Chaska | 5.29 f6.07 .
+284.0 | Eden Prairie | - - .
+291.0 | Hopkins | 6.02 f6.32 .
+299.0 | Minneapolis | 6.25 6.55 .
+
+@table t307w T307 Hampton - Belmond - Corwith
+@cols M391 M491
+@days Mon,Wed,Fri Tue,Thu,Sat
+@start 8.30a 8.30a
+@section A C
+0.0 | Hampton | 8.30 8.30
+8.5 | Latimer | - -
+14.8 | Alexander | - -
+22.2 | Belmond | - 10.20
+34.6 | Kanawha | - .
+44.1 | Corwith | 12.10 .
+
+@table t307e T307 Hampton - Belmond - Corwith
+@cols M390 M490
+@days Mon,Wed,Fri Tue,Thu,Sat
+@start 12.45p 11.15a
+@section A C
+0.0 | Corwith | 12.45 .
+9.5 | Kanawha | - .
+21.9 | Belmond | - 11.15
+29.3 | Alexander | - -
+35.6 | Latimer | - -
+44.1 | Hampton | 4.00 12.45
+
+@table t308e T308 Story City - Marshalltown
+@cols M342
+@days Mon,Wed,Fri
+@start 8.30a
+@section A C
+0.0 | Story City | 8.30
+5.3 | Roland | 8.55
+11.0 | McCallsburg | 9.20
+15.9 | Zearing | 9.50
+21.5 | St. Anthony | 10.15
+23.2 | Clemons Grove | 10.30
+26.9 | Minerva | 10.45
+38.3 | Marshalltown | 11.45
+
+@table t308w T308 Story City - Marshalltown
+@cols M341
+@days Mon,Wed,Fri
+@start 5.00a
+@section A C
+0.0 | Marshalltown | 5.00
+11.4 | Minerva | 5.35
+15.1 | Clemons Grove | 5.50
+16.8 | St. Anthony | 6.05
+22.4 | Zearing | 6.30
+27.3 | McCallsburg | 7.00
+33.0 | Roland | 7.30
+38.3 | Story City | 8.00
+
+@table t309e T309 Newton - New Sharon - Oskaloosa
+@cols M372
+@days Mon,Wed,Fri
+@start 10.15a
+@section A C
+0.0 | Newton | 10.15
+10.2 | Killduff | 10.50
+13.7 | Sully | 11.10
+16.7 | Lynnville | -
+23.3 | Taintor | 11.45
+30.2 | New Sharon | 12.15
+42.3 | Oskaloosa | 1.10
+
+@table t309w T309 Newton - New Sharon - Oskaloosa
+@cols M371
+@days Mon,Wed,Fri
+@start 7.10a
+@section A C
+0.0 | Oskaloosa | 7.10
+12.1 | New Sharon | 7.40
+19.0 | Taintor | 8.00
+25.6 | Lynnville | -
+28.6 | Sully | 8.30
+32.1 | Killduff | 8.45
+42.3 | Newton | 9.15
+
+@table t310w T310 Watertown - Aberdeen - Leola
+@cols M115 M215
+@days exSun Fri
+@start 6.45a 1.15p
+@section A C
+0.0 | Watertown | 6.45 .
+15.0 | Florence | 7.25 .
+23.0 | Wallace | 7.50 .
+31.0 | Bradley | 8.10 .
+39.0 | Crocker | 8.30 .
+49.0 | Crandall | 8.55 .
+56.0 | Conde | 9.30 .
+64.0 | Randolph | 9.50 .
+71.0 | Stratford | 10.10 .
+78.0 | Nahon | f10.30 .
+85.0 | Aberdeen | 11.20 1.15
+93.0 | Richmond | . f1.40
+103.0 | Wetonka | . 2.10
+114.0 | Leola | . 2.45
+
+@table t310e T310 Watertown - Aberdeen - Leola
+@cols M116 M216
+@days exSun Sat
+@start 12.30p 8.30a
+@section A C
+0.0 | Leola | . 8.30
+11.0 | Wetonka | . 9.05
+21.0 | Richmond | . f9.35
+29.0 | Aberdeen | 12.30 10.00
+36.0 | Nahon | f12.45 .
+43.0 | Stratford | 1.05 .
+50.0 | Randolph | 1.25 .
+58.0 | Conde | 2.05 .
+65.0 | Crandall | 2.30 .
+75.0 | Crocker | 3.05 .
+83.0 | Bradley | 3.30 .
+91.0 | Wallace | 4.00 .
+99.0 | Florence | 4.30 .
+114.0 | Watertown | 5.15 .

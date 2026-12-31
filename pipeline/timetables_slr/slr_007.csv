@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=41 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=42 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Wichita Falls, Tex.|CBQ_WICHITA_FALLS_TX",1,E,11.00a,6.30p
+25.8,"Archer City, Tex.|SLR_ARCHER_CITY_TX",0,E,1.00p,5.00p
+43.7,"Olney, Tex.|SLR_OLNEY_TX",1,E,3.00p,3.30p
+55.9,"New Castle, Tex.|SLR_NEW_CASTLE_TX",0,E,4.00p,1.30p
+67.8,"Graham, Tex.|SLR_GRAHAM_TX",1,E,4.30p,12.30p
+103.4,"Breckenridge, Tex.|SLR_BRECKENRIDGE_TX",1,E,7.30p,10.30a

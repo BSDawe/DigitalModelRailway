@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/cgw_lines.py (the notes are with the transcriptions, timetables_cgw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=35 dir=down days="ex Sun" kind=motor
+#train col=c1 num=36 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Oelwein, Iowa|CGW_OELWEIN_IA",1,E,10.00a,7.15p
+8.7,"Oran, Iowa|CGW_ORAN_IA",0,E,10.18a,6.51p
+16.4,"Readlyn, Iowa|CGW_READLYN_IA",0,E,10.31a,6.38p
+23.4,"Denver Junction, Iowa|CGW_DENVER_JUNCTION_IA",0,E,f10.44a,f6.25p
+29.2,"Waverly, Iowa|CGW_WAVERLY_IA",1,E,11.00a,6.15p
+35.7,"Shell Rock, Iowa|CGW_SHELL_ROCK_IA",0,E,11.12a,6.01p
+42.6,"Clarksville, Iowa|CGW_CLARKSVILLE_IA",0,E,11.25a,5.47p
+49.5,"Allison, Iowa|CGW_ALLISON_IA",0,E,11.40a,5.34p
+55.4,"Bristow, Iowa|CGW_BRISTOW_IA",0,E,11.50a,5.22p
+59.4,"Dumont, Iowa|CGW_DUMONT_IA",0,E,11.58a,5.14p
+66.2,"Hansell, Iowa|CGW_HANSELL_IA",0,E,12.11p,5.02p
+71.6,"Hampton, Iowa|CGW_HAMPTON_IA",1,E,12.25p,4.52p
+79.9,"Coulter, Iowa|CGW_COULTER_IA",0,E,12.41p,4.36p
+89.1,"Rowan, Iowa|CGW_ROWAN_IA",0,E,12.58p,4.20p
+92.5,"Solberg, Iowa|CGW_SOLBERG_IA",0,E,f1.04p,f4.12p
+98.8,"Clarion, Iowa|CGW_CLARION_IA",1,E,1.15p,4.00p

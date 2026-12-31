@@ -1,0 +1,39 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/mstl_lines.py (the notes are with the transcriptions, timetables_mstl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=13 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=14 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Minneapolis, Minn.|GN_MINNEAPOLIS",1,E,10.45p,7.15a
+8.0,"Hopkins, Minn.|MSTL_HOPKINS_MN",1,E,11.06p,6.50a
+15.0,"Deephaven, Minn.|MSTL_DEEPHAVEN_MN",1,E,f11.17p,f6.36a
+18.0,"Excelsior, Minn.|MSTL_EXCELSIOR_MN",0,E,11.27p,6.31a
+24.0,"Victoria, Minn.|MSTL_VICTORIA_MN",1,E,11.39p,6.17a
+31.0,"Waconia, Minn.|MSTL_WACONIA_MN",1,E,11.53p,6.05a
+39.0,"Young America, Minn.|MSTL_YOUNG_AMERICA_MN",0,E,12.09a,5.50a
+40.0,"Norwood, Minn.|MSTL_NORWOOD_MN",0,E,12.13a,5.46a
+43.0,"Hamburg, Minn.|MSTL_HAMBURG_MN",0,E,12.20a,5.36a
+48.0,"Green Isle, Minn.|MSTL_GREEN_ISLE_MN",0,E,12.30a,5.27a
+54.0,"Arlington, Minn.|MSTL_ARLINGTON_MN",0,E,12.43a,5.12a
+62.0,"Gaylord, Minn.|MSTL_GAYLORD_MN",0,E,12.59a,4.58a
+69.0,"Winthrop, Minn.|MSTL_WINTHROP_MN",0,E,1.25a,4.45a
+77.0,"Gibbon, Minn.|MSTL_GIBBON_MN",0,E,1.41a,4.23a
+87.0,"Fairfax, Minn.|MSTL_FAIRFAX_MN",0,E,1.59a,4.08a
+95.0,"Franklin, Minn.|MSTL_FRANKLIN_MN",0,E,2.14a,3.55a
+100.0,"Morton, Minn.|MSTL_MORTON_MN",0,E,2.30a,3.40a
+106.0,"Redwood, Minn.|MSTL_REDWOOD_MN",0,E,2.48a,3.19a
+113.0,"Delhi, Minn.|MSTL_DELHI_MN",0,E,3.05a,3.05a
+118.0,"Belview, Minn.|MSTL_BELVIEW_MN",0,E,3.15a,2.51a
+123.0,"Echo, Minn.|MSTL_ECHO_MN",0,E,3.24a,2.39a
+129.0,"Wood Lake, Minn.|MSTL_WOOD_LAKE_MN",0,E,3.34a,2.26a
+134.0,"Hanley Falls, Minn.|MSTL_HANLEY_FALLS_MN",0,E,3.47a,2.14a
+140.0,"Hazel Run, Minn.|MSTL_HAZEL_RUN_MN",0,E,3.59a,2.01a
+145.0,"Clarkfield, Minn.|MSTL_CLARKFIELD_MN",0,E,4.10a,1.50a
+152.0,"Boyd, Minn.|MSTL_BOYD_MN",0,E,4.22a,1.38a
+161.0,"Dawson, Minn.|MSTL_DAWSON_MN",0,E,4.42a,1.20a
+170.0,"Madison, Minn.|MSTL_MADISON_MN",1,E,5.01a,1.02a
+175.0,"Haydenville, Minn.|MSTL_HAYDENVILLE_MN",0,E,f5.10a,f12.50a
+181.0,"Marietta, Minn.|MSTL_MARIETTA_MN",0,E,5.23a,12.38a
+189.0,"Revillo, S. Dak.|MSTL_REVILLO_SD",0,E,5.38a,12.23a
+199.0,"Strandburg, S. Dak.|MSTL_STRANDBURG_SD",0,E,6.08a,12.03a
+205.0,"Troy, S. Dak.|MSTL_TROY_SD",0,E,6.25a,11.51p
+212.0,"Waverly, S. Dak.|MSTL_WAVERLY_SD",0,E,6.42a,11.39p
+223.0,"Watertown, S. Dak.|MSTL_WATERTOWN_SD",1,E,7.15a,11.10p

@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t214w_1x num= dir=down days="daily" kind=passenger
+#train col=t214e_2x num= dir=up days="daily" kind=passenger
+mile,station,principal,tz,t214w_1x,t214e_2x
+0.0,"Nezperce, Idaho|SLR_NEZPERCE_ID",1,E,12.45p,2.45p
+13.8,"Craigmont, Idaho|SLR_CRAIGMONT_ID",1,E,1.15p,2.00p

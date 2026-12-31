@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/mstl_lines.py (the notes are with the transcriptions, timetables_mstl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=391 dir=down days="Mon,Wed,Fri" kind=mixed
+#train col=c1 num=390 dir=up days="Mon,Wed,Fri" kind=mixed
+#train col=c2 num=491 dir=down days="Tue,Thu,Sat" kind=mixed
+#train col=c3 num=490 dir=up days="Tue,Thu,Sat" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Hampton, Iowa|MSTL_HAMPTON_IA",1,E,9.30a,5.00p,9.30a,1.45p
+22.2,"Belmond, Iowa|MSTL_BELMOND_IA",0,E,,,11.20a,12.15p
+44.1,"Corwith, Iowa|MSTL_CORWITH_IA",1,E,1.10p,1.45p,,

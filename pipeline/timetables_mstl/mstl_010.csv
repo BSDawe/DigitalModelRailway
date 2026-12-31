@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/mstl_lines.py (the notes are with the transcriptions, timetables_mstl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=215 dir=down days="Fri" kind=mixed
+#train col=c1 num=216 dir=up days="Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Aberdeen, S. Dak.|MSTL_ABERDEEN_SD",1,E,2.15p,11.00a
+8.0,"Richmond, S. Dak.|MSTL_RICHMOND_SD",0,E,f2.40p,f10.35a
+18.0,"Wetonka, S. Dak.|MSTL_WETONKA_SD",0,E,3.10p,10.05a
+29.0,"Leola, S. Dak.|MSTL_LEOLA_SD",1,E,3.45p,9.30a

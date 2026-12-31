@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=passenger
+#train col=c1 num=2 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Russellville, Ark.|SLR_RUSSELLVILLE_AR",1,E,2.10p,1.35p
+1.2,"Oakland Heights, Ark.|SLR_OAKLAND_HEIGHTS_AR",0,E,f2.16p,f1.29p
+2.6,"Bernice, Ark.|SLR_BERNICE_AR",0,E,f2.20p,f1.26p
+4.8,"North Dardanelle, Ark.|SLR_NORTH_DARDANELLE_AR",0,E,2.25p,1.20p
+5.0,"Dardanelle, Ark.|SLR_DARDANELLE_AR",1,E,2.39p,1.15p

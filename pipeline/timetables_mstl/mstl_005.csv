@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/mstl_lines.py (the notes are with the transcriptions, timetables_mstl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=18 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=17 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Estherville, Iowa|MSTL_ESTHERVILLE_IA",1,E,1.45p,12.00p
+14.0,"Terril, Iowa|MSTL_TERRIL_IA",0,E,2.15p,11.24a
+23.0,"Langdon, Iowa|MSTL_LANGDON_IA",0,E,2.32p,11.08a
+29.0,"Spencer, Iowa|MSTL_SPENCER_IA",1,E,2.44p,10.55a
+41.0,"Ruthven, Iowa|MSTL_RUTHVEN_IA",0,E,3.14p,10.20a
+49.0,"Ayrshire, Iowa|MSTL_AYRSHIRE_IA",0,E,3.29p,10.00a
+55.0,"Curlew, Iowa|MSTL_CURLEW_IA",0,E,3.41p,9.47a
+59.0,"Mallard, Iowa|MSTL_MALLARD_IA",0,E,3.50p,9.36a
+64.0,"Plover, Iowa|MSTL_PLOVER_IA",0,E,4.00p,9.24a
+71.0,"Rolfe, Iowa|MSTL_ROLFE_IA",0,E,4.13p,9.10a
+78.0,"Gilmore City, Iowa|MSTL_GILMORE_CITY_IA",0,E,4.25p,8.55a
+84.0,"Pioneer, Iowa|MSTL_PIONEER_IA",0,E,4.37p,8.42a
+89.0,"Clare, Iowa|MSTL_CLARE_IA",0,E,4.48p,8.30a
+96.0,"Tara, Iowa|MSTL_TARA_IA",1,E,5.02p,8.15a
+101.0,"Fort Dodge, Iowa|MSTL_FORT_DODGE_IA",1,E,5.20p,8.00a

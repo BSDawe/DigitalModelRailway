@@ -1,0 +1,36 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/mstl_lines.py (the notes are with the transcriptions, timetables_mstl/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=8 dir=down days="daily" kind=passenger
+#train col=c1 num=7 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Albert Lea, Minn.|MSTL_ALBERT_LEA_MN",1,E,5.00p,11.40a
+6.9,"Glenville, Minn.|MSTL_GLENVILLE_MN",0,E,5.14p,11.24a
+11.6,"Gordon, Minn.|MSTL_GORDON_MN",0,E,f5.20p,f11.10a
+16.7,"Northwood, Iowa|MSTL_NORTHWOOD_IA",0,E,5.28p,11.02a
+23.0,"Kensett, Iowa|MSTL_KENSETT_IA",0,E,5.37p,10.53a
+27.8,"Manly, Iowa|MSTL_MANLY_IA",0,E,5.45p,10.45a
+36.9,"Mason City, Iowa|MSTL_MASON_CITY_IA",1,E,6.05p,10.20a
+48.7,"Rockwell, Iowa|MSTL_ROCKWELL_IA",0,E,6.27p,9.50a
+55.2,"Sheffield, Iowa|MSTL_SHEFFIELD_IA",0,E,6.37p,
+59.3,"Chapin, Iowa|MSTL_CHAPIN_IA",0,E,6.42p,9.30a
+65.7,"Hampton, Iowa|MSTL_HAMPTON_IA",1,E,6.55p,9.18a
+72.4,"Geneva, Iowa|MSTL_GENEVA_IA",0,E,7.07p,9.03a
+77.2,"Faulkner, Iowa|MSTL_FAULKNER_IA",0,E,7.15p,8.55a
+81.6,"Ackley, Iowa|MSTL_ACKLEY_IA",0,E,7.30p,8.45a
+86.7,"Abbott, Iowa|MSTL_ABBOTT_IA",0,E,f7.39p,f8.34a
+93.5,"Steamboat Rock, Iowa|MSTL_STEAMBOAT_ROCK_IA",0,E,7.50p,8.22a
+97.8,"Eldora, Iowa|MSTL_ELDORA_IA",1,E,8.00p,8.15a
+103.3,"Gifford, Iowa|MSTL_GIFFORD_IA",0,E,8.10p,8.00a
+107.0,"Union, Iowa|MSTL_UNION_IA",0,E,8.20p,7.53a
+112.0,"Liscomb, Iowa|MSTL_LISCOMB_IA",0,E,8.30p,7.43a
+117.5,"Albion, Iowa|MSTL_ALBION_IA",0,E,8.40p,7.33a
+124.7,"Marshalltown, Iowa|MSTL_MARSHALLTOWN_IA",1,E,ar 9.00p / lv 9.10p,ar 7.10a / lv 7.20a
+131.8,"Dillon, Iowa|MSTL_DILLON_IA",0,E,f9.22p,f6.50a
+134.3,"Pickering, Iowa|MSTL_PICKERING_IA",0,E,f9.25p,f6.47a
+138.9,"Gilman, Iowa|MSTL_GILMAN_IA",0,E,9.32p,6.40a
+143.4,"Newburg, Iowa|MSTL_NEWBURG_IA",0,E,9.40p,6.33a
+149.8,"Grinnell, Iowa|MSTL_GRINNELL_IA",1,E,9.55p,6.20a
+161.3,"Searsboro, Iowa|MSTL_SEARSBORO_IA",0,E,10.12p,6.00a
+170.0,"New Sharon, Iowa|MSTL_NEW_SHARON_IA",0,E,10.27p,5.48a
+182.1,"Oskaloosa, Iowa|MSTL_OSKALOOSA_IA",1,E,ar 10.50p / lv 11.00p,ar 5.25a / lv 5.30a
+192.3,"Eddyville, Iowa|MSTL_EDDYVILLE_IA",0,E,11.20p,5.05a
+205.6,"Albia, Iowa|WAB_ALBIA_IA",1,E,11.55p,4.45a

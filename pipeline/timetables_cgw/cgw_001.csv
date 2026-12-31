@@ -1,0 +1,51 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/cgw_lines.py (the notes are with the transcriptions, timetables_cgw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=15 dir=down days="daily" kind=passenger
+#train col=c1 num=11 dir=down days="daily" kind=passenger
+#train col=c2 num=12 dir=up days="daily" kind=passenger
+#train col=c3 num=16 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Oelwein, Iowa|CGW_OELWEIN_IA",1,E,9.15p,3.00a,2.35a,12.30p
+7.4,"Fairbank, Iowa|CGW_FAIRBANK_IA",0,E,,f3.13a,,f12.15p
+15.2,"Dunkerton, Iowa|CGW_DUNKERTON_IA",0,E,,f3.25a,,f11.59a
+19.7,"Dewar, Iowa|CGW_DEWAR_IA",0,E,,,,f11.45a
+25.9,"Waterloo, Iowa|CGW_WATERLOO_IA",1,E,9.50p,3.41a,1.45a,11.30a
+35.8,"Hudson, Iowa|CGW_HUDSON_IA",0,E,,f4.11a,,f10.56a
+44.8,"Reinbeck, Iowa|CGW_REINBECK_IA",0,E,10.29p,f4.28a,f12.44a,10.42a
+51.9,"Lincoln, Iowa|CGW_LINCOLN_IA",0,E,,f4.42a,,f10.27a
+57.4,"Gladbrook, Iowa|CGW_GLADBROOK_IA",0,E,f10.49p,f4.51a,,10.16a
+66.3,"Green Mountain, Iowa|CGW_GREEN_MOUNTAIN_IA",0,E,,f5.06a,,f10.01a
+74.0,"Marshalltown, Iowa|CGW_MARSHALLTOWN_IA",1,E,11.32p,5.32a,11.55p,9.45a
+87.3,"Melbourne, Iowa|CGW_MELBOURNE_IA",0,E,,f5.54a,,f9.13a
+96.5,"Baxter, Iowa|CGW_BAXTER_IA",0,E,,f6.08a,,f8.54a
+105.6,"Mingo, Iowa|CGW_MINGO_IA",0,E,,f6.21a,,f8.36a
+110.4,"Valeria, Iowa|CGW_VALERIA_IA",0,E,,f6.30a,,f8.27a
+118.3,"Bondurant, Iowa|CGW_BONDURANT_IA",1,E,,,,f8.14a
+132.1,"Des Moines, Iowa|MILW_DES_MOINES_IA",1,E,ar 1.10a / lv 1.30a,ar 7.15a / lv 7.30a,ar 9.40p / lv 10.10p,ar 7.00a / lv 7.40a
+144.0,"Cumming, Iowa|CGW_CUMMING_IA",0,E,,f8.00a,,
+151.0,"Churchville, Iowa|CGW_CHURCHVILLE_IA",0,E,,f8.12a,,
+160.7,"Hanley, Iowa|CGW_HANLEY_IA",0,E,,f8.28a,,f5.54a
+167.4,"Peru, Iowa|CGW_PERU_IA",0,E,,f8.42a,,5.44a
+174.3,"Barney, Iowa|CGW_BARNEY_IA",0,E,,f8.52a,,
+178.8,"Lorimor, Iowa|CGW_LORIMOR_IA",0,E,,f9.03a,f8.12p,5.25a
+186.6,"Talmage, Iowa|CGW_TALMAGE_IA",0,E,,f9.16a,,f5.10a
+194.8,"Arispe, Iowa|CGW_ARISPE_IA",0,E,,f9.30a,,f4.57a
+199.1,"Shannon City, Iowa|CGW_SHANNON_CITY_IA",0,E,,f9.38a,,4.47a
+207.1,"Diagonal, Iowa|CGW_DIAGONAL_IA",0,E,f3.55a,f9.49a,f7.28p,4.30a
+214.9,"Benton, Iowa|CGW_BENTON_IA",0,E,,f10.02a,,f4.10a
+218.5,"Maloy, Iowa|CGW_MALOY_IA",0,E,,f10.09a,,
+224.2,"Blockton, Iowa|CGW_BLOCKTON_IA",0,E,f4.30a,f10.18a,,3.40a
+228.8,"Athelstan, Iowa|CGW_ATHELSTAN_IA",0,E,,f10.25a,,f3.25a
+234.5,"Sheridan, Mo.|CGW_SHERIDAN_MO",0,E,,f10.35a,,3.15a
+240.0,"Parnell, Mo.|CGW_PARNELL_MO",0,E,,f10.45a,,3.03a
+246.8,"Ravenwood, Mo.|CGW_RAVENWOOD_MO",0,E,,f10.55a,,f2.50a
+252.5,"Conception, Mo.|CGW_CONCEPTION_MO",0,E,5.20a,f11.10a,6.20p,2.25a
+260.2,"Guilford, Mo.|CGW_GUILFORD_MO",0,E,,11.22a,,2.14a
+264.1,"Cawood, Mo.|CGW_CAWOOD_MO",0,E,,f11.28a,,
+267.7,"Rea, Mo.|CGW_REA_MO",0,E,,f11.35a,,f1.58a
+271.0,"Wyeth, Mo.|CGW_WYETH_MO",0,E,,f11.40a,,
+277.3,"Savannah, Mo.|CGW_SAVANNAH_MO",1,E,,f11.56a,,1.39a
+291.2,"St. Joseph, Mo.|ATSF_ST_JOSEPH_MO",1,E,ar 6.35a / lv 6.45a,ar 12.35p / lv 12.45p,ar 5.00p / lv 5.10p,ar 12.50a / lv 12.59a
+309.0,"Dearborn, Mo.|CGW_DEARBORN_MO",0,E,,f1.25p,,f12.18a
+326.5,"Leavenworth, Kan.|CGW_LEAVENWORTH_KS",1,E,7.45a,2.15p,4.06p,11.43p
+349.5,"Kansas City, Kan.|CGW_KANSAS_CITY_KS",1,E,f8.20a,f2.50p,f3.37p,
+353.5,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,8.30a,3.00p,3.30p,11.00p

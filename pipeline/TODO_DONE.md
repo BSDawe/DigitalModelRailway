@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V586, 31 Dec 2026
+- [x] The Chicago Great Western, the Minneapolis & St. Louis and fifteen short lines (Brendan's images). With these the Guide's railways that advertise passenger service are all in (Brendan).
+
 ## V585, 31 Dec 2026
 - [x] The Texas & Pacific, the Chicago & Eastern Illinois and five small railways (Brendan's images); the Missouri Pacific's trains whole over the T. & P.; the Warren & Ouachita Valley; the Colorado Eagle to Denver (Brendan).
 

@@ -2643,6 +2643,74 @@
       "input_globs": [
         "timetables_cei/cei_*.csv"
       ]
+    },
+    {
+      "name": "slr_build",
+      "script": "slr_build.py",
+      "needs": [
+        "cbq_build",
+        "cei_build",
+        "gnmw_build",
+        "mkt_build",
+        "sp_build",
+        "tp_build"
+      ],
+      "inputs": [
+        "timetables_slr/specs.json",
+        "traces/slr/slr.geojson",
+        "traces/slr/slr_links.geojson",
+        "slr_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_slr/slr_*.csv"
+      ]
+    },
+    {
+      "name": "cgw_build",
+      "script": "cgw_build.py",
+      "needs": [
+        "atsf_build",
+        "cbq_build",
+        "cnw_build",
+        "gnmw_build",
+        "mp_build",
+        "slr_build"
+      ],
+      "inputs": [
+        "timetables_cgw/specs.json",
+        "traces/cgw/cgw.geojson",
+        "traces/cgw/cgw_links.geojson",
+        "cgw_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_cgw/cgw_*.csv"
+      ]
+    },
+    {
+      "name": "mstl_build",
+      "script": "mstl_build.py",
+      "needs": [
+        "cgw_build",
+        "ri_build"
+      ],
+      "inputs": [
+        "timetables_mstl/specs.json",
+        "traces/cgw/cgw.geojson",
+        "traces/cgw/cgw_links.geojson",
+        "cgw_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_mstl/mstl_*.csv"
+      ]
     }
   ]
 }

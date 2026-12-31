@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=600 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=601 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Monmouth, Ill.|CBQ_MONMOUTH_IL",1,E,8.00a,11.15a
+1.0,"Brick City, Ill.|SLR_BRICK_CITY_IL",0,E,8.05a,11.10a
+4.8,"Sullivan, Ill.|SLR_SULLIVAN_IL",1,E,8.21a,10.54a
+5.8,"Butler, Ill.|SLR_BUTLER_IL",0,E,8.25a,10.50a
+7.8,"Cameron, Ill.|CBQ_CAMERON_IL",1,E,8.33a,10.42a
+11.5,"Cones, Ill.|SLR_CONES_IL",0,E,8.47a,10.28a
+11.8,"Gales, Ill.|SLR_GALES_IL",0,E,8.49a,10.26a
+18.3,"Galesburg, Ill.|CBQ_GALESBURG_IL",1,E,9.15a,10.00a

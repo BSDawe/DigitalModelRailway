@@ -1,0 +1,33 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/cgw_lines.py (the notes are with the transcriptions, timetables_cgw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=23 dir=down days="daily" kind=passenger name="The Minnesotan"
+#train col=c1 num=26 dir=up days="daily" kind=passenger name="The Minnesotan"
+#train col=c2 num=21 dir=down days="daily" kind=passenger
+#train col=c3 num=27 dir=down days="daily" kind=passenger
+#train col=c4 num=22 dir=up days="daily" kind=passenger
+#train col=c5 num=28 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Oelwein, Iowa|CGW_OELWEIN_IA",1,E,3.00a,1.15a,,,,
+15.0,"Sumner, Iowa|CGW_SUMNER_IA",1,E,3.30a,12.40a,,,,
+33.6,"New Hampton, Iowa|CGW_NEW_HAMPTON_IA",1,E,4.10a,12.05a,,,,
+48.0,"Elma, Iowa|CGW_ELMA_IA",0,E,,f11.35p,,,,
+58.4,"Riceville, Iowa|CGW_RICEVILLE_IA",0,E,,f11.20p,,,,
+64.0,"McIntire, Iowa|CGW_MCINTIRE_IA",0,E,5.20a,11.10p,,,,
+66.1,"Bailey, Iowa|CGW_BAILEY_IA",0,E,f5.25a,,,,,
+72.8,"Taopi, Minn.|CGW_TAOPI_MN",0,E,5.37a,10.23p,,,,
+80.7,"Elkton, Minn.|CGW_ELKTON_MN",0,E,f5.49a,10.12p,,,,
+86.7,"Renova, Minn.|CGW_RENOVA_MN",0,E,f5.58a,,,,,
+91.8,"Sargeant, Minn.|CGW_SARGEANT_MN",0,E,f6.06a,9.55p,,,,
+98.1,"Hayfield, Minn.|CGW_HAYFIELD_MN",1,E,6.20a,9.45p,6.00a,5.55p,12.30p,11.46p
+107.5,"Dodge Center, Minn.|CGW_DODGE_CENTER_MN",1,E,,9.25p,6.19a,6.16p,12.10p,11.34p
+116.7,"West Concord, Minn.|CGW_WEST_CONCORD_MN",0,E,,,,6.31p,11.50a,
+121.2,"Skyburg, Minn.|CGW_SKYBURG_MN",0,E,,,,,f11.39a,
+126.1,"Kenyon, Minn.|CGW_KENYON_MN",0,E,,8.56p,6.47a,6.47p,11.29a,11.09p
+132.7,"Nerstrand, Minn.|CGW_NERSTRAND_MN",0,E,,,,6.56p,11.18a,
+138.0,"Dennison, Minn.|CGW_DENNISON_MN",0,E,,,,7.05p,11.08a,
+142.8,"Stanton, Minn.|CGW_STANTON_MN",0,E,,,,,10.58a,
+146.2,"Randolph, Minn.|CGW_RANDOLPH_MN",1,E,,8.25p,,7.30p,10.50a,10.40p
+152.6,"Hampton, Minn.|CGW_HAMPTON_MN",1,E,,,,7.40p,10.35a,
+160.7,"Rosemount, Minn.|CGW_ROSEMOUNT_MN",1,E,,,,,f10.21a,
+174.5,"South St. Paul, Minn.|CGW_SOUTH_ST_PAUL_MN",1,E,,7.40p,,8.15p,9.58a,
+179.0,"St. Paul, Minn.|CP_ST_PAUL",1,E,9.00a,7.30p,8.15a,8.30p,9.45a,9.50p
+189.6,"Minneapolis, Minn.|GN_MINNEAPOLIS",1,E,9.35a,6.50p,8.50a,9.10p,9.00a,9.15p

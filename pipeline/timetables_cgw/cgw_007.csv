@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/cgw_lines.py (the notes are with the transcriptions, timetables_cgw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=44 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=43 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Randolph, Minn.|CGW_RANDOLPH_MN",1,E,11.00a,7.20p
+6.3,"Cannon Falls, Minn.|CGW_CANNON_FALLS_MN",1,E,11.12a,7.06p
+16.1,"Welch, Minn.|CGW_WELCH_MN",0,E,f11.29a,f6.48p
+27.2,"Red Wing, Minn.|CGW_RED_WING_MN",1,E,11.50a,6.25p
+40.3,"Claybank, Minn.|CGW_CLAYBANK_MN",0,E,f12.24p,f5.59p
+43.4,"Goodhue, Minn.|CGW_GOODHUE_MN",0,E,12.30p,5.55p
+53.3,"Zumbrota, Minn.|CGW_ZUMBROTA_MN",1,E,12.50p,5.35p
+62.2,"Pine Island, Minn.|CGW_PINE_ISLAND_MN",1,E,1.07p,5.20p
+70.4,"Douglas, Minn.|CGW_DOUGLAS_MN",0,E,f1.23p,f5.05p
+79.0,"Rochester, Minn.|CGW_ROCHESTER_MN",1,E,1.45p,4.50p

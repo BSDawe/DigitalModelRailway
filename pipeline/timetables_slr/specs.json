@@ -1,0 +1,931 @@
+{
+"lines": [
+{
+"key": "slr_001",
+"road": "els",
+"ends": [
+"Wells",
+"Channing"
+],
+"src": [
+"t201"
+],
+"n": 4
+},
+{
+"key": "slr_002",
+"road": "pmt",
+"ends": [
+"Paris",
+"Mt. Pleasant"
+],
+"src": [
+"t211"
+],
+"n": 2
+},
+{
+"key": "slr_003",
+"road": "ris",
+"ends": [
+"Rock Island",
+"Aledo"
+],
+"src": [
+"t203"
+],
+"n": 2
+},
+{
+"key": "slr_004",
+"road": "ris",
+"ends": [
+"Monmouth",
+"Galesburg"
+],
+"src": [
+"t204"
+],
+"n": 2
+},
+{
+"key": "slr_005",
+"road": "toe",
+"ends": [
+"De Queen",
+"Valliant"
+],
+"src": [
+"t212"
+],
+"n": 4
+},
+{
+"key": "slr_006",
+"road": "edw",
+"ends": [
+"Wesson",
+"El Dorado"
+],
+"src": [
+"t208"
+],
+"n": 3
+},
+{
+"key": "slr_007",
+"road": "wfs",
+"ends": [
+"Wichita Falls",
+"Breckenridge"
+],
+"src": [
+"t205"
+],
+"n": 2
+},
+{
+"key": "slr_008",
+"road": "rsp",
+"ends": [
+"Roscoe",
+"Snyder"
+],
+"src": [
+"t206"
+],
+"n": 2
+},
+{
+"key": "slr_009",
+"road": "dnr",
+"ends": [
+"Russellville",
+"Dardanelle"
+],
+"src": [
+"t207"
+],
+"n": 2
+},
+{
+"key": "slr_010",
+"road": "dqe",
+"ends": [
+"De Queen",
+"Dierks"
+],
+"src": [
+"t213"
+],
+"n": 2
+},
+{
+"key": "slr_011",
+"road": "mcs",
+"ends": [
+"Camden",
+"Moscow"
+],
+"src": [
+"t209"
+],
+"n": 2
+},
+{
+"key": "slr_012",
+"road": "wfs",
+"ends": [
+"Breckenridge",
+"Dublin"
+],
+"src": [
+"t205"
+],
+"n": 2
+},
+{
+"key": "slr_013",
+"road": "apa",
+"ends": [
+"Holbrook",
+"McNary"
+],
+"src": [
+"t210"
+],
+"n": 2
+},
+{
+"key": "slr_014",
+"road": "mtw",
+"ends": [
+"Valier",
+"Conrad"
+],
+"src": [
+"t202"
+],
+"n": 2
+},
+{
+"key": "slr_015",
+"road": "nez",
+"ends": [
+"Nezperce",
+"Craigmont"
+],
+"src": [
+"t214"
+],
+"n": 2
+},
+{
+"key": "slr_016",
+"road": "wbt",
+"ends": [
+"Trinity",
+"Livingston"
+],
+"src": [
+"t215"
+],
+"n": 2
+},
+{
+"key": "slr_017",
+"road": "fom",
+"ends": [
+"Culiacan",
+"Limoncito"
+],
+"src": [
+"t216"
+],
+"n": 2
+}
+],
+"stations": {
+"SLR_WELLS_MI": {
+"name": "Wells, Mich.",
+"p": [
+-87.063853,
+45.773194
+]
+},
+"SLR_ESCANABA_MI": {
+"name": "Escanaba, Mich.",
+"p": [
+-87.077315,
+45.754228
+]
+},
+"SLR_FLATROCK_SWITCH_MI": {
+"name": "Flatrock Switch, Mich.",
+"p": [
+-87.103359,
+45.81836
+]
+},
+"SLR_GROOS_MI": {
+"name": "Groos, Mich.",
+"p": [
+-87.10057,
+45.825613
+]
+},
+"SLR_LAMBERT_MI": {
+"name": "Lambert, Mich.",
+"p": [
+-87.11184,
+45.868236
+]
+},
+"SLR_CHANDLER_MI": {
+"name": "Chandler, Mich.",
+"p": [
+-87.187412,
+45.878921
+]
+},
+"SLR_SALVA_MI": {
+"name": "Salva, Mich.",
+"p": [
+-87.222478,
+45.901409
+]
+},
+"SLR_CORNELL_MI": {
+"name": "Cornell, Mich.",
+"p": [
+-87.246832,
+45.913924
+]
+},
+"SLR_WOODLAWN_MI": {
+"name": "Woodlawn, Mich.",
+"p": [
+-87.313974,
+45.954171
+]
+},
+"SLR_HENDRICKS_TANK_MI": {
+"name": "Hendricks Tank, Mich.",
+"p": [
+-87.355286,
+45.982899
+]
+},
+"SLR_HENDRICKS_MI": {
+"name": "Hendricks, Mich.",
+"p": [
+-87.369534,
+45.992775
+]
+},
+"SLR_WATSON_MI": {
+"name": "Watson, Mich.",
+"p": [
+-87.43233,
+46.02452
+]
+},
+"SLR_MASHEK_MI": {
+"name": "Mashek, Mich.",
+"p": [
+-87.488372,
+46.050102
+]
+},
+"SLR_ARNOLD_MI": {
+"name": "Arnold, Mich.",
+"p": [
+-87.507386,
+46.05414
+]
+},
+"SLR_READE_MI": {
+"name": "Reade, Mich.",
+"p": [
+-87.559948,
+46.058752
+]
+},
+"SLR_NORTHLAND_MI": {
+"name": "Northland, Mich.",
+"p": [
+-87.606218,
+46.072909
+]
+},
+"SLR_ALFRED_MI": {
+"name": "Alfred, Mich.",
+"p": [
+-87.649052,
+46.086193
+]
+},
+"SLR_SAVARDS_MI": {
+"name": "Savards, Mich.",
+"p": [
+-87.707073,
+46.083406
+]
+},
+"SLR_RALPH_MI": {
+"name": "Ralph, Mich.",
+"p": [
+-87.7904,
+46.10719
+]
+},
+"SLR_TURNER_MI": {
+"name": "Turner, Mich.",
+"p": [
+-87.898015,
+46.132309
+]
+},
+"SLR_GOLDEN_MI": {
+"name": "Golden, Mich.",
+"p": [
+-88.009287,
+46.139994
+]
+},
+"SLR_CHANNING_MI": {
+"name": "Channing, Mich.",
+"p": [
+-88.095292,
+46.146446
+]
+},
+"SLR_VALIER_MT": {
+"name": "Valier, Mont.",
+"p": [
+-112.2498,
+48.3078
+]
+},
+"GN_CONRAD_MT": {
+"name": "Conrad, Mont.",
+"p": [
+-111.94145,
+48.1746
+]
+},
+"CBQ_ROCK_ISLAND_IL": {
+"name": "Rock Island, Ill.",
+"p": [
+-90.57476,
+41.5123
+]
+},
+"SLR_MILAN_IL": {
+"name": "Milan, Ill.",
+"p": [
+-90.5721,
+41.4531
+]
+},
+"SLR_BLACKHAWK_IL": {
+"name": "Blackhawk, Ill.",
+"p": [
+-90.61675,
+41.419722
+]
+},
+"SLR_TAYLOR_RIDGE_IL": {
+"name": "Taylor Ridge, Ill.",
+"p": [
+-90.669,
+41.3806
+]
+},
+"SLR_REYNOLDS_IL": {
+"name": "Reynolds, Ill.",
+"p": [
+-90.672,
+41.332
+]
+},
+"SLR_SOUTHERN_JUNCTION_IL": {
+"name": "Southern Junction, Ill.",
+"p": [
+-90.647985,
+41.305005
+]
+},
+"SLR_MATHERVILLE_IL": {
+"name": "Matherville, Ill.",
+"p": [
+-90.608,
+41.26
+]
+},
+"CBQ_GILCHRIST_IL": {
+"name": "Gilchrist, Ill.",
+"p": [
+-90.62681,
+41.20352
+]
+},
+"CBQ_ALEDO_IL": {
+"name": "Aledo, Ill.",
+"p": [
+-90.74946,
+41.20067
+]
+},
+"CBQ_MONMOUTH_IL": {
+"name": "Monmouth, Ill.",
+"p": [
+-90.6479,
+40.90649
+]
+},
+"SLR_BRICK_CITY_IL": {
+"name": "Brick City, Ill.",
+"p": [
+-90.632136,
+40.904331
+]
+},
+"SLR_SULLIVAN_IL": {
+"name": "Sullivan, Ill.",
+"p": [
+-90.570837,
+40.895914
+]
+},
+"SLR_BUTLER_IL": {
+"name": "Butler, Ill.",
+"p": [
+-90.555077,
+40.893745
+]
+},
+"CBQ_CAMERON_IL": {
+"name": "Cameron, Ill.",
+"p": [
+-90.52356,
+40.8894
+]
+},
+"SLR_CONES_IL": {
+"name": "Cones, Ill.",
+"p": [
+-90.466613,
+40.90887
+]
+},
+"SLR_GALES_IL": {
+"name": "Gales, Ill.",
+"p": [
+-90.463358,
+40.909982
+]
+},
+"CBQ_GALESBURG_IL": {
+"name": "Galesburg, Ill.",
+"p": [
+-90.36403,
+40.94385
+]
+},
+"CBQ_WICHITA_FALLS_TX": {
+"name": "Wichita Falls, Tex.",
+"p": [
+-98.490731,
+33.915929
+]
+},
+"SLR_ARCHER_CITY_TX": {
+"name": "Archer City, Tex.",
+"p": [
+-98.622268,
+33.594715
+]
+},
+"SLR_OLNEY_TX": {
+"name": "Olney, Tex.",
+"p": [
+-98.750336,
+33.3708
+]
+},
+"SLR_NEW_CASTLE_TX": {
+"name": "New Castle, Tex.",
+"p": [
+-98.744878,
+33.200325
+]
+},
+"SLR_GRAHAM_TX": {
+"name": "Graham, Tex.",
+"p": [
+-98.596319,
+33.109483
+]
+},
+"SLR_BRECKENRIDGE_TX": {
+"name": "Breckenridge, Tex.",
+"p": [
+-98.87581,
+32.72324
+]
+},
+"SLR_RANGER_TX": {
+"name": "Ranger, Tex.",
+"p": [
+-98.665309,
+32.449815
+]
+},
+"MKT_DUBLIN_TX": {
+"name": "Dublin, Tex.",
+"p": [
+-98.34325,
+32.08334
+]
+},
+"TP_ROSCOE_TX": {
+"name": "Roscoe, Tex.",
+"p": [
+-100.538881,
+32.447179
+]
+},
+"SLR_WASTELLA_TX": {
+"name": "Wastella, Tex.",
+"p": [
+-100.654226,
+32.51375
+]
+},
+"SLR_INADALE_TX": {
+"name": "Inadale, Tex.",
+"p": [
+-100.688767,
+32.545334
+]
+},
+"SLR_HERMLEIGH_TX": {
+"name": "Hermleigh, Tex.",
+"p": [
+-100.773125,
+32.645811
+]
+},
+"SLR_SNYDER_TX": {
+"name": "Snyder, Tex.",
+"p": [
+-100.923014,
+32.73753
+]
+},
+"SLR_RUSSELLVILLE_AR": {
+"name": "Russellville, Ark.",
+"p": [
+-93.123482,
+35.276828
+]
+},
+"SLR_OAKLAND_HEIGHTS_AR": {
+"name": "Oakland Heights, Ark.",
+"p": [
+-93.127662,
+35.263567
+]
+},
+"SLR_BERNICE_AR": {
+"name": "Bernice, Ark.",
+"p": [
+-93.13289,
+35.247451
+]
+},
+"SLR_NORTH_DARDANELLE_AR": {
+"name": "North Dardanelle, Ark.",
+"p": [
+-93.148619,
+35.228073
+]
+},
+"SLR_DARDANELLE_AR": {
+"name": "Dardanelle, Ark.",
+"p": [
+-93.147213,
+35.225486
+]
+},
+"SLR_EL_DORADO_AR": {
+"name": "El Dorado, Ark.",
+"p": [
+-92.663185,
+33.204881
+]
+},
+"SLR_PEARSON_AR": {
+"name": "Pearson, Ark.",
+"p": [
+-92.675079,
+33.196456
+]
+},
+"SLR_OIL_HILL_AR": {
+"name": "Oil Hill, Ark.",
+"p": [
+-92.703992,
+33.184834
+]
+},
+"SLR_MORGAN_AR": {
+"name": "Morgan, Ark.",
+"p": [
+-92.7246,
+33.176347
+]
+},
+"SLR_NEWELL_AR": {
+"name": "Newell, Ark.",
+"p": [
+-92.735431,
+33.172085
+]
+},
+"SLR_EDGAR_AR": {
+"name": "Edgar, Ark.",
+"p": [
+-92.752721,
+33.158682
+]
+},
+"SLR_WESSON_AR": {
+"name": "Wesson, Ark.",
+"p": [
+-92.763143,
+33.117066
+]
+},
+"SLR_CAMDEN_TX": {
+"name": "Camden, Tex.",
+"p": [
+-94.733411,
+30.915295
+]
+},
+"SLR_HANNER_TX": {
+"name": "Hanner, Tex.",
+"p": [
+-94.775755,
+30.92313
+]
+},
+"SLR_MOSCOW_TX": {
+"name": "Moscow, Tex.",
+"p": [
+-94.831765,
+30.922408
+]
+},
+"SLR_HOLBROOK_AZ": {
+"name": "Holbrook, Ariz.",
+"p": [
+-110.165291,
+34.900914
+]
+},
+"SLR_SNOWFLAKE_AZ": {
+"name": "Snowflake, Ariz.",
+"p": [
+-110.097915,
+34.513482
+]
+},
+"SLR_MCNARY_AZ": {
+"name": "McNary, Ariz.",
+"p": [
+-109.857571,
+34.061703
+]
+},
+"SLR_PARIS_TX": {
+"name": "Paris, Tex.",
+"p": [
+-95.569175,
+33.646123
+]
+},
+"SLR_RAGLAND_TX": {
+"name": "Ragland, Tex.",
+"p": [
+-95.496109,
+33.635038
+]
+},
+"SLR_MAYER_TX": {
+"name": "Mayer, Tex.",
+"p": [
+-95.450886,
+33.60346
+]
+},
+"SLR_PATTONVILLE_TX": {
+"name": "Pattonville, Tex.",
+"p": [
+-95.39764,
+33.581537
+]
+},
+"SLR_DEPORT_TX": {
+"name": "Deport, Tex.",
+"p": [
+-95.317658,
+33.524256
+]
+},
+"SLR_RUGBY_TX": {
+"name": "Rugby, Tex.",
+"p": [
+-95.268532,
+33.497981
+]
+},
+"SLR_BOGATA_TX": {
+"name": "Bogata, Tex.",
+"p": [
+-95.215008,
+33.46937
+]
+},
+"SLR_JOHNTOWN_TX": {
+"name": "Johntown, Tex.",
+"p": [
+-95.168988,
+33.420282
+]
+},
+"SLR_MOBBERLY_TX": {
+"name": "Mobberly, Tex.",
+"p": [
+-95.145936,
+33.395106
+]
+},
+"SLR_SULPHUR_TX": {
+"name": "Sulphur, Tex.",
+"p": [
+-95.132059,
+33.385234
+]
+},
+"SLR_TALCO_TX": {
+"name": "Talco, Tex.",
+"p": [
+-95.104409,
+33.363419
+]
+},
+"SLR_EICKHOFF_TX": {
+"name": "Eickhoff, Tex.",
+"p": [
+-95.053263,
+33.319809
+]
+},
+"SLR_RIPLEY_TX": {
+"name": "Ripley, Tex.",
+"p": [
+-95.022045,
+33.254394
+]
+},
+"SLR_WILDER_TX": {
+"name": "Wilder, Tex.",
+"p": [
+-94.985944,
+33.2402
+]
+},
+"SLR_MT_PLEASANT_TX": {
+"name": "Mt. Pleasant, Tex.",
+"p": [
+-94.967624,
+33.156498
+]
+},
+"SLR_VALLIANT_OK": {
+"name": "Valliant, Okla.",
+"p": [
+-95.103149,
+34.002646
+]
+},
+"SLR_WRIGHT_CITY_OK": {
+"name": "Wright City, Okla.",
+"p": [
+-95.003529,
+34.058961
+]
+},
+"SLR_GOLDEN_MI_2": {
+"name": "Golden, Mich.",
+"p": [
+-94.907606,
+34.03367
+]
+},
+"SLR_OAK_HILL_OK": {
+"name": "Oak Hill, Okla.",
+"p": [
+-94.839303,
+34.036707
+]
+},
+"SLR_BROKEN_BOW_OK": {
+"name": "Broken Bow, Okla.",
+"p": [
+-94.739271,
+34.025717
+]
+},
+"SLR_EAGLETOWN_OK": {
+"name": "Eagletown, Okla.",
+"p": [
+-94.57547,
+34.031624
+]
+},
+"MKT_DE_QUEEN_AR": {
+"name": "De Queen, Ark.",
+"p": [
+-94.337,
+34.03641
+]
+},
+"SLR_LOCKESBURG_AR": {
+"name": "Lockesburg, Ark.",
+"p": [
+-94.167907,
+33.969844
+]
+},
+"SLR_PROVO_AR": {
+"name": "Provo, Ark.",
+"p": [
+-94.099617,
+34.041458
+]
+},
+"SLR_DIERKS_AR": {
+"name": "Dierks, Ark.",
+"p": [
+-94.001684,
+34.115135
+]
+},
+"SLR_NEZPERCE_ID": {
+"name": "Nezperce, Idaho",
+"p": [
+-116.238294,
+46.231036
+]
+},
+"SLR_CRAIGMONT_ID": {
+"name": "Craigmont, Idaho",
+"p": [
+-116.466791,
+46.239548
+]
+},
+"SLR_TRINITY_TX": {
+"name": "Trinity, Tex.",
+"p": [
+-95.372614,
+30.941528
+]
+},
+"SLR_LIVINGSTON_TX": {
+"name": "Livingston, Tex.",
+"p": [
+-94.932159,
+30.7102
+]
+},
+"SP_CULIACAN_SIN": {
+"name": "Culiacan, Sin.",
+"p": [
+-107.407341,
+24.802832
+]
+},
+"SLR_LIMONCITO_SIN": {
+"name": "Limoncito, Sin.",
+"p": [
+-107.738603,
+24.754414
+]
+}
+}
+}

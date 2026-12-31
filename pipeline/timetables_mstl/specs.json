@@ -1,0 +1,1449 @@
+{
+"lines": [
+{
+"key": "mstl_001",
+"road": "mstl",
+"ends": [
+"Minneapolis",
+"Des Moines"
+],
+"src": [
+"t305"
+],
+"n": 6
+},
+{
+"key": "mstl_002",
+"road": "mstl",
+"ends": [
+"Minneapolis",
+"Watertown"
+],
+"src": [
+"t303"
+],
+"n": 2
+},
+{
+"key": "mstl_003",
+"road": "mstl",
+"ends": [
+"Oskaloosa",
+"Peoria"
+],
+"src": [
+"t301"
+],
+"n": 2
+},
+{
+"key": "mstl_004",
+"road": "mstl",
+"ends": [
+"Albert Lea",
+"Albia"
+],
+"src": [
+"t302"
+],
+"n": 2
+},
+{
+"key": "mstl_005",
+"road": "mstl",
+"ends": [
+"Estherville",
+"Fort Dodge"
+],
+"src": [
+"t304"
+],
+"n": 2
+},
+{
+"key": "mstl_006",
+"road": "mstl",
+"ends": [
+"Watertown",
+"Aberdeen"
+],
+"src": [
+"t310"
+],
+"n": 2
+},
+{
+"key": "mstl_007",
+"road": "mstl",
+"ends": [
+"Story City",
+"Marshalltown"
+],
+"src": [
+"t308"
+],
+"n": 2
+},
+{
+"key": "mstl_008",
+"road": "mstl",
+"ends": [
+"Newton",
+"Oskaloosa"
+],
+"src": [
+"t309"
+],
+"n": 2
+},
+{
+"key": "mstl_009",
+"road": "mstl",
+"ends": [
+"Hampton",
+"Corwith"
+],
+"src": [
+"t307"
+],
+"n": 4
+},
+{
+"key": "mstl_010",
+"road": "mstl",
+"ends": [
+"Aberdeen",
+"Leola"
+],
+"src": [
+"t310"
+],
+"n": 2
+}
+],
+"stations": {
+"MSTL_OSKALOOSA_IA": {
+"name": "Oskaloosa, Iowa",
+"p": [
+-92.650803,
+41.294811
+]
+},
+"MSTL_WRIGHT_IA": {
+"name": "Wright, Iowa",
+"p": [
+-92.522068,
+41.249007
+]
+},
+"MSTL_FREMONT_IA": {
+"name": "Fremont, Iowa",
+"p": [
+-92.434132,
+41.214772
+]
+},
+"MSTL_HEDRICK_IA": {
+"name": "Hedrick, Iowa",
+"p": [
+-92.308097,
+41.170998
+]
+},
+"MSTL_MARTINSBURG_IA": {
+"name": "Martinsburg, Iowa",
+"p": [
+-92.247131,
+41.182031
+]
+},
+"MSTL_PEKIN_IA": {
+"name": "Pekin, Iowa",
+"p": [
+-92.163483,
+41.206998
+]
+},
+"MSTL_LINBY_IA": {
+"name": "Linby, Iowa",
+"p": [
+-92.141948,
+41.202762
+]
+},
+"MSTL_PACKWOOD_IA": {
+"name": "Packwood, Iowa",
+"p": [
+-92.082652,
+41.195771
+]
+},
+"MSTL_WOOLSON_IA": {
+"name": "Woolson, Iowa",
+"p": [
+-91.987672,
+41.18081
+]
+},
+"MSTL_BRIGHTON_IA": {
+"name": "Brighton, Iowa",
+"p": [
+-91.819946,
+41.171473
+]
+},
+"MSTL_WAYLAND_IA": {
+"name": "Wayland, Iowa",
+"p": [
+-91.659958,
+41.149542
+]
+},
+"MSTL_OLDS_IA": {
+"name": "Olds, Iowa",
+"p": [
+-91.546598,
+41.134361
+]
+},
+"MSTL_WINFIELD_IA": {
+"name": "Winfield, Iowa",
+"p": [
+-91.441198,
+41.122803
+]
+},
+"MSTL_MARSH_IA": {
+"name": "Marsh, Iowa",
+"p": [
+-91.35657,
+41.101164
+]
+},
+"MSTL_MORNING_SUN_IA": {
+"name": "Morning Sun, Iowa",
+"p": [
+-91.254309,
+41.089005
+]
+},
+"MSTL_NEWPORT_IA": {
+"name": "Newport, Iowa",
+"p": [
+-91.188901,
+41.086886
+]
+},
+"MSTL_OAKVILLE_IA": {
+"name": "Oakville, Iowa",
+"p": [
+-91.055932,
+41.099114
+]
+},
+"MSTL_KEITHSBURG_IL": {
+"name": "Keithsburg, Ill.",
+"p": [
+-90.948098,
+41.106862
+]
+},
+"MSTL_SEATON_IL": {
+"name": "Seaton, Ill.",
+"p": [
+-90.810644,
+41.106526
+]
+},
+"MSTL_LITTLE_YORK_IL": {
+"name": "Little York, Ill.",
+"p": [
+-90.760203,
+41.015112
+]
+},
+"MSTL_ELEANOR_IL": {
+"name": "Eleanor, Ill.",
+"p": [
+-90.696385,
+40.986688
+]
+},
+"MSTL_MONMOUTH_IL": {
+"name": "Monmouth, Ill.",
+"p": [
+-90.648097,
+40.906222
+]
+},
+"MSTL_NEMO_IL": {
+"name": "Nemo, Ill.",
+"p": [
+-90.589495,
+40.866796
+]
+},
+"MSTL_BERWICK_IL": {
+"name": "Berwick, Ill.",
+"p": [
+-90.544263,
+40.800463
+]
+},
+"MSTL_ABINGDON_IL": {
+"name": "Abingdon, Ill.",
+"p": [
+-90.402351,
+40.809373
+]
+},
+"MSTL_HERMON_IL": {
+"name": "Hermon, Ill.",
+"p": [
+-90.315915,
+40.756447
+]
+},
+"MSTL_LONDON_MILLS_IL": {
+"name": "London Mills, Ill.",
+"p": [
+-90.268695,
+40.710958
+]
+},
+"MSTL_RAPATEE_IL": {
+"name": "Rapatee, Ill.",
+"p": [
+-90.163882,
+40.713186
+]
+},
+"MSTL_MIDDLE_GROVE_IL": {
+"name": "Middle Grove, Ill.",
+"p": [
+-90.100263,
+40.702348
+]
+},
+"MSTL_FARMINGTON_IL": {
+"name": "Farmington, Ill.",
+"p": [
+-90.006871,
+40.695253
+]
+},
+"MSTL_CRAMERS_IL": {
+"name": "Cramers, Ill.",
+"p": [
+-89.944532,
+40.690826
+]
+},
+"MSTL_TRIVOLI_IL": {
+"name": "Trivoli, Ill.",
+"p": [
+-89.883868,
+40.690518
+]
+},
+"MSTL_HANNA_IL": {
+"name": "Hanna, Ill.",
+"p": [
+-89.78265,
+40.689943
+]
+},
+"MSTL_MAXWELL_IL": {
+"name": "Maxwell, Ill.",
+"p": [
+-89.685339,
+40.683937
+]
+},
+"MSTL_PEORIA_IL": {
+"name": "Peoria, Ill.",
+"p": [
+-89.62075,
+40.668541
+]
+},
+"MSTL_ALBERT_LEA_MN": {
+"name": "Albert Lea, Minn.",
+"p": [
+-93.370177,
+43.639295
+]
+},
+"MSTL_GLENVILLE_MN": {
+"name": "Glenville, Minn.",
+"p": [
+-93.284032,
+43.570723
+]
+},
+"MSTL_GORDON_MN": {
+"name": "Gordon, Minn.",
+"p": [
+-93.251535,
+43.510351
+]
+},
+"MSTL_NORTHWOOD_IA": {
+"name": "Northwood, Iowa",
+"p": [
+-93.211428,
+43.444631
+]
+},
+"MSTL_KENSETT_IA": {
+"name": "Kensett, Iowa",
+"p": [
+-93.20699,
+43.354893
+]
+},
+"MSTL_MANLY_IA": {
+"name": "Manly, Iowa",
+"p": [
+-93.203594,
+43.287232
+]
+},
+"MSTL_MASON_CITY_IA": {
+"name": "Mason City, Iowa",
+"p": [
+-93.194973,
+43.156186
+]
+},
+"MSTL_MASON_CITY_JUNCTION_IA": {
+"name": "Mason City Junction, Iowa",
+"p": [
+-93.189041,
+43.143527
+]
+},
+"MSTL_ROCKWELL_IA": {
+"name": "Rockwell, Iowa",
+"p": [
+-93.187125,
+42.985506
+]
+},
+"MSTL_SHEFFIELD_IA": {
+"name": "Sheffield, Iowa",
+"p": [
+-93.212478,
+42.893359
+]
+},
+"MSTL_CHAPIN_IA": {
+"name": "Chapin, Iowa",
+"p": [
+-93.221362,
+42.836549
+]
+},
+"MSTL_HAMPTON_IA": {
+"name": "Hampton, Iowa",
+"p": [
+-93.215423,
+42.748768
+]
+},
+"MSTL_GENEVA_IA": {
+"name": "Geneva, Iowa",
+"p": [
+-93.129125,
+42.678553
+]
+},
+"MSTL_FAULKNER_IA": {
+"name": "Faulkner, Iowa",
+"p": [
+-93.086642,
+42.614613
+]
+},
+"MSTL_ACKLEY_IA": {
+"name": "Ackley, Iowa",
+"p": [
+-93.058932,
+42.554308
+]
+},
+"MSTL_ABBOTT_CROSSING_IA": {
+"name": "Abbott Crossing, Iowa",
+"p": [
+-93.069519,
+42.490995
+]
+},
+"MSTL_ABBOTT_IA": {
+"name": "Abbott, Iowa",
+"p": [
+-93.064792,
+42.483315
+]
+},
+"MSTL_STEAMBOAT_ROCK_IA": {
+"name": "Steamboat Rock, Iowa",
+"p": [
+-93.07577,
+42.404023
+]
+},
+"MSTL_ELDORA_IA": {
+"name": "Eldora, Iowa",
+"p": [
+-93.104376,
+42.360421
+]
+},
+"MSTL_GIFFORD_IA": {
+"name": "Gifford, Iowa",
+"p": [
+-93.088908,
+42.289947
+]
+},
+"MSTL_UNION_IA": {
+"name": "Union, Iowa",
+"p": [
+-93.058728,
+42.242781
+]
+},
+"MSTL_LISCOMB_IA": {
+"name": "Liscomb, Iowa",
+"p": [
+-93.004374,
+42.186503
+]
+},
+"MSTL_ALBION_IA": {
+"name": "Albion, Iowa",
+"p": [
+-92.994368,
+42.107976
+]
+},
+"MSTL_MARSHALLTOWN_IA": {
+"name": "Marshalltown, Iowa",
+"p": [
+-92.906048,
+42.043283
+]
+},
+"MSTL_DILLON_IA": {
+"name": "Dillon, Iowa",
+"p": [
+-92.821459,
+41.975094
+]
+},
+"MSTL_PICKERING_IA": {
+"name": "Pickering, Iowa",
+"p": [
+-92.816429,
+41.939959
+]
+},
+"MSTL_GILMAN_IA": {
+"name": "Gilman, Iowa",
+"p": [
+-92.788159,
+41.879349
+]
+},
+"MSTL_NEWBURG_IA": {
+"name": "Newburg, Iowa",
+"p": [
+-92.776293,
+41.818115
+]
+},
+"MSTL_GRINNELL_IA": {
+"name": "Grinnell, Iowa",
+"p": [
+-92.720894,
+41.743019
+]
+},
+"MSTL_SEARSBORO_IA": {
+"name": "Searsboro, Iowa",
+"p": [
+-92.705966,
+41.579512
+]
+},
+"MSTL_NEW_SHARON_IA": {
+"name": "New Sharon, Iowa",
+"p": [
+-92.651674,
+41.470142
+]
+},
+"MSTL_EDDYVILLE_IA": {
+"name": "Eddyville, Iowa",
+"p": [
+-92.641223,
+41.157176
+]
+},
+"WAB_ALBIA_IA": {
+"name": "Albia, Iowa",
+"p": [
+-92.80765,
+41.032783
+]
+},
+"GN_MINNEAPOLIS": {
+"name": "Minneapolis, Minn.",
+"p": [
+-93.267869,
+44.986257
+]
+},
+"MSTL_HOPKINS_MN": {
+"name": "Hopkins, Minn.",
+"p": [
+-93.402145,
+44.922662
+]
+},
+"MSTL_DEEPHAVEN_MN": {
+"name": "Deephaven, Minn.",
+"p": [
+-93.519772,
+44.925367
+]
+},
+"MSTL_EXCELSIOR_MN": {
+"name": "Excelsior, Minn.",
+"p": [
+-93.564489,
+44.900563
+]
+},
+"MSTL_ZUMBRA_HEIGHTS_MN": {
+"name": "Zumbra Heights, Minn.",
+"p": [
+-93.644462,
+44.868822
+]
+},
+"MSTL_VICTORIA_MN": {
+"name": "Victoria, Minn.",
+"p": [
+-93.662093,
+44.860324
+]
+},
+"MSTL_WACONIA_MN": {
+"name": "Waconia, Minn.",
+"p": [
+-93.783846,
+44.843563
+]
+},
+"MSTL_YOUNG_AMERICA_MN": {
+"name": "Young America, Minn.",
+"p": [
+-93.91521,
+44.774995
+]
+},
+"MSTL_NORWOOD_MN": {
+"name": "Norwood, Minn.",
+"p": [
+-93.92105,
+44.760663
+]
+},
+"MSTL_HAMBURG_MN": {
+"name": "Hamburg, Minn.",
+"p": [
+-93.966864,
+44.732633
+]
+},
+"MSTL_GREEN_ISLE_MN": {
+"name": "Green Isle, Minn.",
+"p": [
+-94.012186,
+44.672838
+]
+},
+"MSTL_ARLINGTON_MN": {
+"name": "Arlington, Minn.",
+"p": [
+-94.077708,
+44.606538
+]
+},
+"MSTL_GAYLORD_MN": {
+"name": "Gaylord, Minn.",
+"p": [
+-94.218985,
+44.551335
+]
+},
+"MSTL_WINTHROP_MN": {
+"name": "Winthrop, Minn.",
+"p": [
+-94.365392,
+44.539688
+]
+},
+"MSTL_GIBBON_MN": {
+"name": "Gibbon, Minn.",
+"p": [
+-94.526739,
+44.532268
+]
+},
+"MSTL_FAIRFAX_MN": {
+"name": "Fairfax, Minn.",
+"p": [
+-94.720198,
+44.526243
+]
+},
+"MSTL_FRANKLIN_MN": {
+"name": "Franklin, Minn.",
+"p": [
+-94.88476,
+44.531138
+]
+},
+"MSTL_MORTON_MN": {
+"name": "Morton, Minn.",
+"p": [
+-94.979281,
+44.550402
+]
+},
+"MSTL_REDWOOD_MN": {
+"name": "Redwood, Minn.",
+"p": [
+-95.091384,
+44.560877
+]
+},
+"MSTL_DELHI_MN": {
+"name": "Delhi, Minn.",
+"p": [
+-95.222371,
+44.599188
+]
+},
+"MSTL_BELVIEW_MN": {
+"name": "Belview, Minn.",
+"p": [
+-95.325505,
+44.606774
+]
+},
+"MSTL_ECHO_MN": {
+"name": "Echo, Minn.",
+"p": [
+-95.426433,
+44.617618
+]
+},
+"MSTL_WOOD_LAKE_MN": {
+"name": "Wood Lake, Minn.",
+"p": [
+-95.538041,
+44.653126
+]
+},
+"MSTL_HANLEY_FALLS_MN": {
+"name": "Hanley Falls, Minn.",
+"p": [
+-95.619659,
+44.696155
+]
+},
+"MSTL_HAZEL_RUN_MN": {
+"name": "Hazel Run, Minn.",
+"p": [
+-95.713323,
+44.752152
+]
+},
+"MSTL_CLARKFIELD_MN": {
+"name": "Clarkfield, Minn.",
+"p": [
+-95.803522,
+44.7887
+]
+},
+"MSTL_BOYD_MN": {
+"name": "Boyd, Minn.",
+"p": [
+-95.911192,
+44.854781
+]
+},
+"MSTL_DAWSON_MN": {
+"name": "Dawson, Minn.",
+"p": [
+-96.055852,
+44.93136
+]
+},
+"MSTL_MADISON_MN": {
+"name": "Madison, Minn.",
+"p": [
+-96.195829,
+45.008922
+]
+},
+"MSTL_HAYDENVILLE_MN": {
+"name": "Haydenville, Minn.",
+"p": [
+-96.297378,
+45.009302
+]
+},
+"MSTL_MARIETTA_MN": {
+"name": "Marietta, Minn.",
+"p": [
+-96.413098,
+45.00907
+]
+},
+"MSTL_REVILLO_SD": {
+"name": "Revillo, S. Dak.",
+"p": [
+-96.574902,
+45.015299
+]
+},
+"MSTL_STRANDBURG_SD": {
+"name": "Strandburg, S. Dak.",
+"p": [
+-96.752487,
+45.041207
+]
+},
+"MSTL_TROY_SD": {
+"name": "Troy, S. Dak.",
+"p": [
+-96.86137,
+45.039137
+]
+},
+"MSTL_WAVERLY_SD": {
+"name": "Waverly, S. Dak.",
+"p": [
+-96.974062,
+44.996613
+]
+},
+"MSTL_WATERTOWN_SD": {
+"name": "Watertown, S. Dak.",
+"p": [
+-97.112858,
+44.902961
+]
+},
+"MSTL_ESTHERVILLE_IA": {
+"name": "Estherville, Iowa",
+"p": [
+-94.829731,
+43.402303
+]
+},
+"MSTL_TERRIL_IA": {
+"name": "Terril, Iowa",
+"p": [
+-94.958307,
+43.309783
+]
+},
+"MSTL_LANGDON_IA": {
+"name": "Langdon, Iowa",
+"p": [
+-95.08372,
+43.217908
+]
+},
+"MSTL_SPENCER_IA": {
+"name": "Spencer, Iowa",
+"p": [
+-95.138197,
+43.141147
+]
+},
+"MSTL_RUTHVEN_IA": {
+"name": "Ruthven, Iowa",
+"p": [
+-94.90028,
+43.13065
+]
+},
+"MSTL_AYRSHIRE_IA": {
+"name": "Ayrshire, Iowa",
+"p": [
+-94.829043,
+43.03675
+]
+},
+"MSTL_CURLEW_IA": {
+"name": "Curlew, Iowa",
+"p": [
+-94.739728,
+42.97932
+]
+},
+"MSTL_MALLARD_IA": {
+"name": "Mallard, Iowa",
+"p": [
+-94.683655,
+42.940078
+]
+},
+"MSTL_PLOVER_IA": {
+"name": "Plover, Iowa",
+"p": [
+-94.626844,
+42.88154
+]
+},
+"MSTL_ROLFE_IA": {
+"name": "Rolfe, Iowa",
+"p": [
+-94.529273,
+42.812313
+]
+},
+"MSTL_GILMORE_CITY_IA": {
+"name": "Gilmore City, Iowa",
+"p": [
+-94.445492,
+42.730111
+]
+},
+"MSTL_PIONEER_IA": {
+"name": "Pioneer, Iowa",
+"p": [
+-94.392033,
+42.652233
+]
+},
+"MSTL_CLARE_IA": {
+"name": "Clare, Iowa",
+"p": [
+-94.343953,
+42.587192
+]
+},
+"MSTL_TARA_IA": {
+"name": "Tara, Iowa",
+"p": [
+-94.29544,
+42.499894
+]
+},
+"MSTL_FORT_DODGE_IA": {
+"name": "Fort Dodge, Iowa",
+"p": [
+-94.192535,
+42.499859
+]
+},
+"MSTL_EDEN_PRAIRIE_MN": {
+"name": "Eden Prairie, Minn.",
+"p": [
+-93.478395,
+44.859386
+]
+},
+"MSTL_CHASKA_MN": {
+"name": "Chaska, Minn.",
+"p": [
+-93.601984,
+44.788614
+]
+},
+"MSTL_CARVER_MN": {
+"name": "Carver, Minn.",
+"p": [
+-93.620669,
+44.761618
+]
+},
+"MSTL_MERRIAM_MN": {
+"name": "Merriam, Minn.",
+"p": [
+-93.593728,
+44.737236
+]
+},
+"MSTL_JORDAN_MN": {
+"name": "Jordan, Minn.",
+"p": [
+-93.627541,
+44.666537
+]
+},
+"MSTL_NEW_PRAGUE_MN": {
+"name": "New Prague, Minn.",
+"p": [
+-93.582667,
+44.543084
+]
+},
+"MSTL_MONTGOMERY_MN": {
+"name": "Montgomery, Minn.",
+"p": [
+-93.58051,
+44.439369
+]
+},
+"MSTL_DOYLE_MN": {
+"name": "Doyle, Minn.",
+"p": [
+-93.573123,
+44.380569
+]
+},
+"MSTL_KILKENNY_MN": {
+"name": "Kilkenny, Minn.",
+"p": [
+-93.573466,
+44.321733
+]
+},
+"MSTL_WATERVILLE_MN": {
+"name": "Waterville, Minn.",
+"p": [
+-93.570765,
+44.21925
+]
+},
+"MSTL_WASECA_MN": {
+"name": "Waseca, Minn.",
+"p": [
+-93.510431,
+44.07741
+]
+},
+"MSTL_OTISCO_MN": {
+"name": "Otisco, Minn.",
+"p": [
+-93.503515,
+43.979193
+]
+},
+"MSTL_NEW_RICHLAND_MN": {
+"name": "New Richland, Minn.",
+"p": [
+-93.492716,
+43.894295
+]
+},
+"MSTL_HARTLAND_MN": {
+"name": "Hartland, Minn.",
+"p": [
+-93.484079,
+43.799773
+]
+},
+"MSTL_MANCHESTER_MN": {
+"name": "Manchester, Minn.",
+"p": [
+-93.441704,
+43.71168
+]
+},
+"MSTL_TWIN_LAKES_MN": {
+"name": "Twin Lakes, Minn.",
+"p": [
+-93.432841,
+43.559395
+]
+},
+"MSTL_EMMONS_MN": {
+"name": "Emmons, Minn.",
+"p": [
+-93.484954,
+43.508215
+]
+},
+"MSTL_LAKE_MILLS_IA": {
+"name": "Lake Mills, Iowa",
+"p": [
+-93.535081,
+43.423144
+]
+},
+"MSTL_LELAND_IA": {
+"name": "Leland, Iowa",
+"p": [
+-93.640447,
+43.328816
+]
+},
+"MSTL_FOREST_CITY_IA": {
+"name": "Forest City, Iowa",
+"p": [
+-93.63355,
+43.261983
+]
+},
+"MSTL_HAWLEY_IA": {
+"name": "Hawley, Iowa",
+"p": [
+-93.693985,
+43.19373
+]
+},
+"MSTL_BRITT_IA": {
+"name": "Britt, Iowa",
+"p": [
+-93.795929,
+43.093671
+]
+},
+"MSTL_CORWITH_IA": {
+"name": "Corwith, Iowa",
+"p": [
+-93.963783,
+42.986893
+]
+},
+"MSTL_LU_VERNE_IA": {
+"name": "Lu Verne, Iowa",
+"p": [
+-94.079487,
+42.913013
+]
+},
+"MSTL_LIVERMORE_IA": {
+"name": "Livermore, Iowa",
+"p": [
+-94.180804,
+42.871044
+]
+},
+"MSTL_HUMBOLDT_IA": {
+"name": "Humboldt, Iowa",
+"p": [
+-94.207337,
+42.721559
+]
+},
+"MSTL_BADGER_IA": {
+"name": "Badger, Iowa",
+"p": [
+-94.147204,
+42.614731
+]
+},
+"MSTL_MOORLAND_IA": {
+"name": "Moorland, Iowa",
+"p": [
+-94.291689,
+42.441514
+]
+},
+"MSTL_CALLENDER_IA": {
+"name": "Callender, Iowa",
+"p": [
+-94.290577,
+42.353168
+]
+},
+"MSTL_GOWRIE_IA": {
+"name": "Gowrie, Iowa",
+"p": [
+-94.289773,
+42.280219
+]
+},
+"MSTL_PATON_IA": {
+"name": "Paton, Iowa",
+"p": [
+-94.25297,
+42.163938
+]
+},
+"MSTL_DANA_IA": {
+"name": "Dana, Iowa",
+"p": [
+-94.238843,
+42.110421
+]
+},
+"MSTL_GRAND_JUNCTION_IA": {
+"name": "Grand Junction, Iowa",
+"p": [
+-94.239627,
+42.028365
+]
+},
+"MSTL_RIPPEY_IA": {
+"name": "Rippey, Iowa",
+"p": [
+-94.203101,
+41.938934
+]
+},
+"MSTL_ANGUS_IA": {
+"name": "Angus, Iowa",
+"p": [
+-94.150391,
+41.883686
+]
+},
+"MSTL_PERRY_IA": {
+"name": "Perry, Iowa",
+"p": [
+-94.107555,
+41.838829
+]
+},
+"MSTL_MINBURN_IA": {
+"name": "Minburn, Iowa",
+"p": [
+-94.028614,
+41.756003
+]
+},
+"MSTL_DALLAS_CENTER_IA": {
+"name": "Dallas Center, Iowa",
+"p": [
+-93.960939,
+41.684763
+]
+},
+"MSTL_WAUKEE_IA": {
+"name": "Waukee, Iowa",
+"p": [
+-93.884752,
+41.612537
+]
+},
+"MSTL_WEST_DES_MOINES_IA": {
+"name": "West Des Moines, Iowa",
+"p": [
+-93.711021,
+41.56939
+]
+},
+"MILW_DES_MOINES_IA": {
+"name": "Des Moines, Iowa",
+"p": [
+-93.622879,
+41.583775
+]
+},
+"MSTL_LATIMER_IA": {
+"name": "Latimer, Iowa",
+"p": [
+-93.369795,
+42.765395
+]
+},
+"MSTL_ALEXANDER_IA": {
+"name": "Alexander, Iowa",
+"p": [
+-93.475394,
+42.806782
+]
+},
+"MSTL_BELMOND_IA": {
+"name": "Belmond, Iowa",
+"p": [
+-93.605582,
+42.842419
+]
+},
+"MSTL_KANAWHA_IA": {
+"name": "Kanawha, Iowa",
+"p": [
+-93.793683,
+42.933709
+]
+},
+"MSTL_STORY_CITY_IA": {
+"name": "Story City, Iowa",
+"p": [
+-93.601386,
+42.184243
+]
+},
+"MSTL_ROLAND_IA": {
+"name": "Roland, Iowa",
+"p": [
+-93.502022,
+42.169416
+]
+},
+"MSTL_MCCALLSBURG_IA": {
+"name": "McCallsburg, Iowa",
+"p": [
+-93.391622,
+42.166351
+]
+},
+"MSTL_ZEARING_IA": {
+"name": "Zearing, Iowa",
+"p": [
+-93.297645,
+42.160386
+]
+},
+"MSTL_ST_ANTHONY_IA": {
+"name": "St. Anthony, Iowa",
+"p": [
+-93.196742,
+42.125316
+]
+},
+"MSTL_CLEMONS_GROVE_IA": {
+"name": "Clemons Grove, Iowa",
+"p": [
+-93.16534,
+42.117969
+]
+},
+"MSTL_MINERVA_IA": {
+"name": "Minerva, Iowa",
+"p": [
+-93.091238,
+42.114563
+]
+},
+"MSTL_NEWTON_IA": {
+"name": "Newton, Iowa",
+"p": [
+-93.045269,
+41.701739
+]
+},
+"MSTL_KILLDUFF_IA": {
+"name": "Killduff, Iowa",
+"p": [
+-92.900667,
+41.605555
+]
+},
+"MSTL_SULLY_IA": {
+"name": "Sully, Iowa",
+"p": [
+-92.846098,
+41.576543
+]
+},
+"MSTL_LYNNVILLE_IA": {
+"name": "Lynnville, Iowa",
+"p": [
+-92.806153,
+41.557384
+]
+},
+"MSTL_TAINTOR_IA": {
+"name": "Taintor, Iowa",
+"p": [
+-92.74073,
+41.501035
+]
+},
+"MSTL_FLORENCE_SD": {
+"name": "Florence, S. Dak.",
+"p": [
+-97.321443,
+45.053012
+]
+},
+"MSTL_WALLACE_SD": {
+"name": "Wallace, S. Dak.",
+"p": [
+-97.471999,
+45.086835
+]
+},
+"MSTL_BRADLEY_SD": {
+"name": "Bradley, S. Dak.",
+"p": [
+-97.634681,
+45.090988
+]
+},
+"MSTL_CROCKER_SD": {
+"name": "Crocker, S. Dak.",
+"p": [
+-97.7934,
+45.10237
+]
+},
+"MSTL_CRANDALL_SD": {
+"name": "Crandall, S. Dak.",
+"p": [
+-97.955789,
+45.158589
+]
+},
+"MSTL_CONDE_SD": {
+"name": "Conde, S. Dak.",
+"p": [
+-98.100734,
+45.15996
+]
+},
+"MSTL_RANDOLPH_SD": {
+"name": "Randolph, S. Dak.",
+"p": [
+-98.212543,
+45.243667
+]
+},
+"MSTL_STRATFORD_SD": {
+"name": "Stratford, S. Dak.",
+"p": [
+-98.308072,
+45.317284
+]
+},
+"MSTL_NAHON_SD": {
+"name": "Nahon, S. Dak.",
+"p": [
+-98.410148,
+45.387694
+]
+},
+"MSTL_ABERDEEN_SD": {
+"name": "Aberdeen, S. Dak.",
+"p": [
+-98.504541,
+45.454743
+]
+},
+"MSTL_RICHMOND_SD": {
+"name": "Richmond, S. Dak.",
+"p": [
+-98.628672,
+45.528486
+]
+},
+"MSTL_WETONKA_SD": {
+"name": "Wetonka, S. Dak.",
+"p": [
+-98.776694,
+45.627411
+]
+},
+"MSTL_LEOLA_SD": {
+"name": "Leola, S. Dak.",
+"p": [
+-98.950556,
+45.72422
+]
+}
+}
+}

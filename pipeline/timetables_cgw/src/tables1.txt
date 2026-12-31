@@ -1,0 +1,562 @@
+# written by tools/cgw_gen/gen.py
+
+@table t1w T1 Chicago - Dubuque - Oelwein - St. Paul - Minneapolis
+@cols 3 1 23 21 27
+@days exSat daily daily daily daily
+@start 11.00p 6.45p 2.00a 5.00a 4.55p
+@name 1 The Minnesotan
+@name 23 The Minnesotan
+@note motor 3
+@section A C
+0.0 | Chicago | 11.00 6.45 . . .
+10.3 | Forest Park | 11.25 7.06 . . .
+11.6 | Maywood | - - . . .
+13.1 | Bellwood | - - . . .
+16.8 | Elmhurst | 11.38 - . . .
+18.5 | Villa Park | 11.42 - . . .
+20.9 | Lombard | f11.47 - . . .
+30.7 | Ingalton | f12.03 - . . .
+35.9 | St. Charles | 12.16 7.45 . . .
+41.4 | Wasco | 12.27 - . . .
+45.6 | Lily Lake | f12.35 - . . .
+48.6 | Virgil | 12.40 - . . .
+51.3 | Richardson | f12.45 - . . .
+56.6 | Sycamore | 1.01 8.25 . . .
+61.8 | Wilkinson | f1.09 - . . .
+64.1 | Clare | 1.14 - . . .
+69.8 | Esmond | 1.25 - . . .
+74.9 | Lindenwood | 1.35 - . . .
+78.4 | Holcomb | f1.42 f8.55 . . .
+83.4 | Stillman Valley | 1.51 - . . .
+87.9 | Byron | 2.05 9.10 . . .
+93.8 | Myrtle | f2.15 - . . .
+96.7 | Egan | 2.22 - . . .
+100.9 | German Valley | 2.30 - . . .
+106.7 | South Freeport | f2.40 f9.33 . . .
+114.3 | Bolton | f2.50 - . . .
+120.0 | Pearl City | 3.00 f9.50 . . .
+124.9 | Kent | 3.10 - . . .
+131.1 | Stockton | 3.25 10.15 . . .
+138.6 | Woodbine | 3.38 - . . .
+143.3 | Elizabeth | 3.48 f10.30 . . .
+146.8 | North Hanover | 3.56 - . . .
+157.6 | Galena Junction | f4.21 - . . .
+172.1 | Dubuque | 4.51 11.25 . . .
+180.1 | Durango | 5.09 - . . .
+191.6 | Kidder | f5.32 - . . .
+196.0 | Farley | f5.43 - . . .
+202.5 | Dyersville | 5.57 f12.28 . . .
+207.5 | Petersburg | f6.07 - . . .
+210.6 | Almoral | f6.12 - . . .
+215.2 | Oneida | 6.22 f12.45 . . .
+220.3 | Thorpe | 6.30 - . . .
+225.3 | Dundee | 6.39 - . . .
+230.5 | Lamont | 6.50 f1.10 . . .
+235.2 | Aurora | 7.00 - . . .
+239.7 | Stanley | 7.10 - . . .
+245.8 | Oelwein | 7.30 1.45 2.00 . .
+253.1 | Westgate | . . - . .
+260.8 | Sumner | . . 2.30 . .
+270.7 | Fredericksburg | . . - . .
+275.3 | Boyd | . . - . .
+279.4 | New Hampton | . . 3.10 . .
+284.2 | Devon | . . - . .
+290.4 | Alta Vista | . . - . .
+293.8 | Elma | . . - . .
+299.3 | Acme | . . - . .
+304.2 | Riceville | . . - . .
+309.8 | McIntire | . . 4.20 . .
+311.9 | Bailey | . . f4.25 . .
+318.6 | Taopi | . . 4.37 . .
+326.5 | Elkton | . . f4.49 . .
+332.5 | Renova | . . f4.58 . .
+337.6 | Sargeant | . . f5.06 . .
+343.9 | Hayfield | . . 5.20 5.00 4.55
+353.3 | Dodge Center | . . - 5.19 5.16
+357.7 | Eden | . . - - -
+362.5 | West Concord | . . - - 5.31
+367.0 | Skyburg | . . - - -
+371.9 | Kenyon | . . - 5.47 5.47
+378.5 | Nerstrand | . . - - 5.56
+383.8 | Dennison | . . - - 6.05
+388.6 | Stanton | . . - - -
+392.0 | Randolph | . . - - 6.30
+398.4 | Hampton (Minn.) | . . - - 6.40
+406.5 | Rosemount | . . - - -
+409.0 | Rich Valley | . . - - -
+420.3 | South St. Paul | . . - - 7.15
+424.8 | St. Paul | . . 8.00 7.15 7.30
+435.4 | Minneapolis | . . 8.35 7.50 8.10
+
+@table t1e T1 Chicago - Dubuque - Oelwein - St. Paul - Minneapolis
+@cols 4 2 26 22 28
+@days exSun daily daily daily daily
+@start 11.45a 12.45a 5.50p 8.00a 8.15p
+@name 2 The Minnesotan
+@name 26 The Minnesotan
+@note motor 4
+@section A C
+0.0 | Minneapolis | . . 5.50 8.00 8.15
+10.6 | St. Paul | . . 6.30 8.45 8.50
+15.1 | South St. Paul | . . 6.40 8.58 -
+26.4 | Rich Valley | . . - - -
+28.9 | Rosemount | . . - f9.21 -
+37.0 | Hampton (Minn.) | . . - 9.35 -
+43.4 | Randolph | . . 7.25 9.50 9.40
+46.8 | Stanton | . . - 9.58 -
+51.6 | Dennison | . . - 10.08 -
+56.9 | Nerstrand | . . - 10.18 -
+63.5 | Kenyon | . . 7.56 10.29 10.09
+68.4 | Skyburg | . . - f10.39 -
+72.9 | West Concord | . . - 10.50 -
+77.7 | Eden | . . - - -
+82.1 | Dodge Center | . . 8.25 11.10 10.34
+91.5 | Hayfield | . . 8.45 11.30 10.46
+97.8 | Sargeant | . . 8.55 . .
+102.9 | Renova | . . - . .
+108.9 | Elkton | . . 9.12 . .
+116.8 | Taopi | . . 9.23 . .
+123.5 | Bailey | . . - . .
+125.6 | McIntire | . . 10.10 . .
+131.2 | Riceville | . . f10.20 . .
+136.1 | Acme | . . - . .
+141.6 | Elma | . . f10.35 . .
+145.0 | Alta Vista | . . - . .
+151.2 | Devon | . . - . .
+156.0 | New Hampton | . . 11.05 . .
+160.1 | Boyd | . . - . .
+164.7 | Fredericksburg | . . - . .
+174.6 | Sumner | . . 11.40 . .
+182.3 | Westgate | . . - . .
+189.6 | Oelwein | 11.45 12.45 12.15 . .
+195.7 | Stanley | 11.55 - . . .
+200.2 | Aurora | 12.04 - . . .
+204.9 | Lamont | 12.12 - . . .
+210.1 | Dundee | 12.21 - . . .
+215.1 | Thorpe | f12.29 - . . .
+220.2 | Oneida | 12.42 - . . .
+224.8 | Almoral | f12.48 - . . .
+227.9 | Petersburg | f12.53 - . . .
+232.9 | Dyersville | 1.05 f1.46 . . .
+239.4 | Farley | f1.17 - . . .
+243.8 | Kidder | f1.25 - . . .
+255.3 | Durango | 1.47 - . . .
+263.3 | Dubuque | 2.10 2.55 . . .
+277.8 | Galena Junction | 2.31 - . . .
+288.6 | North Hanover | 2.55 - . . .
+292.1 | Elizabeth | 3.05 f3.42 . . .
+296.8 | Woodbine | 3.15 - . . .
+304.3 | Stockton | 3.30 4.05 . . .
+310.5 | Kent | 3.40 - . . .
+315.4 | Pearl City | 3.50 f4.22 . . .
+321.1 | Bolton | f3.58 - . . .
+328.7 | South Freeport | f4.08 - . . .
+334.5 | German Valley | 4.17 - . . .
+338.7 | Egan | 4.24 - . . .
+341.6 | Myrtle | f4.30 - . . .
+347.5 | Byron | 4.40 5.03 . . .
+352.0 | Stillman Valley | 4.48 - . . .
+357.0 | Holcomb | 4.59 - . . .
+360.5 | Lindenwood | 5.05 - . . .
+365.6 | Esmond | 5.15 - . . .
+371.3 | Clare | 5.25 - . . .
+373.6 | Wilkinson | f5.29 - . . .
+378.8 | Sycamore | 5.45 5.55 . . .
+384.1 | Richardson | f5.52 - . . .
+386.8 | Virgil | 5.57 - . . .
+389.8 | Lily Lake | f6.03 - . . .
+394.0 | Wasco | 6.10 - . . .
+399.5 | St. Charles | 6.20 6.27 . . .
+404.7 | Ingalton | f6.35 - . . .
+414.5 | Lombard | f6.51 - . . .
+416.9 | Villa Park | 6.58 - . . .
+418.6 | Elmhurst | f7.02 - . . .
+422.3 | Bellwood | - - . . .
+423.8 | Maywood | f7.11 - . . .
+425.1 | Forest Park | 7.15 7.03 . . .
+435.4 | Chicago | 7.45 7.30 . . .
+
+@table t2s T2 Oelwein - Des Moines - St. Joseph - Kansas City
+@cols 15 11
+@days daily daily
+@start 8.15p 2.00a
+@section A C
+0.0 | Oelwein | 8.15 2.00
+7.4 | Fairbank | - f2.13
+15.2 | Dunkerton | - f2.25
+19.7 | Dewar | - -
+25.9 | Waterloo | 8.50 2.41
+32.2 | Cedar Falls Junction | - -
+35.8 | Hudson | - f3.11
+40.7 | Hicks | - -
+44.8 | Reinbeck | 9.29 f3.28
+51.9 | Lincoln | - f3.42
+57.4 | Gladbrook | f9.49 f3.51
+66.3 | Green Mountain | - f4.06
+74.0 | Marshalltown | 10.32 4.32
+80.5 | Luray | - -
+87.3 | Melbourne | - f4.54
+96.5 | Baxter | - f5.08
+101.4 | Ira | - -
+105.6 | Mingo | - f5.21
+110.4 | Valeria | - f5.30
+118.3 | Bondurant | - -
+123.4 | Berwick | - -
+125.0 | Norwood | - -
+132.1 | Des Moines ar | 12.10 6.15
+132.1 | Des Moines lv | 12.30 6.30
+141.3 | Orillia | - -
+144.0 | Cumming | - f7.00
+148.4 | Lida | - -
+151.0 | Churchville | - f7.12
+152.8 | Martensdale | - -
+154.5 | Conger | - -
+160.7 | Hanley | - f7.28
+167.4 | Peru | - f7.42
+174.3 | Barney | - f7.52
+178.8 | Lorimor | - f8.03
+182.3 | Monette | - -
+186.6 | Talmage | - f8.16
+194.8 | Arispe | - f8.30
+199.1 | Shannon City | - f8.38
+207.1 | Diagonal | f2.55 f8.49
+214.9 | Benton | - f9.02
+218.5 | Maloy | - f9.09
+224.2 | Blockton | f3.30 f9.18
+228.8 | Athelstan | - f9.25
+234.5 | Sheridan | - f9.35
+240.0 | Parnell | - f9.45
+246.8 | Ravenwood | - f9.55
+252.5 | Conception | 4.20 f10.10
+260.2 | Guilford | - 10.22
+264.1 | Cawood | - f10.28
+267.7 | Rea | - f10.35
+271.0 | Wyeth | - f10.40
+277.3 | Savannah | - f10.56
+282.4 | Dean | - -
+291.2 | St. Joseph ar | 5.35 11.35
+291.2 | St. Joseph lv | 5.45 11.45
+299.1 | Bee Creek | - -
+301.2 | Willow Brook | - -
+303.4 | Faucett | - -
+309.0 | Dearborn | - f12.25
+311.1 | New Market | - -
+315.3 | Woodruff | - -
+319.1 | West Platte | - -
+326.5 | Leavenworth | 6.45 1.15
+349.5 | Kansas City (Kan.) | f7.20 f1.50
+353.5 | Kansas City | 7.30 2.00
+
+@table t2n T2 Oelwein - Des Moines - St. Joseph - Kansas City
+@cols 12 16
+@days daily daily
+@start 2.30p 10.00p
+@section A C
+0.0 | Kansas City | 2.30 10.00
+4.0 | Kansas City (Kan.) | f2.37 -
+27.0 | Leavenworth | 3.06 10.43
+34.4 | West Platte | - -
+38.2 | Woodruff | - -
+42.4 | New Market | - -
+44.5 | Dearborn | - f11.18
+50.1 | Faucett | - -
+52.3 | Willow Brook | - -
+54.4 | Bee Creek | - -
+62.3 | St. Joseph ar | 4.00 11.50
+62.3 | St. Joseph lv | 4.10 11.59
+71.1 | Dean | - -
+76.2 | Savannah | - 12.39
+82.5 | Wyeth | - -
+85.8 | Rea | - f12.58
+89.4 | Cawood | - -
+93.3 | Guilford | - 1.14
+101.0 | Conception | 5.20 1.25
+106.7 | Ravenwood | - f1.50
+113.5 | Parnell | - 2.03
+119.0 | Sheridan | - 2.15
+124.7 | Athelstan | - f2.25
+129.3 | Blockton | - 2.40
+135.0 | Maloy | - -
+138.6 | Benton | - f3.10
+146.4 | Diagonal | f6.28 3.30
+154.4 | Shannon City | - 3.47
+158.7 | Arispe | - f3.57
+166.9 | Talmage | - f4.10
+171.2 | Monette | - -
+174.7 | Lorimor | f7.12 4.25
+179.2 | Barney | - -
+186.1 | Peru | - 4.44
+192.8 | Hanley | - f4.54
+199.0 | Conger | - -
+200.7 | Martensdale | - -
+202.5 | Churchville | - -
+205.1 | Lida | - -
+209.5 | Cumming | - -
+212.2 | Orillia | - -
+221.4 | Des Moines ar | 8.40 6.00
+221.4 | Des Moines lv | 9.10 6.40
+228.5 | Norwood | - -
+230.1 | Berwick | - -
+235.2 | Bondurant | - f7.14
+243.1 | Valeria | - f7.27
+247.9 | Mingo | - f7.36
+252.1 | Ira | - -
+257.0 | Baxter | - f7.54
+266.2 | Melbourne | - f8.13
+273.0 | Luray | - -
+279.5 | Marshalltown | 10.55 8.45
+287.2 | Green Mountain | - f9.01
+296.1 | Gladbrook | - 9.16
+301.6 | Lincoln | - f9.27
+308.7 | Reinbeck | f11.44 9.42
+312.8 | Hicks | - -
+317.7 | Hudson | - f9.56
+321.3 | Cedar Falls Junction | - -
+327.6 | Waterloo | 12.45 10.30
+333.8 | Dewar | - f10.45
+338.3 | Dunkerton | - f10.59
+346.1 | Fairbank | - f11.15
+353.5 | Oelwein | 1.35 11.30
+
+@table t3s T3 Hayfield - Mason City - Fort Dodge - Omaha
+@cols 33 31
+@days daily daily
+@start 10.55p 11.35a
+@section A C
+0.0 | Hayfield | 10.55 11.35
+5.1 | Waltham | - 11.43
+9.5 | Mayville | - -
+16.8 | Austin | 11.25 12.05
+28.3 | Lyle | - 12.23
+34.0 | Meltonville | - f12.33
+41.0 | Bolan | - -
+48.3 | Manly | - 12.55
+53.5 | Freeman | - -
+57.6 | Mason City | 12.40 1.23
+59.1 | Clear Lake Junction | - -
+65.0 | Burchinal | - -
+71.3 | Swaledale | - 1.45
+75.9 | Thornton | - 1.52
+81.4 | Meservey | - 2.01
+85.3 | Palsville | - -
+90.5 | Belmond | 1.30 2.15
+96.1 | Cornelia | - -
+101.2 | Clarion | 1.58 2.40
+111.0 | Eagle Grove | 2.13 3.00
+119.3 | Vincent | - -
+123.7 | Industry | - -
+129.8 | Fort Dodge | 2.55 3.45
+138.6 | Moorland | - f4.02
+147.1 | Somers | - 4.14
+150.9 | Rinard | - f4.20
+157.1 | Lohrville | 3.42 4.29
+160.8 | Wightman | - -
+166.2 | Lanesboro | - 4.43
+172.6 | Lidderdale | - 4.52
+179.0 | Carroll | 4.20 5.05
+187.3 | Halbur | - -
+196.1 | Manning | - 5.32
+201.3 | Botna | - -
+207.3 | Irwin | - 5.51
+213.3 | Kirkman | - -
+219.4 | Harlan | 5.24 6.11
+227.7 | Tennant | - -
+234.0 | Magill | - -
+238.1 | Minden | - -
+245.8 | Bentley | - -
+250.3 | McClelland | - -
+255.5 | Gilliat | - -
+262.8 | Council Bluffs | 6.30 7.24
+266.9 | Omaha | 7.10 8.00
+
+@table t3n T3 Hayfield - Mason City - Fort Dodge - Omaha
+@cols 32 34
+@days daily daily
+@start 8.35a 8.50p
+@section A C
+0.0 | Omaha | 8.35 8.50
+4.1 | Council Bluffs | 8.55 9.15
+11.4 | Gilliat | - -
+16.6 | McClelland | 9.15 -
+21.1 | Bentley | 9.22 -
+28.8 | Minden | - -
+32.9 | Magill | - -
+39.2 | Tennant | 9.48 -
+47.5 | Harlan | 10.04 10.25
+53.6 | Kirkman | f10.14 -
+59.6 | Irwin | 10.24 -
+65.6 | Botna | f10.34 -
+70.8 | Manning | 10.44 11.01
+79.6 | Halbur | 10.56 -
+87.9 | Carroll | 11.15 11.30
+94.3 | Lidderdale | 11.25 -
+100.7 | Lanesboro | 11.34 -
+106.1 | Wightman | - -
+109.8 | Lohrville | 11.48 -
+116.0 | Rinard | 11.57 -
+119.8 | Somers | 12.02 -
+128.3 | Moorland | 12.14 -
+137.1 | Fort Dodge | 12.47 12.55
+143.2 | Industry | - -
+147.6 | Vincent | 1.07 -
+155.9 | Eagle Grove | 1.20 1.23
+165.7 | Clarion | 1.50 1.48
+170.8 | Cornelia | - -
+176.4 | Belmond | 2.10 2.06
+181.6 | Palsville | - -
+185.5 | Meservey | 2.23 -
+191.0 | Thornton | 2.32 -
+195.6 | Swaledale | f2.40 -
+201.9 | Burchinal | f2.50 -
+207.8 | Clear Lake Junction | - -
+209.3 | Mason City | 3.12 3.10
+213.4 | Freeman | - -
+218.6 | Manly | 3.28 3.30
+225.9 | Bolan | - -
+232.9 | Meltonville | - -
+238.6 | Lyle | 4.01 -
+250.1 | Austin | 4.20 4.25
+257.4 | Mayville | - -
+261.8 | Waltham | 4.40 -
+266.9 | Hayfield | 4.55 5.00
+
+@table t6w T6 Oelwein - Clarion
+@cols 35
+@days exSun
+@start 9.00a
+@note motor 35
+@section A C
+0.0 | Oelwein | 9.00
+8.7 | Oran | 9.18
+16.4 | Readlyn | 9.31
+23.4 | Denver Junction | f9.44
+29.2 | Waverly | 10.00
+35.7 | Shell Rock | 10.12
+42.6 | Clarksville | 10.25
+49.5 | Allison | 10.40
+55.4 | Bristow | 10.50
+59.4 | Dumont | 10.58
+66.2 | Hansell | 11.11
+71.6 | Hampton | 11.25
+79.9 | Coulter | 11.41
+89.1 | Rowan | 11.58
+92.5 | Solberg | f12.04
+98.8 | Clarion | 12.15
+
+@table t6e T6 Oelwein - Clarion
+@cols 36
+@days exSun
+@start 3.00p
+@note motor 36
+@section A C
+0.0 | Clarion | 3.00
+6.3 | Solberg | f3.12
+9.7 | Rowan | 3.20
+18.9 | Coulter | 3.36
+27.2 | Hampton | 3.52
+32.6 | Hansell | 4.02
+39.4 | Dumont | 4.14
+43.4 | Bristow | 4.22
+49.3 | Allison | 4.34
+56.2 | Clarksville | 4.47
+63.1 | Shell Rock | 5.01
+69.6 | Waverly | 5.15
+75.4 | Denver Junction | f5.25
+82.4 | Readlyn | 5.38
+90.1 | Oran | 5.51
+98.8 | Oelwein | 6.15
+
+@table t8n T8 Oelwein - McIntire - Rochester - Dodge Center - Minneapolis
+@cols 25 41
+@days daily daily
+@start 12.01p 4.50a
+@section A C
+0.0 | Oelwein | 12.01 .
+7.3 | Westgate | 12.16 .
+15.0 | Sumner | 12.30 .
+24.9 | Fredericksburg | 12.48 .
+29.5 | Boyd | f12.56 .
+33.6 | New Hampton | 1.10 .
+38.4 | Devon | f1.20 .
+44.6 | Alta Vista | 1.30 .
+48.0 | Elma | 1.38 .
+53.5 | Acme | f1.47 .
+58.4 | Riceville | 1.55 .
+64.0 | McIntire ar | 2.05 .
+64.0 | McIntire lv | 2.10 4.50
+71.1 | Le Roy | f2.24 5.10
+79.2 | Ostrander | f2.41 5.28
+84.8 | Spring Valley | f2.53 5.43
+92.5 | Racine | f3.08 6.01
+97.9 | Stewartville | f3.20 6.20
+105.2 | Simpson | f3.35 6.38
+112.8 | Rochester ar | 4.00 7.00
+112.8 | Rochester lv | 4.20 .
+132.8 | Dodge Center | 4.55 .
+171.5 | Randolph | - .
+204.4 | St. Paul | 7.00 .
+214.9 | Minneapolis | 7.40 .
+
+@table t8s T8 Oelwein - McIntire - Rochester - Dodge Center - Minneapolis
+@cols 24 42
+@days daily daily
+@start 1.20p 7.50p
+@section A C
+0.0 | Minneapolis | 1.20 .
+10.5 | St. Paul | 2.00 .
+43.4 | Randolph | 2.53 .
+82.1 | Dodge Center | 3.55 .
+102.1 | Rochester ar | 4.30 .
+102.1 | Rochester lv | 4.50 7.50
+109.7 | Simpson | - 8.10
+117.0 | Stewartville | - 8.27
+122.4 | Racine | - 8.40
+130.1 | Spring Valley | - 8.58
+135.7 | Ostrander | - 9.12
+143.8 | Le Roy | 6.12 9.30
+150.9 | McIntire | 6.27 9.45
+156.5 | Riceville | - .
+161.4 | Acme | - .
+166.9 | Elma | - .
+170.3 | Alta Vista | - .
+176.5 | Devon | - .
+181.3 | New Hampton | 7.10 .
+185.4 | Boyd | - .
+190.0 | Fredericksburg | - .
+199.9 | Sumner | 7.38 .
+207.6 | Westgate | - .
+214.9 | Oelwein | 8.00 .
+
+@table t9e T9 Randolph - Red Wing - Rochester
+@cols 44
+@days exSun
+@start 10.00a
+@section A C
+0.0 | Randolph | 10.00
+6.3 | Cannon Falls | 10.12
+16.1 | Welch | f10.29
+27.2 | Red Wing | 10.50
+30.0 | Trout Brook | -
+40.3 | Claybank | f11.24
+43.4 | Goodhue | 11.30
+53.3 | Zumbrota | 11.50
+62.2 | Pine Island | 12.07
+70.4 | Douglas | f12.23
+79.0 | Rochester | 12.45
+
+@table t9w T9 Randolph - Red Wing - Rochester
+@cols 43
+@days exSun
+@start 3.50p
+@section A C
+0.0 | Rochester | 3.50
+8.6 | Douglas | f4.05
+16.8 | Pine Island | 4.20
+25.7 | Zumbrota | 4.35
+35.6 | Goodhue | 4.55
+38.7 | Claybank | f4.59
+49.0 | Trout Brook | -
+51.8 | Red Wing | 5.25
+62.9 | Welch | f5.48
+72.7 | Cannon Falls | 6.06
+79.0 | Randolph | 6.20

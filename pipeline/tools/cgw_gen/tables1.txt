@@ -1,0 +1,58 @@
+# The Chicago Great Western, Official Guide, May 1948, pages 1006 - 1008 (tables of January 18, 1948). Central time. Freight service only: Tables 4, 5, 7, 9.
+# Stops shown by a letter without a time (for certain passengers) are left out. Nos. 3 and 4 are motor trains like Nos. 35 and 36 ("Motor from Chicago")
+= T1 Chicago - Dubuque - Oelwein - St. Paul - Minneapolis
+!C
+0 Chicago;10.3 Forest Park;11.6 Maywood;13.1 Bellwood;16.8 Elmhurst;18.5 Villa Park;20.9 Lombard;30.7 Ingalton;35.9 St. Charles;41.4 Wasco;45.6 Lily Lake;48.6 Virgil;51.3 Richardson;56.6 Sycamore;61.8 Wilkinson;64.1 Clare;69.8 Esmond;74.9 Lindenwood;78.4 Holcomb;83.4 Stillman Valley;87.9 Byron;93.8 Myrtle;96.7 Egan;100.9 German Valley;106.7 South Freeport;114.3 Bolton;120.0 Pearl City;124.9 Kent;131.1 Stockton;138.6 Woodbine;143.3 Elizabeth;146.8 North Hanover;157.6 Galena Junction;172.1 Dubuque;180.1 Durango;191.6 Kidder;196.0 Farley;202.5 Dyersville;207.5 Petersburg;210.6 Almoral;215.2 Oneida;220.3 Thorpe;225.3 Dundee;230.5 Lamont;235.2 Aurora;239.7 Stanley;245.8 Oelwein;253.1 Westgate;260.8 Sumner;270.7 Fredericksburg;275.3 Boyd;279.4 New Hampton;284.2 Devon;290.4 Alta Vista;293.8 Elma;299.3 Acme;304.2 Riceville;309.8 McIntire;311.9 Bailey;318.6 Taopi;326.5 Elkton;332.5 Renova;337.6 Sargeant;343.9 Hayfield;353.3 Dodge Center;357.7 Eden;362.5 West Concord;367.0 Skyburg;371.9 Kenyon;378.5 Nerstrand;383.8 Dennison;388.6 Stanton;392.0 Randolph;398.4 Hampton (Minn.);406.5 Rosemount;409.0 Rich Valley;420.3 South St. Paul;424.8 St. Paul;435.4 Minneapolis
+> t1w
+3 X p motor: Chicago 11.00;Forest Park 11.25;Elmhurst 11.38;Villa Park 11.42;Lombard f11.47;Ingalton f12.03;St. Charles 12.16;Wasco 12.27;Lily Lake f12.35;Virgil 12.40;Richardson f12.45;Sycamore 1.01;Wilkinson f1.09;Clare 1.14;Esmond 1.25;Lindenwood 1.35;Holcomb f1.42;Stillman Valley 1.51;Byron 2.05;Myrtle f2.15;Egan 2.22;German Valley 2.30;South Freeport f2.40;Bolton f2.50;Pearl City 3.00;Kent 3.10;Stockton 3.25;Woodbine 3.38;Elizabeth 3.48;North Hanover 3.56;Galena Junction f4.21;Dubuque 4.51;Durango 5.09;Kidder f5.32;Farley f5.43;Dyersville 5.57;Petersburg f6.07;Almoral f6.12;Oneida 6.22;Thorpe 6.30;Dundee 6.39;Lamont 6.50;Aurora 7.00;Stanley 7.10;Oelwein 7.30
+1 D p The Minnesotan: Chicago 6.45;Forest Park 7.06;St. Charles 7.45;Sycamore 8.25;Holcomb f8.55;Byron 9.10;South Freeport f9.33;Pearl City f9.50;Stockton 10.15;Elizabeth f10.30;Dubuque 11.25;Dyersville f12.28;Oneida f12.45;Lamont f1.10;Oelwein 1.45
+23 D a The Minnesotan: Oelwein 2.00;Sumner 2.30;New Hampton 3.10;McIntire 4.20;Bailey f4.25;Taopi 4.37;Elkton f4.49;Renova f4.58;Sargeant f5.06;Hayfield 5.20;St. Paul 8.00;Minneapolis 8.35
+21 D a: Hayfield 5.00;Dodge Center 5.19;Kenyon 5.47;St. Paul 7.15;Minneapolis 7.50
+27 D p: Hayfield 4.55;Dodge Center 5.16;West Concord 5.31;Kenyon 5.47;Nerstrand 5.56;Dennison 6.05;Randolph 6.30;Hampton (Minn.) 6.40;South St. Paul 7.15;St. Paul 7.30;Minneapolis 8.10
+> t1e up
+4 S a motor: Chicago 7.45;Forest Park 7.15;Maywood f7.11;Elmhurst f7.02;Villa Park 6.58;Lombard f6.51;Ingalton f6.35;St. Charles 6.20;Wasco 6.10;Lily Lake f6.03;Virgil 5.57;Richardson f5.52;Sycamore 5.45;Wilkinson f5.29;Clare 5.25;Esmond 5.15;Lindenwood 5.05;Holcomb 4.59;Stillman Valley 4.48;Byron 4.40;Myrtle f4.30;Egan 4.24;German Valley 4.17;South Freeport f4.08;Bolton f3.58;Pearl City 3.50;Kent 3.40;Stockton 3.30;Woodbine 3.15;Elizabeth 3.05;North Hanover 2.55;Galena Junction 2.31;Dubuque 2.10;Durango 1.47;Kidder f1.25;Farley f1.17;Dyersville 1.05;Petersburg f12.53;Almoral f12.48;Oneida 12.42;Thorpe f12.29;Dundee 12.21;Lamont 12.12;Aurora 12.04;Stanley 11.55;Oelwein 11.45
+2 D a The Minnesotan: Chicago 7.30;Forest Park 7.03;St. Charles 6.27;Sycamore 5.55;Byron 5.03;Pearl City f4.22;Stockton 4.05;Elizabeth f3.42;Dubuque 2.55;Dyersville f1.46;Oelwein 12.45
+26 D p The Minnesotan: Oelwein 12.15;Sumner 11.40;New Hampton 11.05;Elma f10.35;Riceville f10.20;McIntire 10.10;Taopi 9.23;Elkton 9.12;Sargeant 8.55;Hayfield 8.45;Dodge Center 8.25;Kenyon 7.56;Randolph 7.25;South St. Paul 6.40;St. Paul 6.30;Minneapolis 5.50
+22 D a: Hayfield 11.30;Dodge Center 11.10;West Concord 10.50;Skyburg f10.39;Kenyon 10.29;Nerstrand 10.18;Dennison 10.08;Stanton 9.58;Randolph 9.50;Hampton (Minn.) 9.35;Rosemount f9.21;South St. Paul 8.58;St. Paul 8.45;Minneapolis 8.00
+28 D p: Hayfield 10.46;Dodge Center 10.34;Kenyon 10.09;Randolph 9.40;St. Paul 8.50;Minneapolis 8.15
+= T2 Oelwein - Des Moines - St. Joseph - Kansas City
+!C
+189.6 Oelwein;197.0 Fairbank;204.8 Dunkerton;209.3 Dewar;215.5 Waterloo;221.8 Cedar Falls Junction;225.4 Hudson;230.3 Hicks;234.4 Reinbeck;241.5 Lincoln;247.0 Gladbrook;255.9 Green Mountain;263.6 Marshalltown;270.1 Luray;276.9 Melbourne;286.1 Baxter;291.0 Ira;295.2 Mingo;300.0 Valeria;307.9 Bondurant;313.0 Berwick;314.6 Norwood;321.7 Des Moines;330.9 Orillia;333.6 Cumming;338.0 Lida;340.6 Churchville;342.4 Martensdale;344.1 Conger;350.3 Hanley;357.0 Peru;363.9 Barney;368.4 Lorimor;371.9 Monette;376.2 Talmage;384.4 Arispe;388.7 Shannon City;396.7 Diagonal;404.5 Benton;408.1 Maloy;413.8 Blockton;418.4 Athelstan;424.1 Sheridan;429.6 Parnell;436.4 Ravenwood;442.1 Conception;449.8 Guilford;453.7 Cawood;457.3 Rea;460.6 Wyeth;466.9 Savannah;472.0 Dean;480.8 St. Joseph;488.7 Bee Creek;490.8 Willow Brook;493.0 Faucett;498.6 Dearborn;500.7 New Market;504.9 Woodruff;508.7 West Platte;516.1 Leavenworth;539.1 Kansas City (Kan.);543.1 Kansas City
+> t2s
+15 D p: Oelwein 8.15;Waterloo 8.50;Reinbeck 9.29;Gladbrook f9.49;Marshalltown 10.32;Des Moines 12.10/12.30;Diagonal f2.55;Blockton f3.30;Conception 4.20;St. Joseph 5.35/5.45;Leavenworth 6.45;Kansas City (Kan.) f7.20;Kansas City 7.30
+11 D a: Oelwein 2.00;Fairbank f2.13;Dunkerton f2.25;Waterloo 2.41;Hudson f3.11;Reinbeck f3.28;Lincoln f3.42;Gladbrook f3.51;Green Mountain f4.06;Marshalltown 4.32;Melbourne f4.54;Baxter f5.08;Mingo f5.21;Valeria f5.30;Des Moines 6.15/6.30;Cumming f7.00;Churchville f7.12;Hanley f7.28;Peru f7.42;Barney f7.52;Lorimor f8.03;Talmage f8.16;Arispe f8.30;Shannon City f8.38;Diagonal f8.49;Benton f9.02;Maloy f9.09;Blockton f9.18;Athelstan f9.25;Sheridan f9.35;Parnell f9.45;Ravenwood f9.55;Conception f10.10;Guilford 10.22;Cawood f10.28;Rea f10.35;Wyeth f10.40;Savannah f10.56;St. Joseph 11.35/11.45;Dearborn f12.25;Leavenworth 1.15;Kansas City (Kan.) f1.50;Kansas City 2.00
+> t2n up
+12 D p: Oelwein 1.35;Waterloo 12.45;Reinbeck f11.44;Marshalltown 10.55;Des Moines 8.40/9.10;Lorimor f7.12;Diagonal f6.28;Conception 5.20;St. Joseph 4.00/4.10;Leavenworth 3.06;Kansas City (Kan.) f2.37;Kansas City 2.30
+16 D p: Oelwein 11.30;Fairbank f11.15;Dunkerton f10.59;Dewar f10.45;Waterloo 10.30;Hudson f9.56;Reinbeck 9.42;Lincoln f9.27;Gladbrook 9.16;Green Mountain f9.01;Marshalltown 8.45;Melbourne f8.13;Baxter f7.54;Mingo f7.36;Valeria f7.27;Bondurant f7.14;Des Moines 6.00/6.40;Hanley f4.54;Peru 4.44;Lorimor 4.25;Talmage f4.10;Arispe f3.57;Shannon City 3.47;Diagonal 3.30;Benton f3.10;Blockton 2.40;Athelstan f2.25;Sheridan 2.15;Parnell 2.03;Ravenwood f1.50;Conception 1.25;Guilford 1.14;Rea f12.58;Savannah 12.39;St. Joseph 11.50/11.59;Dearborn f11.18;Leavenworth 10.43;Kansas City 10.00
+= T3 Hayfield - Mason City - Fort Dodge - Omaha
+!C
+91.4 Hayfield;96.5 Waltham;100.9 Mayville;108.2 Austin;119.7 Lyle;125.4 Meltonville;132.4 Bolan;139.7 Manly;144.9 Freeman;149.0 Mason City;150.5 Clear Lake Junction;156.4 Burchinal;162.7 Swaledale;167.3 Thornton;172.8 Meservey;176.7 Palsville;181.9 Belmond;187.5 Cornelia;192.6 Clarion;202.4 Eagle Grove;210.7 Vincent;215.1 Industry;221.2 Fort Dodge;230.0 Moorland;238.5 Somers;242.3 Rinard;248.5 Lohrville;252.2 Wightman;257.6 Lanesboro;264.0 Lidderdale;270.4 Carroll;278.7 Halbur;287.5 Manning;292.7 Botna;298.7 Irwin;304.7 Kirkman;310.8 Harlan;319.1 Tennant;325.4 Magill;329.5 Minden;337.2 Bentley;341.7 McClelland;346.9 Gilliat;354.2 Council Bluffs;358.3 Omaha
+> t3s
+33 D p: Hayfield 10.55;Austin 11.25;Mason City 12.40;Belmond 1.30;Clarion 1.58;Eagle Grove 2.13;Fort Dodge 2.55;Lohrville 3.42;Carroll 4.20;Harlan 5.24;Council Bluffs 6.30;Omaha 7.10
+31 D a: Hayfield 11.35;Waltham 11.43;Austin 12.05;Lyle 12.23;Meltonville f12.33;Manly 12.55;Mason City 1.23;Swaledale 1.45;Thornton 1.52;Meservey 2.01;Belmond 2.15;Clarion 2.40;Eagle Grove 3.00;Fort Dodge 3.45;Moorland f4.02;Somers 4.14;Rinard f4.20;Lohrville 4.29;Lanesboro 4.43;Lidderdale 4.52;Carroll 5.05;Manning 5.32;Irwin 5.51;Harlan 6.11;Council Bluffs 7.24;Omaha 8.00
+> t3n up
+32 D a: Hayfield 4.55;Waltham 4.40;Austin 4.20;Lyle 4.01;Manly 3.28;Mason City 3.12;Burchinal f2.50;Swaledale f2.40;Thornton 2.32;Meservey 2.23;Belmond 2.10;Clarion 1.50;Eagle Grove 1.20;Vincent 1.07;Fort Dodge 12.47;Moorland 12.14;Somers 12.02;Rinard 11.57;Lohrville 11.48;Lanesboro 11.34;Lidderdale 11.25;Carroll 11.15;Halbur 10.56;Manning 10.44;Botna f10.34;Irwin 10.24;Kirkman f10.14;Harlan 10.04;Tennant 9.48;Bentley 9.22;McClelland 9.15;Council Bluffs 8.55;Omaha 8.35
+34 D p: Hayfield 5.00;Austin 4.25;Manly 3.30;Mason City 3.10;Belmond 2.06;Clarion 1.48;Eagle Grove 1.23;Fort Dodge 12.55;Carroll 11.30;Manning 11.01;Harlan 10.25;Council Bluffs 9.15;Omaha 8.50
+= T6 Oelwein - Clarion
+!C
+245.8 Oelwein;254.5 Oran;262.2 Readlyn;269.2 Denver Junction;275.0 Waverly;281.5 Shell Rock;288.4 Clarksville;295.3 Allison;301.2 Bristow;305.2 Dumont;312.0 Hansell;317.4 Hampton;325.7 Coulter;334.9 Rowan;338.3 Solberg;344.6 Clarion
+> t6w
+35 S a motor: @Oelwein 9.00 9.18 9.31 f9.44 10.00 10.12 10.25 10.40 10.50 10.58 11.11 11.25 11.41 11.58 f12.04 12.15
+> t6e up
+36 S p motor: @Oelwein 6.15 5.51 5.38 f5.25 5.15 5.01 4.47 4.34 4.22 4.14 4.02 3.52 3.36 3.20 f3.12 3.00
+= T8 Oelwein - McIntire - Rochester - Dodge Center - Minneapolis
+!C
+0 Oelwein;7.3 Westgate;15.0 Sumner;24.9 Fredericksburg;29.5 Boyd;33.6 New Hampton;38.4 Devon;44.6 Alta Vista;48.0 Elma;53.5 Acme;58.4 Riceville;64.0 McIntire;71.1 Le Roy;79.2 Ostrander;84.8 Spring Valley;92.5 Racine;97.9 Stewartville;105.2 Simpson;112.8 Rochester;132.8 Dodge Center;171.5 Randolph;204.4 St. Paul;214.9 Minneapolis
+> t8n
+25 D p: Oelwein 12.01;Westgate 12.16;Sumner 12.30;Fredericksburg 12.48;Boyd f12.56;New Hampton 1.10;Devon f1.20;Alta Vista 1.30;Elma 1.38;Acme f1.47;Riceville 1.55;McIntire 2.05/2.10;Le Roy f2.24;Ostrander f2.41;Spring Valley f2.53;Racine f3.08;Stewartville f3.20;Simpson f3.35;Rochester 4.00/4.20;Dodge Center 4.55;St. Paul 7.00;Minneapolis 7.40
+41 D a: McIntire 4.50;Le Roy 5.10;Ostrander 5.28;Spring Valley 5.43;Racine 6.01;Stewartville 6.20;Simpson 6.38;Rochester 7.00
+> t8s up
+24 D p: Oelwein 8.00;Sumner 7.38;New Hampton 7.10;McIntire 6.27;Le Roy 6.12;Rochester 4.30/4.50;Dodge Center 3.55;Randolph 2.53;St. Paul 2.00;Minneapolis 1.20
+42 D p: McIntire 9.45;Le Roy 9.30;Ostrander 9.12;Spring Valley 8.58;Racine 8.40;Stewartville 8.27;Simpson 8.10;Rochester 7.50
+= T9 Randolph - Red Wing - Rochester
+!C
+43.2 Randolph;49.5 Cannon Falls;59.3 Welch;70.4 Red Wing;73.2 Trout Brook;83.5 Claybank;86.6 Goodhue;96.5 Zumbrota;105.4 Pine Island;113.6 Douglas;122.2 Rochester
+> t9e
+44 S a: @Randolph 10.00 10.12 f10.29 10.50 - f11.24 11.30 11.50 12.07 f12.23 12.45
+> t9w up
+43 S p: @Randolph 6.20 6.06 f5.48 5.25 - f4.59 4.55 4.35 4.20 f4.05 3.50

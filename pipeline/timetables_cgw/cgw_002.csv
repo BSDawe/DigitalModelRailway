@@ -1,0 +1,52 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/cgw_lines.py (the notes are with the transcriptions, timetables_cgw/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=3 dir=down days="ex Sun" kind=motor
+#train col=c1 num=1 dir=down days="daily" kind=passenger name="The Minnesotan"
+#train col=c2 num=4 dir=up days="ex Sun" kind=motor
+#train col=c3 num=2 dir=up days="daily" kind=passenger name="The Minnesotan"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Chicago, Ill.|CP_CHICAGO_GRAND_CENTRAL_ILL",1,E,12.00a,7.45p,8.45p,8.30a
+10.3,"Forest Park, Ill.|CP_FOREST_PARK_ILL",1,E,12.25a,8.06p,8.15p,8.03a
+11.6,"Maywood, Ill.|CGW_MAYWOOD_IL",1,E,,,f8.11p,
+16.8,"Elmhurst, Ill.|CGW_ELMHURST_IL",1,E,12.38a,,f8.02p,
+18.5,"Villa Park, Ill.|CGW_VILLA_PARK_IL",1,E,12.42a,,7.58p,
+20.9,"Lombard, Ill.|CGW_LOMBARD_IL",1,E,f12.47a,,f7.51p,
+30.7,"Ingalton, Ill.|CGW_INGALTON_IL",0,E,f1.03a,,f7.35p,
+35.9,"St. Charles, Ill.|CGW_ST_CHARLES_IL",1,E,1.16a,8.45p,7.20p,7.27a
+41.4,"Wasco, Ill.|CGW_WASCO_IL",1,E,1.27a,,7.10p,
+45.6,"Lily Lake, Ill.|CGW_LILY_LAKE_IL",0,E,f1.35a,,f7.03p,
+48.6,"Virgil, Ill.|CGW_VIRGIL_IL",0,E,1.40a,,6.57p,
+51.3,"Richardson, Ill.|CGW_RICHARDSON_IL",0,E,f1.45a,,f6.52p,
+56.6,"Sycamore, Ill.|CGW_SYCAMORE_IL",1,E,2.01a,9.25p,6.45p,6.55a
+61.8,"Wilkinson, Ill.|CGW_WILKINSON_IL",0,E,f2.09a,,f6.29p,
+64.1,"Clare, Ill.|CGW_CLARE_IL",0,E,2.14a,,6.25p,
+69.8,"Esmond, Ill.|CGW_ESMOND_IL",0,E,2.25a,,6.15p,
+74.9,"Lindenwood, Ill.|CGW_LINDENWOOD_IL",0,E,2.35a,,6.05p,
+78.4,"Holcomb, Ill.|CGW_HOLCOMB_IL",0,E,f2.42a,f9.55p,5.59p,
+83.4,"Stillman Valley, Ill.|CGW_STILLMAN_VALLEY_IL",0,E,2.51a,,5.48p,
+87.9,"Byron, Ill.|CGW_BYRON_IL",1,E,3.05a,10.10p,5.40p,6.03a
+93.8,"Myrtle, Ill.|CGW_MYRTLE_IL",0,E,f3.15a,,f5.30p,
+96.7,"Egan, Ill.|CGW_EGAN_IL",0,E,3.22a,,5.24p,
+100.9,"German Valley, Ill.|CGW_GERMAN_VALLEY_IL",0,E,3.30a,,5.17p,
+106.7,"South Freeport, Ill.|CGW_SOUTH_FREEPORT_IL",0,E,f3.40a,f10.33p,f5.08p,
+114.3,"Bolton, Ill.|CGW_BOLTON_IL",0,E,f3.50a,,f4.58p,
+120.0,"Pearl City, Ill.|CGW_PEARL_CITY_IL",0,E,4.00a,f10.50p,4.50p,f5.22a
+124.9,"Kent, Ill.|CGW_KENT_IL",0,E,4.10a,,4.40p,
+131.1,"Stockton, Ill.|CGW_STOCKTON_IL",0,E,4.25a,11.15p,4.30p,5.05a
+138.6,"Woodbine, Ill.|CGW_WOODBINE_IL",0,E,4.38a,,4.15p,
+143.3,"Elizabeth, Ill.|CGW_ELIZABETH_IL",0,E,4.48a,f11.30p,4.05p,f4.42a
+146.8,"North Hanover, Ill.|CGW_NORTH_HANOVER_IL",0,E,4.56a,,3.55p,
+157.6,"Galena Junction, Ill.|CGW_GALENA_JUNCTION_IL",1,E,f5.21a,,3.31p,
+172.1,"Dubuque, Iowa|CGW_DUBUQUE_IA",1,E,5.51a,12.25a,3.10p,3.55a
+180.1,"Durango, Iowa|CGW_DURANGO_IA",0,E,6.09a,,2.47p,
+191.6,"Kidder, Iowa|CGW_KIDDER_IA",0,E,f6.32a,,f2.25p,
+196.0,"Farley, Iowa|CGW_FARLEY_IA",0,E,f6.43a,,f2.17p,
+202.5,"Dyersville, Iowa|CGW_DYERSVILLE_IA",1,E,6.57a,f1.28a,2.05p,f2.46a
+207.5,"Petersburg, Iowa|CGW_PETERSBURG_IA",0,E,f7.07a,,f1.53p,
+210.6,"Almoral, Iowa|CGW_ALMORAL_IA",0,E,f7.12a,,f1.48p,
+215.2,"Oneida, Iowa|CGW_ONEIDA_IA",0,E,7.22a,f1.45a,1.42p,
+220.3,"Thorpe, Iowa|CGW_THORPE_IA",0,E,7.30a,,f1.29p,
+225.3,"Dundee, Iowa|CGW_DUNDEE_IA",0,E,7.39a,,1.21p,
+230.5,"Lamont, Iowa|CGW_LAMONT_IA",0,E,7.50a,f2.10a,1.12p,
+235.2,"Aurora, Iowa|CGW_AURORA_IA",1,E,8.00a,,1.04p,
+239.7,"Stanley, Iowa|CGW_STANLEY_IA",0,E,8.10a,,12.55p,
+245.8,"Oelwein, Iowa|CGW_OELWEIN_IA",1,E,8.30a,2.45a,12.45p,1.45a

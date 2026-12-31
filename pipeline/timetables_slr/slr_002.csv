@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/slr_lines.py (the notes are with the transcriptions, timetables_slr/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="daily" kind=motor
+#train col=c1 num=2 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Paris, Tex.|SLR_PARIS_TX",1,E,4.15p,10.45a
+4.2,"Ragland, Tex.|SLR_RAGLAND_TX",0,E,4.25p,10.35a
+7.5,"Mayer, Tex.|SLR_MAYER_TX",0,E,4.32p,10.31a
+10.8,"Pattonville, Tex.|SLR_PATTONVILLE_TX",0,E,4.41p,10.20a
+16.7,"Deport, Tex.|SLR_DEPORT_TX",0,E,4.58p,10.07a
+20.0,"Rugby, Tex.|SLR_RUGBY_TX",0,E,5.05p,9.55a
+23.6,"Bogata, Tex.|SLR_BOGATA_TX",0,E,5.16p,9.45a
+27.9,"Johntown, Tex.|SLR_JOHNTOWN_TX",0,E,5.26p,9.33a
+30.1,"Mobberly, Tex.|SLR_MOBBERLY_TX",0,E,5.31p,9.29a
+31.2,"Sulphur, Tex.|SLR_SULPHUR_TX",0,E,5.33p,9.27a
+33.4,"Talco, Tex.|SLR_TALCO_TX",0,E,5.43p,9.20a
+37.6,"Eickhoff, Tex.|SLR_EICKHOFF_TX",0,E,5.53p,9.04a
+42.6,"Ripley, Tex.|SLR_RIPLEY_TX",0,E,6.04p,8.52a
+44.9,"Wilder, Tex.|SLR_WILDER_TX",0,E,6.08p,8.46a
+50.9,"Mt. Pleasant, Tex.|SLR_MT_PLEASANT_TX",1,E,6.25p,8.30a
