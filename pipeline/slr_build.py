@@ -5,7 +5,7 @@ import ab_lines, prr_build as P, slr_track
 from ab_lines import build, trace, report
 HERE = P.HERE; D = os.path.join(HERE, 'timetables_slr'); S = json.load(open(os.path.join(D, 'specs.json'))); ST = S['stations']
 _W = 'https://en.wikipedia.org/wiki/'
-R = dict(els=('ES', 'Escanaba & Lake Superior', 'ELS', 'A8541C', 'Escanaba & Lake Superior Railroad', _W + 'Escanaba_and_Lake_Superior_Railroad'),
+R = dict(els=('ES', 'Escanaba & Lake Superior', 'ELS', '6B4AA0', 'Escanaba & Lake Superior Railroad', _W + 'Escanaba_and_Lake_Superior_Railroad'),
          mtw=('MW', 'Montana Western', 'MTW', '5A6B2C', 'Montana Western Railway', 'https://bsdawe.github.io/DigitalModelRailway/'),
          ris=('RX', 'Rock Island Southern', 'RIS', '8A3F6B', 'Rock Island Southern Railway', _W + 'Rock_Island_Southern_Railway'),
          wfs=('WF', 'Wichita Falls & Southern', 'WFS', '2D6F8E', 'Wichita Falls & Southern Railroad', _W + 'Wichita_Falls_and_Southern_Railroad'),

@@ -2,6 +2,10 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V591, 31 Dec 2026
+- [x] The Montana Western's track (Brendan's trace), and the Great Northern's old curve north of Conrad.
+- [x] The Escanaba & Lake Superior's colour, too near the Milwaukee Road's (Brendan).
+
 ## V590, 31 Dec 2026
 - [x] Northern Railway of Costa Rica: times in hand, no track (track from Brendan, 31 Dec 2026).
 - [x] Washington & Old Dominion Nos. 1, 2 and 3 as motor trains (Brendan).

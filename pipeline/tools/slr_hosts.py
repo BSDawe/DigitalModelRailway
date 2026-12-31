@@ -24,8 +24,8 @@ if __name__ == '__main__':
     k = min((k for k in N.L if k.startswith('cbq_')), key=lambda k: min((N.D(q[:2], S['X1411'][-1]) for q in N.L[k]['route']), default=9e9))
     F += way('Wichita Falls, over the Wichita Valley', k, S['X1411'][-1], WF, own='wfs')
     F += link('De Queen', S['R1091'][0], DQ, own='dqe', est=True) + link('De Queen', S['R1095'][0], DQ, own='dqe', est=True) + link('Dublin', S['X1415'][-1], DU, own='wfs')
-    # no track on file: straight, dashed
-    F += link('Valier - Conrad', (-112.2498, 48.3078), (-111.94145, 48.1746), own='mtw', est=True)
+    MW = [tuple(q) for q in json.load(open(os.path.join(H, 'traces', 'slr', 'montana_western_brendan.geojson')))['features'][0]['geometry']['coordinates']]      # Brendan's trace, 31 Dec 2026
+    F += link('Valier - Conrad', *MW, (-111.94145, 48.1746), own='mtw')      # its last 130 m to the Great Northern's station: Claude's
     # Rock Island - Milan over the Rock Island; Milan - Southern Junction, the Rock Island's branch, is on no file: town to town, dashed
     MI = to((-90.5721, 41.4531), 'I7114'); print('Milan', round(N.D(MI, (-90.5721, 41.4531))))
     F += link('Milan - Southern Junction', MI, (-90.6690, 41.3806), (-90.6720, 41.3320), S['S0'][-1], own='rock', est=True) + link('Rock Island', S['I7114'][-1], (-90.55858, 41.50902), own='rock')

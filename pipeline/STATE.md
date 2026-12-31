@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 31 December 2026 (Version 590). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 31 December 2026 (Version 591). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -520,6 +520,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 591: the Montana Western and the Great Northern north of Conrad on Brendan's traces; the Escanaba & Lake Superior in violet.
 - 590: the Northern Railway of Costa Rica; the Washington & Old Dominion's motor trains; St. Louis, no turn at Washington Avenue.
 - 589: 24 joins that rested on a heading taken apart (tools/check_joins.py); the Texas & Pacific ends at El Paso, its 21 - 11 one train.
 - 588: slits in side-by-side track closed (parallel.py); the Burlington no longer marked electric beside the Rock Island Southern.

@@ -6004,3 +6004,8 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - St. Louis: no train turns at Washington Avenue (Brendan, 31 Dec 2026). The levee line passes the Eads Bridge line there without a connection. The Burlington's line to Burlington, Iowa, the Gulf, Mobile & Ohio's to Chicago and to Kansas City, the Katy's and the Chicago & Eastern Illinois's
   now run Union Station - Gratiot Street - the levee, as the Nickel Plate and the Rock Island did (track_tidy.json, relay, "St. Louis levee").
 - The list of railway colours has the Minneapolis & St. Louis again.
+
+## Version 591 (31 December 2026)
+- The Montana Western, Valier - Conrad, on Brendan's trace (31 Dec 2026) in place of a dashed line; the last 130 m to the Great Northern's station are Claude's. traces/slr/montana_western_brendan.geojson.
+- The Great Northern north of Conrad on the line before the curve was eased (Brendan's trace, the same file; track_tidy.json, relay).
+- The Escanaba & Lake Superior in violet: its brown was nearly the Milwaukee Road's, and it was no subsidiary of that road in 1948 (Brendan).
