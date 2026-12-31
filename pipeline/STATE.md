@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 31 December 2026 (Version 589). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 31 December 2026 (Version 590). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -116,6 +116,7 @@ Output is quiet: one line per step run. Logs are in `build_logs/<step>.log`; rea
 | (on_build) `on_mc_t006*` | Michigan Central / N.Y.C. Chicago - New York (V210) | | traces/maritimes/mc.geojson (tools/mar_import_mc.py) |
 | `gnmw_build` | gnmw* (Great Northern east of Spokane, 50 lines; Burlington Chicago - St. Paul) | sk_build, wa_build, on_build | gn_lines.py, timetables_gn/*.csv, traces/gnmw/gn_mw.geojson (tools/gn_import.py) |
 | `npmw_build` | npmw* (Northern Pacific east of Spokane, 31 lines), cpmw* (Camas Prairie in Idaho) | gnmw_build, wa_build, sk_build | np_lines.py, timetables_np/*.csv, timetables_cprr/*.csv, traces/npmw/np_mw.geojson (tools/np_import.py), traces/npmw/np_links.geojson |
+| `nrcr_build` | nrcr, nrcr_gu (Northern Railway of Costa Rica; V590) | – | timetables_nrcr/*.csv (tools/nrcr_gen.py), traces/nrcr/nrcr.geojson (tools/nrcr_import.py) |
 | `irca_build` | irca* (International Railways of Central America, 11 lines) | – | irca_lines.py, timetables_irca/*.csv, traces/irca/*.geojson (tools/irca_import.py) |
 | `fddm_build` | fddm (Fort Dodge, Des Moines & Southern) | – | fddm_build.py, timetables_fddm/fddm_t001.csv, traces/fddm/fddm.geojson |
 | `it_build` | it, itsd (Illinois Terminal; the Alton & Eastern steam division) | – | it_build.py, it_lines.py, timetables_it/*.csv, traces/it/it_kml.geojson (tools/it_import.py), traces/it/it_brendan.geojson |
@@ -519,6 +520,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 590: the Northern Railway of Costa Rica; the Washington & Old Dominion's motor trains; St. Louis, no turn at Washington Avenue.
 - 589: 24 joins that rested on a heading taken apart (tools/check_joins.py); the Texas & Pacific ends at El Paso, its 21 - 11 one train.
 - 588: slits in side-by-side track closed (parallel.py); the Burlington no longer marked electric beside the Rock Island Southern.
 - 587: the Rock Island Southern on its own track (Brendan's file), electric Monmouth - Galesburg.

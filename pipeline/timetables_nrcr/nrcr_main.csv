@@ -1,0 +1,13 @@
+# Northern Railway of Costa Rica, Limon - San Jose - Alajuela (Official Guide, May 1948, note dated April, 1948; Brendan's image, 30 Dec 2026). Central time. Written by tools/nrcr_gen.py. No train numbers. ~ = estimated (Claude). Miles measured on the track.
+#train col=TrainA num=Train dir=down days="daily" kind=passenger note="Northern Railway of Costa Rica, 9.30 a.m. from Limon, daily (Official Guide, May 1948; Central time). Only the times at the ends are printed; those between are estimated from the distance. A train goes on to Alajuela at 5.00 p.m."
+#train col=TrainB num=Train dir=down days="daily" kind=passenger note="Northern Railway of Costa Rica, 5.00 p.m. from San Jose, daily (Official Guide, May 1948; Central time). The arrival is not printed: estimated."
+#train col=TrainC num=Train dir=up days="daily" kind=passenger note="Northern Railway of Costa Rica, 8.00 a.m. from San Jose, daily (Official Guide, May 1948; Central time). Only the times at the ends are printed; those between are estimated from the distance."
+#train col=TrainD num=Train dir=up days="daily" kind=passenger note="Northern Railway of Costa Rica, 6.00 a.m. from Alajuela, daily (Official Guide, May 1948; Central time). The arrival is not printed: estimated. A train goes on to Limon at 8.00 a.m."
+mile,station,principal,prov,tz,TrainA,TrainB,TrainC,TrainD
+0.0,"Limon, C. R.",1,C.R.,C,lv 9.30a,,ar 2.00p,
+26.0,"Bataan, C. R.",1,C.R.,C,~11.03a,,~12.29p,
+38.0,"Siquirres, C. R.",1,C.R.,C,~11.46a,,~11.47a,
+63.4,"Turrialba, C. R.",1,C.R.,C,~1.18p,,~10.18a,
+90.4,"Cartago, C. R.",1,C.R.,C,~2.54p,,~8.44a,
+103.1,"San Jose, C. R.",1,C.R.,C,ar 3.40p,lv 5.00p,lv 8.00a,~ar 6.47a
+116.2,"Alajuela, C. R.",1,C.R.,C,,~ar 5.47p,,lv 6.00a

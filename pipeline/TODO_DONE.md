@@ -2,6 +2,11 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V590, 31 Dec 2026
+- [x] Northern Railway of Costa Rica: times in hand, no track (track from Brendan, 31 Dec 2026).
+- [x] Washington & Old Dominion Nos. 1, 2 and 3 as motor trains (Brendan).
+- [x] St. Louis: trains that turned from the levee to the Eads Bridge line at Washington Avenue (Brendan).
+
 ## V589, 31 Dec 2026
 - [x] The through trains that rested on a column heading, taken apart (Brendan, 30 and 31 Dec 2026).
 - [x] One scheme for through trains, first part: connections, and the Texas & Pacific.

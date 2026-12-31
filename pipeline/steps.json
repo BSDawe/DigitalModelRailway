@@ -712,6 +712,15 @@
       ]
     },
     {
+      "name": "nrcr_build",
+      "script": "nrcr_build.py",
+      "inputs": [
+        "traces/nrcr/nrcr.geojson",
+        "timetables_nrcr/nrcr_main.csv",
+        "timetables_nrcr/nrcr_guapiles.csv"
+      ]
+    },
+    {
       "name": "pan_build",
       "script": "pan_build.py",
       "inputs": [

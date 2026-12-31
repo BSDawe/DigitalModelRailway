@@ -63,7 +63,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Then a check of the whole map for thoroughness and consistency (Brendan, 31 Dec 2026). Claude's list: every railway's Guide pages against what is drawn (tables left out, and why; freight-only and irregular ones named); trains with a number missing its partner; stations two railways shared drawn apart, and the reverse; one town spelt two ways;
   station levels; names, colours and labels of subsidiaries; mixed, motor and electric signs treated alike; joins (the scheme below); neighbours wrongly marked electric; slits and doubled track (tools/track_scan.py, audit.py, find_doubles.py, find_shadows.py, find_backtracks.py, town_moves.py); credits for every railway in sources.html; docs in step with the map.
 
-- [ ] Washington & Old Dominion: Nos. 1, 2 and 3 as motor trains; 4, 5 and 8 stay mixed (Brendan, 31 Dec 2026: "all motorcars and mixed trains"; Don's Rail Photos: gas-electric cars from 1943, https://donsdepot.irm.org/dr106.htm).
 
 ## Through trains, through cars, connections (Brendan, 30 and 31 Dec 2026)
 - Three grades: a through train (one name, the whole run's ends); through cars (each train keeps its own ends, the cars named in its note); a connection (two trains). Grade 3 was sorted in V589; tools/check_joins.py lists what is weak after every new railway.
@@ -99,7 +98,6 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## Wanted from Brendan: track
 - [ ] The Montana Western (Valier - Conrad), straight and dashed: not on the state maps. The Rock Island's branch Milan - Taylor Ridge - Reynolds - Southern Junction, Ill. (18 miles, used by the Rock Island Southern): dashed town to town, not in the Rock Island's file or on the Illinois map.
-- [ ] Northern Railway of Costa Rica (Brendan's image, 30 Dec 2026, private scans/og1948_slr/costa_rica_nicaragua.png): times in hand (Limon - San Jose), no track.
 - [ ] Toluca & Zitacuaro: Zitacuaro - Los Cedros, 15 miles, except Sunday 7.00 - 9.40 a.m., back 4.00 - 6.20 p.m. Potosi & Rio Verde: San Luis Potosi - Canon Verde, 36 miles, Wednesday 6.00 - 9.15 a.m., back 9.45 a.m. - 1.00 p.m. Times in hand, no track, places not found.
 - [ ] Junctions with a curve probably missing: tools/junctions_v558.kml (sent 28 Dec 2026; the same numbers as the Version 524 list, whose copies are still good), 757 pins J007 - J848 in four folders by how sure it is: 1 trains go round the corner without a stop (220); 2 the printed miles leave no room for the
   run in and back (98); 3 trains stop there and may have backed (245); 4 real or probably real (194). 24 done from his first return (V524), 43 more from his second (V558). To confirm: J346 South Portage and J629 Brighton (sketch taken out, no note), read as no curve. When a file comes back: put the new traces in traces/junctions/, run tools/junction_traces.py --write on a
@@ -139,7 +137,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Rodas, Cuba (4.6 km), Stuyvesant and Newton Hook, N.Y. (3 km), East Chatham, N.Y. (3 km), Wallula, Wash. (2.3 km), Bank Street, Ottawa (2.2 km).
 
 ## Wanted from Brendan: timetables
-- [ ] Pacific Railway of Costa Rica, Pacific Railways of Nicaragua: the Guide prints no times (Brendan's image, 30 Dec 2026).
+- [ ] Pacific Railway of Costa Rica, Pacific Railways of Nicaragua: the Guide prints no times (Brendan's image, 30 Dec 2026); the track of both is in hand since 31 Dec 2026 (his Overpass export, private traces/nrcr/nicaragua_costa_rica_overpass.kml). Wanted: a timetable of either, about 1948.
 - [ ] Tremont & Gulf (V546): times for the mixed train Menefee Junction - Rochelle - Grandstaff (19 miles, except Sunday; the Guide prints none). Track is on file.
 - [ ] Long Island folders of summer 1948 (Brooklyn, Rockaway Park, Port Washington, Long Beach, Hempstead, Babylon, Montauk, Oyster Bay, Port Jefferson). C.N.J. Tables 5, 9 - 12. P.R.R. pages 289 - 291.
 - [ ] New Haven folders (April 1949, "Suburban Trains" April 28, 1948), Boston & Albany 1948; Massachusetts Steamship Lines, summer 1948. H.&M. 1948.

@@ -1,9 +1,9 @@
-# Washington & Old Dominion Railroad, Rosslyn - Bluemont Junction - Purcellville (Official Guide, May 1948, table dated March, 1948; Brendan's image, 27 Dec 2026). Eastern time. All daily except Sunday (dagger); Nos. 4, 5 and 8 mixed (the sign).
+# Washington & Old Dominion Railroad, Rosslyn - Bluemont Junction - Purcellville (Official Guide, May 1948, table dated March, 1948; Brendan's image, 27 Dec 2026). Eastern time. All daily except Sunday (dagger); Nos. 4, 5 and 8 mixed (the sign); 1, 2 and 3 motor trains (Brendan, 31 Dec 2026).
 # No electric trains since the early 1940s (Brendan). Alexandria - Potomac Yard - Bluemont Junction is freight service only.
-#train col=No3 num=3 dir=down days="ex Sun" kind=passenger note="Washington & Old Dominion No. 3, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No3 num=3 dir=down days="ex Sun" kind=motor note="Washington & Old Dominion motor train No. 3, daily except Sunday (Official Guide, May 1948; Eastern time)."
 #train col=No5 num=5 dir=down days="ex Sun" kind=mixed note="Washington & Old Dominion mixed train No. 5, daily except Sunday (Official Guide, May 1948; Eastern time)."
-#train col=No1 num=1 dir=down days="ex Sun" kind=passenger note="Washington & Old Dominion No. 1, daily except Sunday (Official Guide, May 1948; Eastern time)."
-#train col=No2 num=2 dir=up days="ex Sun" kind=passenger note="Washington & Old Dominion No. 2, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No1 num=1 dir=down days="ex Sun" kind=motor note="Washington & Old Dominion motor train No. 1, daily except Sunday (Official Guide, May 1948; Eastern time)."
+#train col=No2 num=2 dir=up days="ex Sun" kind=motor note="Washington & Old Dominion motor train No. 2, daily except Sunday (Official Guide, May 1948; Eastern time)."
 #train col=No4 num=4 dir=up days="ex Sun" kind=mixed note="Washington & Old Dominion mixed train No. 4, daily except Sunday (Official Guide, May 1948; Eastern time)."
 #train col=No8 num=8 dir=up days="ex Sun" kind=mixed note="Washington & Old Dominion mixed train No. 8, daily except Sunday (Official Guide, May 1948; Eastern time)."
 mile,station,principal,prov,tz,No3,No5,No1,No2,No4,No8

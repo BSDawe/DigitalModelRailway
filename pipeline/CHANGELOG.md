@@ -5995,3 +5995,12 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
   - Rio Grande 115 - 215, 216 - 116 at Alamosa, where the gauge changes. National Railways of Mexico 301 - 6, 9 - 94, 93 - 10, 313 - 334 at Guadalajara and 46 - 48 at Cuernavaca. Canadian National M124 - M263 at New Glasgow.
   - Texas & Pacific 27 - 7 and 8 - 20 at Marshall.
 - The Texas & Pacific's trains keep their own ends at El Paso (Brendan): only cars go on over the Southern Pacific, said in the trains' notes. Its Nos. 21 and 11 are one train, New Orleans - El Paso: No. 11 starts at Marshall, as No. 21's continuation (Guide pages 759, 762, 763).
+
+## Version 590 (31 December 2026)
+- The Northern Railway of Costa Rica (Brendan's image, 30 Dec 2026; his OpenStreetMap export of Nicaragua and Costa Rica, 31 Dec 2026): Limon - Siquirres - Cartago - San Jose - Alajuela daily, Limon - Guapiles on Sundays. nrcr_build.py, tools/nrcr_import.py, tools/nrcr_gen.py.
+  The Guide's page is a note in words with the end times only: Bataan, Siquirres, Turrialba and Cartago are estimated by the distance, and so are the Alajuela train's arrivals (47 minutes for 13 miles). No Sunday train back from Guapiles is printed.
+  The branches it names without times (Toro Amarillo beyond Guapiles, Penhurst, Estrada, Dorotea, Africa, Golden Grove, Pejivalle) are not drawn. Yellow as the International Railways of Central America (United Fruit; Claude's pick).
+- Washington & Old Dominion Nos. 1, 2 and 3 are motor trains (Brendan, 31 Dec 2026).
+- St. Louis: no train turns at Washington Avenue (Brendan, 31 Dec 2026). The levee line passes the Eads Bridge line there without a connection. The Burlington's line to Burlington, Iowa, the Gulf, Mobile & Ohio's to Chicago and to Kansas City, the Katy's and the Chicago & Eastern Illinois's
+  now run Union Station - Gratiot Street - the levee, as the Nickel Plate and the Rock Island did (track_tidy.json, relay, "St. Louis levee").
+- The list of railway colours has the Minneapolis & St. Louis again.

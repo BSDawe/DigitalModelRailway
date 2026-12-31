@@ -24,10 +24,10 @@ T = '''0 +Rosslyn|6.05p|1.55p|6.15a|7.40a|11.05a|7.24p
 45.0 +Purcellville||4.15p|8.32a||8.55a|5.20p'''
 R = [l.split('|') for l in T.split('\n')]; C = [(3, 0, 0), (5, 0, 1), (1, 0, 0), (2, 1, 0), (4, 1, 1), (8, 1, 1)]
 with open(os.path.join(B, 'timetables_shortlines', 'wod_t001.csv'), 'w') as f:
-    f.write("""# Washington & Old Dominion Railroad, Rosslyn - Bluemont Junction - Purcellville (Official Guide, May 1948, table dated March, 1948; Brendan's image, 27 Dec 2026). Eastern time. All daily except Sunday (dagger); Nos. 4, 5 and 8 mixed (the sign).
+    f.write("""# Washington & Old Dominion Railroad, Rosslyn - Bluemont Junction - Purcellville (Official Guide, May 1948, table dated March, 1948; Brendan's image, 27 Dec 2026). Eastern time. All daily except Sunday (dagger); Nos. 4, 5 and 8 mixed (the sign); 1, 2 and 3 motor trains (Brendan, 31 Dec 2026).
 # No electric trains since the early 1940s (Brendan). Alexandria - Potomac Yard - Bluemont Junction is freight service only.
 """)
-    for n, up, mx in C: f.write(f'#train col=No{n} num={n} dir={"up" if up else "down"} days="ex Sun" kind={"mixed" if mx else "passenger"} note="Washington & Old Dominion {"mixed train " if mx else ""}No. {n}, daily except Sunday (Official Guide, May 1948; Eastern time)."\n')
+    for n, up, mx in C: f.write(f'#train col=No{n} num={n} dir={"up" if up else "down"} days="ex Sun" kind={"mixed" if mx else "motor"} note="Washington & Old Dominion {"mixed train " if mx else "motor train "}No. {n}, daily except Sunday (Official Guide, May 1948; Eastern time)."\n')
     f.write('mile,station,principal,prov,tz,' + ','.join(f'No{c[0]}' for c in C) + '\n')
     for i, r in enumerate(R):
         mi, y = r[0].split(' ', 1); v = []
