@@ -5955,3 +5955,6 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - The trains over the Texas & Pacific (Texarkana - Longview, Alexandria - New Orleans) wait for its own pages.
 - Left out: Table 24 ("consult agent") and Table 32 (no times).
 - Holes of up to 450 m where one line leaves another's track are closed (160 before): track_tidy.join.
+
+## Version 583 (30 December 2026)
+- St. Louis: the Missouri Pacific's Texas trains turn south at Tower Grove, over the line from Iron Mountain Junction to Davis Junction (Brendan noticed them running back past Union Station to the river). 9.6 miles St. Louis - Broadway as printed, 14.5 before. The piece was on file (Missouri_Pacific.kmz, no. 765) and had been left out.

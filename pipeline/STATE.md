@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 30 December 2026 (Version 582). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 30 December 2026 (Version 583). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -512,6 +512,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 583: the Missouri Pacific's Texas trains by Tower Grove and Davis Junction, St. Louis.
 - 582: the Missouri Pacific, the Missouri-Illinois, the Doniphan, Kensett & Searcy and the Rio Grande Southern (mp_build); the Kansas City-Florida Special whole.
 - 581: the Katy, the Kansas City Southern with the Louisiana & Arkansas, and four small railways (mkt_build); the Texas Special whole.
 - 580: the Frisco and the Quanah, Acme & Pacific (slsf_build); the Southland whole between Chicago, Fort Wayne and Cincinnati.
