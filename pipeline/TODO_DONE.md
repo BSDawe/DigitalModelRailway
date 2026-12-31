@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V594, 31 Dec 2026
+- [x] The Santa Fe into Houston Union Station by the G.H.&H. connection at Grand Central (Brendan's file; the miles agree).
+
 ## V593, 31 Dec 2026
 - [x] Houston: the Houston Belt & Terminal, Belt Junction - Union Station, with both curves (Brendan's traces).
 - [x] The Santa Fe into Houston Union Station by the T. & N. O. and the Houston Belt & Terminal (Brendan).

@@ -6022,3 +6022,7 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
   Track: the old Galveston, Harrisburg & San Antonio, Stella - Harrisburg (Mississippi Rails). Richmond - Houston measures 33.2 miles against 36.4 printed; it was 35.3 by Grand Central. track_tidy.json: relay takes 'segs' too.
 - Houston: the Houston Belt & Terminal from Belt Junction to Union Station on Brendan's trace from old maps (31 Dec 2026; traces/hbt/belt_junction_brendan.geojson), with the curve from the east (the Missouri Pacific's Beaumont trains) and the connection from its Palestine line. It takes the place of
   V592's curve, of the dashed mile across Buffalo Bayou and of the Mississippi Rails piece 29.7715 - 29.8126 on -95.345 to -95.350, which is the Missouri Pacific's and mislabelled in that file (Brendan); no passenger train on the map uses that one.
+
+## Version 594 (31 December 2026)
+- The Santa Fe between Rosenberg and Houston again by Bellaire and past Grand Central Station, now on real track: the connection built by the Galveston, Houston & Henderson from the T. & N. O. (29.7652, -95.3581) to Union Station's north curve (sent by Brendan, 31 Dec 2026; traces/hbt/ghh_connection.geojson).
+  Rosenberg - Union Station measures 39.4 miles, 39.4 printed (Table 72; Richmond 36.2, 36.4 printed). V593's way by the Stella - Harrisburg line and 29.6948, -95.3277 was 33.1. No stop at Grand Central: the Guide prints none.
