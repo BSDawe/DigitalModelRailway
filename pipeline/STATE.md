@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 31 December 2026 (Version 592). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 31 December 2026 (Version 593). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -520,6 +520,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 593: the Santa Fe into Houston by the T. & N. O.'s Harrisburg line and the Houston Belt & Terminal; that railway from Belt Junction to Union Station on Brendan's trace.
 - 592: Houston, Belt Junction and Union Station (the Houston Belt & Terminal's), and the wye at Bellaire, on Brendan's traces.
 - 591: the Montana Western and the Great Northern north of Conrad on Brendan's traces; the Escanaba & Lake Superior in violet.
 - 590: the Northern Railway of Costa Rica; the Washington & Old Dominion's motor trains; St. Louis, no turn at Washington Avenue.

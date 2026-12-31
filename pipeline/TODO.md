@@ -18,7 +18,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Burlington (V550), to check: stations placed by Claude at Cheyenne (at the junction west of town), Lincoln, La Crosse and Quincy. (Omaha, the Burlington Station across the tracks from Union Station: probably fine, Brendan, 27 Dec 2026.) Did the Burlington have stations of its own at Centralia, Moline and Beardstown, as drawn, or share the others'?
   The Rock Island at Colorado Springs: the D.&R.G.W. station (Brendan, 27 Dec 2026) is about 2 miles beyond the printed mileage, which fits a stop at Roswell better: look at the source for the joint station again. Colour: steel grey, Claude's pick.
   Traces wanted (dashed): Rulo - Napier over the Missouri (9 miles), into Fort Worth (2.8), Quincy by the river (1.1), the Crescent Bridge at Rock Island (1.0), Sioux City, Keokuk, St. Joseph. The Chicago - Aurora suburban trains are from the folder of July 2, 1949 (V552): replace them if one of summer 1948 turns up.
-- [ ] Rock Island (V533), traces wanted: the Houston Belt & Terminal across Buffalo Bayou, from the north curve's end at Union Station to 29.7715, -95.3448 (1 mile, dashed) and the curve at Belt Junction from the east, for the Missouri Pacific's Beaumont trains (the one from the west is in, V592); the curve at Memphis to Central Station; the M. & St. L. Des Moines - Gowrie; South Omaha - Omaha Union Station.
+- [ ] Rock Island (V533), traces wanted: the curve at Memphis to Central Station; the M. & St. L. Des Moines - Gowrie; South Omaha - Omaha Union Station.
   Station points to confirm: Rock Island's own at Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 
 
@@ -105,7 +105,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   viz_data.json without them, add the numbers to tools/junctions_done.json, assemble, tools/track_review/raw.py and run.sh, then tools/junction_list.py for the next file. Doubtful long runs in and back kept for now: Kennewick 1.65 km, Prinham,
   St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
 - [ ] Norfolk & Western, Lynchburg: the Durham line's way from Union Station by 12th Street (dashed; 2.3 miles printed, 0.9 drawn), and how the Southern's trains got from Kemper Street to the N.&W. main line (dashed).
-- [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; the Rio Grande Division into Fort Worth Union Station; the T.&N.O. to Houston Union Station;
+- [ ] Santa Fe (dashed): Geuda Springs - Anthony, Kan. (Table 27); Enid - Blanton Junction, Okla.; the Rio Grande Division into Fort Worth Union Station;
   El Paso Union Depot (and the National Railways of Mexico over the river to it); St. Joseph Union Depot.
 - [ ] Erie: Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
 - [ ] B.&O.: Watson - New Albany, Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
