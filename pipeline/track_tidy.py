@@ -61,6 +61,7 @@ def ends(L, e):
         else: s['chain'] = round(f(s['chain']), 1)
     for s in L.get('segments', []): s['a'], s['b'] = round(f(s['a']), 1), round(f(s['b']), 1)
     if e.get('own') and ln > 1: L['segments'] = [dict(owner=e['own'], a=0.0, b=round(ln, 1))] + L.get('segments', [])
+    if e.get('segs'): L['segments'] = [dict(owner=o, a=round(ln - y, 1), b=round(ln - x, 1), **({'est': 1} if est else {})) for o, x, y, est in e['segs'] for y in [min(y, ln)]] + L.get('segments', [])      # by metres out from 'at': owner, from, to, dashed (Houston Union Station, 31 Dec 2026)
     return True
 
 def flip(L, z):
@@ -166,7 +167,7 @@ def apply(viz, gt=None):
     for e in J.get('split', []):
         if not split(viz, e): miss.append('split ' + e['key'])
         spots += [e['a'], e['b']]
-    for e in J.get('ends', []):
+    for e in J.get('ends', []) + T.get('ends', []):
         if e['key'] not in K or not ends(K[e['key']], e): miss.append('end ' + e['key'])
         spots += [e['at'], *e.get('was', []), *e['pts'][::4]]
     for e in J.get('restop', []): restop(viz, gt, e)
@@ -174,7 +175,7 @@ def apply(viz, gt=None):
         if not place(viz, g, p, tol): miss.append('station ' + g)
     if gt and J:
         import csv, io
-        s = list(csv.reader(io.StringIO(''.join(gt['stops.txt'])))); h = s[0]; P = {g: p for g, p, _ in J.get('place', [])} | {e['st'][0]: e['st'][1] for e in J.get('ends', [])}
+        s = list(csv.reader(io.StringIO(''.join(gt['stops.txt'])))); h = s[0]; P = {g: p for g, p, _ in J.get('place', [])} | {e['st'][0]: e['st'][1] for e in J.get('ends', []) + T.get('ends', [])}
         for x in s[1:]:
             if x[h.index('stop_id')] in P: x[h.index('stop_lon')], x[h.index('stop_lat')] = map(str, P[x[h.index('stop_id')]])
         o = io.StringIO(); csv.writer(o, lineterminator='\n').writerows(s); gt['stops.txt'] = o.getvalue().splitlines(keepends=True)

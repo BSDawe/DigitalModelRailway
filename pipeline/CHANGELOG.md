@@ -6009,3 +6009,10 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - The Montana Western, Valier - Conrad, on Brendan's trace (31 Dec 2026) in place of a dashed line; the last 130 m to the Great Northern's station are Claude's. traces/slr/montana_western_brendan.geojson.
 - The Great Northern north of Conrad on the line before the curve was eased (Brendan's trace, the same file; track_tidy.json, relay).
 - The Escanaba & Lake Superior in violet: its brown was nearly the Milwaukee Road's, and it was no subsidiary of that road in 1948 (Brendan).
+
+## Version 592 (31 December 2026)
+- Houston: the Houston Belt & Terminal's curve at Belt Junction, west to south, on Brendan's trace (31 Dec 2026; traces/hbt/belt_junction_brendan.geojson; track_tidy.json, relay): the Rock Island and the Burlington-Rock Island run round it, the Missouri Pacific's Palestine line joins it.
+  The Missouri Pacific's Beaumont trains come from the east and still turn on Claude's straight link.
+- Houston Union Station on Brendan's traces (31 Dec 2026; traces/hbt/union_station_brendan.geojson): one station track in place of the fork, a curve to the south (Santa Fe, Missouri Pacific to Galveston and Brownsville) and one to the north, by which the trains from the north now come in; they had run past
+  the station and in again from the south. Dashed: 1.5 km across Buffalo Bayou, from the north curve's end to the Houston Belt & Terminal's trace at 29.7715, -95.3448 (Claude). The station is the Houston Belt & Terminal's (Brendan). The Missouri Pacific's Galveston trains leave by his connector at 29.7465, -95.3450. track_tidy.json has its own 'ends' list, with 'segs' (owners by metres).
+- Bellaire, Texas: the Southern Pacific's trains Houston - Kenedy round the wye on Brendan's trace (31 Dec 2026; traces/sp/bellaire_wye_brendan.geojson).

@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V592, 31 Dec 2026
+- [x] Houston: the Houston Belt & Terminal at Belt Junction, west to south, and at Union Station; the Galveston connector; the Southern Pacific's wye at Bellaire (Brendan's traces).
+
 ## V591, 31 Dec 2026
 - [x] The Montana Western's track (Brendan's trace), and the Great Northern's old curve north of Conrad.
 - [x] The Escanaba & Lake Superior's colour, too near the Milwaukee Road's (Brendan).
