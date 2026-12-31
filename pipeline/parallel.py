@@ -3,7 +3,8 @@
 The line builders do not draw track twice: a stretch within 20 m of track already drawn is marked owner 'none'. That also hid a railway running beside
 another one. Here, at assembly, such a stretch is drawn again where its own railway's track is not drawn there and the other railway's lies clearly apart:
 at least RUN metres long, half of it APART m away or more and nine tenths of it NEAR m or more (track really shared comes from one trace and matches to a
-metre or two; the same track from two traces wanders across). Beside an interurban, which never shared, 2.5 m is enough. SKIP: paired track.
+metre or two; the same track from two traces wanders across). A shorter stretch counts too where the line's own track is drawn at both its ends (V588).
+Beside an interurban, which never shared, 2.5 m is enough. SKIP: paired track.
 Lines so close cover each other at most zooms, so each line of the restored railway gets 'par', [distance, metres right (+) or left (-) of the other
 track, taper 0 - 1] every STEP m along the pair; the page moves track and trains up to 3 px to that side when the real distance is less than that."""
 import math
@@ -90,13 +91,22 @@ def apply(viz):
         for pr in sorted({(f[0], f[1]) for f in found}):
             for r in _runs([f for f in found if (f[0], f[1]) == pr], 250):   # 250: another railway crossing the pair does not cut it in two
                 e = sorted(f[3] for f in r); a, b = r[0][2] - 60, r[-1][2] + 60; m = e[len(e) // 2]
-                if b - a < RUN or not (m >= 2.5 if set(pr) & INTER else m >= APART and e[len(e) // 10] >= NEAR): continue
+                side = lambda d: any(x['owner'] == pr[0] and x['a'] <= d <= x['b'] for x in L['segments']) and _owner(L, d) == pr[0]
+                if (b - a < RUN and not (b - a >= 200 and side(a - 150) and side(b + 150))) or not (m >= 2.5 if set(pr) & INTER else m >= APART and e[len(e) // 10] >= NEAR): continue
                 new = []
                 for s in L['segments']:
                     if s['owner'] != 'none' or s['b'] <= a or s['a'] >= b: new.append(s); continue
                     if s['a'] < a: new.append(dict(s, b=round(a, 1)))
                     if s['b'] > b: new.append(dict(s, a=round(b, 1)))
                 L['segments'] = new; D.add(L['route'], a, b, pr[0], L['key']); pairs.add(pr); rep[pr] = rep.get(pr, 0) + b - a
+    for L in LL:                                                      # slits left between a restored stretch and the next: up to 150 m hidden between two pieces of the line's own track
+        S = L.get('segments') or []; keep = []
+        for x in S:
+            if x['owner'] == 'none' and x['b'] - x['a'] <= 150:
+                u, v = _owner(L, x['a'] - 1), _owner(L, x['b'] + 1)
+                if u == v == _own(L, (x['a'] + x['b']) / 2) and u not in ('none', 'est', None) and any(p == u for p, _ in pairs): continue
+            keep.append(x)
+        if len(keep) < len(S): L['segments'] = keep
     n = 0
     for L in LL:                                                      # the sideways nudge
         L.pop('par', None); mine = {o for o in {s['owner'] for s in L.get('segments', [])} | {L.get('owner')} if any(o == a for a, _ in pairs)}

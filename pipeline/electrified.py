@@ -27,7 +27,6 @@ COLLINWOOD = (-81.5695, 41.5585)       # N.Y.C. Collinwood engine terminal, the 
 STRETCHES = [
     ('ndm_*', 'NDM_ESPERANZA_PUE', 'NDM_PASO_DEL_MACHO_VER'),       # the Mexican Railway's wires, 103 km (Brendan, 28 Dec 2026)
       # (line key, from, to): a station gid or a (lon, lat) point; None = the line's end
-    ('slr_*', 'SLR_MONMOUTH_IL', 'SLR_GALESBURG_IL'),       # the Rock Island Southern, electric on its eastern division only (Brendan, 30 Dec 2026)
     ('mp_*', 'MP_MCCARTY_AVENUE_TX', 'MP_BAYTOWN_TX'),       # the Houston North Shore, the Missouri Pacific's electric division (Table 69, V582)
     ('vgn_w', 'VGN_ROANOKE_VA', 'VGN_MULLENS_VA'),       # the Virginian, Roanoke - Mullens (Elmore Yard) (Brendan, 26 Dec 2026)
     ('oncn070', 'CN_MONTREAL_CENTRAL', 'CN_ST_EUSTACHE_SUR_LE_LAC'),
@@ -73,7 +72,7 @@ STRETCHES = [
     *(('nw_*', a, b) for a, b in (('NW_BLUEFIELD_WV', 'NW_IAEGER_WV'), ('NW_BLUESTONE_WV', 'NW_POCAHONTAS_VA'), ('NW_BLUESTONE_WV', 'NW_MONTCALM_WV'), ('NW_MONTCALM_WV', 'NW_CRYSTAL_WV'), ('NW_WELCH_WV', 'NW_WILCOE_WV'))),
 ]
 OWNERS = {'bap'}
-LINES = {'icsub01main', 'icsub02sc', 'icsub03bi'}   # lines electric throughout, without marking other railways' track near them: the IC electric suburban service (Brendan, 18 Dec 2026)
+LINES = {'icsub01main', 'icsub02sc', 'icsub03bi', 'slr_019'}   # lines electric throughout, without marking other railways' track near them: the IC electric suburban service (Brendan, 18 Dec 2026); slr_019: the Rock Island Southern, Monmouth - Galesburg only (Brendan, 30 Dec 2026), 15 m from the Burlington
 NEVER = {'np', 'cp', 'nkp'}       # railways with no electrification of their own in 1948 whose track runs beside a stretch (NP Black River - Seattle, CP at New Westminster, the Nickel Plate beside the Cleveland Union Terminal: electric only on the terminal's track; Brendan, 24 Dec 2026)
 MIN_RUN = 300.0            # metres: shorter electric runs (crossings, a touch at a junction) are dropped
 BCER_BOX = (-122.92, -122.87, 49.19, 49.23)   # the New Westminster bridge: main-line track within TOL of the BCER Chilliwack route here

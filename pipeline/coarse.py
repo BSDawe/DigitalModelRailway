@@ -57,9 +57,9 @@ def mixed_runs(lines, XY):
     out = {}
     for L in thin:
         X, R, r = XY[L['key']], L['route'], []
-        N = [near(x, y) for x, y in X]
+        N = [near(x, y) for x, y in X]; own = [(q[0][0] - 1, q[-1][0] + 260) for q in L.get('par') or []]      # beside another railway on track of its own (parallel.py): thin all the same (V588)
         for i in range(1, len(X)):
-            if N[i - 1] and N[i] and near((X[i - 1][0] + X[i][0]) / 2, (X[i - 1][1] + X[i][1]) / 2): continue
+            if not any(a <= (R[i - 1][2] + R[i][2]) / 2 <= b for a, b in own) and N[i - 1] and N[i] and near((X[i - 1][0] + X[i][0]) / 2, (X[i - 1][1] + X[i][1]) / 2): continue
             a, b = R[i - 1][2], R[i][2]
             if r and r[-1][1] == a: r[-1][1] = b
             else: r.append([a, b])

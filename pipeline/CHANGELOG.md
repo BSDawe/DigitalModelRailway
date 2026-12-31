@@ -5984,3 +5984,7 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 ## Version 587 (31 December 2026)
 - The Rock Island Southern on its own track (Brendan's KMZ, Mississippi Rails, the streetcars and interurbans table): Southern Junction - Matherville - Gilchrist - Aledo and Monmouth - Cameron - Galesburg, with its own stations at Aledo, Monmouth, Cameron and Galesburg. Electric only on the eastern division, Monmouth - Galesburg (Brendan).
 - Rock Island - Milan is on the Rock Island's track, from its station. Milan - Reynolds - Southern Junction, taken as the Rock Island's branch (Claude), is on no file and stays dashed.
+
+## Version 588 (31 December 2026)
+- The Rock Island Southern beside the Burlington, Monmouth - Galesburg (Brendan: "rendered kind of funny"): one unbroken line, and only it electric; the Burlington next to it had been marked electric too, and 800 m near Galesburg was missing.
+- The same slits (40 m gaps where a line hidden beside another was drawn again) are closed everywhere: parallel.py. A hidden stretch shorter than 800 m is drawn too where the line's own track is drawn at both its ends.

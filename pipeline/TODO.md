@@ -58,6 +58,11 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Not in: Ferrocarriles Unidos de Yucatan, the Sureste, Tables 32, 44, 48 (traffic suspended).
 - [ ] Sonora - Baja California: the track is on file (MexList), no table on the Guide's Mexican pages (1181 - 1186). Look in the May 1948 Guide's index, or use a later timetable. Did it carry passengers in July 1948?
 
+## Tonight, Thursday 31 Dec 2026, after 9 p.m. (Brendan)
+- [ ] The dashed links and the junction list against the state maps (as set on 29 Dec; the scheduled message comes at 9.05 p.m.).
+- [ ] Then a check of the whole map for thoroughness and consistency (Brendan, 31 Dec 2026). Claude's list: every railway's Guide pages against what is drawn (tables left out, and why; freight-only and irregular ones named); trains with a number missing its partner; stations two railways shared drawn apart, and the reverse; one town spelt two ways;
+  station levels; names, colours and labels of subsidiaries; mixed, motor and electric signs treated alike; joins (the scheme below); neighbours wrongly marked electric; slits and doubled track (tools/track_scan.py, audit.py, find_doubles.py, find_shadows.py, find_backtracks.py, town_moves.py); credits for every railway in sources.html; docs in step with the map.
+
 ## To decide: one scheme for through trains (Brendan, 30 Dec 2026: "it should be consistent")
 Claude's proposal, not built:
 - **Through train** (the train itself goes on): one train on the map, one name, the whole run's ends. Evidence wanted: one printed column through, or the same name on both railways' pages, or the page says so.

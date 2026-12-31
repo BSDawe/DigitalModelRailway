@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V588, 31 Dec 2026
+- [x] The Rock Island Southern's eastern division drawn whole (Brendan).
+
 ## V587, 31 Dec 2026
 - [x] Track of the Rock Island Southern (Brendan); electric Monmouth - Galesburg only.
 
