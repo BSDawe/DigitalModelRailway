@@ -1,0 +1,186 @@
+# The Missouri Pacific Lines, Official Guide, May 1948, pages 748 - 750 (tables of September 1947 to April 1948), then the Missouri-Illinois (June 1946), the Rio Grande Southern (July 1945) and the Doniphan, Kensett & Searcy, as printed in the same Guide.
+= T71 San Antonio - Odem - Corpus Christi (San Antonio, Uvalde & Gulf)
+!C
+0 San Antonio;6.7 San Jose;12.6 Cassin;27.0 Leming;33.7 North Pleasanton;34.3 Pleasanton (Texas);38.8 Coughran;46.3 McCoy;55.2 Campbellton;63.3 Whitsett;68.0 Suniland;77.4 Three Rivers;88.1 George West;93.5 Mikeska;100.6 Dinero;103.8 Mount Lucas;107.3 Cornelia;113.0 Mathis;126.1 Edroy;131.4 Odem;141.2 Viola;149.5 Corpus Christi
+> t71s
+215 D p: San Antonio 10.40;Leming 11.37;North Pleasanton 11.52;Pleasanton (Texas) 12.02;Three Rivers 1.15;George West 1.31;Mathis 2.15;Odem 2.55/4.10;Corpus Christi 5.00
+205 D a: San Antonio 8.35;North Pleasanton 9.39;Pleasanton (Texas) 9.45;Campbellton 10.21;Three Rivers 10.56;George West 11.15;Mathis 11.56;Odem 12.25;Corpus Christi 1.10
+211-o D p: Odem 5.05;Corpus Christi 5.50
+212-p D a: Odem 11.55;Corpus Christi 12.40
+> t71n up
+216 D p: San Antonio 6.45;North Pleasanton 5.07;Pleasanton (Texas) 4.57;Three Rivers 3.21;Mathis 1.50;Odem 12.15/1.15;Corpus Christi 11.45
+206-c D p: San Antonio 6.20;North Pleasanton 5.10;Pleasanton (Texas) 5.06;Campbellton 4.32;Three Rivers 4.02;George West 3.46;Mathis 3.01;Odem 2.35;Corpus Christi 2.00
+212-o D p: Odem 1.25;Corpus Christi 12.55
+211-p D p: Odem 6.35;Corpus Christi 6.05
+= T71b Harlingen - Mission
+!C
+0 Harlingen;4.3 Stuart Place;6.2 Adams Gardens;8.4 La Feria;14.0 Mercedes;18.7 Weslaco;23.1 Donna;27.0 Alamo;29.4 San Juan;31.1 Pharr;34.2 McAllen;39.9 Mission
+> t71bw
+115 D a: @Harlingen 7.50 - - 8.08 8.20 8.32 8.42 8.50 8.56 9.03 9.15 9.25
+> t71be up
+116-h D p: @Harlingen 8.50 - - 8.15 8.05 7.40 7.25 7.12 7.02 6.55 6.45 6.30
+= T72 Bismarck - Charleston
+!C
+0 Bismarck;11.5 De Lassus;19.5 Knob Lick;26.2 Mine La Motte;29.1 Fredericktown;36.3 Cornwall;42.7 Marquand;48.9 Bessville;55.9 Glen Allen;58.0 Lutesville;63.3 Laflin;69.2 White Water;71.7 Allenville;74.1 Delta;79.3 Caney Creek;82.8 Oran;86.6 Morley;92.1 Blodgett;98.2 Diehlstadt;102.9 Charleston (Mo.)
+> t72s
+M893 S a: @Bismarck 5.30 6.05 6.25 6.40 7.20 7.35 7.50 8.10 8.35 9.00 9.15 9.30 9.45 10.10 10.25 10.55 11.10 11.25 11.45 12.05
+> t72n up
+M892 S a: @Bismarck 7.00 5.35 4.55 4.30 4.10 3.35 3.15 2.55 2.40 2.30 2.10 1.55 1.45 1.30 12.40 12.30 12.20 12.05 11.45 11.30
+= T73 McGehee - Dermott - Warren
+!C
+0 McGehee;7.5 Dermott;11.3 Baxter;15.3 Collins (Ark.);18.9 Cominto;23.2 Deane;30.2 Monticello;38.8 Wilmar;46.3 Warren
+> t73w
+M891-w S a: @McGehee 7.15 7.30/7.35 7.50 - - 8.25 9.15 10.00 10.45
+> t73e up
+M890-w S p: @McGehee 2.30 2.05/2.10 1.55 - - 1.15 12.50 12.20 12.01
+= T75 Charleston - Dexter - Poplar Bluff
+!C
+0 Charleston (Mo.);5.2 Bertrand;15.3 Sikeston;19.4 Morehouse;24.6 Gray Ridge;29.1 Essex;34.7 Dexter (Mo.);48.7 Fisk;52.3 Junland;59.2 Poplar Bluff
+> t75w
+M891-p S p: @Charleston (Mo.) 12.45 12.59 1.30 1.45 1.56 2.10 3.05 3.35 - 4.10
+> t75e up
+M890-p S a: @Charleston (Mo.) 10.45 10.30 10.15 9.45 9.30 9.20 8.00 7.30 - 7.00
+= T76 Benton - Sheridan - Pine Bluff
+!C
+0 Benton;7.0 Detonti;13.5 Belfast;22.3 Sheridan;29.2 Prague (Ark.);33.5 Doylestown;36.6 Hardin (Ark.);46.1 Pine Bluff
+> t76s
+M885 S a: @Benton 9.30 - 10.12 10.35 11.00 11.15 11.25 11.59
+> t76n up
+M884 S p: @Benton 5.10 - 4.05 3.35 2.57 2.42 2.32 2.00
+= T77 Delta - Allenville - Jackson
+!C
+0 Delta;2.4 Allenville;13.0 Gordonville;18.4 Jackson
+> t77n
+M895-j S a: @Delta 10.10 10.30 10.55 11.10
+M897-j S p: @Allenville 2.45 3.10 3.25
+> t77s up
+M894-j S a: @Delta 9.45 9.35 9.12 9.00
+M896 S p: @Allenville 2.35 2.10 1.55
+= T79 Van Buren - Fort Smith - Paris
+!C
+0 Van Buren;5.6 Fort Smith;10.6 South Fort Smith;15.6 Barling;18.6 Central City (Ark.);23.5 Lavaca;28.6 Ursula;33.6 Charleston (Ark.);34.4 Thessing;38.6 Branch;42.6 Ratcliff;51.6 Paris
+> t79s
+M790 S a: Van Buren 7.40;Fort Smith 8.15
+M795 S a: @Fort Smith 8.15 8.40 8.55 9.05 9.20 9.35 9.50 9.55 10.05 10.15 10.40
+> t79n up
+M797 S p: Van Buren 1.35;Fort Smith 1.00
+M796-f S a: @Fort Smith 1.00 12.45 12.30 12.20 12.10 11.55 11.45 11.42 11.32 11.22 11.00
+# Table 80: Nos. 905 and 906 are the Cotton Belt's, on the map already
+= T80 St. Louis - Gorham - Bush - Marion
+!C
+0 St. Louis;13.6 Dupo;15.6 Bixby;22.6 Warnock;25.0 Fountain;30.1 Valmeyer;35.5 Maeystown;41.1 Fults;44.7 Renault;49.2 Prairie du Rocher;53.2 Modoc (Ill.);56.7 Flinton;61.6 Reily Lake;63.4 Fort Gage;68.1 Menard;69.1 Chester;78.0 Rockwood;79.2 Cora;84.7 Raddle;88.4 Jacob;91.7 Gorham;94.0 Grimsby;101.7 Murphysboro;104.0 Harrison;110.1 De Soto (Ill.);115.7 Bush;119.5 Clifford;122.5 Herrin;129.8 Johnston City;135.0 Marion (Ill.)
+> t80s
+335-e D p motor: @St. Louis 6.15 6.38 - 6.51 6.55 7.05 7.15 7.25 7.31 7.40 7.47 7.53 8.01 - 8.11 8.18 8.30 8.33 8.43 8.49 8.55/9.00 9.06 9.20 9.24 9.34 9.44 9.51 9.58 10.16 10.45
+> t80n up
+336 D a motor: @St. Louis 11.25 10.59 - 10.40 10.35 10.26 10.15 10.06 9.59 9.51 9.43 9.37 9.29 - 9.17 9.14 8.59 8.57 8.46 8.40 8.33 8.25 8.16 8.06 7.57 7.49 7.41 7.35 7.17 7.00
+= T81 Menard - Mt. Vernon
+!C
+0 Menard;1.3 Chester;11.3 Welge;16.7 Steeleville;18.9 Percy;22.1 Cutler;23.2 Jamestown (Ill.);26.9 Conants;32.0 Pinckneyville;42.3 Tamaroa;50.6 Scheller;54.0 Waltonville;59.7 Marcoe;64.4 Mt. Vernon
+> t81e
+831 S p motor: @Menard 1.05 1.15 1.40 1.55 2.02 2.07 2.11 2.16 2.26 2.49 3.06 3.16 3.26 3.50
+> t81w up
+832 S a motor: @Menard 11.25 11.18 10.44 10.33 10.27 10.21 10.13 10.09 9.59 9.37 9.18 9.10 9.00 8.45
+# Table 82: the miles start at Barton Junction; Helena put 11.9 before it
+= T82 Helena - Clarendon
+!C
+0 Helena;11.9 Barton Junction;12.4 Barton (Ark.);17.1 Poplar Grove;20.7 Marvell;31.6 Brinkley Branch Junction;37.2 Holly Grove;47.4 Clarendon
+> t82w
+841-h D p motor: @Helena 6.50 7.24 7.26 7.35 7.42 8.03 8.15 8.45
+M891-h S a: @Barton Junction 7.15 7.25 8.04 8.25 9.50/12.50 1.18 1.50
+> t82e up
+840 D a motor: @Helena 8.50 8.20 8.15 8.04 7.55 7.31 7.19 7.00
+M890-h S p: @Barton Junction 4.45 4.35 4.15 4.00 3.18 3.00 2.30
+= T82b Brinkley Branch Junction - Brinkley
+!C
+0 Brinkley Branch Junction;6.0 Blackton;10.6 Monroe (Ark.);23.0 Brinkley
+> t82bn
+M895-h S a: @Brinkley Branch Junction 9.50 10.10 10.30 11.10
+> t82bs up
+M894-h S a: @Brinkley Branch Junction 12.50 12.25 12.05 11.25
+= T87 San Benito - Mission - Monte Christo (San Benito & Rio Grande Valley)
+!C
+0 San Benito;4.4 La Paloma Junction;9.4 Los Indios;10.4 Rangerville;16.5 Santa Maria;23.5 Progreso;43.6 Hidalgo;51.5 Madero;55.5 Mission;59.7 Alton (Texas);62.7 Cantu;68.5 Monte Christo
+> t87w
+M751 S a: @San Benito 9.45 10.20 10.37 10.53 11.17 11.39 12.40 1.01 1.20
+M763 K p: @Mission 1.30 1.45 2.00 2.25
+> t87e up
+M750 S p: @San Benito 7.10 6.40 6.20 6.00 5.37 5.15 4.20 3.50 3.30
+M762 K p: @Mission 3.20 2.58 2.50 2.25
+= T87a La Paloma Junction - La Paloma
+!C
+0 La Paloma Junction;0.2 La Paloma
+> t87as
+M753 S a: @La Paloma Junction 10.10 10.15
+> t87an up
+M752 S a: @La Paloma Junction 10.20 10.15
+= T88 San Benito - Rio Hondo
+!C
+0 San Benito;2.0 Place Junction;9.0 Rio Hondo
+> t88n
+M757 S a: San Benito 10.00;Rio Hondo 10.40
+> t88s up
+M756 S a: San Benito 11.59;Place Junction 11.37;Rio Hondo 11.10
+= T95 Hargill - Edcouch - Weslaco
+!C
+0 Hargill;5.8 Monte Alto;11.0 Edcouch;21.0 Weslaco
+> t95s
+M655 K p: @Hargill 1.15 1.30 1.45 2.20
+M653 U p: @Hargill 12.15 12.30 12.55
+> t95n up
+M652 U p: @Hargill 1.40 1.25 1.00
+M656 K p: @Hargill 3.40 3.25 3.05 2.20
+= T96 Victoria - Bloomington
+!C
+0 Victoria;4.5 Hughes (Texas);8.4 Dernal;13.6 Bloomington
+> t96s
+M549 S a: Victoria 9.00;Hughes (Texas) 9.30;Bloomington 10.00
+> t96n up
+M548 S a: Victoria 7.30;Hughes (Texas) 7.00;Bloomington 6.30
+# Table 96: printed two numbers over a column (553-555, 552-554): out to Austwell and back to Heyser, out to Seadrift and back to Bloomington. Which number is whose is Claude's reading
+= T96a Bloomington - Heyser - Austwell
+!C
+13.6 Bloomington;18.6 Heyser;29.1 Tivoli;31.3 Maudlow;35.0 Austwell
+> t96as
+M553 S a: @Bloomington 8.00 8.20 9.05 9.15 9.35
+> t96an up
+M554 S a: @Heyser 11.00 10.15 10.05 9.45
+= T96b Bloomington - Heyser - Seadrift
+!C
+13.6 Bloomington;18.6 Heyser;23.9 Green Lake;27.6 Long Mott;33.3 Seadrift
+> t96bs
+M555 S a: @Heyser 11.00 11.21 11.35 11.59
+> t96bn up
+M552 S p: @Bloomington 1.50 1.26 1.05 12.50 12.25
+# The Missouri-Illinois, a Missouri Pacific subsidiary (June 9, 1946). Nashville is on the L. & N., half a mile off: the trains go in and back out. Its other local freights and the fast freights have no sign of carrying passengers; Nos. 92 and 93 stop "on signal for passengers"
+= T201 Salem - Kellogg (Missouri-Illinois)
+!C
+0 Salem;3.09 Selmaville;6.57 Robinett;11.12 Branch Junction;12.0 Central City;13.56 Centralia;18.21 Noltings;20.76 Alda;23.2 Hoyleton;26.81 Huegely;32.64 L. & N. Junction;33.21 Nashville;35.56 Kempside;37.62 Cordes;40.9 Oakdale (Ill.);44.35 McKinley;48.7 Coulterville;55.99 Sparta;57.45 Mo.-Ill. Shops;60.88 Schulines;64.79 Walsh;68.51 Pautler;69.67 Evansville (Ill.);71.1 Clark;75.8 Collins (Ill.);76.9 Roots;78.45 Flinton;81.84 Kellogg
+> t201s
+1-m S a: @Salem 8.50 8.58 9.07 - 9.24 9.28 9.40 9.45 9.50 9.58 10.10 10.15 10.22 10.26 10.32 10.39 10.47 11.00 11.10 11.16 11.23 11.30 11.35 11.39 11.48 11.53 11.57 12.05
+> t201n up
+2-m S p: @Salem 4.45 4.36 4.26 - 4.10 4.07 3.50 3.44 3.38 3.31 3.21 3.17 3.08 3.03 2.56 2.49 2.12/2.40 1.58 1.52 1.45 1.39 1.32 1.27 1.20 1.10 1.06 1.02 12.50
+= T202 Thomure - Bismarck (Missouri-Illinois)
+!C
+83.0 Thomure;85.0 Ste. Genevieve;87.07 Mosher;89.75 Marlo;91.69 Zell;95.7 New Offenburg;97.46 Weingarten;101.6 Millers;105.13 Sprott;110.77 Ogborn;112.88 Hurryville;115.26 Esther;116.53 Flat River;117.09 Central;117.7 Elvins;118.2 Derby (Mo.);126.14 Bismarck
+> t202w
+M93 D a: @Thomure 12.35 1.20 1.30 1.40 1.50 2.10 2.20 2.40 3.00 3.15 3.20 3.25 3.30 3.35 3.37 3.40 4.06
+> t202e up
+M92-m D a: @Thomure 8.10 8.00 7.50 7.40 7.35 7.25 7.20 7.08 7.00 6.40 6.30 6.15 6.10 6.05 5.38 5.35 5.00
+# The Rio Grande Southern (July 1945, the Guide's table in May 1948), Mountain time; Vance Junction - Telluride is a bus, Dolores - Durango freight only
+= T203 Ridgway - Rico - Dolores (Rio Grande Southern)
+!M
+0 Ridgway;5.2 Hagen;9.6 Valley View;13.3 Peak;22.2 Brown;26.6 Placerville;29.1 Fall Creek;32.6 Wilson;37.8 Vance Junction;41.3 Ames;45.0 Ophir;46.7 Matterhorn;49.1 Trout Lake;52.6 Lizard Head;55.7 Gallagher;66.2 Rico;74.5 King;80.2 Bear Creek;85.9 Muldoon;96.3 Stapleton;102.3 Dolores
+> t203s
+371 D p motor: @Ridgway 12.50 1.04 1.31 1.53 2.20 2.40 2.46 2.56 3.18 3.29 3.47 3.52 4.03 4.15 4.23 4.56 5.16 5.30 5.43 6.07 6.21
+> t203n up
+372 D a motor: @Ridgway 1.05 12.52 12.39 12.30 11.54 11.40 11.17 11.07 10.52 10.41 10.30 10.24 10.16 10.05 9.54 9.20 8.49 8.34 8.18 7.47 7.30
+# The Doniphan, Kensett & Searcy: only the leaving times are printed; fifteen minutes allowed for the four miles
+= T204 Searcy - Kensett (Doniphan, Kensett & Searcy)
+!C
+0 Searcy;4.0 Kensett
+> t204e
+X1 S a: Searcy 6.00;Kensett ~6.15
+X2 S a: Searcy 8.30;Kensett ~8.45
+> t204w up
+X3 S a: Searcy ~7.00;Kensett 6.45
+X4 S a: Searcy ~11.00;Kensett 10.45

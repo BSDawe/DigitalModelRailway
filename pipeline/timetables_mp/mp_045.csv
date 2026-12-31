@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 45 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=605 dir=down days="daily" kind=passenger
+#train col=c1 num=609 dir=down days="daily" kind=passenger
+#train col=c2 num=606 dir=up days="daily" kind=passenger
+#train col=c3 num=610 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Union, Nebr.|MP_UNION_NE",1,E,6.50p,9.55a,9.40a,5.50p
+4.2,"Nehawka, Nebr.|MP_NEHAWKA_NE",0,E,6.58p,10.05a,9.28a,5.39p
+13.1,"Weeping Water, Nebr.|MP_WEEPING_WATER_NE",0,E,7.11p,10.20a,9.16a,5.26p
+20.1,"Wabash, Nebr.|MP_WABASH_NE",0,E,7.21p,10.33a,9.05a,5.15p
+24.0,"Elmwood, Nebr.|MP_ELMWOOD_NE",0,E,7.28p,10.40a,8.58a,5.08p
+31.5,"Eagle, Nebr.|MP_EAGLE_NE",0,E,7.38p,10.53a,8.46a,4.56p
+38.8,"Walton, Nebr.|MP_WALTON_NE",0,E,,11.05a,8.36a,4.47p
+47.6,"Lincoln, Nebr.|MP_LINCOLN_NE",1,E,8.20p,11.30a,8.20a,4.30p

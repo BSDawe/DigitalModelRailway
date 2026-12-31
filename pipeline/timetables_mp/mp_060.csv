@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 60 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=895 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=894 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Brinkley Branch Junction, Ark.|MP_BRINKLEY_BRANCH_JUNCTION_AR",1,E,10.50a,1.50p
+6.0,"Blackton, Ark.|MP_BLACKTON_AR",0,E,11.10a,1.25p
+10.6,"Monroe, Ark.|MP_MONROE_AR",0,E,11.30a,1.05p
+23.0,"Brinkley, Ark.|MP_BRINKLEY_AR",1,E,12.10p,12.25p

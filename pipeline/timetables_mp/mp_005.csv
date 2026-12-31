@@ -1,0 +1,39 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 5 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=101 dir=down days="daily" kind=passenger
+#train col=c1 num=102 dir=up days="daily" kind=passenger
+#train col=c2 num=103 dir=down days="daily" kind=passenger
+#train col=c3 num=116 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Little Rock, Ark.|MP_LITTLE_ROCK_AR",1,E,3.15a,12.15a,7.15p,10.40a
+33.9,"Dexter, Ark.|MP_DEXTER_AR",0,E,,,,9.48a
+43.3,"Pine Bluff, Ark.|MP_PINE_BLUFF_AR",1,E,4.25a,11.05p,8.25p,9.30a
+64.5,"Grady, Ark.|MP_GRADY_AR",0,E,,,8.51p,8.59a
+74.8,"Gould, Ark.|MP_GOULD_AR",0,E,,,9.05p,8.45a
+82.7,"Dumas, Ark.|MP_DUMAS_AR",1,E,5.11a,10.14p,9.18p,8.34a
+102.0,"McGehee, Ark.|MP_MCGEHEE_AR",1,E,ar 5.40a / lv 5.55a,ar 9.40p / lv 9.50p,ar 9.55p / lv 10.10p,ar 8.00a / lv 8.10a
+109.5,"Dermott, Ark.|MP_DERMOTT_AR",1,E,6.10a,9.25p,10.25p,7.40a
+125.7,"Montrose, Ark.|MP_MONTROSE_AR",1,E,6.35a,9.01p,10.50p,7.10a
+130.2,"Portland, Ark.|MP_PORTLAND_AR",0,E,6.42a,8.55p,10.57p,7.03a
+138.8,"Parkdale, Ark.|MP_PARKDALE_AR",0,E,,,11.10p,6.54a
+143.3,"Wilmot, Ark.|MP_WILMOT_AR",0,E,,,11.19p,6.45a
+154.6,"Bonita, La.|MP_BONITA_LA",0,E,,,11.35p,
+167.3,"Mer Rouge, La.|MP_MER_ROUGE_LA",0,E,7.28a,8.10p,11.50p,
+174.9,"Collinston, La.|MP_COLLINSTON_LA",0,E,7.50a,8.00p,12.10a,6.00a
+195.2,"Monroe, La.|MP_MONROE_LA",1,E,8.35a,7.25p,12.50a,5.25a
+224.3,"Columbia, La.|MP_COLUMBIA_LA",0,E,9.11a,6.35p,1.27a,4.35a
+228.9,"Grayson, La.|MP_GRAYSON_LA",0,E,9.17a,,,
+231.2,"Clarks, La.|MP_CLARKS_LA",0,E,9.24a,6.24p,1.41a,4.25a
+246.9,"Urania, La.|MP_URANIA_LA",0,E,9.46a,6.00p,,
+255.3,"Georgetown, La.|MP_GEORGETOWN_LA",0,E,10.02a,5.48p,2.21a,3.49a
+275.2,"Pollock, La.|MP_POLLOCK_LA",0,E,10.27a,,,
+292.7,"Alexandria, La.|RI_ALEXANDRIA_LA",1,E,ar 11.00a / lv 11.15a,ar 4.40p / lv 4.55p,3.35a,2.55a
+304.4,"Woodworth, La.|MP_WOODWORTH_LA",0,E,11.38a,4.09p,,
+309.5,"Bringhurst, La.|MP_BRINGHURST_LA",0,E,11.48a,4.01p,,
+312.0,"Forest Hill, La.|MP_FOREST_HILL_LA",0,E,11.52a,3.56p,,
+315.0,"Long Leaf, La.|MP_LONG_LEAF_LA",0,E,11.57a,3.51p,,
+317.5,"Glenmora, La.|MP_GLENMORA_LA",0,E,12.05p,3.47p,,
+329.5,"Oakdale, La.|MP_OAKDALE_LA",1,E,12.22p,3.30p,,
+344.2,"Oberlin, La.|MP_OBERLIN_LA",0,E,12.44p,3.05p,,
+354.8,"Kinder, La.|MP_KINDER_LA",0,E,1.05p,ar 2.35p / lv 2.50p,,
+364.5,"Fenton, La.|MP_FENTON_LA",0,E,1.18p,2.14p,,
+390.6,"Lake Charles, La.|MP_LAKE_CHARLES_LA",1,E,2.15p,1.35p,,

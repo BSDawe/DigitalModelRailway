@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 17 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=117 dir=down days="daily" kind=passenger name="Rainbow Special"
+#train col=c1 num=116 dir=up days="daily" kind=passenger
+#train col=c2 num=797 dir=down days="ex Sun" kind=mixed
+#train col=c3 num=790 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Fort Smith, Ark.|MP_FORT_SMITH_AR",1,E,7.45a,4.17p,2.00p,9.15a
+6.2,"Van Buren, Ark.|MP_VAN_BUREN_AR",1,E,8.05a,3.56p,2.35p,8.40a
+39.4,"Ozark, Ark.|MP_OZARK_AR",1,E,9.04a,3.08p,,
+47.7,"Alix, Ark.|MP_ALIX_AR",0,E,9.15a,,,
+52.6,"Hartman, Ark.|MP_HARTMAN_AR",0,E,9.24a,,,
+63.3,"Clarksville, Ark.|MP_CLARKSVILLE_AR",1,E,9.40a,2.37p,,
+89.3,"Russellville, Ark.|MP_RUSSELLVILLE_AR",1,E,10.23a,2.02p,,
+101.3,"Atkins, Ark.|MP_ATKINS_AR",1,E,10.39a,,,
+114.6,"Morrilton, Ark.|MP_MORRILTON_AR",1,E,10.57a,1.24p,,
+134.0,"Conway, Ark.|MP_CONWAY_AR",1,E,11.25a,1.01p,,
+164.4,"Little Rock, Ark.|MP_LITTLE_ROCK_AR",1,E,12.15p,12.20p,,

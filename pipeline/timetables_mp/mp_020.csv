@@ -1,0 +1,25 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 20 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=219 dir=down days="daily" kind=passenger
+#train col=c1 num=220 dir=up days="daily" kind=passenger
+#train col=c2 num=201 dir=down days="daily" kind=passenger name="Sunshine Special"
+#train col=c3 num=225 dir=down days="daily" kind=passenger
+#train col=c4 num=226 dir=up days="daily" kind=passenger name="Sunshine Special"
+#train col=c5 num=224 dir=up days="daily" kind=passenger
+#train col=c6 num=817 dir=down days="daily" kind=passenger
+#train col=c7 num=818 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"Memphis, Tenn.|SSW_MEMPHIS_UNION_STATION_TN",1,E,9.10a,8.10p,10.15p,7.35p,7.50a,12.59p,,
+17.3,"Crawfordsville, Ark.|MP_CRAWFORDSVILLE_AR",0,E,,,,8.01p,7.04a,,,
+26.6,"Earle, Ark.|MP_EARLE_AR",0,E,,7.19p,,8.12p,6.51a,12.11p,,
+32.0,"Parkin, Ark.|MP_PARKIN_AR",0,E,,,,8.20p,6.43a,12.02p,,
+46.1,"Wynne, Ark.|MP_WYNNE_AR",1,E,10.08a,6.53p,11.30p,8.42p,6.18a,11.42a,,
+59.0,"Fair Oaks, Ark.|MP_FAIR_OAKS_AR",0,E,,,,,5.48a,,,
+69.5,"McCrory, Ark.|MP_MCCRORY_AR",0,E,,6.25p,,9.08p,5.35a,11.17a,,
+78.7,"New Augusta, Ark.|MP_NEW_AUGUSTA_AR",0,E,10.44a,6.13p,,9.19p,5.25a,11.05a,,
+91.5,"Bald Knob, Ark.|MP_BALD_KNOB_AR",1,E,11.02a,ar 5.53p / lv 5.55p,12.20a,9.35p,ar 5.00a / lv 5.05a,10.40a,,
+99.7,"Kensett, Ark.|MP_KENSETT_AR",1,E,11.12a,5.39p,,9.45p,4.45a,10.23a,,
+116.0,"Beebe, Ark.|MP_BEEBE_AR",1,E,,,,10.03p,,10.05a,,
+149.0,"Little Rock, Ark.|MP_LITTLE_ROCK_AR",1,E,ar 12.05p / lv 12.20p,ar 4.20p / lv 4.50p,1.30a,10.45p,3.45a,9.25a,9.15a,9.30p
+172.0,"Benton, Ark.|MP_BENTON_AR",1,E,12.46p,3.48p,,,,,9.55a,8.55p
+185.9,"Lonsdale, Ark.|MP_LONSDALE_AR",0,E,,,,,,,10.17a,8.26p
+202.6,"Hot Springs, Ark.|MP_HOT_SPRINGS_AR",1,E,1.45p,3.00p,,,,,10.55a,8.00p

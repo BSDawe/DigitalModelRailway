@@ -1,0 +1,24 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 23 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=893 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=892 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Bismarck, Mo.|MP_BISMARCK_MO",1,E,6.30a,8.00p
+11.5,"De Lassus, Mo.|MP_DE_LASSUS_MO",0,E,7.05a,6.35p
+19.5,"Knob Lick, Mo.|MP_KNOB_LICK_MO",0,E,7.25a,5.55p
+26.2,"Mine La Motte, Mo.|MP_MINE_LA_MOTTE_MO",0,E,7.40a,5.30p
+29.1,"Fredericktown, Mo.|MP_FREDERICKTOWN_MO",1,E,8.20a,5.10p
+36.3,"Cornwall, Mo.|MP_CORNWALL_MO",0,E,8.35a,4.35p
+42.7,"Marquand, Mo.|MP_MARQUAND_MO",0,E,8.50a,4.15p
+48.9,"Bessville, Mo.|MP_BESSVILLE_MO",0,E,9.10a,3.55p
+55.9,"Glen Allen, Mo.|MP_GLEN_ALLEN_MO",0,E,9.35a,3.40p
+58.0,"Lutesville, Mo.|MP_LUTESVILLE_MO",0,E,10.00a,3.30p
+63.3,"Laflin, Mo.|MP_LAFLIN_MO",0,E,10.15a,3.10p
+69.2,"White Water, Mo.|MP_WHITE_WATER_MO",0,E,10.30a,2.55p
+71.7,"Allenville, Mo.|MP_ALLENVILLE_MO",0,E,10.45a,2.45p
+74.1,"Delta, Mo.|MP_DELTA_MO",1,E,11.10a,2.30p
+79.3,"Caney Creek, Mo.|MP_CANEY_CREEK_MO",0,E,11.25a,1.40p
+82.8,"Oran, Mo.|MP_ORAN_MO",0,E,11.55a,1.30p
+86.6,"Morley, Mo.|MP_MORLEY_MO",0,E,12.10p,1.20p
+92.1,"Blodgett, Mo.|MP_BLODGETT_MO",0,E,12.25p,1.05p
+98.2,"Diehlstadt, Mo.|MP_DIEHLSTADT_MO",0,E,12.45p,12.45p
+102.9,"Charleston, Mo.|MP_CHARLESTON_MO",1,E,1.05p,12.30p

@@ -1,0 +1,6 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 67 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=886 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=887 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Delight, Ark.|MP_DELIGHT_AR",1,E,10.00a,9.40a
+5.5,"Pike Junction, Ark.|MP_PIKE_JUNCTION_AR",1,E,10.25a,9.15a

@@ -1,0 +1,48 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 8 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=125 dir=down days="daily" kind=passenger
+#train col=c1 num=117 dir=down days="daily" kind=passenger name="Rainbow Special"
+#train col=c2 num=116 dir=up days="daily" kind=passenger
+#train col=c3 num=124 dir=up days="daily" kind=passenger name="Rainbow Special"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,9.00a,10.30p,12.50a,8.30a
+6.0,"Centropolis, Mo.|MP_CENTROPOLIS_MO",0,E,9.14a,,,8.13a
+9.0,"Leeds, Mo.|MP_LEEDS_MO",0,E,9.19a,,,8.08a
+15.8,"Dodson, Mo.|MP_DODSON_MO",0,E,9.29a,,,7.56a
+23.3,"Martin City, Mo.|MP_MARTIN_CITY_MO",0,E,9.40a,,,7.42a
+32.4,"Stilwell, Kan.|MP_STILWELL_KS",1,E,9.54a,,,7.27a
+37.4,"Bucyrus, Kan.|MP_BUCYRUS_KS",0,E,10.05a,,,7.18a
+41.5,"Chiles, Kan.|MP_CHILES_KS",0,E,10.10a,,,7.12a
+43.8,"Wagstaff, Kan.|MP_WAGSTAFF_KS",0,E,10.13a,,,7.07a
+52.0,"Paola, Kan.|MP_PAOLA_KS",1,E,10.27a,11.52p,11.20p,6.55a
+58.9,"Osawatomie, Kan.|MP_OSAWATOMIE_KS",1,E,ar 10.40a / lv 10.50a,ar 12.05a / lv 12.15a,ar 10.55p / lv 11.05p,ar 6.30a / lv 6.40a
+67.8,"Lane, Kan.|MP_LANE_KS",0,E,,12.28a,,6.11a
+73.9,"Greeley, Kan.|MP_GREELEY_KS",0,E,,12.34a,,6.03a
+83.4,"Garnett, Kan.|MP_GARNETT_KS",1,E,11.22a,12.48a,10.19p,5.50a
+99.5,"Westphalia, Kan.|MP_WESTPHALIA_KS",0,E,,1.06a,,5.27a
+109.7,"Le Roy, Kan.|MP_LE_ROY_KS",0,E,11.52a,1.20a,,5.11a
+124.4,"Durand, Kan.|MP_DURAND_KS",0,E,12.14p,1.53a,9.27p,4.53a
+140.3,"Buffalo, Kan.|MP_BUFFALO_KS",1,E,,2.11a,,4.27a
+156.3,"Altoona, Kan.|MP_ALTOONA_KS",0,E,12.48p,2.32a,8.49p,4.09a
+163.8,"Neodesha, Kan.|MP_NEODESHA_KS",0,E,12.56p,2.41a,8.40p,4.00a
+178.1,"Independence, Kan.|MP_INDEPENDENCE_KS",1,E,1.18p,3.05a,8.21p,3.35a
+196.9,"Coffeyville, Kan.|MP_COFFEYVILLE_KS",1,E,ar 1.40p / lv 1.50p,ar 3.40a / lv 3.55a,ar 7.50p / lv 8.00p,ar 2.50a / lv 3.00a
+209.5,"Lenapah, Okla.|MP_LENAPAH_OK",0,E,2.10p,,,2.25a
+214.8,"Delaware, Okla.|MP_DELAWARE_OK",0,E,2.19p,,,2.17a
+219.9,"Nowata, Okla.|MP_NOWATA_OK",1,E,2.30p,4.30a,7.12p,2.11a
+232.2,"Talala, Okla.|MP_TALALA_OK",0,E,2.46p,,,1.50a
+238.0,"Oologah, Okla.|MP_OOLOGAH_OK",0,E,2.53p,,,1.42a
+250.3,"Claremore, Okla.|MP_CLAREMORE_OK",1,E,3.15p,5.05a,6.40p,1.25a
+263.1,"Inola, Okla.|MP_INOLA_OK",0,E,3.30p,,,1.04a
+271.3,"Neodesha, Okla.|MP_NEODESHA_OK",0,E,,,,12.54a
+278.2,"Wagoner, Okla.|MP_WAGONER_OK",1,E,3.52p,5.45a,6.05p,12.45a
+286.7,"Okay, Okla.|MP_OKAY_OK",0,E,4.01p,,,12.26a
+292.2,"Fort Gibson, Okla.|MP_FORT_GIBSON_OK",1,E,4.08p,6.02a,5.45p,12.14a
+302.5,"Braggs, Okla.|MP_BRAGGS_OK",0,E,4.22p,6.14a,,12.00a
+313.6,"Gore, Okla.|MP_GORE_OK",0,E,4.34p,,,11.43p
+322.6,"Vian, Okla.|MP_VIAN_OK",0,E,4.45p,,,11.30p
+334.2,"Sallisaw, Okla.|MP_SALLISAW_OK",1,E,5.00p,6.51a,5.00p,11.12p
+340.3,"Hanson, Okla.|MP_HANSON_OK",0,E,,,,11.00p
+346.9,"Muldrow, Okla.|MP_MULDROW_OK",1,E,5.24p,,,10.52p
+351.7,"Roland, Okla.|MP_ROLAND_OK",1,E,,,,10.45p
+356.3,"Greenwood Junction, Ark.|MP_GREENWOOD_JUNCTION_AR",0,E,,,,10.40p
+360.7,"Fort Smith, Ark.|MP_FORT_SMITH_AR",1,E,5.53p,7.35a,4.26p,10.30p

@@ -1,0 +1,195 @@
+# The Missouri Pacific Lines, Official Guide, May 1948, pages 736 - 741 (tables of September 1947 to May 1948). Central time but where marked. Buses and lines marked "Freight service only" left out; stops by sign without a time are not shown.
+# "Local freight" trains (Loc. Fht.) are entered as mixed trains: page 745 has separate signs for "Local freight" and "Freight service only", page 749 calls the same trains (890, 891) "Mixed train", and their stops are "on signal". A suffix (-a) keeps pieces or trains of one number apart; tools/mp_lines.py takes it off.
+= T1 St. Louis - Jefferson City - Kansas City
+!C
+0 St. Louis;2.9 Tower Grove;6.6 Maplewood;9.5 Webster Groves;12.9 Kirkwood;15.9 Barrett;18.3 Valley Park;23.3 Jedburg;25.5 Glencoe;27.3 Eureka (Mo.);29.5 Allenton;34.2 Pacific;39.3 Gray Summit;41.2 Labadie;51.1 Washington;63.5 New Haven;67.2 Etlah;71.4 Berger;77.3 Hermann;84.8 Gasconade;89.1 Morrison;96.5 Chamois;101.5 St. Aubert;109.3 Bonnot's Mill;113.5 Osage;121.5 Jefferson City;146.6 California;159.1 Tipton;185.1 Sedalia;204.3 Knobnoster;214.6 Warrensburg;220.7 Centerview;229.0 Holden;245.5 Pleasant Hill;251.3 Greenwood;256.1 Lee's Summit;262.0 Little Blue;269.5 Independence;279.2 Kansas City
+> t01w
+35 S p: @St. Louis 4.25 4.33 4.41 4.52 5.05 5.12 5.17 5.32 5.37 5.43 - 5.55
+9 D p Missourian: St. Louis 11.50;Tower Grove 11.58;Kirkwood 12.19;Washington 1.07;Hermann 1.38;Jefferson City 2.28/2.40;California 3.20;Tipton 3.35;Sedalia 4.30;Warrensburg 5.07;Pleasant Hill 6.01;Lee's Summit 6.17;Independence 6.45;Kansas City 7.30
+19 D p The Sunflower: St. Louis 5.40;Tower Grove 5.49;Webster Groves 6.01;Kirkwood 6.10;Washington 6.50;New Haven 7.03;Hermann 7.20;Chamois 7.43;Jefferson City 8.15/8.20;California 8.52;Tipton 9.07;Sedalia 9.40;Knobnoster 10.00;Warrensburg 10.15;Pleasant Hill 10.59;Independence 11.35;Kansas City 11.55
+11 D p Colorado Eagle: St. Louis 4.00;Tower Grove 4.07;Webster Groves 4.15;Kirkwood 4.20;Washington 4.55;Jefferson City 6.02/6.05;California 6.31;Sedalia 7.15;Warrensburg 7.44;Pleasant Hill 8.13;Independence 8.38;Kansas City 9.00
+15 D p The Royal Gorge: St. Louis 1.50;Tower Grove 2.00;Kirkwood 2.12;Washington 2.50;New Haven 3.05;Jefferson City 4.05/4.10;Sedalia 5.25;Warrensburg 6.00;Pleasant Hill 6.35;Independence 7.03;Kansas City 7.30
+23 D a: St. Louis 8.57;Tower Grove 9.05;Maplewood 9.10;Webster Groves 9.19;Kirkwood 9.25;Pacific 9.45;Gray Summit 9.50;Washington 10.07;New Haven 10.25;Berger 10.36;Hermann 10.48;Gasconade 10.59;Morrison 11.05;Chamois 11.13;Bonnot's Mill 11.30;Osage 11.36;Jefferson City 11.45/12.01;California 12.40;Tipton 12.56;Sedalia 1.34;Knobnoster 2.05;Warrensburg 2.22;Centerview 2.30;Holden 2.40;Pleasant Hill 3.00;Lee's Summit 3.13;Independence 3.32;Kansas City 4.00
+5 D a Missouri River Eagle: St. Louis 8.50;Tower Grove 8.58;Kirkwood 9.10;Washington 9.45;Jefferson City 10.50/10.52;California 11.18;Sedalia 12.01;Warrensburg 12.28;Pleasant Hill 1.05;Lee's Summit 1.20;Independence 1.45;Kansas City 2.10
+211 D p: Pleasant Hill 8.18;Lee's Summit 8.31;Independence 8.48;Kansas City 9.20
+205-k D p: Pleasant Hill 1.10;Greenwood 1.19;Lee's Summit 1.26;Independence 1.53;Kansas City 2.20
+> t01e up
+12 D a Colorado Eagle: St. Louis 12.01;Tower Grove 11.44;Kirkwood 11.31;New Haven 10.40;Jefferson City 9.41/9.45;California 9.16;Sedalia 8.38;Warrensburg 8.08;Independence 7.16;Kansas City 7.01
+16 D a The Royal Gorge: St. Louis 4.00;Tower Grove 3.44;Maplewood 3.37;Webster Groves 3.31;Kirkwood 3.25;Pacific 2.45;Gray Summit 2.37;Washington 2.25;New Haven 2.05;Berger 1.48;Hermann 1.37;Gasconade 1.25;Morrison 1.18;Chamois 1.10;St. Aubert 1.00;Bonnot's Mill 12.52;Osage 12.43;Jefferson City 12.30/12.35;California 11.58;Tipton 11.44;Sedalia 11.05;Knobnoster 10.41;Warrensburg 10.26;Centerview 10.18;Holden 10.10;Pleasant Hill 9.51;Lee's Summit 9.38;Independence 9.20;Kansas City 9.00
+6 D p Missouri River Eagle: St. Louis 5.40;Tower Grove 5.27;Kirkwood 5.15;Washington 4.28;Jefferson City 3.15/3.20;California 2.49;Sedalia 2.10;Warrensburg 1.37;Pleasant Hill 1.05;Lee's Summit 12.51;Independence 12.36;Kansas City 12.20
+14 D p: St. Louis 9.48;Tower Grove 9.33;Kirkwood 9.21;Washington 8.31;Jefferson City 7.13/7.20;Sedalia 6.00;Warrensburg 5.18;Pleasant Hill 4.45;Independence 4.18;Kansas City 4.00
+10 D p Missourian: St. Louis 7.28;Tower Grove 7.11;Maplewood 7.00;Webster Groves 6.50;Kirkwood 6.45;Washington 5.50;New Haven 5.25;Berger 5.06;Hermann 4.55;Morrison 4.40;Bonnot's Mill 4.17;Jefferson City 3.50/4.00;California 3.10;Tipton 2.50;Sedalia 2.15;Warrensburg 1.23;Holden 12.59;Lee's Summit 12.24;Independence 12.05;Kansas City 11.45
+20 D a The Sunflower: St. Louis 8.05;Tower Grove 7.45;Maplewood 7.39;Kirkwood 7.30;Washington 6.35;New Haven 6.15;Hermann 5.56;Gasconade 5.45;Chamois 5.30;Jefferson City 4.50/5.00;California 4.17;Sedalia 3.35;Warrensburg 2.59;Pleasant Hill 2.20;Independence 1.40;Kansas City 1.20
+36 S a: @St. Louis 6.57 6.39 6.33 6.24 6.15 5.55 5.51 5.39 5.31 5.25 - 5.15
+212 D a: Pleasant Hill 9.00;Greenwood 8.47;Lee's Summit 8.40;Independence 8.20;Kansas City 8.00
+210 D p: Pleasant Hill 12.20;Lee's Summit 12.10;Independence 11.45;Kansas City 11.20
+= T2 Jefferson City - Boonville - Marshall (River Line)
+!C
+121.5 Jefferson City;125.6 Cole;130.3 McKinney;135.3 Marion (Mo.);140.0 Sandy Hook;147.3 Lupus;152.9 Woolridge;157.2 Overton (Mo.);160.8 Merna;167.0 Boonville;183.1 Blackwater;185.8 Nelson;191.2 Napton;200.2 Marshall (Mo.)
+> t02w
+33 D p: @Jefferson City 12.15 - - 12.36 12.42 12.53 1.02 1.09 1.15 1.25 2.05 2.10 2.20 2.55
+> t02e up
+34 D p: @Jefferson City 6.40 - - 6.15 6.05 5.50 5.40 5.30 5.25 5.15 4.40 4.32 4.22 4.00
+= T3 Lake Junction - Chapman (St. Louis suburbs)
+!C
+7.8 Lake Junction;8.6 Brentwood;9.1 Rock Hill (Mo.);10.3 Litzinger Road;11.8 Dwyer;12.6 Chaminade;14.2 Malcolm;15.3 Ballas Road;16.8 Chapman
+> t03w
+M193 S a: @Lake Junction 8.46 8.49 8.52 8.58 9.02 9.05 9.08 9.11 9.20
+> t03e up
+M194 S a: @Lake Junction 10.16 10.13 10.08 10.03 9.57 9.53 9.47 9.41 9.35
+# Table 5: by Salina (Nos. 15 and 16), 15.0 miles added west of Marquette (the table goes back to the miles of the direct line there); by Lindsborg (Nos. 11 and 12) below
+= T5 Kansas City - Salina - Hoisington - Pueblo
+!C
+0 Kansas City;52.0 Paola;58.9 Osawatomie;69.1 Rantoul;79.9 Ottawa;90.2 Pomona;94.0 Lomax;104.3 Lyndon;112.2 Osage City;127.6 Admire;131.6 Allen;136.6 Bushong;150.1 Council Grove;162.0 Wilsey;169.4 Delavan;176.7 Herington;184.8 Hope (Kan.);189.1 Dillon;193.4 Elmo;197.1 Carlton;204.2 Gypsum;210.1 Kipp;220.8 Salina;230.0 Smolan;236.8 Falun;246.1 Marquette;253.7 Langley;258.4 Crawford;265.0 Geneseo;270.9 Frederick;278.0 Bushton;285.7 Claflin;293.2 Red Wing;299.0 Hoisington!M;303.0 Boyd;309.3 Olmitz;316.1 Otis;324.7 Bison;330.9 La Crosse;338.4 Hargrave;345.7 McCracken;356.6 Brownell;367.8 Ransom;374.3 Arnold;380.8 Utica;389.9 Pendennis;396.1 Shields;403.5 Healy;423.0 Scott City;432.6 Modoc;439.6 Marienthal;444.6 Coronado;447.6 Leoti;457.6 Selkirk;469.5 Tribune;471.3 Horace;487.1 Towner;498.6 Sheridan Lake;506.6 Brandon;512.3 Chivington;526.3 Eads;539.6 Galatea;546.8 Haswell;561.9 Arlington;581.9 Sugar City;587.0 Ordway;592.6 Crowley;597.8 Olney Springs;610.8 Nepesta;616.6 Boone;621.7 Avondale;630.4 Baxter (Colo.);637.5 Pueblo
+> t05w
+15 D p The Royal Gorge: Kansas City 8.00;Osawatomie 9.05/9.10;Ottawa 9.34;Osage City 10.23;Allen 10.47;Council Grove 11.15;Wilsey 11.31;Herington 11.49;Hope (Kan.) 12.04;Carlton 12.20;Gypsum 12.30;Salina 1.20;Smolan 1.35;Falun 1.48;Marquette 2.11;Geneseo 2.58;Bushton 3.28;Claflin 3.41;Hoisington 4.00/3.22;La Crosse 4.12;McCracken 4.35;Brownell 4.51;Ransom 5.14;Utica 5.36;Shields 5.58;Healy 6.10;Scott City 6.28;Leoti 7.11;Tribune 7.43;Horace 7.50/8.00;Eads 9.07;Sugar City 10.11;Ordway 10.22;Pueblo 11.35
+> t05e up
+16 D p The Royal Gorge: Kansas City 8.10;Paola 6.40;Osawatomie 6.27/6.32;Ottawa 5.59;Osage City 5.14;Council Grove 4.17;Wilsey 3.55;Herington 3.34;Hope (Kan.) 3.20;Carlton 2.59;Gypsum 2.45;Salina 2.18;Smolan 1.42;Falun 1.30;Marquette 1.17;Geneseo 12.50;Bushton 12.27;Claflin 12.18;Hoisington 10.46/12.01;La Crosse 10.01;McCracken 9.42;Brownell 9.32;Ransom 9.18;Utica 9.01;Shields 8.43;Healy 8.31;Scott City 8.13;Leoti 7.40;Tribune 7.05;Horace 6.55/7.00;Eads 6.00;Ordway 4.45;Pueblo 3.50
+= T5a Kansas City - Lindsborg - Hoisington - Pueblo
+!C
+0 Kansas City;52.0 Paola;58.9 Osawatomie;79.9 Ottawa;112.2 Osage City;150.1 Council Grove;176.7 Herington;204.2 Gypsum;221.8 Lindsborg;231.1 Marquette;250.0 Geneseo;284.0 Hoisington!M;315.9 La Crosse;408.0 Scott City;432.6 Leoti;456.3 Horace;511.3 Eads;566.9 Sugar City;572.0 Ordway;622.5 Pueblo
+> t05aw
+11 D p Colorado Eagle: Kansas City 9.10;Osawatomie 10.13;Ottawa 10.38;Council Grove 11.48;Herington 12.14;Lindsborg 12.57;Geneseo 1.32;Hoisington 2.07/1.15;Scott City 3.07;Horace 3.52/3.57;Eads 4.46;Sugar City 5.35;Ordway 5.43;Pueblo 6.45
+> t05ae up
+12 D p Colorado Eagle: Kansas City 6.40;Osawatomie 5.22;Ottawa 4.53;Osage City 4.15;Council Grove 3.38;Herington 3.07;Lindsborg 2.21;Geneseo 1.51;Hoisington 12.02/1.12;La Crosse 11.30;Scott City 10.11;Leoti 9.46;Horace 9.20/9.25;Eads 8.31;Sugar City 7.41;Ordway 7.35;Pueblo 6.50
+= T6 Springfield - Crane
+!C
+0 Springfield (Mo.);9.4 Battlefield;11.8 Terrell;18.3 Clever;27.2 Hurley;34.1 Crane
+> t06s
+M780 S p: Springfield (Mo.) 2.40;Battlefield 3.02;Clever 3.23;Hurley 3.41;Crane 3.55
+M760 D a: Springfield (Mo.) 10.00;Battlefield 10.22;Terrell 10.34;Clever 10.47;Hurley 11.07;Crane 11.30
+> t06n up
+M781 S p: Springfield (Mo.) 2.30;Battlefield 2.08;Clever 1.45;Hurley 1.25;Crane 1.10
+= T8 Sedalia - Lexington - Myrick
+!C
+0 Sedalia;4.0 Georgetown;10.6 Hughesville;16.2 Houstonia;22.7 Sweet Springs;27.0 Emma;31.0 Concordia (Mo.);38.2 Aullville;43.0 Higginsville;51.7 Argonne;55.5 Lexington;57.7 Myrick
+> t08w
+M695 S a: @Sedalia 6.00 6.10 6.30 6.55 7.20 7.40 8.05 8.30 8.50 9.15 9.30 9.45
+> t08e up
+M696 S a: @Sedalia 10.45 10.10 9.55 9.40 9.20 9.05 8.50 8.30 8.00 7.10 6.50 6.30
+# Table 11 with Table 47's times east of Newport: No. 231 to Newport is No. 232 from there to Memphis, and No. 231 from Memphis is No. 232 from Newport to Pleasant Hill
+= T11 Carthage - Cotter - Newport - Memphis (White River Line)
+!C
+0 Carthage;14.7 La Russell;21.0 Stotts City;28.8 Hoberg;38.8 Aurora;50.0 Crane;53.9 Elsey;59.8 Galena;67.1 Reeds Springs;70.9 Roark;80.5 Branson;82.2 Hollister;95.2 Cricket;104.7 Myrtle;112.3 Bergman;119.3 Zinc;124.9 Pyatt;135.5 Yellville;141.4 Flippin;146.3 Cotter;157.8 Buffalo;161.9 Cartney;170.4 Norfork;179.4 Berry;186.3 Calico Rock;198.1 Mount Olive;202.8 Sylamore;215.3 Guion;228.8 O'Neal;239.6 Cushman Junction;241.9 Batesville;247.0 Moorefield;251.3 Sulphur Rock;257.3 Newark;262.3 Paroquet;268.7 Diaz;271.2 Newport;297.7 Bald Knob;304.1 Rio Vista;310.5 New Augusta;317.8 Patterson;319.7 McCrory;330.2 Fair Oaks;343.1 Wynne;347.9 Levesque;357.2 Parkin;362.6 Earle;371.9 Crawfordsville;386.4 Bridge Junction;389.2 Memphis
+> t11s
+231 D a Southern Scenic: Carthage 11.45;La Russell 12.05;Stotts City 12.13;Hoberg 12.23;Aurora 12.41;Crane 1.07;Elsey 1.13;Galena 1.21;Reeds Springs 1.33;Branson 1.56;Hollister 2.01;Cricket 2.23;Myrtle 2.42;Bergman 2.55;Zinc 3.05;Pyatt 3.14;Yellville 3.32;Flippin 3.43;Cotter 3.59/4.10;Buffalo 4.28;Cartney 4.35;Norfork 4.45;Calico Rock 5.05;Mount Olive 5.26;Sylamore 5.34;Guion 5.54;O'Neal 6.12;Batesville 6.40;Newark 7.10;Newport 7.30
+232 D p Southern Scenic: Newport 7.30;Bald Knob 8.08/8.13;New Augusta 8.40;McCrory 8.55;Wynne 9.50;Parkin 10.17;Earle 10.26;Crawfordsville 10.39;Memphis 11.15
+243 D p: @Batesville 2.20 2.34 2.44 2.58 3.07 3.20 3.25
+> t11n up
+231-n D a Southern Scenic: Newport 10.02;New Augusta 9.14;McCrory 9.01;Wynne 8.33;Parkin 8.13;Earle 8.06;Crawfordsville 7.55;Memphis 7.30
+232-n D a Southern Scenic: Carthage 5.14;La Russell 4.55;Hoberg 4.36;Aurora 4.18;Crane 3.58;Galena 3.41;Reeds Springs 3.30;Branson 3.10;Hollister 3.01;Cricket 2.40;Myrtle 2.24;Bergman 2.13;Zinc 2.03;Pyatt 1.55;Yellville 1.39;Flippin 1.28;Cotter 1.08/1.18;Buffalo 12.52;Cartney 12.47;Norfork 12.36;Calico Rock 12.16;Mount Olive 11.58;Sylamore 11.52;Guion 11.36;Batesville 10.57;Newport 10.10
+244 D a: @Batesville 7.45 7.21 7.12 6.56 6.48 6.35 6.30
+= T12 Geneseo - Hutchinson - Wichita
+!C
+372.5 Geneseo;385.2 Lyons;394.5 Sterling;402.4 Nickerson;413.0 Hutchinson;418.5 Elmer;423.4 Yoder;428.6 Haven;435.6 Mt. Hope;441.3 Andale;446.4 Colwich;450.5 Maize;460.6 Wichita
+> t12s
+412 D a: @Geneseo 3.15 3.42 3.57 4.10 4.40 - 4.55 5.07 5.19 5.30 5.40 5.50 6.15
+> t12n up
+411 D p: @Geneseo 12.15 11.46 11.32 11.21 11.05 - 10.30 10.21 10.11 10.01 9.53 9.48 9.30
+= T15 Butler - Mound City
+!C
+0 Butler;7.4 Nyhart;12.8 Foster;24.6 Pleasanton (Kan.);31.1 Mound City (Kan.)
+> t15w
+M797 R a: @Butler 4.00 4.25 4.45 5.40 6.00
+> t15e up
+M796 R a: @Butler 2.25 1.46 1.26 12.26 12.01
+= T17 Pleasant Hill - Rich Hill - Fort Scott - Wichita (with Tables 14, 19)
+!C
+245.5 Pleasant Hill;250.6 Ore;255.7 Harrisonville;262.4 Lone Tree;268.6 Archie;274.5 Adrian;279.7 Passaic;284.0 Butler;290.4 Athol;295.9 Rich Hill;304.8 Metz;313.5 Richards;323.1 Fort Scott;330.9 Marmaton;333.0 Redfield;338.3 Uniontown;345.6 Bronson;351.0 Moran;358.2 La Harpe;363.9 Iola;371.2 Piqua;375.2 Athens;380.2 Durand;382.6 Yates Center;390.7 Batesville (Kan.);396.2 Toronto;404.0 Neal;416.9 Eureka;426.8 Reece;431.3 Sallyards;437.6 Rosalia;442.9 Pontiac;450.0 Eldorado;455.8 Midian;459.0 Towanda;464.9 Benton (Kan.);470.1 Greenwich;481.0 Wichita
+> t17w
+419 D p The Sunflower: Pleasant Hill 11.10;Harrisonville 11.32;Adrian 12.01;Butler 12.15;Rich Hill 12.34;Metz 12.55;Richards 1.12;Fort Scott 1.35/1.45;Redfield 2.01;Uniontown 2.10;Bronson 2.22;Moran 2.32;La Harpe 2.45;Iola 3.05;Piqua 3.17;Durand 3.30/4.01;Yates Center 4.10;Batesville (Kan.) 4.20;Toronto 4.29;Neal 4.40;Eureka 5.03;Reece 5.16;Sallyards 5.26;Rosalia 5.38;Pontiac 5.45;Eldorado 6.08;Midian 6.19;Towanda 6.26;Benton (Kan.) 6.36;Greenwich 6.46;Wichita 7.15
+> t17e up
+420 D p The Sunflower: Pleasant Hill 2.10;Harrisonville 1.42;Archie 1.33;Adrian 1.17;Butler 1.05;Rich Hill 12.49;Metz 12.33;Richards 12.22;Fort Scott 11.58/12.08;Redfield 11.32;Uniontown 11.24;Bronson 11.14;Moran 11.06;La Harpe 10.57;Iola 10.50;Piqua 10.35;Durand 10.25;Yates Center 10.02;Toronto 9.45;Neal 9.34;Eureka 9.17;Reece 9.02;Sallyards 8.54;Rosalia 8.45;Eldorado 8.31;Midian 8.21;Towanda 8.17;Benton (Kan.) 8.10;Greenwich 8.04;Wichita 7.45
+# Nos. 221 and 321, 306 and 206: the place of the change is not printed; Carthage taken, where the Joplin line leaves the White River Line
+= T19 Pleasant Hill - Nevada - Carthage - Joplin
+!C
+33.8 Pleasant Hill;38.9 Ore;44.0 Harrisonville;50.7 Lone Tree;56.9 Archie;62.8 Adrian;68.0 Passaic;72.3 Butler;78.7 Athol;84.2 Rich Hill;87.6 Panama (Mo.);90.2 Arthur;92.6 Horton;102.6 Nevada;109.3 Milo;116.1 Sheldon;120.9 Irwin;127.4 Lamar (Mo.);132.9 Boston;138.7 Jasper;149.3 Carthage;160.1 Webb City;166.9 Joplin
+> t19s
+221 D a: Pleasant Hill 12.40;Harrisonville 1.05;Archie 1.28;Adrian 1.37;Passaic 1.44;Butler 1.50;Rich Hill 2.18;Horton 2.32;Nevada 3.10;Milo 3.21;Sheldon 3.31;Irwin 3.40;Lamar (Mo.) 3.53;Boston 4.01;Jasper 4.12;Carthage 4.40
+321 D a: Carthage 4.40;Webb City 5.00;Joplin 5.15
+231 D a Southern Scenic: Pleasant Hill 9.05;Harrisonville 9.20;Archie 9.34;Adrian 9.40;Butler 9.51;Rich Hill 10.06;Nevada 10.33;Milo 10.42;Sheldon 10.50;Irwin 10.56;Lamar (Mo.) 11.06;Jasper 11.20;Carthage 11.34
+> t19n up
+306 D a: Carthage 9.34;Webb City 9.15;Joplin 9.05
+206 D a: Pleasant Hill 12.50;Harrisonville 12.24;Archie 11.59;Adrian 11.50;Passaic 11.42;Butler 11.34;Rich Hill 11.10;Horton 11.00;Nevada 10.50;Milo 10.30;Sheldon 10.22;Irwin 10.16;Lamar (Mo.) 10.07;Boston 10.01;Jasper 9.55;Carthage 9.34
+232-n D p Southern Scenic: Pleasant Hill 8.05;Harrisonville 7.47;Adrian 7.23;Butler 7.13;Rich Hill 6.54;Nevada 6.30;Lamar (Mo.) 5.49;Carthage 5.14
+= T20 Coffeyville - Dexter - Arkansas City
+!C
+0 Coffeyville;5.3 Dearing;11.8 Tyro;18.8 Caney (Kan.);24.4 Niotaze;29.9 Peru;35.5 Sedan;44.4 Lowe;49.0 Wauneta;57.6 Cedar Vale;61.5 Taussig;67.4 Hooser;74.3 Dexter (Kan.);90.1 Silverdale;99.5 Arkansas City
+> t20w
+719 D a: @Coffeyville 7.30 7.40 7.53 8.05 8.15 8.25 8.37 8.54 9.04 9.23 9.30 9.45 10.00 10.30 10.50
+> t20e up
+720 D p: @Coffeyville 4.50 4.40 4.28 4.15 4.02 3.52 3.42 3.21 3.11 2.55 2.45 2.35 2.20 1.49 1.30
+= T23 Kansas City - Atchison - Union - Omaha
+!C
+0 Kansas City;2.9 Kansas City, Kansas (Central Avenue);16.9 Wolcott;27.5 Leavenworth;30.1 Fort Leavenworth;38.4 Oak Mills;48.5 Atchison;56.0 Shannon;59.2 Lancaster (Kan.);64.6 Huron;69.6 Everest;76.1 Willis;80.1 Baker;88.1 Hiawatha;93.2 Padonia;97.0 Reserve;102.7 Falls City;112.7 Verdon;119.1 Stella;126.3 Howe;131.9 Auburn;141.3 Julian;146.6 Paul;153.8 Nebraska City;159.5 Wyoming;165.2 Union;172.5 Murray;176.5 Mynard;180.1 Plattsmouth;184.8 La Platte;189.0 Fort Crook;199.0 Omaha
+> t23n
+109 D a: Kansas City 8.45;Kansas City, Kansas (Central Avenue) 8.50;Wolcott 9.08;Leavenworth 9.30;Fort Leavenworth 9.40;Oak Mills 9.50;Atchison 10.15
+119 D a The Sunflower: Kansas City 12.25;Wolcott 12.50;Leavenworth 1.20;Fort Leavenworth 1.27;Atchison 2.05;Shannon 2.20;Lancaster (Kan.) 2.27;Huron 2.36;Everest 2.46;Willis 2.57;Baker 3.02;Hiawatha 3.30;Padonia 3.40;Reserve 3.47;Falls City 4.03;Verdon 4.20;Stella 4.30;Howe 4.40;Auburn 5.00;Julian 5.15;Paul 5.25;Nebraska City 5.45;Union 6.15;Murray 6.30;Plattsmouth 6.42;Fort Crook 7.00;Omaha 7.30
+105 D p Missouri River Eagle: Kansas City 2.25;Kansas City, Kansas (Central Avenue) 2.30;Leavenworth 3.00;Fort Leavenworth 3.05;Atchison 3.30;Hiawatha 4.14;Falls City 4.32;Auburn 5.00;Nebraska City 5.25;Union 5.45;Plattsmouth 6.05;Fort Crook 6.16;Omaha 6.40
+> t23s up
+106 D a Missouri River Eagle: Kansas City 12.05;Kansas City, Kansas (Central Avenue) 11.59;Leavenworth 11.23;Fort Leavenworth 11.16;Atchison 10.55;Hiawatha 10.12;Falls City 9.57;Auburn 9.29;Nebraska City 9.04;Union 8.48;Plattsmouth 8.31;Fort Crook 8.19;Omaha 8.00
+110 D p The Missourian: Kansas City 9.20;Kansas City, Kansas (Central Avenue) 9.10;Leavenworth 8.35;Fort Leavenworth 8.25;Atchison 8.00;Hiawatha 7.10;Falls City 6.45;Auburn 6.05;Nebraska City 5.35;Union 5.10;Plattsmouth 4.45;Fort Crook 4.33;Omaha 4.10
+512 D a: Kansas City 6.30;Kansas City, Kansas (Central Avenue) 6.20;Wolcott 5.55;Leavenworth 5.40;Fort Leavenworth 5.25;Oak Mills 5.16;Atchison 5.00
+= T25 Auburn - Crete
+!C
+0 Auburn;13.8 Talmage;23.7 Cook;37.3 Douglas;51.4 Hickman;71.9 Crete
+> t25w
+M693 S a: @Auburn 5.30 6.24 7.10 8.10 9.35 11.20
+> t25e up
+M694 S a: @Auburn 1.45 12.30 11.35 10.35 9.35 8.00
+= T28 Union - Lincoln
+!C
+165.2 Union;169.4 Nehawka;178.3 Weeping Water;185.3 Wabash;189.2 Elmwood;196.7 Eagle;204.0 Walton;212.8 Lincoln
+> t28w
+605 D p: @Union 5.50 5.58 6.11 6.21 6.28 6.38 - 7.20
+609 D a: @Union 8.55 9.05 9.20 9.33 9.40 9.53 10.05 10.30
+> t28e up
+606 D a: @Union 8.40 8.28 8.16 8.05 7.58 7.46 7.36 7.20
+610 D p: @Union 4.50 4.39 4.26 4.15 4.08 3.56 3.47 3.30
+# Table 33, with Table 5's stations Kansas City - Osawatomie. Fort Smith is off the line: the trains go in and out by Greenwood Junction, so the table is cut there; Fort Smith put 4.4 miles before the junction in the second part
+= T33 Kansas City - Durand - Coffeyville - Fort Smith
+!C
+0 Kansas City;6.0 Centropolis;9.0 Leeds;15.8 Dodson;23.3 Martin City;32.4 Stilwell (Kan.);37.4 Bucyrus;41.5 Chiles;43.8 Wagstaff;52.0 Paola;58.9 Osawatomie;67.8 Lane;73.9 Greeley;83.4 Garnett;92.1 Mont Ida;99.5 Westphalia;109.7 Le Roy;117.7 Vernon (Kan.);124.4 Durand;140.3 Buffalo (Kan.);144.2 Roper;146.7 Benedict;156.3 Altoona;163.8 Neodesha;170.5 Sycamore;178.1 Independence (Kan.);191.5 Dearing;196.9 Coffeyville;199.6 South Coffeyville;209.5 Lenapah;214.8 Delaware;219.9 Nowata;232.2 Talala;238.0 Oologah;250.3 Claremore;263.1 Inola;271.3 Neodesha (Okla.);278.2 Wagoner;286.7 Okay;292.2 Fort Gibson;302.5 Braggs;313.6 Gore;322.6 Vian;334.2 Sallisaw;340.3 Hanson;346.9 Muldrow;351.7 Roland;356.3 Greenwood Junction;360.7 Fort Smith
+> t33s
+125 D a: Kansas City 8.00;Centropolis 8.14;Leeds 8.19;Dodson 8.29;Martin City 8.40;Stilwell (Kan.) 8.54;Bucyrus 9.05;Chiles 9.10;Wagstaff 9.13;Paola 9.27;Osawatomie 9.40/9.50;Garnett 10.22;Le Roy 10.52;Durand 11.14;Altoona 11.48;Neodesha 11.56;Independence (Kan.) 12.18;Coffeyville 12.40/12.50;Lenapah 1.10;Delaware 1.19;Nowata 1.30;Talala 1.46;Oologah 1.53;Claremore 2.15;Inola 2.30;Wagoner 2.52;Okay 3.01;Fort Gibson 3.08;Braggs 3.22;Gore 3.34;Vian 3.45;Sallisaw 4.00;Muldrow 4.24;Fort Smith 4.53
+117 D p Rainbow Special: Kansas City 9.30;Paola 10.52;Osawatomie 11.05/11.15;Lane 11.28;Greeley 11.34;Garnett 11.48;Westphalia 12.06;Le Roy 12.20;Durand 12.53;Buffalo (Kan.) 1.11;Altoona 1.32;Neodesha 1.41;Independence (Kan.) 2.05;Coffeyville 2.40/2.55;Nowata 3.30;Claremore 4.05;Wagoner 4.45;Fort Gibson 5.02;Braggs 5.14;Sallisaw 5.51;Fort Smith 6.35
+> t33n up
+116 D p: Kansas City 11.50;Paola 10.20;Osawatomie 9.55/10.05;Garnett 9.19;Durand 8.27;Altoona 7.49;Neodesha 7.40;Independence (Kan.) 7.21;Coffeyville 6.50/7.00;Nowata 6.12;Claremore 5.40;Wagoner 5.05;Fort Gibson 4.45;Sallisaw 4.00;Fort Smith 3.26
+124 D p Rainbow Special: Kansas City 7.30;Centropolis 7.13;Leeds 7.08;Dodson 6.56;Martin City 6.42;Stilwell (Kan.) 6.27;Bucyrus 6.18;Chiles 6.12;Wagstaff 6.07;Paola 5.55;Osawatomie 5.30/5.40;Lane 5.11;Greeley 5.03;Garnett 4.50;Westphalia 4.27;Le Roy 4.11;Durand 3.53;Buffalo (Kan.) 3.27;Altoona 3.09;Neodesha 3.00;Independence (Kan.) 2.35;Coffeyville 1.50/2.00;Lenapah 1.25;Delaware 1.17;Nowata 1.11;Talala 12.50;Oologah 12.42;Claremore 12.25;Inola 12.04;Neodesha (Okla.) 11.54;Wagoner 11.45;Okay 11.26;Fort Gibson 11.14;Braggs 11.00;Gore 10.43;Vian 10.30;Sallisaw 10.12;Hanson 10.00;Muldrow 9.52;Roland 9.45;Greenwood Junction 9.40;Fort Smith 9.30
+= T33b Fort Smith - Little Rock
+!C
+351.9 Fort Smith;356.3 Greenwood Junction;366.3 Van Buren;374.8 Alma;379.6 Dyer;384.5 Mulberry;399.5 Ozark;407.8 Alix;412.7 Hartman;418.1 Montana;423.4 Clarksville;428.8 Lamar (Ark.);433.6 Knoxville;441.8 London;449.4 Russellville;455.1 Pottsville;461.4 Atkins;467.2 Blackville;474.7 Morrilton;480.4 Plumerville;485.8 Menifee;488.3 Gleason;494.1 Conway;503.6 Mayflower;507.4 Palarm;513.9 Marche;521.4 Levy;522.9 North Little Rock;524.5 Little Rock
+> t33bs
+125 D p: Fort Smith 5.03;Greenwood Junction 5.12;Van Buren 5.22;Alma 5.49;Ozark 6.25;Clarksville 7.15;Russellville 8.05;Atkins 8.21;Morrilton 8.40;Conway 9.05;Little Rock 9.50
+117 D a Rainbow Special: Fort Smith 6.45;Van Buren 7.05;Ozark 8.04;Alix 8.15;Hartman 8.24;Clarksville 8.40;Russellville 9.23;Atkins 9.39;Morrilton 9.57;Conway 10.25;Little Rock 11.15
+> t33bn up
+116 D a: Fort Smith 3.17;Van Buren 2.56;Ozark 2.08;Clarksville 1.37;Russellville 1.02;Morrilton 12.24;Conway 12.01;Little Rock 11.20
+124 D p Rainbow Special: Fort Smith 9.16;Greenwood Junction 9.05;Van Buren 8.55;Alma 8.20;Mulberry 8.08;Ozark 7.50;Alix 7.38;Clarksville 7.15;Lamar (Ark.) 6.59;Russellville 6.30;Pottsville 6.14;Atkins 6.06;Morrilton 5.41;Plumerville 5.34;Conway 5.15;Little Rock 4.30
+= T35 Hope - Nashville
+!C
+0 Hope;9.3 Washington (Ark.);14.7 Ozan;25.4 Nashville (Ark.)
+> t35n
+M883 S p: @Hope 2.30 3.00 3.15 3.45
+> t35s up
+M882 S p: @Hope 6.45 6.10 5.56 5.30
+= T36 Downs - Stockton
+!C
+0 Downs;9.9 Osborne;15.1 Bloomington (Kan.);23.4 Alton (Kan.);31.7 Woodston;36.7 Stockton
+> t36w
+519-s D a motor: @Downs 10.15 10.40 10.52 11.14 11.34 11.59
+> t36e up
+512-s D p motor: @Downs 7.25 7.02 6.47 6.27 6.07 5.45
+= T37 Eudora - Delhi
+!C
+0 Eudora;8.3 Kilbourne;18.6 Oak Grove (La.);23.7 Forest (La.);27.4 Pioneer;31.9 Darnell;37.2 Epps;47.4 Delhi
+> t37s
+M899 S p: @Eudora 12.01 12.25 1.15 1.30 1.45 2.00 2.15 3.00
+> t37n up
+M898 S a: @Eudora 10.00 9.25 8.55 8.20 7.55 7.42 7.27 7.00
+= T38 Neelyville - Doniphan
+!C
+0 Neelyville;5.9 Naylor;10.9 Oxly;20.0 Doniphan
+> t38w
+M897 S p: @Neelyville 1.30 1.45 2.00 3.00
+> t38e up
+M898-d S a: @Neelyville 11.30 10.30 10.10 9.40

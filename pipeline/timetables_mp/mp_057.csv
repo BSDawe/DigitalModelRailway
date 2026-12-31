@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 57 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=883 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=882 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Hope, Ark.|SLSF_HOPE_AR",1,E,3.30p,7.45p
+9.3,"Washington, Ark.|MP_WASHINGTON_AR",0,E,4.00p,7.10p
+14.7,"Ozan, Ark.|MP_OZAN_AR",0,E,4.15p,6.56p
+25.4,"Nashville, Ark.|MP_NASHVILLE_AR",1,E,4.45p,6.30p

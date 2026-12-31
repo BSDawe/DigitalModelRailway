@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 65 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=851 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=850 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Montrose, Ark.|MP_MONTROSE_AR",1,E,8.00a,1.30p
+19.2,"Hamburg, Ark.|MP_HAMBURG_AR",1,E,9.40a,12.10p
+30.9,"Crossett, Ark.|MP_CROSSETT_AR",1,E,10.40a,11.30a

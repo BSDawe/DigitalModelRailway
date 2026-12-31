@@ -1,0 +1,45 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 7 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=9 dir=down days="daily" kind=passenger name="The Houstonian"
+#train col=c1 num=3 dir=down days="daily" kind=passenger name="The Orleanean"
+#train col=c2 num=4 dir=up days="daily" kind=passenger name="The Orleanean"
+#train col=c3 num=10 dir=up days="daily" kind=passenger name="The Houstonian"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"New Orleans, La.|SP_NEW_ORLEANS_UNION_STATION_LA",1,E,10.45p,9.10a,8.05p,8.20a
+4.3,"Carrollton Avenue, La.|IC_CARROLLTON_AVENUE_LA",1,E,10.52p,9.17a,7.56p,8.11a
+10.6,"Kenner, La.|IC_KENNER_LA",1,E,11.05p,9.30a,7.42p,7.57a
+30.3,"La Place, La.|IC_LA_PLACE_LA",1,E,11.34p,9.58a,7.12p,7.27a
+37.5,"Garyville, La.|IC_GARYVILLE_LA",1,E,11.44p,10.08a,7.03p,7.18a
+42.5,"Lutcher, La.|IC_LUTCHER_LA",1,E,11.51p,10.15a,6.55p,7.10a
+50.5,"Convent, La.|IC_CONVENT_LA",1,E,12.01a,10.27a,6.43p,6.58a
+61.6,"Burnside, La.|IC_BURNSIDE_LA",1,E,12.15a,10.41a,6.30p,6.45a
+75.1,"St. Gabriel, La.|IC_ST_GABRIEL_LA",1,E,12.31a,10.58a,6.13p,6.28a
+89.5,"Baton Rouge, La.|IC_BATON_ROUGE_LA",1,E,1.05a,11.30a,5.55p,6.10a
+95.0,"Anchorage, La.|MP_ANCHORAGE_LA",0,E,1.42a,12.07p,5.03p,5.23a
+99.2,"Westover, La.|MP_WESTOVER_LA",0,E,,12.10p,4.55p,
+107.4,"Erwinville, La.|MP_ERWINVILLE_LA",0,E,,12.19p,4.44p,
+116.5,"Livonia, La.|MP_LIVONIA_LA",0,E,,12.31p,4.33p,
+121.7,"Lottie, La.|MP_LOTTIE_LA",0,E,2.10a,12.40p,4.25p,4.50a
+128.5,"Krotz Springs, La.|MP_KROTZ_SPRINGS_LA",0,E,,12.54p,4.06p,
+141.3,"Port Barre, La.|MP_PORT_BARRE_LA",0,E,,1.12p,3.49p,
+148.2,"Opelousas, La.|MP_OPELOUSAS_LA",1,E,2.49a,1.20p,3.39p,4.07a
+154.7,"Lawtell, La.|MP_LAWTELL_LA",0,E,,1.35p,3.19p,
+168.6,"Eunice, La.|MP_EUNICE_LA",1,E,3.27a,1.56p,2.57p,3.27a
+179.4,"Basile, La.|MP_BASILE_LA",0,E,3.44a,2.09p,2.34p,3.08a
+185.3,"Elton, La.|MP_ELTON_LA",0,E,3.51a,2.23p,2.23p,3.01a
+194.6,"Kinder, La.|MP_KINDER_LA",0,E,4.05a,ar 2.45p / lv 2.55p,2.10p,2.50a
+200.7,"Le Blanc, La.|MP_LE_BLANC_LA",0,E,,3.10p,1.45p,
+206.6,"Reaves, La.|MP_REAVES_LA",0,E,,3.19p,1.38p,
+230.9,"De Quincy, La.|MP_DE_QUINCY_LA",0,E,4.55a,3.55p,1.10p,2.00a
+261.2,"Mauriceville, Tex.|MKT_MAURICEVILLE_TX",1,E,5.50a,4.50p,12.15p,1.10a
+277.9,"Beaumont, Tex.|MKT_BEAUMONT_TX",1,E,ar 6.15a / lv 6.25a,ar 5.15p / lv 5.25p,ar 11.40a / lv 11.50a,ar 12.34a / lv 12.45a
+291.3,"Westbury, Tex.|MP_WESTBURY_TX",0,E,,5.58p,11.17a,
+297.6,"Grayburg, Tex.|MP_GRAYBURG_TX",0,E,,6.07p,11.09a,
+306.3,"Strain, Tex.|MP_STRAIN_TX",0,E,,6.18p,10.57a,
+311.7,"Hull, Tex.|MP_HULL_TX",0,E,7.23a,6.24p,10.51a,11.42p
+316.5,"Hardin, Tex.|MP_HARDIN_TX",0,E,,6.33p,10.41a,
+325.3,"Kenefick, Tex.|MP_KENEFICK_TX",0,E,,6.43p,10.31a,
+335.8,"Eastgate, Tex.|MP_EASTGATE_TX",0,E,,6.54p,10.19a,
+340.1,"Huffman, Tex.|MP_HUFFMAN_TX",0,E,,7.00p,10.14a,
+346.1,"Harmaston, Tex.|MP_HARMASTON_TX",0,E,,7.07p,10.05a,
+353.9,"Dyersdale, Tex.|MP_DYERSDALE_TX",0,E,,7.15p,9.57a,
+367.4,"Houston, Tex.|ATSF_HOUSTON_TX",1,E,8.45a,7.45p,9.30a,10.30p

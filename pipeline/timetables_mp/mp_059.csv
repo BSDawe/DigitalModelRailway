@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 59 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=895 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=894 dir=up days="ex Sun" kind=mixed
+#train col=c2 num=897 dir=down days="ex Sun" kind=mixed
+#train col=c3 num=896 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Delta, Mo.|MP_DELTA_MO",1,E,11.10a,10.45a,,
+2.4,"Allenville, Mo.|MP_ALLENVILLE_MO",0,E,11.30a,10.35a,3.45p,3.35p
+13.0,"Gordonville, Mo.|MP_GORDONVILLE_MO",0,E,11.55a,10.12a,4.10p,3.10p
+18.4,"Jackson, Mo.|MP_JACKSON_MO",1,E,12.10p,10.00a,4.25p,2.55p

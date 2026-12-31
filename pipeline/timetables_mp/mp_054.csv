@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 54 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=197 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=198 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Felsenthal, Ark.|MP_FELSENTHAL_AR",1,E,9.45a,1.15p
+2.4,"Huttig, Ark.|MP_HUTTIG_AR",0,E,9.55a,1.05p
+5.6,"Litroe, La.|MP_LITROE_LA",0,E,10.05a,12.55p
+13.8,"Marion, La.|MP_MARION_LA",1,E,10.30a,12.25p
+27.3,"Farmerville, La.|MP_FARMERVILLE_LA",1,E,11.10a,11.45a

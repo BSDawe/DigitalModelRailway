@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 69 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t204e_1x num= dir=down days="ex Sun" kind=passenger
+#train col=t204e_2x num= dir=down days="ex Sun" kind=passenger
+#train col=t204w_3x num= dir=up days="ex Sun" kind=passenger
+#train col=t204w_4x num= dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,t204e_1x,t204e_2x,t204w_3x,t204w_4x
+0.0,"Searcy, Ark.|MP_SEARCY_AR",1,E,7.00a,9.30a,8.00a,12.00p
+4.0,"Kensett, Ark.|MP_KENSETT_AR",1,E,7.15a,9.45a,7.45a,11.45a

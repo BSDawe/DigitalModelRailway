@@ -1,0 +1,87 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 1 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=15 dir=down days="daily" kind=passenger name="The Royal Gorge"
+#train col=c1 num=16 dir=up days="daily" kind=passenger name="The Royal Gorge"
+#train col=c2 num=9 dir=down days="daily" kind=passenger name="Missourian"
+#train col=c3 num=19 dir=down days="daily" kind=passenger name="The Sunflower"
+#train col=c4 num=23 dir=down days="daily" kind=passenger
+#train col=c5 num=5 dir=down days="daily" kind=passenger name="Missouri River Eagle"
+#train col=c6 num=6 dir=up days="daily" kind=passenger name="Missouri River Eagle"
+#train col=c7 num=14 dir=up days="daily" kind=passenger
+#train col=c8 num=10 dir=up days="daily" kind=passenger name="Missourian"
+#train col=c9 num=20 dir=up days="daily" kind=passenger name="The Sunflower"
+#train col=c10 num=35 dir=down days="ex Sun" kind=passenger
+#train col=c11 num=36 dir=up days="ex Sun" kind=passenger
+#train col=c12 num=211 dir=down days="daily" kind=passenger
+#train col=c13 num=205 dir=down days="daily" kind=passenger
+#train col=c14 num=212 dir=up days="daily" kind=passenger
+#train col=c15 num=210 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,2.50p,5.00p,12.50a,6.40p,9.57a,9.50a,6.40p,10.48p,8.28a,9.05a,5.25p,7.57a,,,,
+2.9,"Tower Grove, Mo.|MP_TOWER_GROVE_MO",0,E,3.00p,4.44p,12.58a,6.49p,10.05a,9.58a,6.27p,10.33p,8.11a,8.45a,5.33p,7.39a,,,,
+6.6,"Maplewood, Mo.|MP_MAPLEWOOD_MO",1,E,,4.37p,,,10.10a,,,,8.00a,8.39a,5.41p,7.33a,,,,
+9.5,"Webster Groves, Mo.|MP_WEBSTER_GROVES_MO",1,E,,4.31p,,7.01p,10.19a,,,,7.50a,,5.52p,7.24a,,,,
+12.9,"Kirkwood, Mo.|MP_KIRKWOOD_MO",1,E,3.12p,4.25p,1.19a,7.10p,10.25a,10.10a,6.15p,10.21p,7.45a,8.30a,6.05p,7.15a,,,,
+15.9,"Barrett, Mo.|MP_BARRETT_MO",0,E,,,,,,,,,,,6.12p,6.55a,,,,
+18.3,"Valley Park, Mo.|MP_VALLEY_PARK_MO",1,E,,,,,,,,,,,6.17p,6.51a,,,,
+23.3,"Jedburg, Mo.|MP_JEDBURG_MO",0,E,,,,,,,,,,,6.32p,6.39a,,,,
+25.5,"Glencoe, Mo.|MP_GLENCOE_MO",0,E,,,,,,,,,,,6.37p,6.31a,,,,
+27.3,"Eureka, Mo.|MP_EUREKA_MO",1,E,,,,,,,,,,,6.43p,6.25a,,,,
+34.2,"Pacific, Mo.|MP_PACIFIC_MO",1,E,,3.45p,,,10.45a,,,,,,6.55p,6.15a,,,,
+39.3,"Gray Summit, Mo.|MP_GRAY_SUMMIT_MO",1,E,,3.37p,,,10.50a,,,,,,,,,,,
+51.1,"Washington, Mo.|MP_WASHINGTON_MO",1,E,3.50p,3.25p,2.07a,7.50p,11.07a,10.45a,5.28p,9.31p,6.50a,7.35a,,,,,,
+63.5,"New Haven, Mo.|MP_NEW_HAVEN_MO",0,E,4.05p,3.05p,,8.03p,11.25a,,,,6.25a,7.15a,,,,,,
+71.4,"Berger, Mo.|MP_BERGER_MO",0,E,,2.48p,,,11.36a,,,,6.06a,,,,,,,
+77.3,"Hermann, Mo.|MP_HERMANN_MO",0,E,,2.37p,2.38a,8.20p,11.48a,,,,5.55a,6.56a,,,,,,
+84.8,"Gasconade, Mo.|MP_GASCONADE_MO",0,E,,2.25p,,,11.59a,,,,,6.45a,,,,,,
+89.1,"Morrison, Mo.|MP_MORRISON_MO",0,E,,2.18p,,,12.05p,,,,5.40a,,,,,,,
+96.5,"Chamois, Mo.|MP_CHAMOIS_MO",0,E,,2.10p,,8.43p,12.13p,,,,,6.30a,,,,,,
+101.5,"St. Aubert, Mo.|MP_ST_AUBERT_MO",0,E,,2.00p,,,,,,,,,,,,,,
+109.3,"Bonnot's Mill, Mo.|MP_BONNOTS_MILL_MO",0,E,,1.52p,,,12.30p,,,,5.17a,,,,,,,
+113.5,"Osage, Mo.|MP_OSAGE_MO",0,E,,1.43p,,,12.36p,,,,,,,,,,,
+121.5,"Jefferson City, Mo.|MP_JEFFERSON_CITY_MO",1,E,ar 5.05p / lv 5.10p,ar 1.30p / lv 1.35p,ar 3.28a / lv 3.40a,ar 9.15p / lv 9.20p,ar 12.45p / lv 1.01p,ar 11.50a / lv 11.52a,ar 4.15p / lv 4.20p,ar 8.13p / lv 8.20p,ar 4.50a / lv 5.00a,ar 5.50a / lv 6.00a,,,,,,
+146.6,"California, Mo.|MP_CALIFORNIA_MO",1,E,,12.58p,4.20a,9.52p,1.40p,12.18p,3.49p,,4.10a,5.17a,,,,,,
+159.1,"Tipton, Mo.|MP_TIPTON_MO",1,E,,12.44p,4.35a,10.07p,1.56p,,,,3.50a,,,,,,,
+185.1,"Sedalia, Mo.|MP_SEDALIA_MO",1,E,6.25p,12.05p,5.30a,10.40p,2.34p,1.01p,3.10p,7.00p,3.15a,4.35a,,,,,,
+204.3,"Knobnoster, Mo.|MP_KNOBNOSTER_MO",0,E,,11.41a,,11.00p,3.05p,,,,,,,,,,,
+214.6,"Warrensburg, Mo.|MP_WARRENSBURG_MO",1,E,7.00p,11.26a,6.07a,11.15p,3.22p,1.28p,2.37p,6.18p,2.23a,3.59a,,,,,,
+220.7,"Centerview, Mo.|MP_CENTERVIEW_MO",0,E,,11.18a,,,3.30p,,,,,,,,,,,
+229.0,"Holden, Mo.|MP_HOLDEN_MO",0,E,,11.10a,,,3.40p,,,,1.59a,,,,,,,
+245.5,"Pleasant Hill, Mo.|MP_PLEASANT_HILL_MO",1,E,7.35p,10.51a,7.01a,11.59p,4.00p,2.05p,2.05p,5.45p,,3.20a,,,9.18p,2.10p,10.00a,1.20a
+251.3,"Greenwood, Mo.|MP_GREENWOOD_MO",1,E,,,,,,,,,,,,,,2.19p,9.47a,
+256.1,"Lee's Summit, Mo.|MP_LEES_SUMMIT_MO",1,E,,10.38a,7.17a,,4.13p,2.20p,1.51p,,1.24a,,,,9.31p,2.26p,9.40a,1.10a
+269.5,"Independence, Mo.|MP_INDEPENDENCE_MO",1,E,8.03p,10.20a,7.45a,12.35a,4.32p,2.45p,1.36p,5.18p,1.05a,2.40a,,,9.48p,2.53p,9.20a,12.45a
+279.2,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,ar 8.30p / lv 9.00p,ar 9.10a / lv 10.00a,8.30a,12.55a,5.00p,3.10p,1.20p,5.00p,12.45a,2.20a,,,10.20p,3.20p,9.00a,12.20a
+331.2,"Paola, Kan.|MP_PAOLA_KS",1,E,,7.40a,,,,,,,,,,,,,,
+338.1,"Osawatomie, Kan.|MP_OSAWATOMIE_KS",1,E,ar 10.05p / lv 10.10p,ar 7.27a / lv 7.32a,,,,,,,,,,,,,,
+359.1,"Ottawa, Kan.|MP_OTTAWA_KS",1,E,10.34p,6.59a,,,,,,,,,,,,,,
+391.4,"Osage City, Kan.|MP_OSAGE_CITY_KS",1,E,11.23p,6.14a,,,,,,,,,,,,,,
+410.8,"Allen, Kan.|MP_ALLEN_KS",0,E,11.47p,,,,,,,,,,,,,,,
+429.3,"Council Grove, Kan.|MP_COUNCIL_GROVE_KS",0,E,12.15a,5.17a,,,,,,,,,,,,,,
+441.2,"Wilsey, Kan.|MP_WILSEY_KS",0,E,12.31a,4.55a,,,,,,,,,,,,,,
+455.9,"Herington, Kan.|MP_HERINGTON_KS",0,E,12.49a,4.34a,,,,,,,,,,,,,,
+464.0,"Hope, Kan.|MP_HOPE_KS",0,E,1.04a,4.20a,,,,,,,,,,,,,,
+476.3,"Carlton, Kan.|MP_CARLTON_KS",0,E,1.20a,3.59a,,,,,,,,,,,,,,
+483.4,"Gypsum, Kan.|MP_GYPSUM_KS",1,E,1.30a,3.45a,,,,,,,,,,,,,,
+500.0,"Salina, Kan.|MP_SALINA_KS",1,E,2.20a,3.18a,,,,,,,,,,,,,,
+509.2,"Smolan, Kan.|MP_SMOLAN_KS",0,E,2.35a,2.42a,,,,,,,,,,,,,,
+516.0,"Falun, Kan.|MP_FALUN_KS",0,E,2.48a,2.30a,,,,,,,,,,,,,,
+525.3,"Marquette, Kan.|MP_MARQUETTE_KS",0,E,3.11a,2.17a,,,,,,,,,,,,,,
+544.2,"Geneseo, Kan.|MP_GENESEO_KS",1,E,3.58a,1.50a,,,,,,,,,,,,,,
+557.2,"Bushton, Kan.|MP_BUSHTON_KS",0,E,4.28a,1.27a,,,,,,,,,,,,,,
+564.9,"Claflin, Kan.|MP_CLAFLIN_KS",0,E,4.41a,1.18a,,,,,,,,,,,,,,
+578.2,"Hoisington, Kan.|MP_HOISINGTON_KS",1,E,ar 5.00a / lv 5.22a,ar 12.46a / lv 1.01a,,,,,,,,,,,,,,
+610.1,"La Crosse, Kan.|MP_LA_CROSSE_KS",0,E,6.12a,12.01a,,,,,,,,,,,,,,
+624.9,"McCracken, Kan.|MP_MCCRACKEN_KS",0,E,6.35a,11.42p,,,,,,,,,,,,,,
+635.8,"Brownell, Kan.|MP_BROWNELL_KS",0,E,6.51a,11.32p,,,,,,,,,,,,,,
+647.0,"Ransom, Kan.|MP_RANSOM_KS",0,E,7.14a,11.18p,,,,,,,,,,,,,,
+660.0,"Utica, Kan.|MP_UTICA_KS",0,E,7.36a,11.01p,,,,,,,,,,,,,,
+675.3,"Shields, Kan.|MP_SHIELDS_KS",0,E,7.58a,10.43p,,,,,,,,,,,,,,
+682.7,"Healy, Kan.|MP_HEALY_KS",0,E,8.10a,10.31p,,,,,,,,,,,,,,
+702.2,"Scott City, Kan.|MP_SCOTT_CITY_KS",1,E,8.28a,10.13p,,,,,,,,,,,,,,
+726.8,"Leoti, Kan.|MP_LEOTI_KS",0,E,9.11a,9.40p,,,,,,,,,,,,,,
+748.7,"Tribune, Kan.|MP_TRIBUNE_KS",0,E,9.43a,9.05p,,,,,,,,,,,,,,
+750.5,"Horace, Kan.|MP_HORACE_KS",0,E,ar 9.50a / lv 10.00a,ar 8.55p / lv 9.00p,,,,,,,,,,,,,,
+805.5,"Eads, Colo.|MP_EADS_CO",0,E,11.07a,8.00p,,,,,,,,,,,,,,
+861.1,"Sugar City, Colo.|MP_SUGAR_CITY_CO",0,E,12.11p,,,,,,,,,,,,,,,
+866.2,"Ordway, Colo.|MP_ORDWAY_CO",0,E,12.22p,6.45p,,,,,,,,,,,,,,
+916.7,"Pueblo, Colo.|ATSF_PUEBLO_CO",1,E,1.35p,5.50p,,,,,,,,,,,,,,

@@ -1,0 +1,32 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 14 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=335 dir=down days="daily" kind=motor
+#train col=c1 num=336 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,7.15p,12.25p
+13.6,"Dupo, Ill.|MP_DUPO_IL",1,E,7.38p,11.59a
+22.6,"Warnock, Ill.|MP_WARNOCK_IL",0,E,7.51p,11.40a
+25.0,"Fountain, Ill.|MP_FOUNTAIN_IL",0,E,7.55p,11.35a
+30.1,"Valmeyer, Ill.|MP_VALMEYER_IL",0,E,8.05p,11.26a
+35.5,"Maeystown, Ill.|MP_MAEYSTOWN_IL",0,E,8.15p,11.15a
+41.1,"Fults, Ill.|MP_FULTS_IL",0,E,8.25p,11.06a
+44.7,"Renault, Ill.|MP_RENAULT_IL",0,E,8.31p,10.59a
+49.2,"Prairie du Rocher, Ill.|MP_PRAIRIE_DU_ROCHER_IL",0,E,8.40p,10.51a
+53.2,"Modoc, Ill.|MP_MODOC_IL",0,E,8.47p,10.43a
+56.7,"Flinton, Ill.|MP_FLINTON_IL",0,E,8.53p,10.37a
+61.6,"Reily Lake, Ill.|MP_REILY_LAKE_IL",0,E,9.01p,10.29a
+68.1,"Menard, Ill.|MP_MENARD_IL",1,E,9.11p,10.17a
+69.1,"Chester, Ill.|SSW_CHESTER_IL",1,E,9.18p,10.14a
+78.0,"Rockwood, Ill.|MP_ROCKWOOD_IL",0,E,9.30p,9.59a
+79.2,"Cora, Ill.|MP_CORA_IL",0,E,9.33p,9.57a
+84.7,"Raddle, Ill.|MP_RADDLE_IL",0,E,9.43p,9.46a
+88.4,"Jacob, Ill.|MP_JACOB_IL",0,E,9.49p,9.40a
+91.7,"Gorham, Ill.|MP_GORHAM_IL",0,E,ar 9.55p / lv 10.00p,9.33a
+94.0,"Grimsby, Ill.|MP_GRIMSBY_IL",0,E,10.06p,9.25a
+101.7,"Murphysboro, Ill.|MP_MURPHYSBORO_IL",1,E,10.20p,9.16a
+104.0,"Harrison, Ill.|MP_HARRISON_IL",0,E,10.24p,9.06a
+110.1,"De Soto, Ill.|MP_DE_SOTO_IL",1,E,10.34p,8.57a
+115.7,"Bush, Ill.|MP_BUSH_IL",0,E,10.44p,8.49a
+119.5,"Clifford, Ill.|MP_CLIFFORD_IL",0,E,10.51p,8.41a
+122.5,"Herrin, Ill.|MP_HERRIN_IL",1,E,10.58p,8.35a
+129.8,"Johnston City, Ill.|MP_JOHNSTON_CITY_IL",1,E,11.16p,8.17a
+135.0,"Marion, Ill.|MP_MARION_IL",1,E,11.45p,8.00a

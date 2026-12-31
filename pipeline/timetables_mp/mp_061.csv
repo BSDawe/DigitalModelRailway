@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 61 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=763 dir=down days="Sat" kind=mixed
+#train col=c1 num=762 dir=up days="Sat" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Mission, Tex.|MP_MISSION_TX",1,E,2.30p,4.20p
+4.2,"Alton, Tex.|MP_ALTON_TX",1,E,2.45p,3.58p
+7.2,"Cantu, Tex.|MP_CANTU_TX",0,E,3.00p,3.50p
+13.0,"Monte Christo, Tex.|MP_MONTE_CHRISTO_TX",1,E,3.25p,3.25p

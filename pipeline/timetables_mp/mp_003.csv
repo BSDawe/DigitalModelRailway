@@ -1,0 +1,33 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 3 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=11 dir=down days="daily" kind=passenger name="Colorado Eagle"
+#train col=c1 num=12 dir=up days="daily" kind=passenger name="Colorado Eagle"
+mile,station,principal,tz,c0,c1
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,5.00p,1.01p
+2.9,"Tower Grove, Mo.|MP_TOWER_GROVE_MO",0,E,5.07p,12.44p
+9.5,"Webster Groves, Mo.|MP_WEBSTER_GROVES_MO",1,E,5.15p,
+12.9,"Kirkwood, Mo.|MP_KIRKWOOD_MO",1,E,5.20p,12.31p
+51.1,"Washington, Mo.|MP_WASHINGTON_MO",1,E,5.55p,
+63.5,"New Haven, Mo.|MP_NEW_HAVEN_MO",0,E,,11.40a
+121.5,"Jefferson City, Mo.|MP_JEFFERSON_CITY_MO",1,E,ar 7.02p / lv 7.05p,ar 10.41a / lv 10.45a
+146.6,"California, Mo.|MP_CALIFORNIA_MO",1,E,7.31p,10.16a
+185.1,"Sedalia, Mo.|MP_SEDALIA_MO",1,E,8.15p,9.38a
+214.6,"Warrensburg, Mo.|MP_WARRENSBURG_MO",1,E,8.44p,9.08a
+245.5,"Pleasant Hill, Mo.|MP_PLEASANT_HILL_MO",1,E,9.13p,
+269.5,"Independence, Mo.|MP_INDEPENDENCE_MO",1,E,9.38p,8.16a
+279.2,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,ar 10.00p / lv 10.10p,ar 7.40a / lv 8.01a
+338.1,"Osawatomie, Kan.|MP_OSAWATOMIE_KS",1,E,11.13p,6.22a
+359.1,"Ottawa, Kan.|MP_OTTAWA_KS",1,E,11.38p,5.53a
+391.4,"Osage City, Kan.|MP_OSAGE_CITY_KS",1,E,,5.15a
+429.3,"Council Grove, Kan.|MP_COUNCIL_GROVE_KS",0,E,12.48a,4.38a
+455.9,"Herington, Kan.|MP_HERINGTON_KS",0,E,1.14a,4.07a
+501.0,"Lindsborg, Kan.|MP_LINDSBORG_KS",1,E,1.57a,3.21a
+529.2,"Geneseo, Kan.|MP_GENESEO_KS",1,E,2.32a,2.51a
+563.2,"Hoisington, Kan.|MP_HOISINGTON_KS",1,E,ar 3.07a / lv 3.15a,ar 2.02a / lv 2.12a
+595.1,"La Crosse, Kan.|MP_LA_CROSSE_KS",0,E,,1.30a
+687.2,"Scott City, Kan.|MP_SCOTT_CITY_KS",1,E,5.07a,12.11a
+711.8,"Leoti, Kan.|MP_LEOTI_KS",0,E,,11.46p
+735.5,"Horace, Kan.|MP_HORACE_KS",0,E,ar 5.52a / lv 5.57a,ar 11.20p / lv 11.25p
+790.5,"Eads, Colo.|MP_EADS_CO",0,E,6.46a,10.31p
+846.1,"Sugar City, Colo.|MP_SUGAR_CITY_CO",0,E,7.35a,9.41p
+851.2,"Ordway, Colo.|MP_ORDWAY_CO",0,E,7.43a,9.35p
+901.7,"Pueblo, Colo.|ATSF_PUEBLO_CO",1,E,8.45a,8.50p

@@ -271,7 +271,7 @@ def join(viz, reach=500.0):
     n = 0; tot = 0.0
     for L, c, g, o in E:
         R = L['route']; p = at(R, c); d0 = gap(p, L['key'], c)
-        if d0 < 9 or d0 > 160: continue
+        if d0 < 9 or d0 > 450: continue          # (160 before V582: Little Rock stood open by 330 m)
         best = (d0, c); x = c
         while abs(x - c) < reach and R[0][2] < x < R[-1][2]:
             x += 10 * g; q = at(R, x)

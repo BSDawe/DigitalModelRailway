@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 48 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=885 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=884 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Benton, Ark.|MP_BENTON_AR",1,E,10.30a,6.10p
+13.5,"Belfast, Ark.|MP_BELFAST_AR",0,E,11.12a,5.05p
+22.3,"Sheridan, Ark.|MP_SHERIDAN_AR",1,E,11.35a,4.35p
+29.2,"Prague, Ark.|MP_PRAGUE_AR",0,E,12.00p,3.57p
+33.5,"Doylestown, Ark.|MP_DOYLESTOWN_AR",0,E,12.15p,3.42p
+36.6,"Hardin, Ark.|MP_HARDIN_AR",0,E,12.25p,3.32p
+46.1,"Pine Bluff, Ark.|MP_PINE_BLUFF_AR",1,E,12.59p,3.00p

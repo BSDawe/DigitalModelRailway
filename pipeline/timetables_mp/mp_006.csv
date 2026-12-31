@@ -1,0 +1,54 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 6 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=15 dir=down days="daily" kind=passenger name="The Pioneer"
+#train col=c1 num=11 dir=down days="daily" kind=passenger
+#train col=c2 num=12 dir=up days="daily" kind=passenger
+#train col=c3 num=16 dir=up days="daily" kind=passenger name="The Pioneer"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Houston, Tex.|ATSF_HOUSTON_TX",1,E,10.45p,12.05p,8.50p,8.30a
+28.3,"Algoa, Tex.|ATSF_ALGOA_TX",1,E,11.35p,12.55p,8.00p,7.30a
+38.1,"Liverpool, Tex.|MP_LIVERPOOL_TX",0,E,,1.10p,7.46p,
+44.2,"Danbury, Tex.|MP_DANBURY_TX",0,E,,1.20p,7.35p,
+50.6,"Angleton, Tex.|MP_ANGLETON_TX",1,E,12.09a,1.32p,7.18p,6.41a
+55.2,"Edmonds, Tex.|MP_EDMONDS_TX",0,E,,1.38p,7.12p,
+62.9,"Brazoria, Tex.|MP_BRAZORIA_TX",1,E,12.27a,1.52p,7.02p,6.27a
+70.7,"Sweeny, Tex.|MP_SWEENY_TX",1,E,12.40a,2.05p,6.47p,
+79.8,"Allenhurst, Tex.|MP_ALLENHURST_TX",0,E,,2.18p,6.30p,
+87.7,"Bay City, Tex.|MP_BAY_CITY_TX",1,E,1.10a,2.33p,6.20p,5.49a
+96.3,"Buckeye, Tex.|MP_BUCKEYE_TX",0,E,,2.47p,6.00p,
+101.8,"Elmaton, Tex.|MP_ELMATON_TX",0,E,,2.55p,5.51p,
+106.9,"Blessing, Tex.|MP_BLESSING_TX",0,E,1.44a,3.05p,5.42p,
+114.2,"Francitas, Tex.|MP_FRANCITAS_TX",0,E,,3.16p,5.31p,
+121.8,"Laward, Tex.|MP_LAWARD_TX",0,E,,3.27p,5.20p,
+126.6,"Lolita, Tex.|MP_LOLITA_TX",0,E,,3.35p,5.10p,
+131.4,"Vanderbilt, Tex.|MP_VANDERBILT_TX",0,E,2.19a,3.45p,5.00p,4.30a
+147.3,"Placedo, Tex.|MP_PLACEDO_TX",0,E,,4.10p,4.27p,
+152.2,"Bloomington, Tex.|MP_BLOOMINGTON_TX",1,E,2.49a,4.18p,4.18p,3.52a
+162.1,"McFaddin, Tex.|MP_MCFADDIN_TX",0,E,,4.35p,3.59p,
+165.8,"Inari, Tex.|MP_INARI_TX",0,E,,4.40p,3.51p,
+173.3,"Vidauri, Tex.|MP_VIDAURI_TX",0,E,,4.49p,3.41p,
+178.3,"Greta, Tex.|MP_GRETA_TX",0,E,,4.55p,3.34p,
+185.5,"Refugio, Tex.|MP_REFUGIO_TX",1,E,3.44a,5.09p,3.23p,2.53a
+191.5,"Woodsboro, Tex.|MP_WOODSBORO_TX",0,E,,5.19p,3.11p,
+197.9,"Cranell, Tex.|MP_CRANELL_TX",0,E,,5.30p,3.01p,
+202.6,"Ewelder, Tex.|MP_EWELDER_TX",0,E,,5.37p,2.55p,
+209.4,"Sinton, Tex.|MP_SINTON_TX",1,E,4.20a,5.49p,2.46p,2.19a
+217.0,"Odem, Tex.|MP_ODEM_TX",0,E,ar 4.35a / lv 4.55a,ar 6.00p / lv 7.40p,ar 12.50p / lv 2.30p,ar 1.40a / lv 2.05a
+223.4,"Calallen, Tex.|MP_CALALLEN_TX",0,E,,7.50p,12.33p,
+230.1,"Robstown, Tex.|MP_ROBSTOWN_TX",1,E,5.22a,8.05p,12.22p,1.20a
+239.4,"Driscoll, Tex.|MP_DRISCOLL_TX",0,E,,8.17p,12.07p,
+246.6,"Bishop, Tex.|MP_BISHOP_TX",1,E,5.41a,8.25p,11.56a,
+252.9,"Kingsville, Tex.|MP_KINGSVILLE_TX",1,E,ar 5.55a / lv 6.05a,ar 8.40p / lv 8.50p,ar 11.36a / lv 11.45a,ar 12.30a / lv 12.40a
+259.4,"Ricardo, Tex.|MP_RICARDO_TX",0,E,,9.00p,11.25a,
+268.4,"Riviera, Tex.|MP_RIVIERA_TX",0,E,,9.10p,11.15a,
+273.9,"Sarita, Tex.|MP_SARITA_TX",0,E,,9.19p,11.07a,
+294.5,"Armstrong, Tex.|MP_ARMSTRONG_TX",0,E,7.01a,9.44p,10.40a,11.35p
+311.0,"Rudolph, Tex.|MP_RUDOLPH_TX",0,E,,10.03p,10.19a,
+325.1,"Raymondville, Tex.|MP_RAYMONDVILLE_TX",1,E,7.50a,10.30p,9.59a,10.55p
+330.1,"Lyford, Tex.|MP_LYFORD_TX",1,E,,10.40p,9.46a,
+334.8,"Sebastian, Tex.|MP_SEBASTIAN_TX",0,E,,10.49p,9.37a,
+341.3,"Combes, Tex.|MP_COMBES_TX",1,E,,10.59p,9.27a,
+346.7,"Harlingen, Tex.|MP_HARLINGEN_TX",1,E,ar 8.30a / lv 8.40a,11.20p,9.18a,10.15p
+352.5,"San Benito, Tex.|MP_SAN_BENITO_TX",1,E,8.58a,11.35p,8.58a,9.41p
+357.4,"Russelltown, Tex.|MP_RUSSELLTOWN_TX",0,E,,11.47p,8.50a,
+362.5,"Olmito, Tex.|MP_OLMITO_TX",0,E,,12.00a,8.43a,
+371.5,"Brownsville, Tex.|MP_BROWNSVILLE_TX",1,E,9.30a,12.25a,8.30a,9.15p

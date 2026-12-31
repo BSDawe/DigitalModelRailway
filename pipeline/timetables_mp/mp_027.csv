@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 27 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=33 dir=down days="daily" kind=passenger
+#train col=c1 num=34 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Jefferson City, Mo.|MP_JEFFERSON_CITY_MO",1,E,1.15p,7.40p
+13.8,"Marion, Mo.|MP_MARION_MO",0,E,1.36p,7.15p
+18.5,"Sandy Hook, Mo.|MP_SANDY_HOOK_MO",0,E,1.42p,7.05p
+25.8,"Lupus, Mo.|MP_LUPUS_MO",0,E,1.53p,6.50p
+31.4,"Woolridge, Mo.|MP_WOOLRIDGE_MO",0,E,2.02p,6.40p
+35.7,"Overton, Mo.|MP_OVERTON_MO",0,E,2.09p,6.30p
+39.3,"Merna, Mo.|MP_MERNA_MO",0,E,2.15p,6.25p
+45.5,"Boonville, Mo.|MP_BOONVILLE_MO",1,E,2.25p,6.15p
+61.6,"Blackwater, Mo.|MP_BLACKWATER_MO",0,E,3.05p,5.40p
+64.3,"Nelson, Mo.|MP_NELSON_MO",0,E,3.10p,5.32p
+69.7,"Napton, Mo.|MP_NAPTON_MO",0,E,3.20p,5.22p
+78.7,"Marshall, Mo.|MP_MARSHALL_MO",1,E,3.55p,5.00p

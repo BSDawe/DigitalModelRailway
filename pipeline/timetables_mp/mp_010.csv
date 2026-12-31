@@ -1,0 +1,49 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 10 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=512 dir=down days="daily" kind=passenger
+#train col=c1 num=519 dir=up days="daily" kind=passenger
+#train col=c2 num=109 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2
+0.0,"Downs, Kan.|MP_DOWNS_KS",1,E,8.45p,10.50a,
+5.7,"Cawker City, Kan.|MP_CAWKER_CITY_KS",0,E,9.00p,10.38a,
+13.0,"Glen Elder, Kan.|MP_GLEN_ELDER_KS",0,E,9.15p,10.28a,
+19.4,"Solomon Rapids, Kan.|MP_SOLOMON_RAPIDS_KS",0,E,9.25p,10.18a,
+24.2,"Beloit, Kan.|MP_BELOIT_KS",1,E,9.35p,10.10a,
+29.1,"Gilbert, Kan.|MP_GILBERT_KS",0,E,9.45p,9.50a,
+35.8,"Scottsville, Kan.|MP_SCOTTSVILLE_KS",0,E,10.00p,9.40a,
+42.3,"Jamestown, Kan.|MP_JAMESTOWN_KS",0,E,10.12p,9.28a,
+48.4,"Yuma, Kan.|MP_YUMA_KS",0,E,10.22p,9.19a,
+53.3,"Concordia, Kan.|MP_CONCORDIA_KS",1,E,ar 10.35p / lv 11.00p,ar 8.45a / lv 9.10a,
+58.9,"Rice, Kan.|MP_RICE_KS",0,E,11.12p,8.30a,
+64.9,"Ames, Kan.|MP_AMES_KS",0,E,11.22p,8.20a,
+67.6,"Clyde, Kan.|MP_CLYDE_KS",0,E,11.30p,8.14a,
+74.2,"Clifton, Kan.|MP_CLIFTON_KS",0,E,11.44p,8.00a,
+79.2,"Day, Kan.|MP_DAY_KS",0,E,12.02a,7.53a,
+83.2,"Palmer, Kan.|MP_PALMER_KS",0,E,12.10a,7.46a,
+87.9,"Linn, Kan.|MP_LINN_KS",0,E,12.18a,7.37a,
+95.0,"Greenleaf, Kan.|MP_GREENLEAF_KS",0,E,12.30a,7.26a,
+100.8,"Barnes, Kan.|MP_BARNES_KS",0,E,12.42a,7.13a,
+108.0,"Waterville, Kan.|MP_WATERVILLE_KS",0,E,12.56a,7.01a,
+112.8,"Blue Rapids, Kan.|MP_BLUE_RAPIDS_KS",0,E,1.13a,6.53a,
+116.8,"Irving, Kan.|MP_IRVING_KS",0,E,1.20a,6.45a,
+123.1,"Bigelow, Kan.|MP_BIGELOW_KS",0,E,1.35a,6.31a,
+126.9,"Barrett, Kan.|MP_BARRETT_KS",0,E,1.41a,6.25a,
+129.6,"Frankfort, Kan.|MP_FRANKFORT_KS",0,E,2.00a,6.18a,
+134.6,"Vleits, Kan.|MP_VLEITS_KS",0,E,2.10a,5.57a,
+138.1,"Vermillion, Kan.|MP_VERMILLION_KS",0,E,2.17a,5.52a,
+145.6,"Centralia, Kan.|MP_CENTRALIA_KS",0,E,2.30a,5.40a,
+152.8,"Corning, Kan.|MP_CORNING_KS",0,E,2.43a,5.24a,
+158.7,"Goff, Kan.|MP_GOFF_KS",0,E,2.55a,5.10a,
+165.8,"Wetmore, Kan.|MP_WETMORE_KS",0,E,3.10a,4.59a,
+171.4,"Netawaka, Kan.|MP_NETAWAKA_KS",0,E,3.25a,4.45a,
+177.0,"Whiting, Kan.|MP_WHITING_KS",0,E,3.36a,4.31a,
+183.3,"Muscotah, Kan.|MP_MUSCOTAH_KS",0,E,3.50a,4.20a,
+190.5,"Effingham, Kan.|MP_EFFINGHAM_KS",0,E,4.07a,4.07a,
+195.4,"Farmington, Kan.|MP_FARMINGTON_KS",0,E,4.20a,3.57a,
+201.8,"Parnell, Kan.|MP_PARNELL_KS",0,E,4.35a,3.49a,
+208.1,"Atchison, Kan.|ATSF_ATCHISON_U_D_KS",1,E,ar 5.00a / lv 6.00a,3.30a,11.15a
+218.2,"Oak Mills, Kan.|MP_OAK_MILLS_KS",0,E,6.16a,,10.50a
+226.5,"Fort Leavenworth, Kan.|MP_FORT_LEAVENWORTH_KS",0,E,6.25a,,10.40a
+229.1,"Leavenworth, Kan.|MP_LEAVENWORTH_KS",1,E,6.40a,,10.30a
+239.7,"Wolcott, Kan.|MP_WOLCOTT_KS",0,E,6.55a,,10.08a
+253.7,"Kansas City, Kansas (Central Avenue), Kan.|MP_KANSAS_CITY_KANSAS_CENTRAL_AVENUE_KS",0,E,7.20a,,9.50a
+256.6,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,7.30a,,9.45a

@@ -2537,6 +2537,40 @@
       "input_globs": [
         "timetables_mkt/mkt_*.csv"
       ]
+    },
+    {
+      "name": "mp_build",
+      "script": "mp_build.py",
+      "needs": [
+        "atsf_build",
+        "cbq_build",
+        "cga_build",
+        "gmo_build",
+        "ic_build",
+        "ln_build",
+        "milw_build",
+        "mkt_build",
+        "nyc_build",
+        "ri_build",
+        "sal_build",
+        "shortlines_build",
+        "slsf_build",
+        "sou_build",
+        "sp_build",
+        "ssw_build"
+      ],
+      "inputs": [
+        "timetables_mp/specs.json",
+        "traces/mp/mp.geojson",
+        "traces/mp/mp_links.geojson",
+        "mp_track.py",
+        "ab_lines.py",
+        "ab_table.py",
+        "prr_build.py"
+      ],
+      "input_globs": [
+        "timetables_mp/mp_*.csv"
+      ]
     }
   ]
 }

@@ -1,0 +1,8665 @@
+{
+"lines": [
+{
+"key": "mp_001",
+"road": "mp",
+"ends": [
+"St. Louis",
+"Pueblo"
+],
+"src": [
+"t01",
+"t05"
+],
+"n": 16
+},
+{
+"key": "mp_002",
+"road": "mp",
+"ends": [
+"Longview",
+"Laredo"
+],
+"src": [
+"t48"
+],
+"n": 6
+},
+{
+"key": "mp_003",
+"road": "mp",
+"ends": [
+"St. Louis",
+"Pueblo"
+],
+"src": [
+"t01",
+"t05a"
+],
+"n": 2
+},
+{
+"key": "mp_004",
+"road": "mp",
+"ends": [
+"Pleasant Hill",
+"Newport"
+],
+"src": [
+"t11",
+"t19"
+],
+"n": 6
+},
+{
+"key": "mp_005",
+"road": "mp",
+"ends": [
+"Little Rock",
+"Lake Charles"
+],
+"src": [
+"t39"
+],
+"n": 4
+},
+{
+"key": "mp_006",
+"road": "mp",
+"ends": [
+"Houston",
+"Brownsville"
+],
+"src": [
+"t60"
+],
+"n": 4
+},
+{
+"key": "mp_007",
+"road": "mp",
+"ends": [
+"New Orleans",
+"Houston"
+],
+"src": [
+"t58"
+],
+"n": 4
+},
+{
+"key": "mp_008",
+"road": "mp",
+"ends": [
+"Kansas City",
+"Fort Smith"
+],
+"src": [
+"t33"
+],
+"n": 4
+},
+{
+"key": "mp_009",
+"road": "mp",
+"ends": [
+"St. Louis",
+"Texarkana"
+],
+"src": [
+"t46"
+],
+"n": 21
+},
+{
+"key": "mp_010",
+"road": "mp",
+"ends": [
+"Downs",
+"Kansas City"
+],
+"src": [
+"t23",
+"t42"
+],
+"n": 3
+},
+{
+"key": "mp_011",
+"road": "mp",
+"ends": [
+"Pleasant Hill",
+"Wichita"
+],
+"src": [
+"t17"
+],
+"n": 2
+},
+{
+"key": "mp_012",
+"road": "mp",
+"ends": [
+"Memphis",
+"Tallulah"
+],
+"src": [
+"t54"
+],
+"n": 4
+},
+{
+"key": "mp_013",
+"road": "mp",
+"ends": [
+"Kansas City",
+"Omaha"
+],
+"src": [
+"t23"
+],
+"n": 4
+},
+{
+"key": "mp_014",
+"road": "mp",
+"ends": [
+"St. Louis",
+"Marion"
+],
+"src": [
+"t80"
+],
+"n": 2
+},
+{
+"key": "mp_015",
+"road": "mp",
+"ends": [
+"Fort Smith",
+"Little Rock"
+],
+"src": [
+"t33b"
+],
+"n": 2
+},
+{
+"key": "mp_016",
+"road": "mp",
+"ends": [
+"Palestine",
+"Galveston"
+],
+"src": [
+"t51"
+],
+"n": 6
+},
+{
+"key": "mp_017",
+"road": "mp",
+"ends": [
+"Fort Smith",
+"Little Rock"
+],
+"src": [
+"t33b",
+"t79"
+],
+"n": 4
+},
+{
+"key": "mp_018",
+"road": "mi",
+"ends": [
+"Salem",
+"Kellogg"
+],
+"src": [
+"t201"
+],
+"n": 2
+},
+{
+"key": "mp_019",
+"road": "mp",
+"ends": [
+"Houston",
+"Fort Worth"
+],
+"src": [
+"t52"
+],
+"n": 2
+},
+{
+"key": "mp_020",
+"road": "mp",
+"ends": [
+"Memphis",
+"Hot Springs"
+],
+"src": [
+"t47"
+],
+"n": 8
+},
+{
+"key": "mp_021",
+"road": "mp",
+"ends": [
+"San Antonio",
+"Corpus Christi"
+],
+"src": [
+"t71"
+],
+"n": 8
+},
+{
+"key": "mp_022",
+"road": "rgs",
+"ends": [
+"Ridgway",
+"Dolores"
+],
+"src": [
+"t203"
+],
+"n": 2
+},
+{
+"key": "mp_023",
+"road": "mp",
+"ends": [
+"Bismarck",
+"Charleston"
+],
+"src": [
+"t72"
+],
+"n": 2
+},
+{
+"key": "mp_024",
+"road": "mi",
+"ends": [
+"Thomure",
+"Bismarck"
+],
+"src": [
+"t202"
+],
+"n": 2
+},
+{
+"key": "mp_025",
+"road": "mp",
+"ends": [
+"Coffeyville",
+"Arkansas City"
+],
+"src": [
+"t20"
+],
+"n": 2
+},
+{
+"key": "mp_026",
+"road": "mp",
+"ends": [
+"Bastrop",
+"Vidalia"
+],
+"src": [
+"t85"
+],
+"n": 2
+},
+{
+"key": "mp_027",
+"road": "mp",
+"ends": [
+"Jefferson City",
+"Marshall"
+],
+"src": [
+"t02"
+],
+"n": 2
+},
+{
+"key": "mp_028",
+"road": "mp",
+"ends": [
+"Newport",
+"Memphis"
+],
+"src": [
+"t11"
+],
+"n": 2
+},
+{
+"key": "mp_029",
+"road": "mp",
+"ends": [
+"Concordia",
+"Hastings"
+],
+"src": [
+"t55"
+],
+"n": 2
+},
+{
+"key": "mp_030",
+"road": "mp",
+"ends": [
+"Menard",
+"Mt. Vernon"
+],
+"src": [
+"t81"
+],
+"n": 2
+},
+{
+"key": "mp_031",
+"road": "mp",
+"ends": [
+"Geneseo",
+"Wichita"
+],
+"src": [
+"t12"
+],
+"n": 2
+},
+{
+"key": "mp_032",
+"road": "mp",
+"ends": [
+"Downs",
+"Lenora"
+],
+"src": [
+"t42"
+],
+"n": 2
+},
+{
+"key": "mp_033",
+"road": "mp",
+"ends": [
+"Sedalia",
+"Myrick"
+],
+"src": [
+"t08"
+],
+"n": 2
+},
+{
+"key": "mp_034",
+"road": "mp",
+"ends": [
+"Gurdon",
+"El Dorado"
+],
+"src": [
+"t70"
+],
+"n": 2
+},
+{
+"key": "mp_035",
+"road": "mp",
+"ends": [
+"El Dorado",
+"Monroe"
+],
+"src": [
+"t70b"
+],
+"n": 2
+},
+{
+"key": "mp_036",
+"road": "mp",
+"ends": [
+"Harlingen",
+"Mission"
+],
+"src": [
+"t71b"
+],
+"n": 2
+},
+{
+"key": "mp_037",
+"road": "mp",
+"ends": [
+"Knobel",
+"Wynne"
+],
+"src": [
+"t64"
+],
+"n": 2
+},
+{
+"key": "mp_038",
+"road": "mp",
+"ends": [
+"Norman",
+"Gurdon"
+],
+"src": [
+"t65"
+],
+"n": 2
+},
+{
+"key": "mp_039",
+"road": "mp",
+"ends": [
+"Felsenthal",
+"Monroe"
+],
+"src": [
+"t66"
+],
+"n": 2
+},
+{
+"key": "mp_040",
+"road": "mp",
+"ends": [
+"Fort Smith",
+"Paris"
+],
+"src": [
+"t79"
+],
+"n": 2
+},
+{
+"key": "mp_041",
+"road": "mp",
+"ends": [
+"Charleston",
+"Poplar Bluff"
+],
+"src": [
+"t75"
+],
+"n": 2
+},
+{
+"key": "mp_042",
+"road": "mp",
+"ends": [
+"Lake Junction",
+"Chapman"
+],
+"src": [
+"t03"
+],
+"n": 2
+},
+{
+"key": "mp_043",
+"road": "mp",
+"ends": [
+"McGehee",
+"Warren"
+],
+"src": [
+"t73"
+],
+"n": 2
+},
+{
+"key": "mp_044",
+"road": "mp",
+"ends": [
+"San Benito",
+"Mission"
+],
+"src": [
+"t87"
+],
+"n": 2
+},
+{
+"key": "mp_045",
+"road": "mp",
+"ends": [
+"Union",
+"Lincoln"
+],
+"src": [
+"t28"
+],
+"n": 4
+},
+{
+"key": "mp_046",
+"road": "mp",
+"ends": [
+"Eudora",
+"Delhi"
+],
+"src": [
+"t37"
+],
+"n": 2
+},
+{
+"key": "mp_047",
+"road": "mp",
+"ends": [
+"McCarty Avenue",
+"Baytown"
+],
+"src": [
+"t69"
+],
+"n": 4
+},
+{
+"key": "mp_048",
+"road": "mp",
+"ends": [
+"Benton",
+"Pine Bluff"
+],
+"src": [
+"t76"
+],
+"n": 2
+},
+{
+"key": "mp_049",
+"road": "mp",
+"ends": [
+"Helena",
+"Clarendon"
+],
+"src": [
+"t82"
+],
+"n": 4
+},
+{
+"key": "mp_050",
+"road": "mp",
+"ends": [
+"Springfield",
+"Crane"
+],
+"src": [
+"t06"
+],
+"n": 3
+},
+{
+"key": "mp_051",
+"road": "mp",
+"ends": [
+"Auburn",
+"Crete"
+],
+"src": [
+"t25"
+],
+"n": 2
+},
+{
+"key": "mp_052",
+"road": "mp",
+"ends": [
+"Downs",
+"Stockton"
+],
+"src": [
+"t36"
+],
+"n": 2
+},
+{
+"key": "mp_053",
+"road": "mp",
+"ends": [
+"Butler",
+"Mound City"
+],
+"src": [
+"t15"
+],
+"n": 2
+},
+{
+"key": "mp_054",
+"road": "mp",
+"ends": [
+"Felsenthal",
+"Farmerville"
+],
+"src": [
+"t66b"
+],
+"n": 2
+},
+{
+"key": "mp_055",
+"road": "mp",
+"ends": [
+"Bloomington",
+"Austwell"
+],
+"src": [
+"t96a"
+],
+"n": 2
+},
+{
+"key": "mp_056",
+"road": "mp",
+"ends": [
+"Seadrift",
+"Bloomington"
+],
+"src": [
+"t96b"
+],
+"n": 2
+},
+{
+"key": "mp_057",
+"road": "mp",
+"ends": [
+"Hope",
+"Nashville"
+],
+"src": [
+"t35"
+],
+"n": 2
+},
+{
+"key": "mp_058",
+"road": "mp",
+"ends": [
+"Neelyville",
+"Doniphan"
+],
+"src": [
+"t38"
+],
+"n": 2
+},
+{
+"key": "mp_059",
+"road": "mp",
+"ends": [
+"Delta",
+"Jackson"
+],
+"src": [
+"t77"
+],
+"n": 4
+},
+{
+"key": "mp_060",
+"road": "mp",
+"ends": [
+"Brinkley Branch Junction",
+"Brinkley"
+],
+"src": [
+"t82b"
+],
+"n": 2
+},
+{
+"key": "mp_061",
+"road": "mp",
+"ends": [
+"Mission",
+"Monte Christo"
+],
+"src": [
+"t87"
+],
+"n": 2
+},
+{
+"key": "mp_062",
+"road": "mp",
+"ends": [
+"Hargill",
+"Weslaco"
+],
+"src": [
+"t95"
+],
+"n": 4
+},
+{
+"key": "mp_063",
+"road": "mp",
+"ends": [
+"Victoria",
+"Bloomington"
+],
+"src": [
+"t96"
+],
+"n": 2
+},
+{
+"key": "mp_064",
+"road": "mp",
+"ends": [
+"Carthage",
+"Joplin"
+],
+"src": [
+"t19"
+],
+"n": 2
+},
+{
+"key": "mp_065",
+"road": "mp",
+"ends": [
+"Montrose",
+"Crossett"
+],
+"src": [
+"t43"
+],
+"n": 2
+},
+{
+"key": "mp_066",
+"road": "mp",
+"ends": [
+"San Benito",
+"Rio Hondo"
+],
+"src": [
+"t88"
+],
+"n": 2
+},
+{
+"key": "mp_067",
+"road": "mp",
+"ends": [
+"Delight",
+"Pike Junction"
+],
+"src": [
+"t65b"
+],
+"n": 2
+},
+{
+"key": "mp_068",
+"road": "mp",
+"ends": [
+"La Paloma Junction",
+"La Paloma"
+],
+"src": [
+"t87a"
+],
+"n": 2
+},
+{
+"key": "mp_069",
+"road": "dks",
+"ends": [
+"Searcy",
+"Kensett"
+],
+"src": [
+"t204"
+],
+"n": 4
+}
+],
+"stations": {
+"NYC_ST_LOUIS_UNION_STATION_MO": {
+"name": "St. Louis, Mo.",
+"p": [
+-90.207959,
+38.629009
+]
+},
+"MP_TOWER_GROVE_MO": {
+"name": "Tower Grove, Mo.",
+"p": [
+-90.254794,
+38.622813
+]
+},
+"MP_MAPLEWOOD_MO": {
+"name": "Maplewood, Mo.",
+"p": [
+-90.317625,
+38.607655
+]
+},
+"MP_WEBSTER_GROVES_MO": {
+"name": "Webster Groves, Mo.",
+"p": [
+-90.359221,
+38.59458
+]
+},
+"MP_KIRKWOOD_MO": {
+"name": "Kirkwood, Mo.",
+"p": [
+-90.406617,
+38.580835
+]
+},
+"MP_BARRETT_MO": {
+"name": "Barrett, Mo.",
+"p": [
+-90.458723,
+38.571985
+]
+},
+"MP_VALLEY_PARK_MO": {
+"name": "Valley Park, Mo.",
+"p": [
+-90.493237,
+38.550451
+]
+},
+"MP_JEDBURG_MO": {
+"name": "Jedburg, Mo.",
+"p": [
+-90.580774,
+38.538457
+]
+},
+"MP_GLENCOE_MO": {
+"name": "Glencoe, Mo.",
+"p": [
+-90.612965,
+38.521698
+]
+},
+"MP_EUREKA_MO": {
+"name": "Eureka, Mo.",
+"p": [
+-90.628179,
+38.503074
+]
+},
+"MP_ALLENTON_MO": {
+"name": "Allenton, Mo.",
+"p": [
+-90.669156,
+38.503901
+]
+},
+"MP_PACIFIC_MO": {
+"name": "Pacific, Mo.",
+"p": [
+-90.741359,
+38.481709
+]
+},
+"MP_GRAY_SUMMIT_MO": {
+"name": "Gray Summit, Mo.",
+"p": [
+-90.827785,
+38.493449
+]
+},
+"MP_LABADIE_MO": {
+"name": "Labadie, Mo.",
+"p": [
+-90.843347,
+38.516471
+]
+},
+"MP_WASHINGTON_MO": {
+"name": "Washington, Mo.",
+"p": [
+-91.009619,
+38.560015
+]
+},
+"MP_NEW_HAVEN_MO": {
+"name": "New Haven, Mo.",
+"p": [
+-91.21446,
+38.61417
+]
+},
+"MP_ETLAH_MO": {
+"name": "Etlah, Mo.",
+"p": [
+-91.276186,
+38.639751
+]
+},
+"MP_BERGER_MO": {
+"name": "Berger, Mo.",
+"p": [
+-91.336766,
+38.67857
+]
+},
+"MP_HERMANN_MO": {
+"name": "Hermann, Mo.",
+"p": [
+-91.437537,
+38.707689
+]
+},
+"MP_GASCONADE_MO": {
+"name": "Gasconade, Mo.",
+"p": [
+-91.561135,
+38.672695
+]
+},
+"MP_MORRISON_MO": {
+"name": "Morrison, Mo.",
+"p": [
+-91.638914,
+38.676058
+]
+},
+"MP_CHAMOIS_MO": {
+"name": "Chamois, Mo.",
+"p": [
+-91.775444,
+38.675767
+]
+},
+"MP_ST_AUBERT_MO": {
+"name": "St. Aubert, Mo.",
+"p": [
+-91.860766,
+38.650046
+]
+},
+"MP_BONNOTS_MILL_MO": {
+"name": "Bonnot's Mill, Mo.",
+"p": [
+-91.967867,
+38.57659
+]
+},
+"MP_OSAGE_MO": {
+"name": "Osage, Mo.",
+"p": [
+-92.035293,
+38.553171
+]
+},
+"MP_JEFFERSON_CITY_MO": {
+"name": "Jefferson City, Mo.",
+"p": [
+-92.170387,
+38.579348
+]
+},
+"MP_CALIFORNIA_MO": {
+"name": "California, Mo.",
+"p": [
+-92.566166,
+38.62913
+]
+},
+"MP_TIPTON_MO": {
+"name": "Tipton, Mo.",
+"p": [
+-92.778981,
+38.657351
+]
+},
+"MP_SEDALIA_MO": {
+"name": "Sedalia, Mo.",
+"p": [
+-93.225952,
+38.710961
+]
+},
+"MP_KNOBNOSTER_MO": {
+"name": "Knobnoster, Mo.",
+"p": [
+-93.551218,
+38.766797
+]
+},
+"MP_WARRENSBURG_MO": {
+"name": "Warrensburg, Mo.",
+"p": [
+-93.735502,
+38.762841
+]
+},
+"MP_CENTERVIEW_MO": {
+"name": "Centerview, Mo.",
+"p": [
+-93.843746,
+38.744435
+]
+},
+"MP_HOLDEN_MO": {
+"name": "Holden, Mo.",
+"p": [
+-93.988456,
+38.718443
+]
+},
+"MP_PLEASANT_HILL_MO": {
+"name": "Pleasant Hill, Mo.",
+"p": [
+-94.272949,
+38.784366
+]
+},
+"MP_GREENWOOD_MO": {
+"name": "Greenwood, Mo.",
+"p": [
+-94.337372,
+38.851197
+]
+},
+"MP_LEES_SUMMIT_MO": {
+"name": "Lee's Summit, Mo.",
+"p": [
+-94.378288,
+38.912731
+]
+},
+"MP_LITTLE_BLUE_MO": {
+"name": "Little Blue, Mo.",
+"p": [
+-94.412353,
+38.993691
+]
+},
+"MP_INDEPENDENCE_MO": {
+"name": "Independence, Mo.",
+"p": [
+-94.414281,
+39.089751
+]
+},
+"MILW_KANSAS_CITY_MO": {
+"name": "Kansas City, Mo.",
+"p": [
+-94.585725,
+39.085712
+]
+},
+"MP_COLE_MO": {
+"name": "Cole, Mo.",
+"p": [
+-92.226947,
+38.61708
+]
+},
+"MP_MCKINNEY_MO": {
+"name": "McKinney, Mo.",
+"p": [
+-92.300231,
+38.650781
+]
+},
+"MP_MARION_MO": {
+"name": "Marion, Mo.",
+"p": [
+-92.366321,
+38.692821
+]
+},
+"MP_SANDY_HOOK_MO": {
+"name": "Sandy Hook, Mo.",
+"p": [
+-92.40774,
+38.749265
+]
+},
+"MP_LUPUS_MO": {
+"name": "Lupus, Mo.",
+"p": [
+-92.450779,
+38.84509
+]
+},
+"MP_WOOLRIDGE_MO": {
+"name": "Woolridge, Mo.",
+"p": [
+-92.517299,
+38.905155
+]
+},
+"MP_OVERTON_MO": {
+"name": "Overton, Mo.",
+"p": [
+-92.573716,
+38.947554
+]
+},
+"MP_MERNA_MO": {
+"name": "Merna, Mo.",
+"p": [
+-92.635159,
+38.965897
+]
+},
+"MP_BOONVILLE_MO": {
+"name": "Boonville, Mo.",
+"p": [
+-92.745079,
+38.978995
+]
+},
+"MP_BLACKWATER_MO": {
+"name": "Blackwater, Mo.",
+"p": [
+-92.988615,
+38.980335
+]
+},
+"MP_NELSON_MO": {
+"name": "Nelson, Mo.",
+"p": [
+-93.033124,
+38.989819
+]
+},
+"MP_NAPTON_MO": {
+"name": "Napton, Mo.",
+"p": [
+-93.083949,
+39.052677
+]
+},
+"MP_MARSHALL_MO": {
+"name": "Marshall, Mo.",
+"p": [
+-93.196939,
+39.123701
+]
+},
+"MP_LAKE_JUNCTION_MO": {
+"name": "Lake Junction, Mo.",
+"p": [
+-90.336282,
+38.607252
+]
+},
+"MP_BRENTWOOD_MO": {
+"name": "Brentwood, Mo.",
+"p": [
+-90.349571,
+38.608231
+]
+},
+"MP_ROCK_HILL_MO": {
+"name": "Rock Hill, Mo.",
+"p": [
+-90.358266,
+38.61118
+]
+},
+"MP_LITZINGER_ROAD_MO": {
+"name": "Litzinger Road, Mo.",
+"p": [
+-90.37449,
+38.621266
+]
+},
+"MP_DWYER_MO": {
+"name": "Dwyer, Mo.",
+"p": [
+-90.392104,
+38.636925
+]
+},
+"MP_CHAMINADE_MO": {
+"name": "Chaminade, Mo.",
+"p": [
+-90.404249,
+38.642916
+]
+},
+"MP_MALCOLM_MO": {
+"name": "Malcolm, Mo.",
+"p": [
+-90.431499,
+38.650749
+]
+},
+"MP_BALLAS_ROAD_MO": {
+"name": "Ballas Road, Mo.",
+"p": [
+-90.442984,
+38.663949
+]
+},
+"MP_CHAPMAN_MO": {
+"name": "Chapman, Mo.",
+"p": [
+-90.466186,
+38.675256
+]
+},
+"MP_PAOLA_KS": {
+"name": "Paola, Kan.",
+"p": [
+-94.883639,
+38.576496
+]
+},
+"MP_OSAWATOMIE_KS": {
+"name": "Osawatomie, Kan.",
+"p": [
+-94.952254,
+38.497044
+]
+},
+"MP_RANTOUL_KS": {
+"name": "Rantoul, Kan.",
+"p": [
+-95.102585,
+38.551711
+]
+},
+"MP_OTTAWA_KS": {
+"name": "Ottawa, Kan.",
+"p": [
+-95.267024,
+38.61715
+]
+},
+"MP_POMONA_KS": {
+"name": "Pomona, Kan.",
+"p": [
+-95.452329,
+38.602228
+]
+},
+"MP_LOMAX_KS": {
+"name": "Lomax, Kan.",
+"p": [
+-95.520244,
+38.601886
+]
+},
+"MP_LYNDON_KS": {
+"name": "Lyndon, Kan.",
+"p": [
+-95.681969,
+38.641792
+]
+},
+"MP_OSAGE_CITY_KS": {
+"name": "Osage City, Kan.",
+"p": [
+-95.825372,
+38.638835
+]
+},
+"MP_ADMIRE_KS": {
+"name": "Admire, Kan.",
+"p": [
+-96.107181,
+38.642696
+]
+},
+"MP_ALLEN_KS": {
+"name": "Allen, Kan.",
+"p": [
+-96.176205,
+38.652684
+]
+},
+"MP_BUSHONG_KS": {
+"name": "Bushong, Kan.",
+"p": [
+-96.264118,
+38.642091
+]
+},
+"MP_COUNCIL_GROVE_KS": {
+"name": "Council Grove, Kan.",
+"p": [
+-96.490376,
+38.658814
+]
+},
+"MP_WILSEY_KS": {
+"name": "Wilsey, Kan.",
+"p": [
+-96.683602,
+38.636457
+]
+},
+"MP_DELAVAN_KS": {
+"name": "Delavan, Kan.",
+"p": [
+-96.815245,
+38.655456
+]
+},
+"MP_HERINGTON_KS": {
+"name": "Herington, Kan.",
+"p": [
+-96.942707,
+38.672266
+]
+},
+"MP_HOPE_KS": {
+"name": "Hope, Kan.",
+"p": [
+-97.08643,
+38.694197
+]
+},
+"MP_DILLON_KS": {
+"name": "Dillon, Kan.",
+"p": [
+-97.158282,
+38.690042
+]
+},
+"MP_ELMO_KS": {
+"name": "Elmo, Kan.",
+"p": [
+-97.236248,
+38.685442
+]
+},
+"MP_CARLTON_KS": {
+"name": "Carlton, Kan.",
+"p": [
+-97.302626,
+38.684629
+]
+},
+"MP_GYPSUM_KS": {
+"name": "Gypsum, Kan.",
+"p": [
+-97.427628,
+38.706899
+]
+},
+"MP_KIPP_KS": {
+"name": "Kipp, Kan.",
+"p": [
+-97.458513,
+38.784327
+]
+},
+"MP_SALINA_KS": {
+"name": "Salina, Kan.",
+"p": [
+-97.616659,
+38.847088
+]
+},
+"MP_SMOLAN_KS": {
+"name": "Smolan, Kan.",
+"p": [
+-97.683249,
+38.740618
+]
+},
+"MP_FALUN_KS": {
+"name": "Falun, Kan.",
+"p": [
+-97.761259,
+38.668262
+]
+},
+"MP_MARQUETTE_KS": {
+"name": "Marquette, Kan.",
+"p": [
+-97.833684,
+38.558747
+]
+},
+"MP_LANGLEY_KS": {
+"name": "Langley, Kan.",
+"p": [
+-97.965263,
+38.54668
+]
+},
+"MP_CRAWFORD_KS": {
+"name": "Crawford, Kan.",
+"p": [
+-98.034741,
+38.514626
+]
+},
+"MP_GENESEO_KS": {
+"name": "Geneseo, Kan.",
+"p": [
+-98.156485,
+38.514775
+]
+},
+"MP_FREDERICK_KS": {
+"name": "Frederick, Kan.",
+"p": [
+-98.265261,
+38.514886
+]
+},
+"MP_BUSHTON_KS": {
+"name": "Bushton, Kan.",
+"p": [
+-98.395709,
+38.514551
+]
+},
+"MP_CLAFLIN_KS": {
+"name": "Claflin, Kan.",
+"p": [
+-98.533712,
+38.522086
+]
+},
+"MP_RED_WING_KS": {
+"name": "Red Wing, Kan.",
+"p": [
+-98.668573,
+38.521848
+]
+},
+"MP_HOISINGTON_KS": {
+"name": "Hoisington, Kan.",
+"p": [
+-98.777076,
+38.511249
+]
+},
+"MP_BOYD_KS": {
+"name": "Boyd, Kan.",
+"p": [
+-98.846279,
+38.519946
+]
+},
+"MP_OLMITZ_KS": {
+"name": "Olmitz, Kan.",
+"p": [
+-98.935918,
+38.518384
+]
+},
+"MP_OTIS_KS": {
+"name": "Otis, Kan.",
+"p": [
+-99.05481,
+38.533705
+]
+},
+"MP_BISON_KS": {
+"name": "Bison, Kan.",
+"p": [
+-99.199093,
+38.523341
+]
+},
+"MP_LA_CROSSE_KS": {
+"name": "La Crosse, Kan.",
+"p": [
+-99.308355,
+38.532211
+]
+},
+"MP_HARGRAVE_KS": {
+"name": "Hargrave, Kan.",
+"p": [
+-99.441409,
+38.555073
+]
+},
+"MP_MCCRACKEN_KS": {
+"name": "McCracken, Kan.",
+"p": [
+-99.56774,
+38.583155
+]
+},
+"MP_BROWNELL_KS": {
+"name": "Brownell, Kan.",
+"p": [
+-99.742234,
+38.638965
+]
+},
+"MP_RANSOM_KS": {
+"name": "Ransom, Kan.",
+"p": [
+-99.929246,
+38.633276
+]
+},
+"MP_ARNOLD_KS": {
+"name": "Arnold, Kan.",
+"p": [
+-100.0478,
+38.641509
+]
+},
+"MP_UTICA_KS": {
+"name": "Utica, Kan.",
+"p": [
+-100.167076,
+38.64166
+]
+},
+"MP_PENDENNIS_KS": {
+"name": "Pendennis, Kan.",
+"p": [
+-100.33565,
+38.639835
+]
+},
+"MP_SHIELDS_KS": {
+"name": "Shields, Kan.",
+"p": [
+-100.445766,
+38.615416
+]
+},
+"MP_HEALY_KS": {
+"name": "Healy, Kan.",
+"p": [
+-100.580432,
+38.603021
+]
+},
+"MP_SCOTT_CITY_KS": {
+"name": "Scott City, Kan.",
+"p": [
+-100.906652,
+38.487095
+]
+},
+"MP_MODOC_KS": {
+"name": "Modoc, Kan.",
+"p": [
+-101.084024,
+38.48672
+]
+},
+"MP_MARIENTHAL_KS": {
+"name": "Marienthal, Kan.",
+"p": [
+-101.212981,
+38.486171
+]
+},
+"MP_CORONADO_KS": {
+"name": "Coronado, Kan.",
+"p": [
+-101.305066,
+38.485828
+]
+},
+"MP_LEOTI_KS": {
+"name": "Leoti, Kan.",
+"p": [
+-101.359506,
+38.485563
+]
+},
+"MP_SELKIRK_KS": {
+"name": "Selkirk, Kan.",
+"p": [
+-101.54224,
+38.473067
+]
+},
+"MP_TRIBUNE_KS": {
+"name": "Tribune, Kan.",
+"p": [
+-101.759254,
+38.468151
+]
+},
+"MP_HORACE_KS": {
+"name": "Horace, Kan.",
+"p": [
+-101.791751,
+38.4729
+]
+},
+"MP_TOWNER_CO": {
+"name": "Towner, Colo.",
+"p": [
+-102.083455,
+38.472047
+]
+},
+"MP_SHERIDAN_LAKE_CO": {
+"name": "Sheridan Lake, Colo.",
+"p": [
+-102.294609,
+38.466404
+]
+},
+"MP_BRANDON_CO": {
+"name": "Brandon, Colo.",
+"p": [
+-102.439721,
+38.448652
+]
+},
+"MP_CHIVINGTON_CO": {
+"name": "Chivington, Colo.",
+"p": [
+-102.54368,
+38.43647
+]
+},
+"MP_EADS_CO": {
+"name": "Eads, Colo.",
+"p": [
+-102.782623,
+38.478668
+]
+},
+"MP_GALATEA_CO": {
+"name": "Galatea, Colo.",
+"p": [
+-103.023823,
+38.503185
+]
+},
+"MP_HASWELL_CO": {
+"name": "Haswell, Colo.",
+"p": [
+-103.140203,
+38.462324
+]
+},
+"MP_ARLINGTON_CO": {
+"name": "Arlington, Colo.",
+"p": [
+-103.343273,
+38.337557
+]
+},
+"MP_SUGAR_CITY_CO": {
+"name": "Sugar City, Colo.",
+"p": [
+-103.663139,
+38.23417
+]
+},
+"MP_ORDWAY_CO": {
+"name": "Ordway, Colo.",
+"p": [
+-103.754847,
+38.215807
+]
+},
+"MP_CROWLEY_CO": {
+"name": "Crowley, Colo.",
+"p": [
+-103.85212,
+38.193658
+]
+},
+"MP_OLNEY_SPRINGS_CO": {
+"name": "Olney Springs, Colo.",
+"p": [
+-103.940163,
+38.167853
+]
+},
+"MP_NEPESTA_CO": {
+"name": "Nepesta, Colo.",
+"p": [
+-104.162811,
+38.196904
+]
+},
+"MP_BOONE_CO": {
+"name": "Boone, Colo.",
+"p": [
+-104.245022,
+38.247784
+]
+},
+"MP_AVONDALE_CO": {
+"name": "Avondale, Colo.",
+"p": [
+-104.336257,
+38.259487
+]
+},
+"MP_BAXTER_CO": {
+"name": "Baxter, Colo.",
+"p": [
+-104.491791,
+38.275614
+]
+},
+"ATSF_PUEBLO_CO": {
+"name": "Pueblo, Colo.",
+"p": [
+-104.613316,
+38.261288
+]
+},
+"MP_LINDSBORG_KS": {
+"name": "Lindsborg, Kan.",
+"p": [
+-97.672233,
+38.572812
+]
+},
+"MP_SPRINGFIELD_MO": {
+"name": "Springfield, Mo.",
+"p": [
+-93.29828,
+37.210113
+]
+},
+"MP_BATTLEFIELD_MO": {
+"name": "Battlefield, Mo.",
+"p": [
+-93.367745,
+37.114273
+]
+},
+"MP_TERRELL_MO": {
+"name": "Terrell, Mo.",
+"p": [
+-93.404398,
+37.099763
+]
+},
+"MP_CLEVER_MO": {
+"name": "Clever, Mo.",
+"p": [
+-93.459068,
+37.035111
+]
+},
+"MP_HURLEY_MO": {
+"name": "Hurley, Mo.",
+"p": [
+-93.495209,
+36.934065
+]
+},
+"MP_CRANE_MO": {
+"name": "Crane, Mo.",
+"p": [
+-93.572712,
+36.903205
+]
+},
+"MP_GEORGETOWN_MO": {
+"name": "Georgetown, Mo.",
+"p": [
+-93.252013,
+38.757092
+]
+},
+"MP_HUGHESVILLE_MO": {
+"name": "Hughesville, Mo.",
+"p": [
+-93.296031,
+38.834366
+]
+},
+"MP_HOUSTONIA_MO": {
+"name": "Houstonia, Mo.",
+"p": [
+-93.35415,
+38.897105
+]
+},
+"MP_SWEET_SPRINGS_MO": {
+"name": "Sweet Springs, Mo.",
+"p": [
+-93.415414,
+38.966327
+]
+},
+"MP_EMMA_MO": {
+"name": "Emma, Mo.",
+"p": [
+-93.494355,
+38.970998
+]
+},
+"MP_CONCORDIA_MO": {
+"name": "Concordia, Mo.",
+"p": [
+-93.568499,
+38.982729
+]
+},
+"MP_AULLVILLE_MO": {
+"name": "Aullville, Mo.",
+"p": [
+-93.674849,
+39.016868
+]
+},
+"MP_HIGGINSVILLE_MO": {
+"name": "Higginsville, Mo.",
+"p": [
+-93.715085,
+39.073218
+]
+},
+"MP_ARGONNE_MO": {
+"name": "Argonne, Mo.",
+"p": [
+-93.795826,
+39.162887
+]
+},
+"MP_LEXINGTON_MO": {
+"name": "Lexington, Mo.",
+"p": [
+-93.861001,
+39.178932
+]
+},
+"MP_MYRICK_MO": {
+"name": "Myrick, Mo.",
+"p": [
+-93.899371,
+39.178303
+]
+},
+"MP_CARTHAGE_MO": {
+"name": "Carthage, Mo.",
+"p": [
+-94.308939,
+37.180899
+]
+},
+"MP_LA_RUSSELL_MO": {
+"name": "La Russell, Mo.",
+"p": [
+-94.056546,
+37.145932
+]
+},
+"MP_STOTTS_CITY_MO": {
+"name": "Stotts City, Mo.",
+"p": [
+-93.948889,
+37.134811
+]
+},
+"MP_HOBERG_MO": {
+"name": "Hoberg, Mo.",
+"p": [
+-93.845346,
+37.068106
+]
+},
+"MP_AURORA_MO": {
+"name": "Aurora, Mo.",
+"p": [
+-93.718557,
+36.97563
+]
+},
+"MP_ELSEY_MO": {
+"name": "Elsey, Mo.",
+"p": [
+-93.543461,
+36.854889
+]
+},
+"MP_GALENA_MO": {
+"name": "Galena, Mo.",
+"p": [
+-93.46444,
+36.805413
+]
+},
+"MP_REEDS_SPRINGS_MO": {
+"name": "Reeds Springs, Mo.",
+"p": [
+-93.376886,
+36.749078
+]
+},
+"MP_ROARK_MO": {
+"name": "Roark, Mo.",
+"p": [
+-93.341333,
+36.705452
+]
+},
+"MP_BRANSON_MO": {
+"name": "Branson, Mo.",
+"p": [
+-93.214967,
+36.644621
+]
+},
+"MP_HOLLISTER_MO": {
+"name": "Hollister, Mo.",
+"p": [
+-93.216107,
+36.62285
+]
+},
+"MP_CRICKET_MO": {
+"name": "Cricket, Mo.",
+"p": [
+-93.202247,
+36.449759
+]
+},
+"MP_MYRTLE_AR": {
+"name": "Myrtle, Ark.",
+"p": [
+-93.087808,
+36.367979
+]
+},
+"MP_BERGMAN_AR": {
+"name": "Bergman, Ark.",
+"p": [
+-93.008101,
+36.315693
+]
+},
+"MP_ZINC_AR": {
+"name": "Zinc, Ark.",
+"p": [
+-92.914101,
+36.284516
+]
+},
+"MP_PYATT_AR": {
+"name": "Pyatt, Ark.",
+"p": [
+-92.843129,
+36.251094
+]
+},
+"MP_YELLVILLE_AR": {
+"name": "Yellville, Ark.",
+"p": [
+-92.692048,
+36.251915
+]
+},
+"MP_FLIPPIN_AR": {
+"name": "Flippin, Ark.",
+"p": [
+-92.597557,
+36.278766
+]
+},
+"MP_COTTER_AR": {
+"name": "Cotter, Ark.",
+"p": [
+-92.528581,
+36.2688
+]
+},
+"MP_BUFFALO_AR": {
+"name": "Buffalo, Ark.",
+"p": [
+-92.444283,
+36.167432
+]
+},
+"MP_CARTNEY_AR": {
+"name": "Cartney, Ark.",
+"p": [
+-92.385085,
+36.192889
+]
+},
+"MP_NORFORK_AR": {
+"name": "Norfork, Ark.",
+"p": [
+-92.286269,
+36.205524
+]
+},
+"MP_BERRY_AR": {
+"name": "Berry, Ark.",
+"p": [
+-92.22403,
+36.148178
+]
+},
+"MP_CALICO_ROCK_AR": {
+"name": "Calico Rock, Ark.",
+"p": [
+-92.140858,
+36.115488
+]
+},
+"MP_MOUNT_OLIVE_AR": {
+"name": "Mount Olive, Ark.",
+"p": [
+-92.09193,
+35.997944
+]
+},
+"MP_SYLAMORE_AR": {
+"name": "Sylamore, Ark.",
+"p": [
+-92.108372,
+35.940809
+]
+},
+"MP_GUION_AR": {
+"name": "Guion, Ark.",
+"p": [
+-91.940181,
+35.922344
+]
+},
+"MP_ONEAL_AR": {
+"name": "O'Neal, Ark.",
+"p": [
+-91.858766,
+35.774849
+]
+},
+"MP_CUSHMAN_JUNCTION_AR": {
+"name": "Cushman Junction, Ark.",
+"p": [
+-91.688285,
+35.76901
+]
+},
+"MP_BATESVILLE_AR": {
+"name": "Batesville, Ark.",
+"p": [
+-91.651643,
+35.773335
+]
+},
+"MP_MOOREFIELD_AR": {
+"name": "Moorefield, Ark.",
+"p": [
+-91.569828,
+35.768129
+]
+},
+"MP_SULPHUR_ROCK_AR": {
+"name": "Sulphur Rock, Ark.",
+"p": [
+-91.510058,
+35.746323
+]
+},
+"MP_NEWARK_AR": {
+"name": "Newark, Ark.",
+"p": [
+-91.44408,
+35.695541
+]
+},
+"MP_PAROQUET_AR": {
+"name": "Paroquet, Ark.",
+"p": [
+-91.362132,
+35.674214
+]
+},
+"MP_DIAZ_AR": {
+"name": "Diaz, Ark.",
+"p": [
+-91.263624,
+35.635996
+]
+},
+"MP_NEWPORT_AR": {
+"name": "Newport, Ark.",
+"p": [
+-91.283408,
+35.606777
+]
+},
+"MP_BALD_KNOB_AR": {
+"name": "Bald Knob, Ark.",
+"p": [
+-91.566933,
+35.309079
+]
+},
+"MP_RIO_VISTA_AR": {
+"name": "Rio Vista, Ark.",
+"p": [
+-91.462254,
+35.287862
+]
+},
+"MP_NEW_AUGUSTA_AR": {
+"name": "New Augusta, Ark.",
+"p": [
+-91.357839,
+35.267264
+]
+},
+"MP_PATTERSON_AR": {
+"name": "Patterson, Ark.",
+"p": [
+-91.233109,
+35.258088
+]
+},
+"MP_MCCRORY_AR": {
+"name": "McCrory, Ark.",
+"p": [
+-91.200253,
+35.255719
+]
+},
+"MP_FAIR_OAKS_AR": {
+"name": "Fair Oaks, Ark.",
+"p": [
+-91.014238,
+35.241949
+]
+},
+"MP_WYNNE_AR": {
+"name": "Wynne, Ark.",
+"p": [
+-90.786558,
+35.22487
+]
+},
+"MP_LEVESQUE_AR": {
+"name": "Levesque, Ark.",
+"p": [
+-90.717175,
+35.244494
+]
+},
+"MP_PARKIN_AR": {
+"name": "Parkin, Ark.",
+"p": [
+-90.568729,
+35.266584
+]
+},
+"MP_EARLE_AR": {
+"name": "Earle, Ark.",
+"p": [
+-90.467057,
+35.269498
+]
+},
+"MP_CRAWFORDSVILLE_AR": {
+"name": "Crawfordsville, Ark.",
+"p": [
+-90.326528,
+35.223352
+]
+},
+"MP_BRIDGE_JUNCTION_AR": {
+"name": "Bridge Junction, Ark.",
+"p": [
+-90.091286,
+35.141246
+]
+},
+"SSW_MEMPHIS_UNION_STATION_TN": {
+"name": "Memphis, Tenn.",
+"p": [
+-90.055597,
+35.13245
+]
+},
+"MP_LYONS_KS": {
+"name": "Lyons, Kan.",
+"p": [
+-98.192547,
+38.344936
+]
+},
+"MP_STERLING_KS": {
+"name": "Sterling, Kan.",
+"p": [
+-98.193285,
+38.212189
+]
+},
+"MP_NICKERSON_KS": {
+"name": "Nickerson, Kan.",
+"p": [
+-98.086176,
+38.145055
+]
+},
+"MP_HUTCHINSON_KS": {
+"name": "Hutchinson, Kan.",
+"p": [
+-97.938884,
+38.04393
+]
+},
+"MP_ELMER_KS": {
+"name": "Elmer, Kan.",
+"p": [
+-97.930911,
+37.980934
+]
+},
+"MP_YODER_KS": {
+"name": "Yoder, Kan.",
+"p": [
+-97.865902,
+37.938067
+]
+},
+"MP_HAVEN_KS": {
+"name": "Haven, Kan.",
+"p": [
+-97.782818,
+37.898943
+]
+},
+"MP_MT_HOPE_KS": {
+"name": "Mt. Hope, Kan.",
+"p": [
+-97.668414,
+37.865625
+]
+},
+"MP_ANDALE_KS": {
+"name": "Andale, Kan.",
+"p": [
+-97.632222,
+37.790492
+]
+},
+"MP_COLWICH_KS": {
+"name": "Colwich, Kan.",
+"p": [
+-97.537414,
+37.784367
+]
+},
+"MP_MAIZE_KS": {
+"name": "Maize, Kan.",
+"p": [
+-97.466526,
+37.778099
+]
+},
+"MP_WICHITA_KS": {
+"name": "Wichita, Kan.",
+"p": [
+-97.340646,
+37.692222
+]
+},
+"MP_BUTLER_MO": {
+"name": "Butler, Mo.",
+"p": [
+-94.344949,
+38.258621
+]
+},
+"MP_NYHART_MO": {
+"name": "Nyhart, Mo.",
+"p": [
+-94.430757,
+38.204342
+]
+},
+"MP_FOSTER_MO": {
+"name": "Foster, Mo.",
+"p": [
+-94.508653,
+38.171863
+]
+},
+"MP_PLEASANTON_KS": {
+"name": "Pleasanton, Kan.",
+"p": [
+-94.705693,
+38.177165
+]
+},
+"MP_MOUND_CITY_KS": {
+"name": "Mound City, Kan.",
+"p": [
+-94.814526,
+38.147317
+]
+},
+"MP_ORE_MO": {
+"name": "Ore, Mo.",
+"p": [
+-94.332571,
+38.729481
+]
+},
+"MP_HARRISONVILLE_MO": {
+"name": "Harrisonville, Mo.",
+"p": [
+-94.353194,
+38.660011
+]
+},
+"MP_LONE_TREE_MO": {
+"name": "Lone Tree, Mo.",
+"p": [
+-94.360015,
+38.568789
+]
+},
+"MP_ARCHIE_MO": {
+"name": "Archie, Mo.",
+"p": [
+-94.353228,
+38.481241
+]
+},
+"MP_ADRIAN_MO": {
+"name": "Adrian, Mo.",
+"p": [
+-94.353101,
+38.397957
+]
+},
+"MP_PASSAIC_MO": {
+"name": "Passaic, Mo.",
+"p": [
+-94.350223,
+38.321091
+]
+},
+"MP_ATHOL_MO": {
+"name": "Athol, Mo.",
+"p": [
+-94.378851,
+38.172448
+]
+},
+"MP_RICH_HILL_MO": {
+"name": "Rich Hill, Mo.",
+"p": [
+-94.360884,
+38.096032
+]
+},
+"MP_METZ_MO": {
+"name": "Metz, Mo.",
+"p": [
+-94.4436,
+37.995099
+]
+},
+"MP_RICHARDS_MO": {
+"name": "Richards, Mo.",
+"p": [
+-94.557751,
+37.906041
+]
+},
+"MP_FORT_SCOTT_KS": {
+"name": "Fort Scott, Kan.",
+"p": [
+-94.708201,
+37.844907
+]
+},
+"MP_MARMATON_KS": {
+"name": "Marmaton, Kan.",
+"p": [
+-94.845391,
+37.83107
+]
+},
+"MP_REDFIELD_KS": {
+"name": "Redfield, Kan.",
+"p": [
+-94.882945,
+37.834779
+]
+},
+"MP_UNIONTOWN_KS": {
+"name": "Uniontown, Kan.",
+"p": [
+-94.97584,
+37.84492
+]
+},
+"MP_BRONSON_KS": {
+"name": "Bronson, Kan.",
+"p": [
+-95.073581,
+37.896553
+]
+},
+"MP_MORAN_KS": {
+"name": "Moran, Kan.",
+"p": [
+-95.169509,
+37.914351
+]
+},
+"MP_LA_HARPE_KS": {
+"name": "La Harpe, Kan.",
+"p": [
+-95.298775,
+37.914717
+]
+},
+"MP_IOLA_KS": {
+"name": "Iola, Kan.",
+"p": [
+-95.4005,
+37.925599
+]
+},
+"MP_PIQUA_KS": {
+"name": "Piqua, Kan.",
+"p": [
+-95.533298,
+37.920367
+]
+},
+"MP_ATHENS_KS": {
+"name": "Athens, Kan.",
+"p": [
+-95.605224,
+37.907987
+]
+},
+"MP_DURAND_KS": {
+"name": "Durand, Kan.",
+"p": [
+-95.694364,
+37.890657
+]
+},
+"MP_YATES_CENTER_KS": {
+"name": "Yates Center, Kan.",
+"p": [
+-95.733073,
+37.883355
+]
+},
+"MP_BATESVILLE_KS": {
+"name": "Batesville, Kan.",
+"p": [
+-95.86677,
+37.83675
+]
+},
+"MP_TORONTO_KS": {
+"name": "Toronto, Kan.",
+"p": [
+-95.9523,
+37.800114
+]
+},
+"MP_NEAL_KS": {
+"name": "Neal, Kan.",
+"p": [
+-96.080847,
+37.831031
+]
+},
+"MP_EUREKA_KS": {
+"name": "Eureka, Kan.",
+"p": [
+-96.292052,
+37.828079
+]
+},
+"MP_REECE_KS": {
+"name": "Reece, Kan.",
+"p": [
+-96.446785,
+37.797988
+]
+},
+"MP_SALLYARDS_KS": {
+"name": "Sallyards, Kan.",
+"p": [
+-96.505571,
+37.820999
+]
+},
+"MP_ROSALIA_KS": {
+"name": "Rosalia, Kan.",
+"p": [
+-96.61731,
+37.817798
+]
+},
+"MP_PONTIAC_KS": {
+"name": "Pontiac, Kan.",
+"p": [
+-96.715331,
+37.817781
+]
+},
+"MP_ELDORADO_KS": {
+"name": "Eldorado, Kan.",
+"p": [
+-96.843164,
+37.820822
+]
+},
+"MP_MIDIAN_KS": {
+"name": "Midian, Kan.",
+"p": [
+-96.944364,
+37.814569
+]
+},
+"MP_TOWANDA_KS": {
+"name": "Towanda, Kan.",
+"p": [
+-96.996857,
+37.795646
+]
+},
+"MP_BENTON_KS": {
+"name": "Benton, Kan.",
+"p": [
+-97.102177,
+37.790911
+]
+},
+"MP_GREENWICH_KS": {
+"name": "Greenwich, Kan.",
+"p": [
+-97.196171,
+37.784567
+]
+},
+"MP_PANAMA_MO": {
+"name": "Panama, Mo.",
+"p": [
+-94.358687,
+38.04826
+]
+},
+"MP_ARTHUR_MO": {
+"name": "Arthur, Mo.",
+"p": [
+-94.369008,
+38.011992
+]
+},
+"MP_HORTON_MO": {
+"name": "Horton, Mo.",
+"p": [
+-94.365543,
+37.977201
+]
+},
+"MP_NEVADA_MO": {
+"name": "Nevada, Mo.",
+"p": [
+-94.348045,
+37.838327
+]
+},
+"MP_MILO_MO": {
+"name": "Milo, Mo.",
+"p": [
+-94.306305,
+37.755023
+]
+},
+"MP_SHELDON_MO": {
+"name": "Sheldon, Mo.",
+"p": [
+-94.296379,
+37.657382
+]
+},
+"MP_IRWIN_MO": {
+"name": "Irwin, Mo.",
+"p": [
+-94.285155,
+37.586971
+]
+},
+"MP_LAMAR_MO": {
+"name": "Lamar, Mo.",
+"p": [
+-94.270219,
+37.493675
+]
+},
+"MP_BOSTON_MO": {
+"name": "Boston, Mo.",
+"p": [
+-94.281143,
+37.417275
+]
+},
+"MP_JASPER_MO": {
+"name": "Jasper, Mo.",
+"p": [
+-94.305733,
+37.336651
+]
+},
+"MP_WEBB_CITY_MO": {
+"name": "Webb City, Mo.",
+"p": [
+-94.454413,
+37.147369
+]
+},
+"MP_JOPLIN_MO": {
+"name": "Joplin, Mo.",
+"p": [
+-94.512703,
+37.080082
+]
+},
+"MP_COFFEYVILLE_KS": {
+"name": "Coffeyville, Kan.",
+"p": [
+-95.616441,
+37.030427
+]
+},
+"MP_DEARING_KS": {
+"name": "Dearing, Kan.",
+"p": [
+-95.714542,
+37.055901
+]
+},
+"MP_TYRO_KS": {
+"name": "Tyro, Kan.",
+"p": [
+-95.823627,
+37.037976
+]
+},
+"MP_CANEY_KS": {
+"name": "Caney, Kan.",
+"p": [
+-95.942395,
+37.020619
+]
+},
+"MP_NIOTAZE_KS": {
+"name": "Niotaze, Kan.",
+"p": [
+-96.01417,
+37.07447
+]
+},
+"MP_PERU_KS": {
+"name": "Peru, Kan.",
+"p": [
+-96.095949,
+37.088997
+]
+},
+"MP_SEDAN_KS": {
+"name": "Sedan, Kan.",
+"p": [
+-96.185812,
+37.122132
+]
+},
+"MP_LOWE_KS": {
+"name": "Lowe, Kan.",
+"p": [
+-96.328117,
+37.137177
+]
+},
+"MP_WAUNETA_KS": {
+"name": "Wauneta, Kan.",
+"p": [
+-96.382901,
+37.105342
+]
+},
+"MP_CEDAR_VALE_KS": {
+"name": "Cedar Vale, Kan.",
+"p": [
+-96.501099,
+37.09921
+]
+},
+"MP_TAUSSIG_KS": {
+"name": "Taussig, Kan.",
+"p": [
+-96.570856,
+37.105703
+]
+},
+"MP_HOOSER_KS": {
+"name": "Hooser, Kan.",
+"p": [
+-96.629619,
+37.139423
+]
+},
+"MP_DEXTER_KS": {
+"name": "Dexter, Kan.",
+"p": [
+-96.712979,
+37.181641
+]
+},
+"MP_SILVERDALE_KS": {
+"name": "Silverdale, Kan.",
+"p": [
+-96.912787,
+37.037203
+]
+},
+"MP_ARKANSAS_CITY_KS": {
+"name": "Arkansas City, Kan.",
+"p": [
+-97.044346,
+37.059734
+]
+},
+"MP_KANSAS_CITY_KANSAS_CENTRAL_AVENUE_KS": {
+"name": "Kansas City, Kansas (Central Avenue), Kan.",
+"p": [
+-94.590819,
+39.109799
+]
+},
+"MP_WOLCOTT_KS": {
+"name": "Wolcott, Kan.",
+"p": [
+-94.803775,
+39.190669
+]
+},
+"MP_LEAVENWORTH_KS": {
+"name": "Leavenworth, Kan.",
+"p": [
+-94.908793,
+39.318689
+]
+},
+"MP_FORT_LEAVENWORTH_KS": {
+"name": "Fort Leavenworth, Kan.",
+"p": [
+-94.91347,
+39.35677
+]
+},
+"MP_OAK_MILLS_KS": {
+"name": "Oak Mills, Kan.",
+"p": [
+-95.012136,
+39.447302
+]
+},
+"ATSF_ATCHISON_U_D_KS": {
+"name": "Atchison, Kan.",
+"p": [
+-95.120855,
+39.560272
+]
+},
+"MP_SHANNON_KS": {
+"name": "Shannon, Kan.",
+"p": [
+-95.246871,
+39.565415
+]
+},
+"MP_LANCASTER_KS": {
+"name": "Lancaster, Kan.",
+"p": [
+-95.304726,
+39.575869
+]
+},
+"MP_HURON_KS": {
+"name": "Huron, Kan.",
+"p": [
+-95.353452,
+39.639841
+]
+},
+"MP_EVEREST_KS": {
+"name": "Everest, Kan.",
+"p": [
+-95.42427,
+39.677362
+]
+},
+"MP_WILLIS_KS": {
+"name": "Willis, Kan.",
+"p": [
+-95.507182,
+39.722516
+]
+},
+"MP_BAKER_KS": {
+"name": "Baker, Kan.",
+"p": [
+-95.562646,
+39.753139
+]
+},
+"MP_HIAWATHA_KS": {
+"name": "Hiawatha, Kan.",
+"p": [
+-95.540525,
+39.850898
+]
+},
+"MP_PADONIA_KS": {
+"name": "Padonia, Kan.",
+"p": [
+-95.562976,
+39.926492
+]
+},
+"MP_RESERVE_KS": {
+"name": "Reserve, Kan.",
+"p": [
+-95.563418,
+39.985245
+]
+},
+"MP_FALLS_CITY_NE": {
+"name": "Falls City, Nebr.",
+"p": [
+-95.612242,
+40.059652
+]
+},
+"MP_VERDON_NE": {
+"name": "Verdon, Nebr.",
+"p": [
+-95.7203,
+40.158642
+]
+},
+"MP_STELLA_NE": {
+"name": "Stella, Nebr.",
+"p": [
+-95.781976,
+40.234867
+]
+},
+"MP_HOWE_NE": {
+"name": "Howe, Nebr.",
+"p": [
+-95.820027,
+40.324833
+]
+},
+"MP_AUBURN_NE": {
+"name": "Auburn, Nebr.",
+"p": [
+-95.832835,
+40.396935
+]
+},
+"MP_JULIAN_NE": {
+"name": "Julian, Nebr.",
+"p": [
+-95.870728,
+40.525732
+]
+},
+"MP_PAUL_NE": {
+"name": "Paul, Nebr.",
+"p": [
+-95.898194,
+40.601308
+]
+},
+"MP_NEBRASKA_CITY_NE": {
+"name": "Nebraska City, Nebr.",
+"p": [
+-95.855122,
+40.683018
+]
+},
+"MP_WYOMING_NE": {
+"name": "Wyoming, Nebr.",
+"p": [
+-95.921849,
+40.739925
+]
+},
+"MP_UNION_NE": {
+"name": "Union, Nebr.",
+"p": [
+-95.924544,
+40.813226
+]
+},
+"MP_MURRAY_NE": {
+"name": "Murray, Nebr.",
+"p": [
+-95.925736,
+40.914671
+]
+},
+"MP_MYNARD_NE": {
+"name": "Mynard, Nebr.",
+"p": [
+-95.923878,
+40.972005
+]
+},
+"MP_PLATTSMOUTH_NE": {
+"name": "Plattsmouth, Nebr.",
+"p": [
+-95.896454,
+41.017087
+]
+},
+"MP_LA_PLATTE_NE": {
+"name": "La Platte, Nebr.",
+"p": [
+-95.924582,
+41.0714
+]
+},
+"MP_FORT_CROOK_NE": {
+"name": "Fort Crook, Nebr.",
+"p": [
+-95.92719,
+41.125409
+]
+},
+"MILW_OMAHA_NE": {
+"name": "Omaha, Nebr.",
+"p": [
+-95.928703,
+41.25119
+]
+},
+"MP_TALMAGE_NE": {
+"name": "Talmage, Nebr.",
+"p": [
+-96.020744,
+40.533293
+]
+},
+"MP_COOK_NE": {
+"name": "Cook, Nebr.",
+"p": [
+-96.161567,
+40.507832
+]
+},
+"MP_DOUGLAS_NE": {
+"name": "Douglas, Nebr.",
+"p": [
+-96.382198,
+40.588231
+]
+},
+"MP_HICKMAN_NE": {
+"name": "Hickman, Nebr.",
+"p": [
+-96.631071,
+40.617897
+]
+},
+"MP_CRETE_NE": {
+"name": "Crete, Nebr.",
+"p": [
+-96.962358,
+40.621925
+]
+},
+"MP_NEHAWKA_NE": {
+"name": "Nehawka, Nebr.",
+"p": [
+-95.991695,
+40.828367
+]
+},
+"MP_WEEPING_WATER_NE": {
+"name": "Weeping Water, Nebr.",
+"p": [
+-96.14059,
+40.868863
+]
+},
+"MP_WABASH_NE": {
+"name": "Wabash, Nebr.",
+"p": [
+-96.256645,
+40.883241
+]
+},
+"MP_ELMWOOD_NE": {
+"name": "Elmwood, Nebr.",
+"p": [
+-96.292729,
+40.838469
+]
+},
+"MP_EAGLE_NE": {
+"name": "Eagle, Nebr.",
+"p": [
+-96.430038,
+40.817471
+]
+},
+"MP_WALTON_NE": {
+"name": "Walton, Nebr.",
+"p": [
+-96.560838,
+40.797789
+]
+},
+"MP_LINCOLN_NE": {
+"name": "Lincoln, Nebr.",
+"p": [
+-96.71114,
+40.820743
+]
+},
+"MP_CENTROPOLIS_MO": {
+"name": "Centropolis, Mo.",
+"p": [
+-94.49888,
+39.099722
+]
+},
+"MP_LEEDS_MO": {
+"name": "Leeds, Mo.",
+"p": [
+-94.505493,
+39.058941
+]
+},
+"MP_DODSON_MO": {
+"name": "Dodson, Mo.",
+"p": [
+-94.547079,
+38.978958
+]
+},
+"MP_MARTIN_CITY_MO": {
+"name": "Martin City, Mo.",
+"p": [
+-94.590237,
+38.880096
+]
+},
+"MP_STILWELL_KS": {
+"name": "Stilwell, Kan.",
+"p": [
+-94.655012,
+38.767864
+]
+},
+"MP_BUCYRUS_KS": {
+"name": "Bucyrus, Kan.",
+"p": [
+-94.718274,
+38.723972
+]
+},
+"MP_CHILES_KS": {
+"name": "Chiles, Kan.",
+"p": [
+-94.761378,
+38.678929
+]
+},
+"MP_WAGSTAFF_KS": {
+"name": "Wagstaff, Kan.",
+"p": [
+-94.795398,
+38.662226
+]
+},
+"MP_LANE_KS": {
+"name": "Lane, Kan.",
+"p": [
+-95.082534,
+38.442072
+]
+},
+"MP_GREELEY_KS": {
+"name": "Greeley, Kan.",
+"p": [
+-95.127525,
+38.370829
+]
+},
+"MP_GARNETT_KS": {
+"name": "Garnett, Kan.",
+"p": [
+-95.239526,
+38.278675
+]
+},
+"MP_MONT_IDA_KS": {
+"name": "Mont Ida, Kan.",
+"p": [
+-95.361784,
+38.221091
+]
+},
+"MP_WESTPHALIA_KS": {
+"name": "Westphalia, Kan.",
+"p": [
+-95.487731,
+38.181117
+]
+},
+"MP_LE_ROY_KS": {
+"name": "Le Roy, Kan.",
+"p": [
+-95.628262,
+38.089979
+]
+},
+"MP_VERNON_KS": {
+"name": "Vernon, Kan.",
+"p": [
+-95.65946,
+37.980816
+]
+},
+"MP_BUFFALO_KS": {
+"name": "Buffalo, Kan.",
+"p": [
+-95.722742,
+37.68106
+]
+},
+"MP_ROPER_KS": {
+"name": "Roper, Kan.",
+"p": [
+-95.747093,
+37.631231
+]
+},
+"MP_BENEDICT_KS": {
+"name": "Benedict, Kan.",
+"p": [
+-95.730921,
+37.602336
+]
+},
+"MP_ALTOONA_KS": {
+"name": "Altoona, Kan.",
+"p": [
+-95.655717,
+37.497678
+]
+},
+"MP_NEODESHA_KS": {
+"name": "Neodesha, Kan.",
+"p": [
+-95.688019,
+37.401968
+]
+},
+"MP_SYCAMORE_KS": {
+"name": "Sycamore, Kan.",
+"p": [
+-95.722088,
+37.314726
+]
+},
+"MP_INDEPENDENCE_KS": {
+"name": "Independence, Kan.",
+"p": [
+-95.724219,
+37.217324
+]
+},
+"MP_SOUTH_COFFEYVILLE_OK": {
+"name": "South Coffeyville, Okla.",
+"p": [
+-95.626579,
+36.998139
+]
+},
+"MP_LENAPAH_OK": {
+"name": "Lenapah, Okla.",
+"p": [
+-95.637937,
+36.853231
+]
+},
+"MP_DELAWARE_OK": {
+"name": "Delaware, Okla.",
+"p": [
+-95.641648,
+36.774882
+]
+},
+"MP_NOWATA_OK": {
+"name": "Nowata, Okla.",
+"p": [
+-95.636263,
+36.700659
+]
+},
+"MP_TALALA_OK": {
+"name": "Talala, Okla.",
+"p": [
+-95.700533,
+36.531125
+]
+},
+"MP_OOLOGAH_OK": {
+"name": "Oologah, Okla.",
+"p": [
+-95.707909,
+36.447425
+]
+},
+"MP_CLAREMORE_OK": {
+"name": "Claremore, Okla.",
+"p": [
+-95.612263,
+36.31264
+]
+},
+"MP_INOLA_OK": {
+"name": "Inola, Okla.",
+"p": [
+-95.507662,
+36.151339
+]
+},
+"MP_NEODESHA_OK": {
+"name": "Neodesha, Okla.",
+"p": [
+-95.434162,
+36.044372
+]
+},
+"MP_WAGONER_OK": {
+"name": "Wagoner, Okla.",
+"p": [
+-95.376254,
+35.955183
+]
+},
+"MP_OKAY_OK": {
+"name": "Okay, Okla.",
+"p": [
+-95.316349,
+35.852327
+]
+},
+"MP_FORT_GIBSON_OK": {
+"name": "Fort Gibson, Okla.",
+"p": [
+-95.251005,
+35.795112
+]
+},
+"MP_BRAGGS_OK": {
+"name": "Braggs, Okla.",
+"p": [
+-95.198667,
+35.663396
+]
+},
+"MP_GORE_OK": {
+"name": "Gore, Okla.",
+"p": [
+-95.117234,
+35.528571
+]
+},
+"MP_VIAN_OK": {
+"name": "Vian, Okla.",
+"p": [
+-94.9706,
+35.49733
+]
+},
+"MP_SALLISAW_OK": {
+"name": "Sallisaw, Okla.",
+"p": [
+-94.788297,
+35.461009
+]
+},
+"MP_HANSON_OK": {
+"name": "Hanson, Okla.",
+"p": [
+-94.697734,
+35.435106
+]
+},
+"MP_MULDROW_OK": {
+"name": "Muldrow, Okla.",
+"p": [
+-94.59969,
+35.409672
+]
+},
+"MP_ROLAND_OK": {
+"name": "Roland, Okla.",
+"p": [
+-94.515416,
+35.420959
+]
+},
+"MP_GREENWOOD_JUNCTION_AR": {
+"name": "Greenwood Junction, Ark.",
+"p": [
+-94.443342,
+35.447507
+]
+},
+"MP_FORT_SMITH_AR": {
+"name": "Fort Smith, Ark.",
+"p": [
+-94.431254,
+35.389284
+]
+},
+"MP_VAN_BUREN_AR": {
+"name": "Van Buren, Ark.",
+"p": [
+-94.345743,
+35.429729
+]
+},
+"MP_ALMA_AR": {
+"name": "Alma, Ark.",
+"p": [
+-94.221696,
+35.479456
+]
+},
+"MP_DYER_AR": {
+"name": "Dyer, Ark.",
+"p": [
+-94.136754,
+35.49189
+]
+},
+"MP_MULBERRY_AR": {
+"name": "Mulberry, Ark.",
+"p": [
+-94.050433,
+35.495243
+]
+},
+"MP_OZARK_AR": {
+"name": "Ozark, Ark.",
+"p": [
+-93.828399,
+35.485089
+]
+},
+"MP_ALIX_AR": {
+"name": "Alix, Ark.",
+"p": [
+-93.737212,
+35.422472
+]
+},
+"MP_HARTMAN_AR": {
+"name": "Hartman, Ark.",
+"p": [
+-93.663055,
+35.413798
+]
+},
+"MP_MONTANA_AR": {
+"name": "Montana, Ark.",
+"p": [
+-93.578716,
+35.427432
+]
+},
+"MP_CLARKSVILLE_AR": {
+"name": "Clarksville, Ark.",
+"p": [
+-93.488635,
+35.424558
+]
+},
+"MP_LAMAR_AR": {
+"name": "Lamar, Ark.",
+"p": [
+-93.41011,
+35.413043
+]
+},
+"MP_KNOXVILLE_AR": {
+"name": "Knoxville, Ark.",
+"p": [
+-93.357676,
+35.37136
+]
+},
+"MP_LONDON_AR": {
+"name": "London, Ark.",
+"p": [
+-93.241021,
+35.328876
+]
+},
+"MP_RUSSELLVILLE_AR": {
+"name": "Russellville, Ark.",
+"p": [
+-93.133242,
+35.279487
+]
+},
+"MP_POTTSVILLE_AR": {
+"name": "Pottsville, Ark.",
+"p": [
+-93.043086,
+35.249552
+]
+},
+"MP_ATKINS_AR": {
+"name": "Atkins, Ark.",
+"p": [
+-92.936411,
+35.241743
+]
+},
+"MP_BLACKVILLE_AR": {
+"name": "Blackville, Ark.",
+"p": [
+-92.842306,
+35.222443
+]
+},
+"MP_MORRILTON_AR": {
+"name": "Morrilton, Ark.",
+"p": [
+-92.744273,
+35.152451
+]
+},
+"MP_PLUMERVILLE_AR": {
+"name": "Plumerville, Ark.",
+"p": [
+-92.644798,
+35.157391
+]
+},
+"MP_MENIFEE_AR": {
+"name": "Menifee, Ark.",
+"p": [
+-92.552279,
+35.141892
+]
+},
+"MP_GLEASON_AR": {
+"name": "Gleason, Ark.",
+"p": [
+-92.525287,
+35.115013
+]
+},
+"MP_CONWAY_AR": {
+"name": "Conway, Ark.",
+"p": [
+-92.440506,
+35.088632
+]
+},
+"MP_MAYFLOWER_AR": {
+"name": "Mayflower, Ark.",
+"p": [
+-92.42743,
+34.956449
+]
+},
+"MP_PALARM_AR": {
+"name": "Palarm, Ark.",
+"p": [
+-92.446768,
+34.907732
+]
+},
+"MP_MARCHE_AR": {
+"name": "Marche, Ark.",
+"p": [
+-92.364278,
+34.864709
+]
+},
+"MP_LEVY_AR": {
+"name": "Levy, Ark.",
+"p": [
+-92.280933,
+34.788195
+]
+},
+"MP_NORTH_LITTLE_ROCK_AR": {
+"name": "North Little Rock, Ark.",
+"p": [
+-92.270053,
+34.768193
+]
+},
+"MP_LITTLE_ROCK_AR": {
+"name": "Little Rock, Ark.",
+"p": [
+-92.286331,
+34.751105
+]
+},
+"SLSF_HOPE_AR": {
+"name": "Hope, Ark.",
+"p": [
+-93.592857,
+33.674386
+]
+},
+"MP_WASHINGTON_AR": {
+"name": "Washington, Ark.",
+"p": [
+-93.678218,
+33.783333
+]
+},
+"MP_OZAN_AR": {
+"name": "Ozan, Ark.",
+"p": [
+-93.719165,
+33.851033
+]
+},
+"MP_NASHVILLE_AR": {
+"name": "Nashville, Ark.",
+"p": [
+-93.84548,
+33.946022
+]
+},
+"MP_DOWNS_KS": {
+"name": "Downs, Kan.",
+"p": [
+-98.541704,
+39.50254
+]
+},
+"MP_OSBORNE_KS": {
+"name": "Osborne, Kan.",
+"p": [
+-98.696043,
+39.443375
+]
+},
+"MP_BLOOMINGTON_KS": {
+"name": "Bloomington, Kan.",
+"p": [
+-98.807635,
+39.458897
+]
+},
+"MP_ALTON_KS": {
+"name": "Alton, Kan.",
+"p": [
+-98.984834,
+39.468356
+]
+},
+"MP_WOODSTON_KS": {
+"name": "Woodston, Kan.",
+"p": [
+-99.156536,
+39.440023
+]
+},
+"MP_STOCKTON_KS": {
+"name": "Stockton, Kan.",
+"p": [
+-99.262576,
+39.435
+]
+},
+"MP_EUDORA_AR": {
+"name": "Eudora, Ark.",
+"p": [
+-91.261087,
+33.10921
+]
+},
+"MP_KILBOURNE_LA": {
+"name": "Kilbourne, La.",
+"p": [
+-91.316051,
+32.997179
+]
+},
+"MP_OAK_GROVE_LA": {
+"name": "Oak Grove, La.",
+"p": [
+-91.390228,
+32.861788
+]
+},
+"MP_FOREST_LA": {
+"name": "Forest, La.",
+"p": [
+-91.414187,
+32.791754
+]
+},
+"MP_PIONEER_LA": {
+"name": "Pioneer, La.",
+"p": [
+-91.431898,
+32.739697
+]
+},
+"MP_DARNELL_LA": {
+"name": "Darnell, La.",
+"p": [
+-91.45328,
+32.677618
+]
+},
+"MP_EPPS_LA": {
+"name": "Epps, La.",
+"p": [
+-91.47819,
+32.604151
+]
+},
+"MP_DELHI_LA": {
+"name": "Delhi, La.",
+"p": [
+-91.498004,
+32.457206
+]
+},
+"MP_NEELYVILLE_MO": {
+"name": "Neelyville, Mo.",
+"p": [
+-90.506576,
+36.55909
+]
+},
+"MP_NAYLOR_MO": {
+"name": "Naylor, Mo.",
+"p": [
+-90.606021,
+36.57549
+]
+},
+"MP_OXLY_MO": {
+"name": "Oxly, Mo.",
+"p": [
+-90.688309,
+36.59293
+]
+},
+"MP_DONIPHAN_MO": {
+"name": "Doniphan, Mo.",
+"p": [
+-90.822094,
+36.617464
+]
+},
+"MP_SWEET_HOME_AR": {
+"name": "Sweet Home, Ark.",
+"p": [
+-92.237041,
+34.686894
+]
+},
+"MP_WRIGHTSVILLE_AR": {
+"name": "Wrightsville, Ark.",
+"p": [
+-92.220232,
+34.601645
+]
+},
+"MP_WOODSON_AR": {
+"name": "Woodson, Ark.",
+"p": [
+-92.211313,
+34.530186
+]
+},
+"MP_REDFIELD_AR": {
+"name": "Redfield, Ark.",
+"p": [
+-92.183882,
+34.444915
+]
+},
+"MP_JEFFERSON_SPRINGS_AR": {
+"name": "Jefferson Springs, Ark.",
+"p": [
+-92.163888,
+34.380323
+]
+},
+"MP_DEXTER_AR": {
+"name": "Dexter, Ark.",
+"p": [
+-92.10824,
+34.318994
+]
+},
+"MP_PINE_BLUFF_AR": {
+"name": "Pine Bluff, Ark.",
+"p": [
+-92.003267,
+34.225988
+]
+},
+"MP_NOBLE_LAKE_AR": {
+"name": "Noble Lake, Ark.",
+"p": [
+-91.853417,
+34.17212
+]
+},
+"MP_MOSCOW_AR": {
+"name": "Moscow, Ark.",
+"p": [
+-91.793038,
+34.144306
+]
+},
+"MP_GRADY_AR": {
+"name": "Grady, Ark.",
+"p": [
+-91.698685,
+34.079328
+]
+},
+"MP_VARNER_AR": {
+"name": "Varner, Ark.",
+"p": [
+-91.617755,
+34.038233
+]
+},
+"MP_GOULD_AR": {
+"name": "Gould, Ark.",
+"p": [
+-91.562298,
+33.984891
+]
+},
+"MP_DUMAS_AR": {
+"name": "Dumas, Ark.",
+"p": [
+-91.49182,
+33.886649
+]
+},
+"MP_PICKENS_AR": {
+"name": "Pickens, Ark.",
+"p": [
+-91.481954,
+33.843219
+]
+},
+"MP_WINCHESTER_AR": {
+"name": "Winchester, Ark.",
+"p": [
+-91.476464,
+33.77507
+]
+},
+"MP_TILLAR_AR": {
+"name": "Tillar, Ark.",
+"p": [
+-91.454466,
+33.713207
+]
+},
+"MP_MCGEHEE_AR": {
+"name": "McGehee, Ark.",
+"p": [
+-91.396283,
+33.630513
+]
+},
+"MP_DERMOTT_AR": {
+"name": "Dermott, Ark.",
+"p": [
+-91.432935,
+33.525093
+]
+},
+"MP_JEROME_AR": {
+"name": "Jerome, Ark.",
+"p": [
+-91.470179,
+33.396988
+]
+},
+"MP_BOYDELL_AR": {
+"name": "Boydell, Ark.",
+"p": [
+-91.491954,
+33.364106
+]
+},
+"MP_MONTROSE_AR": {
+"name": "Montrose, Ark.",
+"p": [
+-91.493752,
+33.299168
+]
+},
+"MP_PORTLAND_AR": {
+"name": "Portland, Ark.",
+"p": [
+-91.511628,
+33.237338
+]
+},
+"MP_PARKDALE_AR": {
+"name": "Parkdale, Ark.",
+"p": [
+-91.54771,
+33.118041
+]
+},
+"MP_WILMOT_AR": {
+"name": "Wilmot, Ark.",
+"p": [
+-91.574786,
+33.058139
+]
+},
+"MP_JONES_LA": {
+"name": "Jones, La.",
+"p": [
+-91.647156,
+32.967839
+]
+},
+"MP_BONITA_LA": {
+"name": "Bonita, La.",
+"p": [
+-91.674747,
+32.921084
+]
+},
+"MP_GALION_LA": {
+"name": "Galion, La.",
+"p": [
+-91.755119,
+32.857924
+]
+},
+"MP_MER_ROUGE_LA": {
+"name": "Mer Rouge, La.",
+"p": [
+-91.792691,
+32.774917
+]
+},
+"MP_COLLINSTON_LA": {
+"name": "Collinston, La.",
+"p": [
+-91.870361,
+32.688952
+]
+},
+"MP_MONROE_LA": {
+"name": "Monroe, La.",
+"p": [
+-92.115781,
+32.514313
+]
+},
+"MP_FONDALE_LA": {
+"name": "Fondale, La.",
+"p": [
+-92.109004,
+32.35812
+]
+},
+"MP_RIVERTON_LA": {
+"name": "Riverton, La.",
+"p": [
+-92.095462,
+32.164528
+]
+},
+"MP_COLUMBIA_LA": {
+"name": "Columbia, La.",
+"p": [
+-92.080515,
+32.106127
+]
+},
+"MP_GRAYSON_LA": {
+"name": "Grayson, La.",
+"p": [
+-92.109841,
+32.049948
+]
+},
+"MP_CLARKS_LA": {
+"name": "Clarks, La.",
+"p": [
+-92.137895,
+32.026313
+]
+},
+"MP_KELLY_LA": {
+"name": "Kelly, La.",
+"p": [
+-92.176245,
+31.981219
+]
+},
+"MP_OLLA_LA": {
+"name": "Olla, La.",
+"p": [
+-92.243456,
+31.902639
+]
+},
+"MP_URANIA_LA": {
+"name": "Urania, La.",
+"p": [
+-92.29859,
+31.857731
+]
+},
+"MP_TULLOS_LA": {
+"name": "Tullos, La.",
+"p": [
+-92.333302,
+31.816921
+]
+},
+"MP_ROCHELLE_LA": {
+"name": "Rochelle, La.",
+"p": [
+-92.371946,
+31.788585
+]
+},
+"MP_GEORGETOWN_LA": {
+"name": "Georgetown, La.",
+"p": [
+-92.384021,
+31.761109
+]
+},
+"MP_ANTONIA_LA": {
+"name": "Antonia, La.",
+"p": [
+-92.401374,
+31.558446
+]
+},
+"MP_POLLOCK_LA": {
+"name": "Pollock, La.",
+"p": [
+-92.430507,
+31.50268
+]
+},
+"MP_SIMMS_LA": {
+"name": "Simms, La.",
+"p": [
+-92.41728,
+31.42648
+]
+},
+"MP_TIOGA_LA": {
+"name": "Tioga, La.",
+"p": [
+-92.443421,
+31.349522
+]
+},
+"RI_ALEXANDRIA_LA": {
+"name": "Alexandria, La.",
+"p": [
+-92.444,
+31.308
+]
+},
+"MP_WOODWORTH_LA": {
+"name": "Woodworth, La.",
+"p": [
+-92.494866,
+31.146077
+]
+},
+"MP_BRINGHURST_LA": {
+"name": "Bringhurst, La.",
+"p": [
+-92.519411,
+31.076633
+]
+},
+"MP_FOREST_HILL_LA": {
+"name": "Forest Hill, La.",
+"p": [
+-92.531435,
+31.042036
+]
+},
+"MP_LONG_LEAF_LA": {
+"name": "Long Leaf, La.",
+"p": [
+-92.559843,
+31.006125
+]
+},
+"MP_GLENMORA_LA": {
+"name": "Glenmora, La.",
+"p": [
+-92.583975,
+30.977115
+]
+},
+"MP_OAKDALE_LA": {
+"name": "Oakdale, La.",
+"p": [
+-92.663126,
+30.816863
+]
+},
+"MP_OBERLIN_LA": {
+"name": "Oberlin, La.",
+"p": [
+-92.76259,
+30.619709
+]
+},
+"MP_KINDER_LA": {
+"name": "Kinder, La.",
+"p": [
+-92.849769,
+30.484296
+]
+},
+"MP_FENTON_LA": {
+"name": "Fenton, La.",
+"p": [
+-92.917277,
+30.365046
+]
+},
+"MP_LAKE_CHARLES_LA": {
+"name": "Lake Charles, La.",
+"p": [
+-93.204092,
+30.212824
+]
+},
+"MP_PARNELL_KS": {
+"name": "Parnell, Kan.",
+"p": [
+-95.205266,
+39.509281
+]
+},
+"MP_FARMINGTON_KS": {
+"name": "Farmington, Kan.",
+"p": [
+-95.31452,
+39.519749
+]
+},
+"MP_MONROVIA_KS": {
+"name": "Monrovia, Kan.",
+"p": [
+-95.35107,
+39.525859
+]
+},
+"MP_EFFINGHAM_KS": {
+"name": "Effingham, Kan.",
+"p": [
+-95.400963,
+39.522221
+]
+},
+"MP_MUSCOTAH_KS": {
+"name": "Muscotah, Kan.",
+"p": [
+-95.521261,
+39.549313
+]
+},
+"MP_WHITING_KS": {
+"name": "Whiting, Kan.",
+"p": [
+-95.614645,
+39.590161
+]
+},
+"MP_NETAWAKA_KS": {
+"name": "Netawaka, Kan.",
+"p": [
+-95.716748,
+39.601455
+]
+},
+"MP_WETMORE_KS": {
+"name": "Wetmore, Kan.",
+"p": [
+-95.808477,
+39.629592
+]
+},
+"MP_GOFF_KS": {
+"name": "Goff, Kan.",
+"p": [
+-95.932193,
+39.662611
+]
+},
+"MP_CORNING_KS": {
+"name": "Corning, Kan.",
+"p": [
+-96.028752,
+39.658375
+]
+},
+"MP_CENTRALIA_KS": {
+"name": "Centralia, Kan.",
+"p": [
+-96.128016,
+39.722334
+]
+},
+"MP_VERMILLION_KS": {
+"name": "Vermillion, Kan.",
+"p": [
+-96.263436,
+39.715635
+]
+},
+"MP_VLEITS_KS": {
+"name": "Vleits, Kan.",
+"p": [
+-96.326896,
+39.718513
+]
+},
+"MP_FRANKFORT_KS": {
+"name": "Frankfort, Kan.",
+"p": [
+-96.41642,
+39.700939
+]
+},
+"MP_BARRETT_KS": {
+"name": "Barrett, Kan.",
+"p": [
+-96.458451,
+39.683172
+]
+},
+"MP_BIGELOW_KS": {
+"name": "Bigelow, Kan.",
+"p": [
+-96.517213,
+39.659507
+]
+},
+"MP_IRVING_KS": {
+"name": "Irving, Kan.",
+"p": [
+-96.628799,
+39.662542
+]
+},
+"MP_BLUE_RAPIDS_KS": {
+"name": "Blue Rapids, Kan.",
+"p": [
+-96.695725,
+39.675805
+]
+},
+"MP_WATERVILLE_KS": {
+"name": "Waterville, Kan.",
+"p": [
+-96.773612,
+39.700109
+]
+},
+"MP_BARNES_KS": {
+"name": "Barnes, Kan.",
+"p": [
+-96.896795,
+39.714814
+]
+},
+"MP_GREENLEAF_KS": {
+"name": "Greenleaf, Kan.",
+"p": [
+-96.99187,
+39.730741
+]
+},
+"MP_LINN_KS": {
+"name": "Linn, Kan.",
+"p": [
+-97.095676,
+39.675864
+]
+},
+"MP_PALMER_KS": {
+"name": "Palmer, Kan.",
+"p": [
+-97.143062,
+39.62735
+]
+},
+"MP_DAY_KS": {
+"name": "Day, Kan.",
+"p": [
+-97.197229,
+39.590529
+]
+},
+"MP_CLIFTON_KS": {
+"name": "Clifton, Kan.",
+"p": [
+-97.278077,
+39.567155
+]
+},
+"MP_CLYDE_KS": {
+"name": "Clyde, Kan.",
+"p": [
+-97.397318,
+39.586934
+]
+},
+"MP_AMES_KS": {
+"name": "Ames, Kan.",
+"p": [
+-97.443615,
+39.570762
+]
+},
+"MP_RICE_KS": {
+"name": "Rice, Kan.",
+"p": [
+-97.556878,
+39.572457
+]
+},
+"MP_CONCORDIA_KS": {
+"name": "Concordia, Kan.",
+"p": [
+-97.66205,
+39.573512
+]
+},
+"MP_YUMA_KS": {
+"name": "Yuma, Kan.",
+"p": [
+-97.748635,
+39.589914
+]
+},
+"MP_JAMESTOWN_KS": {
+"name": "Jamestown, Kan.",
+"p": [
+-97.860527,
+39.60183
+]
+},
+"MP_SCOTTSVILLE_KS": {
+"name": "Scottsville, Kan.",
+"p": [
+-97.954083,
+39.543845
+]
+},
+"MP_GILBERT_KS": {
+"name": "Gilbert, Kan.",
+"p": [
+-98.0416,
+39.483434
+]
+},
+"MP_BELOIT_KS": {
+"name": "Beloit, Kan.",
+"p": [
+-98.106016,
+39.455771
+]
+},
+"MP_SOLOMON_RAPIDS_KS": {
+"name": "Solomon Rapids, Kan.",
+"p": [
+-98.193528,
+39.473768
+]
+},
+"MP_GLEN_ELDER_KS": {
+"name": "Glen Elder, Kan.",
+"p": [
+-98.312102,
+39.497061
+]
+},
+"MP_CAWKER_CITY_KS": {
+"name": "Cawker City, Kan.",
+"p": [
+-98.443877,
+39.509022
+]
+},
+"MP_PORTIS_KS": {
+"name": "Portis, Kan.",
+"p": [
+-98.690083,
+39.562449
+]
+},
+"MP_HARLAN_KS": {
+"name": "Harlan, Kan.",
+"p": [
+-98.767653,
+39.603519
+]
+},
+"MP_GAYLORD_KS": {
+"name": "Gaylord, Kan.",
+"p": [
+-98.843497,
+39.642027
+]
+},
+"MP_CEDAR_KS": {
+"name": "Cedar, Kan.",
+"p": [
+-98.935261,
+39.657773
+]
+},
+"MP_CLAUDELL_KS": {
+"name": "Claudell, Kan.",
+"p": [
+-99.024465,
+39.663339
+]
+},
+"MP_KIRWIN_KS": {
+"name": "Kirwin, Kan.",
+"p": [
+-99.115447,
+39.674664
+]
+},
+"MP_GLADE_KS": {
+"name": "Glade, Kan.",
+"p": [
+-99.315768,
+39.678434
+]
+},
+"MP_SPEED_KS": {
+"name": "Speed, Kan.",
+"p": [
+-99.422767,
+39.677822
+]
+},
+"MP_LOGAN_KS": {
+"name": "Logan, Kan.",
+"p": [
+-99.570594,
+39.658921
+]
+},
+"MP_DENSMORE_KS": {
+"name": "Densmore, Kan.",
+"p": [
+-99.748264,
+39.643827
+]
+},
+"MP_EDMOND_KS": {
+"name": "Edmond, Kan.",
+"p": [
+-99.819627,
+39.625275
+]
+},
+"MP_LENORA_KS": {
+"name": "Lenora, Kan.",
+"p": [
+-99.998698,
+39.616009
+]
+},
+"MP_HAMBURG_AR": {
+"name": "Hamburg, Ark.",
+"p": [
+-91.798088,
+33.228447
+]
+},
+"MP_CROSSETT_AR": {
+"name": "Crossett, Ark.",
+"p": [
+-91.962053,
+33.135693
+]
+},
+"MP_BROADWAY_MO": {
+"name": "Broadway, Mo.",
+"p": [
+-90.269283,
+38.528224
+]
+},
+"MP_JEFFERSON_BARRACKS_MO": {
+"name": "Jefferson Barracks, Mo.",
+"p": [
+-90.280077,
+38.484994
+]
+},
+"MP_KIMMSWICK_MO": {
+"name": "Kimmswick, Mo.",
+"p": [
+-90.365402,
+38.353296
+]
+},
+"MP_SULPHUR_SPRINGS_MO": {
+"name": "Sulphur Springs, Mo.",
+"p": [
+-90.374937,
+38.326494
+]
+},
+"MP_RIVERSIDE_MO": {
+"name": "Riverside, Mo.",
+"p": [
+-90.392225,
+38.284799
+]
+},
+"MP_DE_SOTO_MO": {
+"name": "De Soto, Mo.",
+"p": [
+-90.553395,
+38.139226
+]
+},
+"MP_BLACKWELL_MO": {
+"name": "Blackwell, Mo.",
+"p": [
+-90.622895,
+38.043738
+]
+},
+"MP_MINERAL_POINT_MO": {
+"name": "Mineral Point, Mo.",
+"p": [
+-90.724001,
+37.943027
+]
+},
+"MP_IRONDALE_MO": {
+"name": "Irondale, Mo.",
+"p": [
+-90.678898,
+37.833436
+]
+},
+"MP_BISMARCK_MO": {
+"name": "Bismarck, Mo.",
+"p": [
+-90.625983,
+37.768534
+]
+},
+"MP_IRON_MOUNTAIN_MO": {
+"name": "Iron Mountain, Mo.",
+"p": [
+-90.641393,
+37.693088
+]
+},
+"MP_MIDDLEBROOK_MO": {
+"name": "Middlebrook, Mo.",
+"p": [
+-90.646565,
+37.661252
+]
+},
+"MP_ARCADIA_MO": {
+"name": "Arcadia, Mo.",
+"p": [
+-90.625093,
+37.587197
+]
+},
+"MP_ANNAPOLIS_MO": {
+"name": "Annapolis, Mo.",
+"p": [
+-90.698707,
+37.359008
+]
+},
+"MP_DES_ARC_MO": {
+"name": "Des Arc, Mo.",
+"p": [
+-90.667742,
+37.269143
+]
+},
+"MP_PIEDMONT_MO": {
+"name": "Piedmont, Mo.",
+"p": [
+-90.706873,
+37.139944
+]
+},
+"MP_LEEPER_MO": {
+"name": "Leeper, Mo.",
+"p": [
+-90.689032,
+37.064217
+]
+},
+"MP_WILLIAMSVILLE_MO": {
+"name": "Williamsville, Mo.",
+"p": [
+-90.540846,
+36.966841
+]
+},
+"MP_HENDRICKSON_MO": {
+"name": "Hendrickson, Mo.",
+"p": [
+-90.467153,
+36.902322
+]
+},
+"MP_POPLAR_BLUFF_MO": {
+"name": "Poplar Bluff, Mo.",
+"p": [
+-90.391142,
+36.755909
+]
+},
+"MP_HARVIELL_MO": {
+"name": "Harviell, Mo.",
+"p": [
+-90.471678,
+36.665407
+]
+},
+"MP_CORNING_AR": {
+"name": "Corning, Ark.",
+"p": [
+-90.580168,
+36.407377
+]
+},
+"MP_KNOBEL_AR": {
+"name": "Knobel, Ark.",
+"p": [
+-90.602582,
+36.322499
+]
+},
+"MP_WALNUT_RIDGE_AR": {
+"name": "Walnut Ridge, Ark.",
+"p": [
+-90.956252,
+36.067742
+]
+},
+"MP_HOXIE_AR": {
+"name": "Hoxie, Ark.",
+"p": [
+-90.973251,
+36.052545
+]
+},
+"MP_TUCKERMAN_AR": {
+"name": "Tuckerman, Ark.",
+"p": [
+-91.198194,
+35.729943
+]
+},
+"MP_BRADFORD_AR": {
+"name": "Bradford, Ark.",
+"p": [
+-91.454784,
+35.422514
+]
+},
+"MP_JUDSONIA_AR": {
+"name": "Judsonia, Ark.",
+"p": [
+-91.629918,
+35.274288
+]
+},
+"MP_KENSETT_AR": {
+"name": "Kensett, Ark.",
+"p": [
+-91.667883,
+35.231972
+]
+},
+"MP_HIGGINSON_AR": {
+"name": "Higginson, Ark.",
+"p": [
+-91.714507,
+35.196155
+]
+},
+"MP_BEEBE_AR": {
+"name": "Beebe, Ark.",
+"p": [
+-91.878779,
+35.070718
+]
+},
+"MP_CABOT_AR": {
+"name": "Cabot, Ark.",
+"p": [
+-92.015788,
+34.973515
+]
+},
+"MP_JACKSONVILLE_AR": {
+"name": "Jacksonville, Ark.",
+"p": [
+-92.110342,
+34.865764
+]
+},
+"MP_BENTON_AR": {
+"name": "Benton, Ark.",
+"p": [
+-92.586575,
+34.555089
+]
+},
+"MP_MALVERN_AR": {
+"name": "Malvern, Ark.",
+"p": [
+-92.815477,
+34.364765
+]
+},
+"MP_DONALDSON_AR": {
+"name": "Donaldson, Ark.",
+"p": [
+-92.922813,
+34.238162
+]
+},
+"MP_ARKADELPHIA_AR": {
+"name": "Arkadelphia, Ark.",
+"p": [
+-93.049697,
+34.11668
+]
+},
+"MP_GURDON_AR": {
+"name": "Gurdon, Ark.",
+"p": [
+-93.152811,
+33.920093
+]
+},
+"MP_PRESCOTT_AR": {
+"name": "Prescott, Ark.",
+"p": [
+-93.381125,
+33.801927
+]
+},
+"SSW_TEXARKANA_UNION_STATION_TX": {
+"name": "Texarkana, Tex.",
+"p": [
+-94.042577,
+33.419815
+]
+},
+"MP_SLOCOMB_AR": {
+"name": "Slocomb, Ark.",
+"p": [
+-92.731237,
+34.536168
+]
+},
+"MP_LONSDALE_AR": {
+"name": "Lonsdale, Ark.",
+"p": [
+-92.808954,
+34.544874
+]
+},
+"MP_HIGH_POINT_AR": {
+"name": "High Point, Ark.",
+"p": [
+-92.891131,
+34.538766
+]
+},
+"MP_GULPHA_AR": {
+"name": "Gulpha, Ark.",
+"p": [
+-92.932061,
+34.511766
+]
+},
+"MP_HOT_SPRINGS_AR": {
+"name": "Hot Springs, Ark.",
+"p": [
+-93.050501,
+34.503584
+]
+},
+"MP_LONGVIEW_TX": {
+"name": "Longview, Tex.",
+"p": [
+-94.730793,
+32.493249
+]
+},
+"MP_KILGORE_TX": {
+"name": "Kilgore, Tex.",
+"p": [
+-94.877009,
+32.386734
+]
+},
+"MP_OVERTON_TX": {
+"name": "Overton, Tex.",
+"p": [
+-94.978667,
+32.274784
+]
+},
+"MP_ARP_TX": {
+"name": "Arp, Tex.",
+"p": [
+-95.058517,
+32.226293
+]
+},
+"MP_TROUP_TX": {
+"name": "Troup, Tex.",
+"p": [
+-95.122333,
+32.145252
+]
+},
+"MP_GOULD_TX": {
+"name": "Gould, Tex.",
+"p": [
+-95.148526,
+32.065779
+]
+},
+"MP_TECULA_TX": {
+"name": "Tecula, Tex.",
+"p": [
+-95.21186,
+32.01693
+]
+},
+"MP_JACKSONVILLE_TX": {
+"name": "Jacksonville, Tex.",
+"p": [
+-95.271324,
+31.965385
+]
+},
+"MP_HUME_TX": {
+"name": "Hume, Tex.",
+"p": [
+-95.334286,
+31.944781
+]
+},
+"MP_PRICES_TX": {
+"name": "Prices, Tex.",
+"p": [
+-95.43278,
+31.898713
+]
+},
+"MP_NECHES_TX": {
+"name": "Neches, Tex.",
+"p": [
+-95.498411,
+31.859991
+]
+},
+"MP_WELLS_CREEK_TX": {
+"name": "Wells Creek, Tex.",
+"p": [
+-95.572642,
+31.784458
+]
+},
+"MP_PALESTINE_TX": {
+"name": "Palestine, Tex.",
+"p": [
+-95.631182,
+31.761232
+]
+},
+"MP_TUCKER_TX": {
+"name": "Tucker, Tex.",
+"p": [
+-95.752947,
+31.666443
+]
+},
+"MP_OAKWOOD_TX": {
+"name": "Oakwood, Tex.",
+"p": [
+-95.848769,
+31.583792
+]
+},
+"MP_KEECHI_TX": {
+"name": "Keechi, Tex.",
+"p": [
+-95.935255,
+31.523515
+]
+},
+"MP_BUFFALO_TX": {
+"name": "Buffalo, Tex.",
+"p": [
+-96.078638,
+31.441558
+]
+},
+"MP_JEWETT_TX": {
+"name": "Jewett, Tex.",
+"p": [
+-96.143619,
+31.361044
+]
+},
+"MP_MARQUEZ_TX": {
+"name": "Marquez, Tex.",
+"p": [
+-96.256692,
+31.241873
+]
+},
+"MP_RIDGE_TX": {
+"name": "Ridge, Tex.",
+"p": [
+-96.325482,
+31.137336
+]
+},
+"MP_EASTERLY_TX": {
+"name": "Easterly, Tex.",
+"p": [
+-96.388484,
+31.100994
+]
+},
+"MP_NEW_BADEN_TX": {
+"name": "New Baden, Tex.",
+"p": [
+-96.427116,
+31.054884
+]
+},
+"MP_FRANKLIN_TX": {
+"name": "Franklin, Tex.",
+"p": [
+-96.485075,
+31.025817
+]
+},
+"MP_HEARNE_TX": {
+"name": "Hearne, Tex.",
+"p": [
+-96.598753,
+30.880567
+]
+},
+"MP_VALLEY_JUNCTION_TX": {
+"name": "Valley Junction, Tex.",
+"p": [
+-96.639589,
+30.843545
+]
+},
+"MP_GAUSE_TX": {
+"name": "Gause, Tex.",
+"p": [
+-96.71629,
+30.78846
+]
+},
+"MP_MILANO_TX": {
+"name": "Milano, Tex.",
+"p": [
+-96.860171,
+30.709224
+]
+},
+"MP_ROCKDALE_TX": {
+"name": "Rockdale, Tex.",
+"p": [
+-97.000709,
+30.654494
+]
+},
+"MP_THORNDALE_TX": {
+"name": "Thorndale, Tex.",
+"p": [
+-97.205846,
+30.613175
+]
+},
+"MP_THRALL_TX": {
+"name": "Thrall, Tex.",
+"p": [
+-97.296899,
+30.590683
+]
+},
+"MP_TAYLOR_TX": {
+"name": "Taylor, Tex.",
+"p": [
+-97.408973,
+30.567416
+]
+},
+"MP_HUTTO_TX": {
+"name": "Hutto, Tex.",
+"p": [
+-97.546008,
+30.542773
+]
+},
+"MP_ROUND_ROCK_TX": {
+"name": "Round Rock, Tex.",
+"p": [
+-97.677767,
+30.506882
+]
+},
+"MP_MCNEIL_TX": {
+"name": "McNeil, Tex.",
+"p": [
+-97.725742,
+30.443266
+]
+},
+"MKT_AUSTIN_TX": {
+"name": "Austin, Tex.",
+"p": [
+-97.743201,
+30.264763
+]
+},
+"MP_MANCHACA_TX": {
+"name": "Manchaca, Tex.",
+"p": [
+-97.829972,
+30.140463
+]
+},
+"MP_BUDA_TX": {
+"name": "Buda, Tex.",
+"p": [
+-97.848978,
+30.070937
+]
+},
+"MP_KYLE_TX": {
+"name": "Kyle, Tex.",
+"p": [
+-97.87476,
+29.988946
+]
+},
+"MKT_SAN_MARCOS_TX": {
+"name": "San Marcos, Tex.",
+"p": [
+-97.93859,
+29.880595
+]
+},
+"MP_HUNTER_TX": {
+"name": "Hunter, Tex.",
+"p": [
+-98.018342,
+29.808293
+]
+},
+"MP_NEW_BRAUNFELS_TX": {
+"name": "New Braunfels, Tex.",
+"p": [
+-98.126207,
+29.700744
+]
+},
+"MP_BRACKEN_TX": {
+"name": "Bracken, Tex.",
+"p": [
+-98.316084,
+29.610769
+]
+},
+"MP_WETMORE_TX": {
+"name": "Wetmore, Tex.",
+"p": [
+-98.418557,
+29.564825
+]
+},
+"MP_MONTE_VISTA_TX": {
+"name": "Monte Vista, Tex.",
+"p": [
+-98.498125,
+29.470088
+]
+},
+"MP_SAN_ANTONIO_TX": {
+"name": "San Antonio, Tex.",
+"p": [
+-98.506136,
+29.427467
+]
+},
+"MP_VON_ORMY_TX": {
+"name": "Von Ormy, Tex.",
+"p": [
+-98.644473,
+29.290379
+]
+},
+"MP_KIRK_TX": {
+"name": "Kirk, Tex.",
+"p": [
+-98.693272,
+29.281143
+]
+},
+"MP_LYTLE_TX": {
+"name": "Lytle, Tex.",
+"p": [
+-98.796263,
+29.233978
+]
+},
+"MP_NATALIA_TX": {
+"name": "Natalia, Tex.",
+"p": [
+-98.859507,
+29.195385
+]
+},
+"MP_DEVINE_TX": {
+"name": "Devine, Tex.",
+"p": [
+-98.904023,
+29.139944
+]
+},
+"MP_MOORE_TX": {
+"name": "Moore, Tex.",
+"p": [
+-99.016009,
+29.049806
+]
+},
+"MP_PEARSALL_TX": {
+"name": "Pearsall, Tex.",
+"p": [
+-99.096636,
+28.892579
+]
+},
+"MP_DERBY_TX": {
+"name": "Derby, Tex.",
+"p": [
+-99.133949,
+28.76391
+]
+},
+"MP_DILLEY_TX": {
+"name": "Dilley, Tex.",
+"p": [
+-99.170194,
+28.666742
+]
+},
+"MP_MILLETT_TX": {
+"name": "Millett, Tex.",
+"p": [
+-99.198937,
+28.571262
+]
+},
+"MP_GARDENDALE_TX": {
+"name": "Gardendale, Tex.",
+"p": [
+-99.215347,
+28.516709
+]
+},
+"MP_COTULLA_TX": {
+"name": "Cotulla, Tex.",
+"p": [
+-99.233703,
+28.437611
+]
+},
+"MP_ARTESIA_WELLS_TX": {
+"name": "Artesia Wells, Tex.",
+"p": [
+-99.283811,
+28.283248
+]
+},
+"MP_PACIFIC_TX": {
+"name": "Pacific, Tex.",
+"p": [
+-99.29236,
+28.255374
+]
+},
+"MP_ENCINAL_TX": {
+"name": "Encinal, Tex.",
+"p": [
+-99.355325,
+28.040787
+]
+},
+"MP_LAREDO_TX": {
+"name": "Laredo, Tex.",
+"p": [
+-99.516663,
+27.506349
+]
+},
+"MP_ELKHART_TX": {
+"name": "Elkhart, Tex.",
+"p": [
+-95.579326,
+31.625151
+]
+},
+"MP_GRAPELAND_TX": {
+"name": "Grapeland, Tex.",
+"p": [
+-95.479525,
+31.491829
+]
+},
+"MP_LATEXO_TX": {
+"name": "Latexo, Tex.",
+"p": [
+-95.487926,
+31.412498
+]
+},
+"MP_CROCKETT_TX": {
+"name": "Crockett, Tex.",
+"p": [
+-95.460803,
+31.317031
+]
+},
+"MP_LOVELADY_TX": {
+"name": "Lovelady, Tex.",
+"p": [
+-95.445963,
+31.127319
+]
+},
+"MP_RED_BRANCH_TX": {
+"name": "Red Branch, Tex.",
+"p": [
+-95.405346,
+31.066367
+]
+},
+"MP_TRINITY_TX": {
+"name": "Trinity, Tex.",
+"p": [
+-95.3735,
+30.928699
+]
+},
+"MP_RIVERSIDE_TX": {
+"name": "Riverside, Tex.",
+"p": [
+-95.400537,
+30.850239
+]
+},
+"MP_DODGE_TX": {
+"name": "Dodge, Tex.",
+"p": [
+-95.401372,
+30.739733
+]
+},
+"MP_PHELPS_TX": {
+"name": "Phelps, Tex.",
+"p": [
+-95.443855,
+30.697539
+]
+},
+"MP_NEW_WAVERLY_TX": {
+"name": "New Waverly, Tex.",
+"p": [
+-95.482233,
+30.537407
+]
+},
+"MP_WILLIS_TX": {
+"name": "Willis, Tex.",
+"p": [
+-95.478595,
+30.425737
+]
+},
+"MP_CONROE_TX": {
+"name": "Conroe, Tex.",
+"p": [
+-95.45582,
+30.311252
+]
+},
+"MP_GRAND_LAKE_TX": {
+"name": "Grand Lake, Tex.",
+"p": [
+-95.456039,
+30.267433
+]
+},
+"MP_TAMINA_TX": {
+"name": "Tamina, Tex.",
+"p": [
+-95.445619,
+30.19417
+]
+},
+"MP_SPRING_TX": {
+"name": "Spring, Tex.",
+"p": [
+-95.417152,
+30.079871
+]
+},
+"MP_WESTFIELD_TX": {
+"name": "Westfield, Tex.",
+"p": [
+-95.403737,
+30.026354
+]
+},
+"MP_ALDINE_TX": {
+"name": "Aldine, Tex.",
+"p": [
+-95.380178,
+29.931963
+]
+},
+"ATSF_HOUSTON_TX": {
+"name": "Houston, Tex.",
+"p": [
+-95.35671,
+29.75679
+]
+},
+"MP_HARRISBURG_TX": {
+"name": "Harrisburg, Tex.",
+"p": [
+-95.28139,
+29.712697
+]
+},
+"MP_DUMONT_TX": {
+"name": "Dumont, Tex.",
+"p": [
+-95.230311,
+29.657992
+]
+},
+"MP_GENOA_TX": {
+"name": "Genoa, Tex.",
+"p": [
+-95.189141,
+29.614007
+]
+},
+"MP_WEBSTER_TX": {
+"name": "Webster, Tex.",
+"p": [
+-95.117791,
+29.537813
+]
+},
+"MP_LEAGUE_CITY_TX": {
+"name": "League City, Tex.",
+"p": [
+-95.088135,
+29.50606
+]
+},
+"MP_DICKINSON_TX": {
+"name": "Dickinson, Tex.",
+"p": [
+-95.04775,
+29.462787
+]
+},
+"MP_LA_MARQUE_TX": {
+"name": "La Marque, Tex.",
+"p": [
+-94.964465,
+29.373262
+]
+},
+"MP_TEXAS_CITY_JUNCTION_TX": {
+"name": "Texas City Junction, Tex.",
+"p": [
+-94.944578,
+29.351859
+]
+},
+"SP_GALVESTON_UNION_STATION_TX": {
+"name": "Galveston, Tex.",
+"p": [
+-94.80058,
+29.30265
+]
+},
+"MP_HUFSMITH_TX": {
+"name": "Hufsmith, Tex.",
+"p": [
+-95.53272,
+30.101391
+]
+},
+"MP_MAGNOLIA_TX": {
+"name": "Magnolia, Tex.",
+"p": [
+-95.750634,
+30.209652
+]
+},
+"MP_STONEHAM_TX": {
+"name": "Stoneham, Tex.",
+"p": [
+-95.855819,
+30.305147
+]
+},
+"MP_NAVASOTA_TX": {
+"name": "Navasota, Tex.",
+"p": [
+-96.089517,
+30.387006
+]
+},
+"MP_COLLEGE_STATION_TX": {
+"name": "College Station, Tex.",
+"p": [
+-96.351312,
+30.61874
+]
+},
+"MP_BRYAN_TX": {
+"name": "Bryan, Tex.",
+"p": [
+-96.374528,
+30.672237
+]
+},
+"MP_MUMFORD_TX": {
+"name": "Mumford, Tex.",
+"p": [
+-96.56444,
+30.733568
+]
+},
+"MP_GOODLAND_TX": {
+"name": "Goodland, Tex.",
+"p": [
+-96.666954,
+30.880342
+]
+},
+"MP_HIGHBANK_TX": {
+"name": "Highbank, Tex.",
+"p": [
+-96.809122,
+31.097445
+]
+},
+"MP_MARLIN_TX": {
+"name": "Marlin, Tex.",
+"p": [
+-96.898008,
+31.305977
+]
+},
+"MP_MART_TX": {
+"name": "Mart, Tex.",
+"p": [
+-96.836646,
+31.54025
+]
+},
+"MP_WACO_TX": {
+"name": "Waco, Tex.",
+"p": [
+-97.093934,
+31.555266
+]
+},
+"MP_MALONE_TX": {
+"name": "Malone, Tex.",
+"p": [
+-96.891463,
+31.915877
+]
+},
+"MP_IRENE_TX": {
+"name": "Irene, Tex.",
+"p": [
+-96.871993,
+31.984384
+]
+},
+"MP_MERTENS_TX": {
+"name": "Mertens, Tex.",
+"p": [
+-96.896013,
+32.067859
+]
+},
+"MP_ITALY_TX": {
+"name": "Italy, Tex.",
+"p": [
+-96.885994,
+32.182905
+]
+},
+"MP_MAYPEARL_TX": {
+"name": "Maypearl, Tex.",
+"p": [
+-97.013206,
+32.308126
+]
+},
+"MP_VENUS_TX": {
+"name": "Venus, Tex.",
+"p": [
+-97.098347,
+32.434285
+]
+},
+"MP_LILLIAN_TX": {
+"name": "Lillian, Tex.",
+"p": [
+-97.186239,
+32.505707
+]
+},
+"RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX": {
+"name": "Fort Worth, Tex.",
+"p": [
+-97.3262,
+32.7462
+]
+},
+"MP_WIMEF_AR": {
+"name": "Wimef, Ark.",
+"p": [
+-90.175759,
+35.132259
+]
+},
+"MP_HUGHES_AR": {
+"name": "Hughes, Ark.",
+"p": [
+-90.469872,
+34.94856
+]
+},
+"MP_BRICKEYS_AR": {
+"name": "Brickeys, Ark.",
+"p": [
+-90.590566,
+34.86108
+]
+},
+"MP_MARIANNA_AR": {
+"name": "Marianna, Ark.",
+"p": [
+-90.76091,
+34.7705
+]
+},
+"MP_LEXA_AR": {
+"name": "Lexa, Ark.",
+"p": [
+-90.750871,
+34.598936
+]
+},
+"MP_HELENA_AR": {
+"name": "Helena, Ark.",
+"p": [
+-90.590004,
+34.523529
+]
+},
+"MP_ONEIDA_AR": {
+"name": "Oneida, Ark.",
+"p": [
+-90.782921,
+34.460411
+]
+},
+"MP_LAKE_VIEW_AR": {
+"name": "Lake View, Ark.",
+"p": [
+-90.820109,
+34.408105
+]
+},
+"MP_ELAINE_AR": {
+"name": "Elaine, Ark.",
+"p": [
+-90.851253,
+34.308052
+]
+},
+"MP_MELLWOOD_AR": {
+"name": "Mellwood, Ark.",
+"p": [
+-90.951737,
+34.221253
+]
+},
+"MP_SNOW_LAKE_AR": {
+"name": "Snow Lake, Ark.",
+"p": [
+-91.031492,
+34.054495
+]
+},
+"MP_MOZART_AR": {
+"name": "Mozart, Ark.",
+"p": [
+-91.12085,
+34.011555
+]
+},
+"MP_WATSON_AR": {
+"name": "Watson, Ark.",
+"p": [
+-91.258487,
+33.890228
+]
+},
+"MP_ROHWER_AR": {
+"name": "Rohwer, Ark.",
+"p": [
+-91.275613,
+33.760586
+]
+},
+"MP_MCARTHUR_AR": {
+"name": "McArthur, Ark.",
+"p": [
+-91.33443,
+33.691269
+]
+},
+"MP_TRIPPE_JUNCTION_AR": {
+"name": "Trippe Junction, Ark.",
+"p": [
+-91.331706,
+33.592867
+]
+},
+"MP_HALLEY_AR": {
+"name": "Halley, Ark.",
+"p": [
+-91.331452,
+33.53084
+]
+},
+"MP_MACON_LAKE_AR": {
+"name": "Macon Lake, Ark.",
+"p": [
+-91.322284,
+33.426301
+]
+},
+"MP_LAKE_VILLAGE_AR": {
+"name": "Lake Village, Ark.",
+"p": [
+-91.287536,
+33.328834
+]
+},
+"MP_JENNIE_AR": {
+"name": "Jennie, Ark.",
+"p": [
+-91.286586,
+33.256167
+]
+},
+"MP_CHICOT_AR": {
+"name": "Chicot, Ark.",
+"p": [
+-91.285251,
+33.202631
+]
+},
+"MP_READLAND_AR": {
+"name": "Readland, Ark.",
+"p": [
+-91.224991,
+33.062828
+]
+},
+"MP_ARKLA_AR": {
+"name": "Arkla, Ark.",
+"p": [
+-91.220364,
+33.023464
+]
+},
+"MP_MILLIKIN_LA": {
+"name": "Millikin, La.",
+"p": [
+-91.226345,
+32.961856
+]
+},
+"MP_SHELBURN_LA": {
+"name": "Shelburn, La.",
+"p": [
+-91.22646,
+32.88442
+]
+},
+"MP_LAKE_PROVIDENCE_LA": {
+"name": "Lake Providence, La.",
+"p": [
+-91.185124,
+32.799183
+]
+},
+"MP_TRANSYLVANIA_LA": {
+"name": "Transylvania, La.",
+"p": [
+-91.180894,
+32.67909
+]
+},
+"MP_ALSATIA_LA": {
+"name": "Alsatia, La.",
+"p": [
+-91.182232,
+32.619951
+]
+},
+"MP_ROOSEVELT_LA": {
+"name": "Roosevelt, La.",
+"p": [
+-91.183279,
+32.577743
+]
+},
+"MP_SONDHEIMER_LA": {
+"name": "Sondheimer, La.",
+"p": [
+-91.17537,
+32.55218
+]
+},
+"MP_ENOKA_LA": {
+"name": "Enoka, La.",
+"p": [
+-91.168057,
+32.532036
+]
+},
+"MP_MANSFORD_LA": {
+"name": "Mansford, La.",
+"p": [
+-91.145792,
+32.470522
+]
+},
+"MP_TALLULAH_LA": {
+"name": "Tallulah, La.",
+"p": [
+-91.190427,
+32.411547
+]
+},
+"MP_NORWAY_KS": {
+"name": "Norway, Kan.",
+"p": [
+-97.773441,
+39.692525
+]
+},
+"MP_SCANDIA_KS": {
+"name": "Scandia, Kan.",
+"p": [
+-97.787832,
+39.797034
+]
+},
+"MP_SHERDAHL_KS": {
+"name": "Sherdahl, Kan.",
+"p": [
+-97.808109,
+39.857125
+]
+},
+"MP_REPUBLIC_KS": {
+"name": "Republic, Kan.",
+"p": [
+-97.825527,
+39.920901
+]
+},
+"MP_WARWICK_KS": {
+"name": "Warwick, Kan.",
+"p": [
+-97.911517,
+40.001382
+]
+},
+"MP_SUPERIOR_NE": {
+"name": "Superior, Nebr.",
+"p": [
+-98.07357,
+40.01467
+]
+},
+"MP_ABDAL_NE": {
+"name": "Abdal, Nebr.",
+"p": [
+-98.123166,
+40.123354
+]
+},
+"MP_MT_CLARE_NE": {
+"name": "Mt. Clare, Nebr.",
+"p": [
+-98.220937,
+40.185262
+]
+},
+"MP_LAWRENCE_NE": {
+"name": "Lawrence, Nebr.",
+"p": [
+-98.264762,
+40.292687
+]
+},
+"MP_PAULINE_NE": {
+"name": "Pauline, Nebr.",
+"p": [
+-98.343381,
+40.418789
+]
+},
+"MP_MURIEL_NE": {
+"name": "Muriel, Nebr.",
+"p": [
+-98.354794,
+40.510787
+]
+},
+"MP_HASTINGS_NE": {
+"name": "Hastings, Nebr.",
+"p": [
+-98.390171,
+40.582068
+]
+},
+"SP_NEW_ORLEANS_UNION_STATION_LA": {
+"name": "New Orleans, La.",
+"p": [
+-90.077587,
+29.945812
+]
+},
+"IC_CARROLLTON_AVENUE_LA": {
+"name": "Carrollton Avenue, La.",
+"p": [
+-90.113688,
+29.964814
+]
+},
+"IC_KENNER_LA": {
+"name": "Kenner, La.",
+"p": [
+-90.250475,
+29.976532
+]
+},
+"IC_LA_PLACE_LA": {
+"name": "La Place, La.",
+"p": [
+-90.489112,
+30.063709
+]
+},
+"IC_GARYVILLE_LA": {
+"name": "Garyville, La.",
+"p": [
+-90.620463,
+30.058463
+]
+},
+"IC_LUTCHER_LA": {
+"name": "Lutcher, La.",
+"p": [
+-90.698151,
+30.0409
+]
+},
+"IC_CONVENT_LA": {
+"name": "Convent, La.",
+"p": [
+-90.822249,
+30.025106
+]
+},
+"IC_BURNSIDE_LA": {
+"name": "Burnside, La.",
+"p": [
+-90.923821,
+30.138873
+]
+},
+"IC_ST_GABRIEL_LA": {
+"name": "St. Gabriel, La.",
+"p": [
+-91.098974,
+30.257346
+]
+},
+"IC_BATON_ROUGE_LA": {
+"name": "Baton Rouge, La.",
+"p": [
+-91.189963,
+30.441024
+]
+},
+"MP_ANCHORAGE_LA": {
+"name": "Anchorage, La.",
+"p": [
+-91.197942,
+30.506859
+]
+},
+"MP_WESTOVER_LA": {
+"name": "Westover, La.",
+"p": [
+-91.259741,
+30.482698
+]
+},
+"MP_ERWINVILLE_LA": {
+"name": "Erwinville, La.",
+"p": [
+-91.392116,
+30.527472
+]
+},
+"MP_LIVONIA_LA": {
+"name": "Livonia, La.",
+"p": [
+-91.545727,
+30.55399
+]
+},
+"MP_LOTTIE_LA": {
+"name": "Lottie, La.",
+"p": [
+-91.636361,
+30.556177
+]
+},
+"MP_KROTZ_SPRINGS_LA": {
+"name": "Krotz Springs, La.",
+"p": [
+-91.752765,
+30.536076
+]
+},
+"MP_CORTABLEAU_LA": {
+"name": "Cortableau, La.",
+"p": [
+-91.892976,
+30.546926
+]
+},
+"MP_PORT_BARRE_LA": {
+"name": "Port Barre, La.",
+"p": [
+-91.965677,
+30.544856
+]
+},
+"MP_OPELOUSAS_LA": {
+"name": "Opelousas, La.",
+"p": [
+-92.080786,
+30.538457
+]
+},
+"MP_LAWTELL_LA": {
+"name": "Lawtell, La.",
+"p": [
+-92.184429,
+30.519439
+]
+},
+"MP_SAVOY_LA": {
+"name": "Savoy, La.",
+"p": [
+-92.318195,
+30.50711
+]
+},
+"MP_EUNICE_LA": {
+"name": "Eunice, La.",
+"p": [
+-92.417016,
+30.501233
+]
+},
+"MP_TYRONE_LA": {
+"name": "Tyrone, La.",
+"p": [
+-92.502755,
+30.498044
+]
+},
+"MP_BASILE_LA": {
+"name": "Basile, La.",
+"p": [
+-92.595343,
+30.485028
+]
+},
+"MP_ELTON_LA": {
+"name": "Elton, La.",
+"p": [
+-92.695763,
+30.481838
+]
+},
+"MP_COVERDALE_LA": {
+"name": "Coverdale, La.",
+"p": [
+-92.775826,
+30.483966
+]
+},
+"MP_LE_BLANC_LA": {
+"name": "Le Blanc, La.",
+"p": [
+-92.936955,
+30.506108
+]
+},
+"MP_REAVES_LA": {
+"name": "Reaves, La.",
+"p": [
+-93.035892,
+30.518875
+]
+},
+"MP_EDITH_LA": {
+"name": "Edith, La.",
+"p": [
+-93.135409,
+30.517604
+]
+},
+"MP_RAGLEY_LA": {
+"name": "Ragley, La.",
+"p": [
+-93.229052,
+30.509857
+]
+},
+"MP_GORDON_LA": {
+"name": "Gordon, La.",
+"p": [
+-93.318938,
+30.485809
+]
+},
+"MP_DE_QUINCY_LA": {
+"name": "De Quincy, La.",
+"p": [
+-93.432704,
+30.445284
+]
+},
+"MKT_MAURICEVILLE_TX": {
+"name": "Mauriceville, Tex.",
+"p": [
+-93.865576,
+30.203675
+]
+},
+"MKT_BEAUMONT_TX": {
+"name": "Beaumont, Tex.",
+"p": [
+-94.093341,
+30.08049
+]
+},
+"MP_ELIZABETH_TX": {
+"name": "Elizabeth, Tex.",
+"p": [
+-94.1867,
+30.074986
+]
+},
+"MP_WESTBURY_TX": {
+"name": "Westbury, Tex.",
+"p": [
+-94.307441,
+30.100926
+]
+},
+"MP_GRAYBURG_TX": {
+"name": "Grayburg, Tex.",
+"p": [
+-94.407851,
+30.120946
+]
+},
+"MP_HATHAWAY_TX": {
+"name": "Hathaway, Tex.",
+"p": [
+-94.483335,
+30.127551
+]
+},
+"MP_STRAIN_TX": {
+"name": "Strain, Tex.",
+"p": [
+-94.553158,
+30.134133
+]
+},
+"MP_HULL_TX": {
+"name": "Hull, Tex.",
+"p": [
+-94.64335,
+30.142601
+]
+},
+"MP_HARDIN_TX": {
+"name": "Hardin, Tex.",
+"p": [
+-94.723643,
+30.150087
+]
+},
+"MP_SANDUNE_TX": {
+"name": "Sandune, Tex.",
+"p": [
+-94.776911,
+30.124023
+]
+},
+"MP_KENEFICK_TX": {
+"name": "Kenefick, Tex.",
+"p": [
+-94.858437,
+30.109633
+]
+},
+"MP_MARTHA_TX": {
+"name": "Martha, Tex.",
+"p": [
+-94.929907,
+30.082862
+]
+},
+"MP_EASTGATE_TX": {
+"name": "Eastgate, Tex.",
+"p": [
+-95.021961,
+30.048155
+]
+},
+"MP_HUFFMAN_TX": {
+"name": "Huffman, Tex.",
+"p": [
+-95.089887,
+30.02249
+]
+},
+"MP_HARMASTON_TX": {
+"name": "Harmaston, Tex.",
+"p": [
+-95.165661,
+29.971389
+]
+},
+"MP_VICTOR_TX": {
+"name": "Victor, Tex.",
+"p": [
+-95.213469,
+29.92506
+]
+},
+"MP_DYERSDALE_TX": {
+"name": "Dyersdale, Tex.",
+"p": [
+-95.253976,
+29.885757
+]
+},
+"ATSF_ALGOA_TX": {
+"name": "Algoa, Tex.",
+"p": [
+-95.177421,
+29.402266
+]
+},
+"MP_CHOCOLATE_BAYOU_TX": {
+"name": "Chocolate Bayou, Tex.",
+"p": [
+-95.255305,
+29.319819
+]
+},
+"MP_LIVERPOOL_TX": {
+"name": "Liverpool, Tex.",
+"p": [
+-95.279154,
+29.296001
+]
+},
+"MP_DANBURY_TX": {
+"name": "Danbury, Tex.",
+"p": [
+-95.346002,
+29.229099
+]
+},
+"MP_ANGLETON_TX": {
+"name": "Angleton, Tex.",
+"p": [
+-95.421912,
+29.165114
+]
+},
+"MP_EDMONDS_TX": {
+"name": "Edmonds, Tex.",
+"p": [
+-95.482032,
+29.12384
+]
+},
+"MP_BRAZORIA_TX": {
+"name": "Brazoria, Tex.",
+"p": [
+-95.569665,
+29.045515
+]
+},
+"MP_SWEENY_TX": {
+"name": "Sweeny, Tex.",
+"p": [
+-95.699097,
+29.037137
+]
+},
+"MP_ALLENHURST_TX": {
+"name": "Allenhurst, Tex.",
+"p": [
+-95.845212,
+29.009491
+]
+},
+"MP_BAY_CITY_TX": {
+"name": "Bay City, Tex.",
+"p": [
+-95.969598,
+28.976642
+]
+},
+"MP_BUCKEYE_TX": {
+"name": "Buckeye, Tex.",
+"p": [
+-96.048244,
+28.897099
+]
+},
+"MP_ELMATON_TX": {
+"name": "Elmaton, Tex.",
+"p": [
+-96.137381,
+28.887468
+]
+},
+"MP_BLESSING_TX": {
+"name": "Blessing, Tex.",
+"p": [
+-96.218821,
+28.875436
+]
+},
+"MP_FRANCITAS_TX": {
+"name": "Francitas, Tex.",
+"p": [
+-96.338575,
+28.859298
+]
+},
+"MP_LAWARD_TX": {
+"name": "Laward, Tex.",
+"p": [
+-96.463161,
+28.843495
+]
+},
+"MP_LOLITA_TX": {
+"name": "Lolita, Tex.",
+"p": [
+-96.542525,
+28.841373
+]
+},
+"MP_VANDERBILT_TX": {
+"name": "Vanderbilt, Tex.",
+"p": [
+-96.616893,
+28.825992
+]
+},
+"MP_PLACEDO_TX": {
+"name": "Placedo, Tex.",
+"p": [
+-96.827782,
+28.69189
+]
+},
+"MP_BLOOMINGTON_TX": {
+"name": "Bloomington, Tex.",
+"p": [
+-96.89203,
+28.647266
+]
+},
+"MP_MCFADDIN_TX": {
+"name": "McFaddin, Tex.",
+"p": [
+-97.014138,
+28.553703
+]
+},
+"MP_INARI_TX": {
+"name": "Inari, Tex.",
+"p": [
+-97.053542,
+28.51529
+]
+},
+"MP_VIDAURI_TX": {
+"name": "Vidauri, Tex.",
+"p": [
+-97.138036,
+28.436589
+]
+},
+"MP_GRETA_TX": {
+"name": "Greta, Tex.",
+"p": [
+-97.19471,
+28.383737
+]
+},
+"MP_REFUGIO_TX": {
+"name": "Refugio, Tex.",
+"p": [
+-97.27123,
+28.305171
+]
+},
+"MP_WOODSBORO_TX": {
+"name": "Woodsboro, Tex.",
+"p": [
+-97.331972,
+28.239138
+]
+},
+"MP_CRANELL_TX": {
+"name": "Cranell, Tex.",
+"p": [
+-97.396023,
+28.16493
+]
+},
+"MP_EWELDER_TX": {
+"name": "Ewelder, Tex.",
+"p": [
+-97.445482,
+28.117868
+]
+},
+"MP_SINTON_TX": {
+"name": "Sinton, Tex.",
+"p": [
+-97.507436,
+28.035807
+]
+},
+"MP_ODEM_TX": {
+"name": "Odem, Tex.",
+"p": [
+-97.581277,
+27.950238
+]
+},
+"MP_CALALLEN_TX": {
+"name": "Calallen, Tex.",
+"p": [
+-97.621995,
+27.870735
+]
+},
+"MP_ROBSTOWN_TX": {
+"name": "Robstown, Tex.",
+"p": [
+-97.662607,
+27.787013
+]
+},
+"MP_DRISCOLL_TX": {
+"name": "Driscoll, Tex.",
+"p": [
+-97.748787,
+27.674722
+]
+},
+"MP_BISHOP_TX": {
+"name": "Bishop, Tex.",
+"p": [
+-97.799707,
+27.586399
+]
+},
+"MP_KINGSVILLE_TX": {
+"name": "Kingsville, Tex.",
+"p": [
+-97.868532,
+27.517768
+]
+},
+"MP_RICARDO_TX": {
+"name": "Ricardo, Tex.",
+"p": [
+-97.851681,
+27.421577
+]
+},
+"MP_RIVIERA_TX": {
+"name": "Riviera, Tex.",
+"p": [
+-97.815445,
+27.298069
+]
+},
+"MP_SARITA_TX": {
+"name": "Sarita, Tex.",
+"p": [
+-97.792977,
+27.221653
+]
+},
+"MP_MIFFLIN_TX": {
+"name": "Mifflin, Tex.",
+"p": [
+-97.796322,
+27.12333
+]
+},
+"MP_TURCOTTE_TX": {
+"name": "Turcotte, Tex.",
+"p": [
+-97.795417,
+27.007949
+]
+},
+"MP_ARMSTRONG_TX": {
+"name": "Armstrong, Tex.",
+"p": [
+-97.792266,
+26.923744
+]
+},
+"MP_NORIAS_TX": {
+"name": "Norias, Tex.",
+"p": [
+-97.775766,
+26.787695
+]
+},
+"MP_RUDOLPH_TX": {
+"name": "Rudolph, Tex.",
+"p": [
+-97.768979,
+26.684668
+]
+},
+"MP_YTURRIA_TX": {
+"name": "Yturria, Tex.",
+"p": [
+-97.771126,
+26.567802
+]
+},
+"MP_RAYMONDVILLE_TX": {
+"name": "Raymondville, Tex.",
+"p": [
+-97.783226,
+26.480979
+]
+},
+"MP_LYFORD_TX": {
+"name": "Lyford, Tex.",
+"p": [
+-97.790298,
+26.409989
+]
+},
+"MP_SEBASTIAN_TX": {
+"name": "Sebastian, Tex.",
+"p": [
+-97.791457,
+26.342848
+]
+},
+"MP_COMBES_TX": {
+"name": "Combes, Tex.",
+"p": [
+-97.734529,
+26.248619
+]
+},
+"MP_HARLINGEN_TX": {
+"name": "Harlingen, Tex.",
+"p": [
+-97.696648,
+26.190477
+]
+},
+"MP_SAN_BENITO_TX": {
+"name": "San Benito, Tex.",
+"p": [
+-97.632,
+26.13204
+]
+},
+"MP_RUSSELLTOWN_TX": {
+"name": "Russelltown, Tex.",
+"p": [
+-97.579513,
+26.079455
+]
+},
+"MP_OLMITO_TX": {
+"name": "Olmito, Tex.",
+"p": [
+-97.533176,
+26.021452
+]
+},
+"MP_BROWNSVILLE_TX": {
+"name": "Brownsville, Tex.",
+"p": [
+-97.506178,
+25.901649
+]
+},
+"MP_GAINESVILLE_AR": {
+"name": "Gainesville, Ark.",
+"p": [
+-90.510296,
+36.16591
+]
+},
+"MP_PARAGOULD_AR": {
+"name": "Paragould, Ark.",
+"p": [
+-90.485762,
+36.054691
+]
+},
+"MP_BROOKLAND_AR": {
+"name": "Brookland, Ark.",
+"p": [
+-90.581073,
+35.898983
+]
+},
+"MP_NETTLETON_AR": {
+"name": "Nettleton, Ark.",
+"p": [
+-90.649697,
+35.816948
+]
+},
+"MP_GREENFIELD_AR": {
+"name": "Greenfield, Ark.",
+"p": [
+-90.712941,
+35.636862
+]
+},
+"MP_HARRISBURG_AR": {
+"name": "Harrisburg, Ark.",
+"p": [
+-90.721159,
+35.564414
+]
+},
+"MP_WHITEHALL_AR": {
+"name": "Whitehall, Ark.",
+"p": [
+-90.734488,
+35.483199
+]
+},
+"MP_CHERRY_VALLEY_AR": {
+"name": "Cherry Valley, Ark.",
+"p": [
+-90.752949,
+35.401463
+]
+},
+"MP_VANNDALE_AR": {
+"name": "Vanndale, Ark.",
+"p": [
+-90.773477,
+35.310228
+]
+},
+"MP_NORMAN_AR": {
+"name": "Norman, Ark.",
+"p": [
+-93.67553,
+34.447957
+]
+},
+"MP_CADDO_GAP_AR": {
+"name": "Caddo Gap, Ark.",
+"p": [
+-93.620099,
+34.399425
+]
+},
+"MP_GLENWOOD_AR": {
+"name": "Glenwood, Ark.",
+"p": [
+-93.551671,
+34.326031
+]
+},
+"MP_ROSBORO_AR": {
+"name": "Rosboro, Ark.",
+"p": [
+-93.507451,
+34.291275
+]
+},
+"MP_AMITY_AR": {
+"name": "Amity, Ark.",
+"p": [
+-93.476023,
+34.265127
+]
+},
+"MP_TWIN_BRIDGES_AR": {
+"name": "Twin Bridges, Ark.",
+"p": [
+-93.450448,
+34.181213
+]
+},
+"MP_SHAWMUT_AR": {
+"name": "Shawmut, Ark.",
+"p": [
+-93.448629,
+34.148896
+]
+},
+"MP_PIKE_JUNCTION_AR": {
+"name": "Pike Junction, Ark.",
+"p": [
+-93.411201,
+34.035241
+]
+},
+"MP_OKOLONA_AR": {
+"name": "Okolona, Ark.",
+"p": [
+-93.33966,
+33.99683
+]
+},
+"MP_BURTSELL_AR": {
+"name": "Burtsell, Ark.",
+"p": [
+-93.291366,
+33.95523
+]
+},
+"MP_DELIGHT_AR": {
+"name": "Delight, Ark.",
+"p": [
+-93.503586,
+34.030243
+]
+},
+"MP_FELSENTHAL_AR": {
+"name": "Felsenthal, Ark.",
+"p": [
+-92.161962,
+33.05955
+]
+},
+"MP_HUTTIG_AR": {
+"name": "Huttig, Ark.",
+"p": [
+-92.181869,
+33.039302
+]
+},
+"MP_LITROE_LA": {
+"name": "Litroe, La.",
+"p": [
+-92.194489,
+32.99406
+]
+},
+"MP_DEAN_LA": {
+"name": "Dean, La.",
+"p": [
+-92.149414,
+32.909553
+]
+},
+"MP_HAILE_LA": {
+"name": "Haile, La.",
+"p": [
+-92.145913,
+32.835135
+]
+},
+"MP_SPENCER_LA": {
+"name": "Spencer, La.",
+"p": [
+-92.134354,
+32.753188
+]
+},
+"MP_STERLINGTON_LA": {
+"name": "Sterlington, La.",
+"p": [
+-92.089252,
+32.689353
+]
+},
+"MP_PHILLIPS_LA": {
+"name": "Phillips, La.",
+"p": [
+-92.068637,
+32.646619
+]
+},
+"MP_LAMKIN_LA": {
+"name": "Lamkin, La.",
+"p": [
+-92.066936,
+32.600166
+]
+},
+"MP_IDEVAN_LA": {
+"name": "Idevan, La.",
+"p": [
+-92.085044,
+32.561338
+]
+},
+"MP_MARION_LA": {
+"name": "Marion, La.",
+"p": [
+-92.250279,
+32.90204
+]
+},
+"MP_FARMERVILLE_LA": {
+"name": "Farmerville, La.",
+"p": [
+-92.398199,
+32.771995
+]
+},
+"MP_MCCARTY_AVENUE_TX": {
+"name": "McCarty Avenue, Tex.",
+"p": [
+-95.289285,
+29.773561
+]
+},
+"MP_GREENS_BAYOU_TX": {
+"name": "Greens Bayou, Tex.",
+"p": [
+-95.183298,
+29.767086
+]
+},
+"MP_RIDLON_TX": {
+"name": "Ridlon, Tex.",
+"p": [
+-95.121964,
+29.785726
+]
+},
+"MP_HIGHLANDS_TX": {
+"name": "Highlands, Tex.",
+"p": [
+-95.055475,
+29.816265
+]
+},
+"MP_MCNAIR_TX": {
+"name": "McNair, Tex.",
+"p": [
+-95.017169,
+29.803511
+]
+},
+"MP_COADY_TX": {
+"name": "Coady, Tex.",
+"p": [
+-95.016768,
+29.787682
+]
+},
+"MP_S_J_SIDING_TX": {
+"name": "S. J. Siding, Tex.",
+"p": [
+-95.018859,
+29.73914
+]
+},
+"MP_BAYTOWN_TX": {
+"name": "Baytown, Tex.",
+"p": [
+-94.973978,
+29.726683
+]
+},
+"MP_WHELEN_SPRINGS_AR": {
+"name": "Whelen Springs, Ark.",
+"p": [
+-93.127222,
+33.83263
+]
+},
+"MP_READER_AR": {
+"name": "Reader, Ark.",
+"p": [
+-93.100621,
+33.763964
+]
+},
+"MP_CHIDESTER_AR": {
+"name": "Chidester, Ark.",
+"p": [
+-93.021779,
+33.705933
+]
+},
+"MP_LESTER_AR": {
+"name": "Lester, Ark.",
+"p": [
+-92.922203,
+33.65496
+]
+},
+"MP_CAMDEN_AR": {
+"name": "Camden, Ark.",
+"p": [
+-92.834489,
+33.583314
+]
+},
+"MP_ELLIOTT_AR": {
+"name": "Elliott, Ark.",
+"p": [
+-92.829066,
+33.45878
+]
+},
+"MP_LOUANN_AR": {
+"name": "Louann, Ark.",
+"p": [
+-92.79607,
+33.392256
+]
+},
+"MP_GRIFFIN_AR": {
+"name": "Griffin, Ark.",
+"p": [
+-92.766428,
+33.378203
+]
+},
+"MP_SMACKOVER_AR": {
+"name": "Smackover, Ark.",
+"p": [
+-92.724738,
+33.366047
+]
+},
+"MP_NORPHLET_AR": {
+"name": "Norphlet, Ark.",
+"p": [
+-92.663883,
+33.31748
+]
+},
+"MP_EL_DORADO_AR": {
+"name": "El Dorado, Ark.",
+"p": [
+-92.661919,
+33.207387
+]
+},
+"MP_LAWSON_AR": {
+"name": "Lawson, Ark.",
+"p": [
+-92.473115,
+33.187055
+]
+},
+"MP_PAYNE_AR": {
+"name": "Payne, Ark.",
+"p": [
+-92.412964,
+33.136948
+]
+},
+"MP_STRONG_AR": {
+"name": "Strong, Ark.",
+"p": [
+-92.335846,
+33.102074
+]
+},
+"MP_LAPILE_AR": {
+"name": "Lapile, Ark.",
+"p": [
+-92.256526,
+33.091753
+]
+},
+"MP_WHITE_LA": {
+"name": "White, La.",
+"p": [
+-92.001907,
+33.013833
+]
+},
+"MP_STEVENSON_LA": {
+"name": "Stevenson, La.",
+"p": [
+-91.944383,
+32.92334
+]
+},
+"MP_BASTROP_LA": {
+"name": "Bastrop, La.",
+"p": [
+-91.911226,
+32.777907
+]
+},
+"MP_SWARTZ_LA": {
+"name": "Swartz, La.",
+"p": [
+-91.985162,
+32.569052
+]
+},
+"MP_OAK_RIDGE_LA": {
+"name": "Oak Ridge, La.",
+"p": [
+-91.775962,
+32.626571
+]
+},
+"MP_RAYVILLE_LA": {
+"name": "Rayville, La.",
+"p": [
+-91.755541,
+32.477874
+]
+},
+"MP_ARCHIBALD_LA": {
+"name": "Archibald, La.",
+"p": [
+-91.776693,
+32.349856
+]
+},
+"MP_MANGHAM_LA": {
+"name": "Mangham, La.",
+"p": [
+-91.775092,
+32.30861
+]
+},
+"MP_BASKIN_LA": {
+"name": "Baskin, La.",
+"p": [
+-91.748085,
+32.261372
+]
+},
+"MP_WINNSBORO_LA": {
+"name": "Winnsboro, La.",
+"p": [
+-91.720149,
+32.164139
+]
+},
+"MP_GILBERT_LA": {
+"name": "Gilbert, La.",
+"p": [
+-91.657813,
+32.049496
+]
+},
+"MP_WISNER_LA": {
+"name": "Wisner, La.",
+"p": [
+-91.654892,
+31.976212
+]
+},
+"MP_SICILY_ISLAND_LA": {
+"name": "Sicily Island, La.",
+"p": [
+-91.656171,
+31.846507
+]
+},
+"MP_CLAYTON_LA": {
+"name": "Clayton, La.",
+"p": [
+-91.54437,
+31.721908
+]
+},
+"MP_CLAYTON_JUNCTION_LA": {
+"name": "Clayton Junction, La.",
+"p": [
+-91.535454,
+31.707461
+]
+},
+"MP_FERRIDAY_LA": {
+"name": "Ferriday, La.",
+"p": [
+-91.551165,
+31.629616
+]
+},
+"MP_VIDALIA_LA": {
+"name": "Vidalia, La.",
+"p": [
+-91.43027,
+31.557686
+]
+},
+"MP_SAN_JOSE_TX": {
+"name": "San Jose, Tex.",
+"p": [
+-98.530783,
+29.347216
+]
+},
+"MP_CASSIN_TX": {
+"name": "Cassin, Tex.",
+"p": [
+-98.495193,
+29.270101
+]
+},
+"MP_LEMING_TX": {
+"name": "Leming, Tex.",
+"p": [
+-98.485733,
+29.072975
+]
+},
+"MP_NORTH_PLEASANTON_TX": {
+"name": "North Pleasanton, Tex.",
+"p": [
+-98.481042,
+28.97617
+]
+},
+"MP_PLEASANTON_TX": {
+"name": "Pleasanton, Tex.",
+"p": [
+-98.480026,
+28.967116
+]
+},
+"MP_COUGHRAN_TX": {
+"name": "Coughran, Tex.",
+"p": [
+-98.415526,
+28.94613
+]
+},
+"MP_MCCOY_TX": {
+"name": "McCoy, Tex.",
+"p": [
+-98.34918,
+28.863086
+]
+},
+"MP_CAMPBELLTON_TX": {
+"name": "Campbellton, Tex.",
+"p": [
+-98.30287,
+28.743811
+]
+},
+"MP_WHITSETT_TX": {
+"name": "Whitsett, Tex.",
+"p": [
+-98.275597,
+28.634858
+]
+},
+"MP_SUNILAND_TX": {
+"name": "Suniland, Tex.",
+"p": [
+-98.219848,
+28.588111
+]
+},
+"MP_THREE_RIVERS_TX": {
+"name": "Three Rivers, Tex.",
+"p": [
+-98.186155,
+28.46112
+]
+},
+"MP_GEORGE_WEST_TX": {
+"name": "George West, Tex.",
+"p": [
+-98.11204,
+28.336205
+]
+},
+"MP_MIKESKA_TX": {
+"name": "Mikeska, Tex.",
+"p": [
+-98.047068,
+28.287463
+]
+},
+"MP_DINERO_TX": {
+"name": "Dinero, Tex.",
+"p": [
+-97.953662,
+28.228199
+]
+},
+"MP_MOUNT_LUCAS_TX": {
+"name": "Mount Lucas, Tex.",
+"p": [
+-97.904726,
+28.210877
+]
+},
+"MP_CORNELIA_TX": {
+"name": "Cornelia, Tex.",
+"p": [
+-97.879751,
+28.165107
+]
+},
+"MP_MATHIS_TX": {
+"name": "Mathis, Tex.",
+"p": [
+-97.825734,
+28.096596
+]
+},
+"MP_EDROY_TX": {
+"name": "Edroy, Tex.",
+"p": [
+-97.666046,
+27.971763
+]
+},
+"MP_VIOLA_TX": {
+"name": "Viola, Tex.",
+"p": [
+-97.517534,
+27.838718
+]
+},
+"MP_CORPUS_CHRISTI_TX": {
+"name": "Corpus Christi, Tex.",
+"p": [
+-97.398325,
+27.801307
+]
+},
+"MP_STUART_PLACE_TX": {
+"name": "Stuart Place, Tex.",
+"p": [
+-97.760187,
+26.177887
+]
+},
+"MP_ADAMS_GARDENS_TX": {
+"name": "Adams Gardens, Tex.",
+"p": [
+-97.790025,
+26.169166
+]
+},
+"MP_LA_FERIA_TX": {
+"name": "La Feria, Tex.",
+"p": [
+-97.823623,
+26.159351
+]
+},
+"MP_MERCEDES_TX": {
+"name": "Mercedes, Tex.",
+"p": [
+-97.914114,
+26.150856
+]
+},
+"MP_WESLACO_TX": {
+"name": "Weslaco, Tex.",
+"p": [
+-97.990891,
+26.159758
+]
+},
+"MP_DONNA_TX": {
+"name": "Donna, Tex.",
+"p": [
+-98.061371,
+26.172616
+]
+},
+"MP_ALAMO_TX": {
+"name": "Alamo, Tex.",
+"p": [
+-98.1235,
+26.184002
+]
+},
+"MP_SAN_JUAN_TX": {
+"name": "San Juan, Tex.",
+"p": [
+-98.159486,
+26.190605
+]
+},
+"MP_PHARR_TX": {
+"name": "Pharr, Tex.",
+"p": [
+-98.183719,
+26.195062
+]
+},
+"MP_MCALLEN_TX": {
+"name": "McAllen, Tex.",
+"p": [
+-98.229619,
+26.203513
+]
+},
+"MP_MISSION_TX": {
+"name": "Mission, Tex.",
+"p": [
+-98.324942,
+26.214235
+]
+},
+"MP_DE_LASSUS_MO": {
+"name": "De Lassus, Mo.",
+"p": [
+-90.457506,
+37.762499
+]
+},
+"MP_KNOB_LICK_MO": {
+"name": "Knob Lick, Mo.",
+"p": [
+-90.368707,
+37.675915
+]
+},
+"MP_MINE_LA_MOTTE_MO": {
+"name": "Mine La Motte, Mo.",
+"p": [
+-90.315673,
+37.598263
+]
+},
+"MP_FREDERICKTOWN_MO": {
+"name": "Fredericktown, Mo.",
+"p": [
+-90.2909,
+37.564337
+]
+},
+"MP_CORNWALL_MO": {
+"name": "Cornwall, Mo.",
+"p": [
+-90.205624,
+37.510112
+]
+},
+"MP_MARQUAND_MO": {
+"name": "Marquand, Mo.",
+"p": [
+-90.168562,
+37.428654
+]
+},
+"MP_BESSVILLE_MO": {
+"name": "Bessville, Mo.",
+"p": [
+-90.087249,
+37.369767
+]
+},
+"MP_GLEN_ALLEN_MO": {
+"name": "Glen Allen, Mo.",
+"p": [
+-90.011161,
+37.312654
+]
+},
+"MP_LUTESVILLE_MO": {
+"name": "Lutesville, Mo.",
+"p": [
+-89.980298,
+37.299857
+]
+},
+"MP_LAFLIN_MO": {
+"name": "Laflin, Mo.",
+"p": [
+-89.889568,
+37.276639
+]
+},
+"MP_WHITE_WATER_MO": {
+"name": "White Water, Mo.",
+"p": [
+-89.800372,
+37.238312
+]
+},
+"MP_ALLENVILLE_MO": {
+"name": "Allenville, Mo.",
+"p": [
+-89.759549,
+37.222406
+]
+},
+"MP_DELTA_MO": {
+"name": "Delta, Mo.",
+"p": [
+-89.737582,
+37.197271
+]
+},
+"MP_CANEY_CREEK_MO": {
+"name": "Caney Creek, Mo.",
+"p": [
+-89.688557,
+37.130668
+]
+},
+"MP_ORAN_MO": {
+"name": "Oran, Mo.",
+"p": [
+-89.655067,
+37.085137
+]
+},
+"MP_MORLEY_MO": {
+"name": "Morley, Mo.",
+"p": [
+-89.609265,
+37.044071
+]
+},
+"MP_BLODGETT_MO": {
+"name": "Blodgett, Mo.",
+"p": [
+-89.523095,
+37.002419
+]
+},
+"MP_DIEHLSTADT_MO": {
+"name": "Diehlstadt, Mo.",
+"p": [
+-89.426957,
+36.956068
+]
+},
+"MP_CHARLESTON_MO": {
+"name": "Charleston, Mo.",
+"p": [
+-89.351988,
+36.91999
+]
+},
+"MP_BAXTER_AR": {
+"name": "Baxter, Ark.",
+"p": [
+-91.495576,
+33.52826
+]
+},
+"MP_COLLINS_AR": {
+"name": "Collins, Ark.",
+"p": [
+-91.566738,
+33.532387
+]
+},
+"MP_COMINTO_AR": {
+"name": "Cominto, Ark.",
+"p": [
+-91.628465,
+33.545987
+]
+},
+"MP_DEANE_AR": {
+"name": "Deane, Ark.",
+"p": [
+-91.697444,
+33.570355
+]
+},
+"MP_MONTICELLO_AR": {
+"name": "Monticello, Ark.",
+"p": [
+-91.790706,
+33.628291
+]
+},
+"MP_WILMAR_AR": {
+"name": "Wilmar, Ark.",
+"p": [
+-91.930812,
+33.628542
+]
+},
+"MP_WARREN_AR": {
+"name": "Warren, Ark.",
+"p": [
+-92.064567,
+33.615371
+]
+},
+"MP_BERTRAND_MO": {
+"name": "Bertrand, Mo.",
+"p": [
+-89.442389,
+36.912029
+]
+},
+"MP_SIKESTON_MO": {
+"name": "Sikeston, Mo.",
+"p": [
+-89.61533,
+36.868769
+]
+},
+"MP_MOREHOUSE_MO": {
+"name": "Morehouse, Mo.",
+"p": [
+-89.68493,
+36.847831
+]
+},
+"MP_GRAY_RIDGE_MO": {
+"name": "Gray Ridge, Mo.",
+"p": [
+-89.776363,
+36.825444
+]
+},
+"MP_ESSEX_MO": {
+"name": "Essex, Mo.",
+"p": [
+-89.858709,
+36.812608
+]
+},
+"MP_DEXTER_MO": {
+"name": "Dexter, Mo.",
+"p": [
+-89.958585,
+36.794323
+]
+},
+"MP_FISK_MO": {
+"name": "Fisk, Mo.",
+"p": [
+-90.209785,
+36.778946
+]
+},
+"MP_JUNLAND_MO": {
+"name": "Junland, Mo.",
+"p": [
+-90.272906,
+36.769576
+]
+},
+"MP_DETONTI_AR": {
+"name": "Detonti, Ark.",
+"p": [
+-92.510228,
+34.50041
+]
+},
+"MP_BELFAST_AR": {
+"name": "Belfast, Ark.",
+"p": [
+-92.46181,
+34.416235
+]
+},
+"MP_SHERIDAN_AR": {
+"name": "Sheridan, Ark.",
+"p": [
+-92.393966,
+34.309554
+]
+},
+"MP_PRAGUE_AR": {
+"name": "Prague, Ark.",
+"p": [
+-92.283421,
+34.286213
+]
+},
+"MP_DOYLESTOWN_AR": {
+"name": "Doylestown, Ark.",
+"p": [
+-92.211712,
+34.271026
+]
+},
+"MP_HARDIN_AR": {
+"name": "Hardin, Ark.",
+"p": [
+-92.156544,
+34.267862
+]
+},
+"MP_GORDONVILLE_MO": {
+"name": "Gordonville, Mo.",
+"p": [
+-89.684586,
+37.308536
+]
+},
+"MP_JACKSON_MO": {
+"name": "Jackson, Mo.",
+"p": [
+-89.663573,
+37.380615
+]
+},
+"MP_SOUTH_FORT_SMITH_AR": {
+"name": "South Fort Smith, Ark.",
+"p": [
+-94.394533,
+35.330945
+]
+},
+"MP_BARLING_AR": {
+"name": "Barling, Ark.",
+"p": [
+-94.302107,
+35.32262
+]
+},
+"MP_CENTRAL_CITY_AR": {
+"name": "Central City, Ark.",
+"p": [
+-94.253048,
+35.321836
+]
+},
+"MP_LAVACA_AR": {
+"name": "Lavaca, Ark.",
+"p": [
+-94.174092,
+35.339959
+]
+},
+"MP_URSULA_AR": {
+"name": "Ursula, Ark.",
+"p": [
+-94.096807,
+35.323998
+]
+},
+"MP_CHARLESTON_AR": {
+"name": "Charleston, Ark.",
+"p": [
+-94.036866,
+35.294823
+]
+},
+"MP_THESSING_AR": {
+"name": "Thessing, Ark.",
+"p": [
+-94.022724,
+35.292749
+]
+},
+"MP_BRANCH_AR": {
+"name": "Branch, Ark.",
+"p": [
+-93.952212,
+35.305566
+]
+},
+"MP_RATCLIFF_AR": {
+"name": "Ratcliff, Ark.",
+"p": [
+-93.883418,
+35.307938
+]
+},
+"MP_PARIS_AR": {
+"name": "Paris, Ark.",
+"p": [
+-93.730754,
+35.286747
+]
+},
+"MP_DUPO_IL": {
+"name": "Dupo, Ill.",
+"p": [
+-90.226109,
+38.487426
+]
+},
+"MP_BIXBY_IL": {
+"name": "Bixby, Ill.",
+"p": [
+-90.238503,
+38.460962
+]
+},
+"MP_WARNOCK_IL": {
+"name": "Warnock, Ill.",
+"p": [
+-90.280142,
+38.372237
+]
+},
+"MP_FOUNTAIN_IL": {
+"name": "Fountain, Ill.",
+"p": [
+-90.294627,
+38.34132
+]
+},
+"MP_VALMEYER_IL": {
+"name": "Valmeyer, Ill.",
+"p": [
+-90.306748,
+38.27459
+]
+},
+"MP_MAEYSTOWN_IL": {
+"name": "Maeystown, Ill.",
+"p": [
+-90.269792,
+38.207269
+]
+},
+"MP_FULTS_IL": {
+"name": "Fults, Ill.",
+"p": [
+-90.200394,
+38.154672
+]
+},
+"MP_RENAULT_IL": {
+"name": "Renault, Ill.",
+"p": [
+-90.154746,
+38.12146
+]
+},
+"MP_PRAIRIE_DU_ROCHER_IL": {
+"name": "Prairie du Rocher, Ill.",
+"p": [
+-90.097433,
+38.079795
+]
+},
+"MP_MODOC_IL": {
+"name": "Modoc, Ill.",
+"p": [
+-90.047009,
+38.04292
+]
+},
+"MP_FLINTON_IL": {
+"name": "Flinton, Ill.",
+"p": [
+-89.996845,
+38.016175
+]
+},
+"MP_REILY_LAKE_IL": {
+"name": "Reily Lake, Ill.",
+"p": [
+-89.926509,
+37.984834
+]
+},
+"MP_FORT_GAGE_IL": {
+"name": "Fort Gage, Ill.",
+"p": [
+-89.909708,
+37.963433
+]
+},
+"MP_MENARD_IL": {
+"name": "Menard, Ill.",
+"p": [
+-89.852725,
+37.918363
+]
+},
+"SSW_CHESTER_IL": {
+"name": "Chester, Ill.",
+"p": [
+-89.837293,
+37.906463
+]
+},
+"MP_ROCKWOOD_IL": {
+"name": "Rockwood, Ill.",
+"p": [
+-89.694853,
+37.836779
+]
+},
+"MP_CORA_IL": {
+"name": "Cora, Ill.",
+"p": [
+-89.674631,
+37.827057
+]
+},
+"MP_RADDLE_IL": {
+"name": "Raddle, Ill.",
+"p": [
+-89.590566,
+37.779606
+]
+},
+"MP_JACOB_IL": {
+"name": "Jacob, Ill.",
+"p": [
+-89.534825,
+37.745142
+]
+},
+"MP_GORHAM_IL": {
+"name": "Gorham, Ill.",
+"p": [
+-89.485242,
+37.714423
+]
+},
+"MP_GRIMSBY_IL": {
+"name": "Grimsby, Ill.",
+"p": [
+-89.461656,
+37.739332
+]
+},
+"MP_MURPHYSBORO_IL": {
+"name": "Murphysboro, Ill.",
+"p": [
+-89.352299,
+37.765392
+]
+},
+"MP_HARRISON_IL": {
+"name": "Harrison, Ill.",
+"p": [
+-89.334743,
+37.789992
+]
+},
+"MP_DE_SOTO_IL": {
+"name": "De Soto, Ill.",
+"p": [
+-89.236136,
+37.818168
+]
+},
+"MP_BUSH_IL": {
+"name": "Bush, Ill.",
+"p": [
+-89.143529,
+37.840968
+]
+},
+"MP_CLIFFORD_IL": {
+"name": "Clifford, Ill.",
+"p": [
+-89.078863,
+37.829329
+]
+},
+"MP_HERRIN_IL": {
+"name": "Herrin, Ill.",
+"p": [
+-89.027663,
+37.814097
+]
+},
+"MP_JOHNSTON_CITY_IL": {
+"name": "Johnston City, Ill.",
+"p": [
+-88.921421,
+37.78737
+]
+},
+"MP_MARION_IL": {
+"name": "Marion, Ill.",
+"p": [
+-88.926187,
+37.733765
+]
+},
+"MP_WELGE_IL": {
+"name": "Welge, Ill.",
+"p": [
+-89.719341,
+37.953292
+]
+},
+"MP_STEELEVILLE_IL": {
+"name": "Steeleville, Ill.",
+"p": [
+-89.657837,
+38.01119
+]
+},
+"MP_PERCY_IL": {
+"name": "Percy, Ill.",
+"p": [
+-89.618279,
+38.017641
+]
+},
+"MP_CUTLER_IL": {
+"name": "Cutler, Ill.",
+"p": [
+-89.561091,
+38.034683
+]
+},
+"MP_JAMESTOWN_IL": {
+"name": "Jamestown, Ill.",
+"p": [
+-89.542389,
+38.041299
+]
+},
+"MP_CONANTS_IL": {
+"name": "Conants, Ill.",
+"p": [
+-89.475689,
+38.060308
+]
+},
+"MP_PINCKNEYVILLE_IL": {
+"name": "Pinckneyville, Ill.",
+"p": [
+-89.384761,
+38.084782
+]
+},
+"MP_TAMAROA_IL": {
+"name": "Tamaroa, Ill.",
+"p": [
+-89.228292,
+38.13722
+]
+},
+"MP_SCHELLER_IL": {
+"name": "Scheller, Ill.",
+"p": [
+-89.098497,
+38.187007
+]
+},
+"MP_WALTONVILLE_IL": {
+"name": "Waltonville, Ill.",
+"p": [
+-89.044185,
+38.210102
+]
+},
+"MP_MARCOE_IL": {
+"name": "Marcoe, Ill.",
+"p": [
+-88.969729,
+38.264582
+]
+},
+"MP_MT_VERNON_IL": {
+"name": "Mt. Vernon, Ill.",
+"p": [
+-88.907649,
+38.310275
+]
+},
+"MP_BARTON_JUNCTION_AR": {
+"name": "Barton Junction, Ark.",
+"p": [
+-90.762766,
+34.546507
+]
+},
+"MP_BARTON_AR": {
+"name": "Barton, Ark.",
+"p": [
+-90.771609,
+34.547478
+]
+},
+"MP_POPLAR_GROVE_AR": {
+"name": "Poplar Grove, Ark.",
+"p": [
+-90.851791,
+34.547604
+]
+},
+"MP_MARVELL_AR": {
+"name": "Marvell, Ark.",
+"p": [
+-90.912602,
+34.555762
+]
+},
+"MP_BRINKLEY_BRANCH_JUNCTION_AR": {
+"name": "Brinkley Branch Junction, Ark.",
+"p": [
+-91.103709,
+34.581409
+]
+},
+"MP_HOLLY_GROVE_AR": {
+"name": "Holly Grove, Ark.",
+"p": [
+-91.199198,
+34.595238
+]
+},
+"MP_CLARENDON_AR": {
+"name": "Clarendon, Ark.",
+"p": [
+-91.311388,
+34.687352
+]
+},
+"MP_BLACKTON_AR": {
+"name": "Blackton, Ark.",
+"p": [
+-91.104213,
+34.666889
+]
+},
+"MP_MONROE_AR": {
+"name": "Monroe, Ark.",
+"p": [
+-91.103333,
+34.732907
+]
+},
+"MP_BRINKLEY_AR": {
+"name": "Brinkley, Ark.",
+"p": [
+-91.190779,
+34.885907
+]
+},
+"MP_LA_PALOMA_JUNCTION_TX": {
+"name": "La Paloma Junction, Tex.",
+"p": [
+-97.674573,
+26.056692
+]
+},
+"MP_LOS_INDIOS_TX": {
+"name": "Los Indios, Tex.",
+"p": [
+-97.739393,
+26.058257
+]
+},
+"MP_RANGERVILLE_TX": {
+"name": "Rangerville, Tex.",
+"p": [
+-97.728575,
+26.070003
+]
+},
+"MP_SANTA_MARIA_TX": {
+"name": "Santa Maria, Tex.",
+"p": [
+-97.80698,
+26.084574
+]
+},
+"MP_PROGRESO_TX": {
+"name": "Progreso, Tex.",
+"p": [
+-97.918197,
+26.091234
+]
+},
+"MP_HIDALGO_TX": {
+"name": "Hidalgo, Tex.",
+"p": [
+-98.244523,
+26.107728
+]
+},
+"MP_MADERO_TX": {
+"name": "Madero, Tex.",
+"p": [
+-98.329193,
+26.162083
+]
+},
+"MP_ALTON_TX": {
+"name": "Alton, Tex.",
+"p": [
+-98.316858,
+26.267354
+]
+},
+"MP_CANTU_TX": {
+"name": "Cantu, Tex.",
+"p": [
+-98.310141,
+26.308018
+]
+},
+"MP_MONTE_CHRISTO_TX": {
+"name": "Monte Christo, Tex.",
+"p": [
+-98.296131,
+26.389015
+]
+},
+"MP_LA_PALOMA_TX": {
+"name": "La Paloma, Tex.",
+"p": [
+-97.665639,
+26.047529
+]
+},
+"MP_PLACE_JUNCTION_TX": {
+"name": "Place Junction, Tex.",
+"p": [
+-97.614157,
+26.15144
+]
+},
+"MP_RIO_HONDO_TX": {
+"name": "Rio Hondo, Tex.",
+"p": [
+-97.577554,
+26.234875
+]
+},
+"MP_HARGILL_TX": {
+"name": "Hargill, Tex.",
+"p": [
+-98.002619,
+26.4419
+]
+},
+"MP_MONTE_ALTO_TX": {
+"name": "Monte Alto, Tex.",
+"p": [
+-97.967185,
+26.36685
+]
+},
+"MP_EDCOUCH_TX": {
+"name": "Edcouch, Tex.",
+"p": [
+-97.964799,
+26.293715
+]
+},
+"MP_VICTORIA_TX": {
+"name": "Victoria, Tex.",
+"p": [
+-96.999851,
+28.7929
+]
+},
+"MP_HUGHES_TX": {
+"name": "Hughes, Tex.",
+"p": [
+-96.964761,
+28.74322
+]
+},
+"MP_DERNAL_TX": {
+"name": "Dernal, Tex.",
+"p": [
+-96.945558,
+28.69445
+]
+},
+"MP_HEYSER_TX": {
+"name": "Heyser, Tex.",
+"p": [
+-96.83824,
+28.587637
+]
+},
+"MP_TIVOLI_TX": {
+"name": "Tivoli, Tex.",
+"p": [
+-96.887801,
+28.44985
+]
+},
+"MP_MAUDLOW_TX": {
+"name": "Maudlow, Tex.",
+"p": [
+-96.882936,
+28.421179
+]
+},
+"MP_AUSTWELL_TX": {
+"name": "Austwell, Tex.",
+"p": [
+-96.839908,
+28.382388
+]
+},
+"MP_GREEN_LAKE_TX": {
+"name": "Green Lake, Tex.",
+"p": [
+-96.791652,
+28.526436
+]
+},
+"MP_LONG_MOTT_TX": {
+"name": "Long Mott, Tex.",
+"p": [
+-96.760649,
+28.483368
+]
+},
+"MP_SEADRIFT_TX": {
+"name": "Seadrift, Tex.",
+"p": [
+-96.712194,
+28.415947
+]
+},
+"MP_SALEM_IL": {
+"name": "Salem, Ill.",
+"p": [
+-88.945387,
+38.620312
+]
+},
+"MP_SELMAVILLE_IL": {
+"name": "Selmaville, Ill.",
+"p": [
+-88.995779,
+38.603335
+]
+},
+"MP_ROBINETT_IL": {
+"name": "Robinett, Ill.",
+"p": [
+-89.049058,
+38.576964
+]
+},
+"MP_BRANCH_JUNCTION_IL": {
+"name": "Branch Junction, Ill.",
+"p": [
+-89.126763,
+38.563254
+]
+},
+"MP_CENTRAL_CITY_IL": {
+"name": "Central City, Ill.",
+"p": [
+-89.130748,
+38.551761
+]
+},
+"IC_CENTRALIA_IL": {
+"name": "Centralia, Ill.",
+"p": [
+-89.135895,
+38.528829
+]
+},
+"MP_NOLTINGS_IL": {
+"name": "Noltings, Ill.",
+"p": [
+-89.199159,
+38.488413
+]
+},
+"MP_ALDA_IL": {
+"name": "Alda, Ill.",
+"p": [
+-89.238384,
+38.463424
+]
+},
+"MP_HOYLETON_IL": {
+"name": "Hoyleton, Ill.",
+"p": [
+-89.271966,
+38.440266
+]
+},
+"MP_HUEGELY_IL": {
+"name": "Huegely, Ill.",
+"p": [
+-89.318417,
+38.405999
+]
+},
+"MP_L_N_JUNCTION_IL": {
+"name": "L. & N. Junction, Ill.",
+"p": [
+-89.389026,
+38.350835
+]
+},
+"LN_NASHVILLE_IL": {
+"name": "Nashville, Ill.",
+"p": [
+-89.384261,
+38.348174
+]
+},
+"MP_KEMPSIDE_IL": {
+"name": "Kempside, Ill.",
+"p": [
+-89.420504,
+38.326252
+]
+},
+"MP_CORDES_IL": {
+"name": "Cordes, Ill.",
+"p": [
+-89.44753,
+38.303534
+]
+},
+"MP_OAKDALE_IL": {
+"name": "Oakdale, Ill.",
+"p": [
+-89.492171,
+38.26795
+]
+},
+"MP_MCKINLEY_IL": {
+"name": "McKinley, Ill.",
+"p": [
+-89.545931,
+38.23398
+]
+},
+"MP_COULTERVILLE_IL": {
+"name": "Coulterville, Ill.",
+"p": [
+-89.605516,
+38.188001
+]
+},
+"MP_SPARTA_IL": {
+"name": "Sparta, Ill.",
+"p": [
+-89.701321,
+38.121829
+]
+},
+"MP_MO_ILL_SHOPS_IL": {
+"name": "Mo.-Ill. Shops, Ill.",
+"p": [
+-89.727656,
+38.116995
+]
+},
+"MP_SCHULINES_IL": {
+"name": "Schulines, Ill.",
+"p": [
+-89.778369,
+38.090943
+]
+},
+"MP_WALSH_IL": {
+"name": "Walsh, Ill.",
+"p": [
+-89.850217,
+38.091372
+]
+},
+"MP_PAUTLER_IL": {
+"name": "Pautler, Ill.",
+"p": [
+-89.917284,
+38.087917
+]
+},
+"MP_EVANSVILLE_IL": {
+"name": "Evansville, Ill.",
+"p": [
+-89.938337,
+38.088058
+]
+},
+"MP_CLARK_IL": {
+"name": "Clark, Ill.",
+"p": [
+-89.955155,
+38.070544
+]
+},
+"MP_COLLINS_IL": {
+"name": "Collins, Ill.",
+"p": [
+-89.95661,
+38.015338
+]
+},
+"MP_ROOTS_IL": {
+"name": "Roots, Ill.",
+"p": [
+-89.978599,
+38.015521
+]
+},
+"MP_KELLOGG_IL": {
+"name": "Kellogg, Ill.",
+"p": [
+-90.050578,
+38.012683
+]
+},
+"MP_THOMURE_MO": {
+"name": "Thomure, Mo.",
+"p": [
+-90.057445,
+38.002198
+]
+},
+"MP_STE_GENEVIEVE_MO": {
+"name": "Ste. Genevieve, Mo.",
+"p": [
+-90.043073,
+37.977663
+]
+},
+"MP_MOSHER_MO": {
+"name": "Mosher, Mo.",
+"p": [
+-90.076585,
+37.96941
+]
+},
+"MP_MARLO_MO": {
+"name": "Marlo, Mo.",
+"p": [
+-90.11536,
+37.949404
+]
+},
+"MP_ZELL_MO": {
+"name": "Zell, Mo.",
+"p": [
+-90.145486,
+37.937411
+]
+},
+"MP_NEW_OFFENBURG_MO": {
+"name": "New Offenburg, Mo.",
+"p": [
+-90.202461,
+37.908669
+]
+},
+"MP_WEINGARTEN_MO": {
+"name": "Weingarten, Mo.",
+"p": [
+-90.213975,
+37.888238
+]
+},
+"MP_MILLERS_MO": {
+"name": "Millers, Mo.",
+"p": [
+-90.272079,
+37.8603
+]
+},
+"MP_SPROTT_MO": {
+"name": "Sprott, Mo.",
+"p": [
+-90.331402,
+37.862455
+]
+},
+"MP_OGBORN_MO": {
+"name": "Ogborn, Mo.",
+"p": [
+-90.421875,
+37.831177
+]
+},
+"MP_HURRYVILLE_MO": {
+"name": "Hurryville, Mo.",
+"p": [
+-90.457579,
+37.840336
+]
+},
+"MP_ESTHER_MO": {
+"name": "Esther, Mo.",
+"p": [
+-90.496125,
+37.85408
+]
+},
+"MP_FLAT_RIVER_MO": {
+"name": "Flat River, Mo.",
+"p": [
+-90.515017,
+37.849251
+]
+},
+"MP_CENTRAL_MO": {
+"name": "Central, Mo.",
+"p": [
+-90.522481,
+37.842122
+]
+},
+"MP_ELVINS_MO": {
+"name": "Elvins, Mo.",
+"p": [
+-90.528954,
+37.835509
+]
+},
+"MP_DERBY_MO": {
+"name": "Derby, Mo.",
+"p": [
+-90.535449,
+37.830334
+]
+},
+"MP_RIDGWAY_CO": {
+"name": "Ridgway, Colo.",
+"p": [
+-107.757316,
+38.158415
+]
+},
+"MP_HAGEN_CO": {
+"name": "Hagen, Colo.",
+"p": [
+-107.842014,
+38.156932
+]
+},
+"MP_VALLEY_VIEW_CO": {
+"name": "Valley View, Colo.",
+"p": [
+-107.881256,
+38.133636
+]
+},
+"MP_PEAK_CO": {
+"name": "Peak, Colo.",
+"p": [
+-107.892474,
+38.095423
+]
+},
+"MP_BROWN_CO": {
+"name": "Brown, Colo.",
+"p": [
+-108.027921,
+38.062298
+]
+},
+"MP_PLACERVILLE_CO": {
+"name": "Placerville, Colo.",
+"p": [
+-108.051486,
+38.013371
+]
+},
+"MP_FALL_CREEK_CO": {
+"name": "Fall Creek, Colo.",
+"p": [
+-108.017423,
+37.993013
+]
+},
+"MP_WILSON_CO": {
+"name": "Wilson, Colo.",
+"p": [
+-107.971716,
+37.967816
+]
+},
+"MP_VANCE_JUNCTION_CO": {
+"name": "Vance Junction, Colo.",
+"p": [
+-107.89981,
+37.931813
+]
+},
+"MP_AMES_CO": {
+"name": "Ames, Colo.",
+"p": [
+-107.909863,
+37.883442
+]
+},
+"MP_OPHIR_CO": {
+"name": "Ophir, Colo.",
+"p": [
+-107.876144,
+37.862007
+]
+},
+"MP_MATTERHORN_CO": {
+"name": "Matterhorn, Colo.",
+"p": [
+-107.880407,
+37.844837
+]
+},
+"MP_TROUT_LAKE_CO": {
+"name": "Trout Lake, Colo.",
+"p": [
+-107.877146,
+37.819743
+]
+},
+"MP_LIZARD_HEAD_CO": {
+"name": "Lizard Head, Colo.",
+"p": [
+-107.913729,
+37.808216
+]
+},
+"MP_GALLAGHER_CO": {
+"name": "Gallagher, Colo.",
+"p": [
+-107.936685,
+37.779125
+]
+},
+"MP_RICO_CO": {
+"name": "Rico, Colo.",
+"p": [
+-108.033419,
+37.687194
+]
+},
+"MP_KING_CO": {
+"name": "King, Colo.",
+"p": [
+-108.114793,
+37.599169
+]
+},
+"MP_BEAR_CREEK_CO": {
+"name": "Bear Creek, Colo.",
+"p": [
+-108.206036,
+37.577299
+]
+},
+"MP_MULDOON_CO": {
+"name": "Muldoon, Colo.",
+"p": [
+-108.299655,
+37.580981
+]
+},
+"MP_STAPLETON_CO": {
+"name": "Stapleton, Colo.",
+"p": [
+-108.408951,
+37.49535
+]
+},
+"MP_DOLORES_CO": {
+"name": "Dolores, Colo.",
+"p": [
+-108.504732,
+37.473075
+]
+},
+"MP_SEARCY_AR": {
+"name": "Searcy, Ark.",
+"p": [
+-91.735996,
+35.24509
+]
+}
+}
+}

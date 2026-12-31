@@ -1,0 +1,36 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 11 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=419 dir=down days="daily" kind=passenger name="The Sunflower"
+#train col=c1 num=420 dir=up days="daily" kind=passenger name="The Sunflower"
+mile,station,principal,tz,c0,c1
+0.0,"Pleasant Hill, Mo.|MP_PLEASANT_HILL_MO",1,E,12.10a,3.10a
+10.2,"Harrisonville, Mo.|MP_HARRISONVILLE_MO",1,E,12.32a,2.42a
+23.1,"Archie, Mo.|MP_ARCHIE_MO",0,E,,2.33a
+29.0,"Adrian, Mo.|MP_ADRIAN_MO",0,E,1.01a,2.17a
+38.5,"Butler, Mo.|MP_BUTLER_MO",1,E,1.15a,2.05a
+50.4,"Rich Hill, Mo.|MP_RICH_HILL_MO",0,E,1.34a,1.49a
+59.3,"Metz, Mo.|MP_METZ_MO",0,E,1.55a,1.33a
+68.0,"Richards, Mo.|MP_RICHARDS_MO",0,E,2.12a,1.22a
+77.6,"Fort Scott, Kan.|MP_FORT_SCOTT_KS",1,E,ar 2.35a / lv 2.45a,ar 12.58a / lv 1.08a
+87.5,"Redfield, Kan.|MP_REDFIELD_KS",0,E,3.01a,12.32a
+92.8,"Uniontown, Kan.|MP_UNIONTOWN_KS",0,E,3.10a,12.24a
+100.1,"Bronson, Kan.|MP_BRONSON_KS",0,E,3.22a,12.14a
+105.5,"Moran, Kan.|MP_MORAN_KS",0,E,3.32a,12.06a
+112.7,"La Harpe, Kan.|MP_LA_HARPE_KS",0,E,3.45a,11.57p
+118.4,"Iola, Kan.|MP_IOLA_KS",1,E,4.05a,11.50p
+125.7,"Piqua, Kan.|MP_PIQUA_KS",0,E,4.17a,11.35p
+134.7,"Durand, Kan.|MP_DURAND_KS",0,E,ar 4.30a / lv 5.01a,11.25p
+137.1,"Yates Center, Kan.|MP_YATES_CENTER_KS",0,E,5.10a,11.02p
+145.2,"Batesville, Kan.|MP_BATESVILLE_KS",0,E,5.20a,
+150.7,"Toronto, Kan.|MP_TORONTO_KS",0,E,5.29a,10.45p
+158.5,"Neal, Kan.|MP_NEAL_KS",0,E,5.40a,10.34p
+171.4,"Eureka, Kan.|MP_EUREKA_KS",1,E,6.03a,10.17p
+181.3,"Reece, Kan.|MP_REECE_KS",0,E,6.16a,10.02p
+185.8,"Sallyards, Kan.|MP_SALLYARDS_KS",0,E,6.26a,9.54p
+192.1,"Rosalia, Kan.|MP_ROSALIA_KS",0,E,6.38a,9.45p
+197.4,"Pontiac, Kan.|MP_PONTIAC_KS",0,E,6.45a,
+204.5,"Eldorado, Kan.|MP_ELDORADO_KS",0,E,7.08a,9.31p
+210.3,"Midian, Kan.|MP_MIDIAN_KS",0,E,7.19a,9.21p
+213.5,"Towanda, Kan.|MP_TOWANDA_KS",0,E,7.26a,9.17p
+219.4,"Benton, Kan.|MP_BENTON_KS",0,E,7.36a,9.10p
+224.6,"Greenwich, Kan.|MP_GREENWICH_KS",0,E,7.46a,9.04p
+235.5,"Wichita, Kan.|MP_WICHITA_KS",1,E,8.15a,8.45p

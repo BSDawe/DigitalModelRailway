@@ -1,0 +1,31 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 18 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=1 dir=down days="ex Sun" kind=passenger
+#train col=c1 num=2 dir=up days="ex Sun" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Salem, Ill.|MP_SALEM_IL",1,E,9.50a,5.45p
+3.1,"Selmaville, Ill.|MP_SELMAVILLE_IL",0,E,9.58a,5.36p
+6.6,"Robinett, Ill.|MP_ROBINETT_IL",0,E,10.07a,5.26p
+12.0,"Central City, Ill.|MP_CENTRAL_CITY_IL",0,E,10.24a,5.10p
+13.6,"Centralia, Ill.|IC_CENTRALIA_IL",1,E,10.28a,5.07p
+18.2,"Noltings, Ill.|MP_NOLTINGS_IL",0,E,10.40a,4.50p
+20.8,"Alda, Ill.|MP_ALDA_IL",0,E,10.45a,4.44p
+23.2,"Hoyleton, Ill.|MP_HOYLETON_IL",0,E,10.50a,4.38p
+26.8,"Huegely, Ill.|MP_HUEGELY_IL",0,E,10.58a,4.31p
+32.6,"L. & N. Junction, Ill.|MP_L_N_JUNCTION_IL",0,E,11.10a,4.21p
+33.2,"Nashville, Ill.|LN_NASHVILLE_IL",1,E,11.15a,4.17p
+35.6,"Kempside, Ill.|MP_KEMPSIDE_IL",0,E,11.22a,4.08p
+37.6,"Cordes, Ill.|MP_CORDES_IL",0,E,11.26a,4.03p
+40.9,"Oakdale, Ill.|MP_OAKDALE_IL",0,E,11.32a,3.56p
+44.4,"McKinley, Ill.|MP_MCKINLEY_IL",0,E,11.39a,3.49p
+48.7,"Coulterville, Ill.|MP_COULTERVILLE_IL",0,E,11.47a,ar 3.12p / lv 3.40p
+56.0,"Sparta, Ill.|MP_SPARTA_IL",1,E,12.00p,2.58p
+57.5,"Mo.-Ill. Shops, Ill.|MP_MO_ILL_SHOPS_IL",0,E,12.10p,2.52p
+60.9,"Schulines, Ill.|MP_SCHULINES_IL",0,E,12.16p,2.45p
+64.8,"Walsh, Ill.|MP_WALSH_IL",0,E,12.23p,2.39p
+68.5,"Pautler, Ill.|MP_PAUTLER_IL",0,E,12.30p,2.32p
+69.7,"Evansville, Ill.|MP_EVANSVILLE_IL",0,E,12.35p,2.27p
+71.1,"Clark, Ill.|MP_CLARK_IL",0,E,12.39p,2.20p
+75.8,"Collins, Ill.|MP_COLLINS_IL",0,E,12.48p,2.10p
+76.9,"Roots, Ill.|MP_ROOTS_IL",0,E,12.53p,2.06p
+78.5,"Flinton, Ill.|MP_FLINTON_IL",0,E,12.57p,2.02p
+81.8,"Kellogg, Ill.|MP_KELLOGG_IL",1,E,1.05p,1.50p

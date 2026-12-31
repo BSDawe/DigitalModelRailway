@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 40 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=795 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=796 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Fort Smith, Ark.|MP_FORT_SMITH_AR",1,E,9.15a,2.00p
+5.0,"South Fort Smith, Ark.|MP_SOUTH_FORT_SMITH_AR",0,E,9.40a,1.45p
+10.0,"Barling, Ark.|MP_BARLING_AR",1,E,9.55a,1.30p
+13.0,"Central City, Ark.|MP_CENTRAL_CITY_AR",0,E,10.05a,1.20p
+17.9,"Lavaca, Ark.|MP_LAVACA_AR",0,E,10.20a,1.10p
+23.0,"Ursula, Ark.|MP_URSULA_AR",0,E,10.35a,12.55p
+28.0,"Charleston, Ark.|MP_CHARLESTON_AR",0,E,10.50a,12.45p
+28.8,"Thessing, Ark.|MP_THESSING_AR",0,E,10.55a,12.42p
+33.0,"Branch, Ark.|MP_BRANCH_AR",0,E,11.05a,12.32p
+37.0,"Ratcliff, Ark.|MP_RATCLIFF_AR",0,E,11.15a,12.22p
+46.0,"Paris, Ark.|MP_PARIS_AR",1,E,11.40a,12.00p

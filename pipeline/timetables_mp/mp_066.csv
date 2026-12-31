@@ -1,0 +1,7 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 66 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=757 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=756 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"San Benito, Tex.|MP_SAN_BENITO_TX",1,E,11.00a,12.59p
+2.0,"Place Junction, Tex.|MP_PLACE_JUNCTION_TX",0,E,,12.37p
+9.0,"Rio Hondo, Tex.|MP_RIO_HONDO_TX",1,E,11.40a,12.10p

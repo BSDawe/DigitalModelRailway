@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 31 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=412 dir=down days="daily" kind=passenger
+#train col=c1 num=411 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Geneseo, Kan.|MP_GENESEO_KS",1,E,4.15a,1.15a
+12.7,"Lyons, Kan.|MP_LYONS_KS",1,E,4.42a,12.46a
+22.0,"Sterling, Kan.|MP_STERLING_KS",0,E,4.57a,12.32a
+29.9,"Nickerson, Kan.|MP_NICKERSON_KS",0,E,5.10a,12.21a
+40.5,"Hutchinson, Kan.|MP_HUTCHINSON_KS",1,E,5.40a,12.05a
+50.9,"Yoder, Kan.|MP_YODER_KS",0,E,5.55a,11.30p
+56.1,"Haven, Kan.|MP_HAVEN_KS",0,E,6.07a,11.21p
+63.1,"Mt. Hope, Kan.|MP_MT_HOPE_KS",0,E,6.19a,11.11p
+68.8,"Andale, Kan.|MP_ANDALE_KS",0,E,6.30a,11.01p
+73.9,"Colwich, Kan.|MP_COLWICH_KS",0,E,6.40a,10.53p
+78.0,"Maize, Kan.|MP_MAIZE_KS",1,E,6.50a,10.48p
+88.1,"Wichita, Kan.|MP_WICHITA_KS",1,E,7.15a,10.30p

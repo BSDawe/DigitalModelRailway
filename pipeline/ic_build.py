@@ -122,7 +122,7 @@ ab_lines.EXT_GID = _GS(ab_lines.EXT_GID)
 TZ = ' Shown in Pacific Standard time, two hours earlier than the Central time printed.'
 PAGES = {'001': '653 - 654', '004': '655', '005': '656', '006': '656', '010': '656', '018': '657', '028': '658', '031': '659', '040': '660', '043': '660', '059': '662', '062': '662'}
 FORCE = {'ic_t040': (('Roxie, Miss.', 'Centreville, Miss.'),)}   # the Gloster line traces 37.9 weighted mi (abandoned-piece penalty) against 34.2 printed
-HOLD = set()   # the Gulf Coast Lines trains (ic_t040gcl) are built since V461, ahead of the Gulf Coast Lines themselves
+HOLD = {'ic_t040gcl'}   # the Gulf Coast Lines' trains Baton Rouge - New Orleans: in mp_build since V582 (Missouri Pacific Table 58)
 # St. Louis (Brendan, 18 Dec 2026): the St. Louis - Carbondale trains (Tables 4, 10) take the MacArthur Bridge to the Relay Depot, reverse there (Terminal Railroad crews to Union Station) and go on by the
 # IC's own line to Belleville. Chicago - St. Louis trains (Table 18) go Madison - Litchfield & Madison - TRRA - Relay Depot - Eads Bridge: their stop is the point of the Eads line beside the depot.
 SLVIA = dict(via=(('St. Louis (Union Station), Mo.', 'MacArthur Bridge, Mo.', 1.7),))

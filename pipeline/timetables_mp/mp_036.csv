@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 36 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=115 dir=down days="daily" kind=passenger
+#train col=c1 num=116 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Harlingen, Tex.|MP_HARLINGEN_TX",1,E,8.50a,9.50p
+8.4,"La Feria, Tex.|MP_LA_FERIA_TX",1,E,9.08a,9.15p
+14.0,"Mercedes, Tex.|MP_MERCEDES_TX",1,E,9.20a,9.05p
+18.7,"Weslaco, Tex.|MP_WESLACO_TX",1,E,9.32a,8.40p
+23.1,"Donna, Tex.|MP_DONNA_TX",1,E,9.42a,8.25p
+27.0,"Alamo, Tex.|MP_ALAMO_TX",1,E,9.50a,8.12p
+29.4,"San Juan, Tex.|MP_SAN_JUAN_TX",1,E,9.56a,8.02p
+31.1,"Pharr, Tex.|MP_PHARR_TX",1,E,10.03a,7.55p
+34.2,"McAllen, Tex.|MP_MCALLEN_TX",1,E,10.15a,7.45p
+39.9,"Mission, Tex.|MP_MISSION_TX",1,E,10.25a,7.30p

@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 28 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=232 dir=down days="daily" kind=passenger name="Southern Scenic"
+#train col=c1 num=231 dir=up days="daily" kind=passenger name="Southern Scenic"
+mile,station,principal,tz,c0,c1
+0.0,"Newport, Ark.|MP_NEWPORT_AR",1,E,8.30p,11.02a
+26.5,"Bald Knob, Ark.|MP_BALD_KNOB_AR",1,E,ar 9.08p / lv 9.13p,
+39.3,"New Augusta, Ark.|MP_NEW_AUGUSTA_AR",0,E,9.40p,10.14a
+48.5,"McCrory, Ark.|MP_MCCRORY_AR",0,E,9.55p,10.01a
+71.9,"Wynne, Ark.|MP_WYNNE_AR",1,E,10.50p,9.33a
+86.0,"Parkin, Ark.|MP_PARKIN_AR",0,E,11.17p,9.13a
+91.4,"Earle, Ark.|MP_EARLE_AR",0,E,11.26p,9.06a
+100.7,"Crawfordsville, Ark.|MP_CRAWFORDSVILLE_AR",0,E,11.39p,8.55a
+118.0,"Memphis, Tenn.|SSW_MEMPHIS_UNION_STATION_TN",1,E,12.15a,8.30a

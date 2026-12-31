@@ -1,0 +1,18 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 30 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=831 dir=down days="ex Sun" kind=motor
+#train col=c1 num=832 dir=up days="ex Sun" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Menard, Ill.|MP_MENARD_IL",1,E,2.05p,12.25p
+1.0,"Chester, Ill.|SSW_CHESTER_IL",1,E,2.15p,12.18p
+11.0,"Welge, Ill.|MP_WELGE_IL",0,E,2.40p,11.44a
+16.4,"Steeleville, Ill.|MP_STEELEVILLE_IL",0,E,2.55p,11.33a
+18.6,"Percy, Ill.|MP_PERCY_IL",0,E,3.02p,11.27a
+21.8,"Cutler, Ill.|MP_CUTLER_IL",0,E,3.07p,11.21a
+22.9,"Jamestown, Ill.|MP_JAMESTOWN_IL",0,E,3.11p,11.13a
+26.6,"Conants, Ill.|MP_CONANTS_IL",0,E,3.16p,11.09a
+31.7,"Pinckneyville, Ill.|MP_PINCKNEYVILLE_IL",1,E,3.26p,10.59a
+42.0,"Tamaroa, Ill.|MP_TAMAROA_IL",0,E,3.49p,10.37a
+50.3,"Scheller, Ill.|MP_SCHELLER_IL",0,E,4.06p,10.18a
+53.7,"Waltonville, Ill.|MP_WALTONVILLE_IL",0,E,4.16p,10.10a
+59.4,"Marcoe, Ill.|MP_MARCOE_IL",0,E,4.26p,10.00a
+64.1,"Mt. Vernon, Ill.|MP_MT_VERNON_IL",1,E,4.50p,9.45a

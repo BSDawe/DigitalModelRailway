@@ -1,0 +1,25 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 22 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=371 dir=down days="daily" kind=motor
+#train col=c1 num=372 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Ridgway, Colo.|MP_RIDGWAY_CO",1,E,2.50p,3.05p
+5.2,"Hagen, Colo.|MP_HAGEN_CO",0,E,3.04p,2.52p
+9.6,"Valley View, Colo.|MP_VALLEY_VIEW_CO",0,E,3.31p,2.39p
+13.3,"Peak, Colo.|MP_PEAK_CO",0,E,3.53p,2.30p
+22.2,"Brown, Colo.|MP_BROWN_CO",0,E,4.20p,1.54p
+26.6,"Placerville, Colo.|MP_PLACERVILLE_CO",0,E,4.40p,1.40p
+29.1,"Fall Creek, Colo.|MP_FALL_CREEK_CO",0,E,4.46p,1.17p
+32.6,"Wilson, Colo.|MP_WILSON_CO",0,E,4.56p,1.07p
+37.8,"Vance Junction, Colo.|MP_VANCE_JUNCTION_CO",0,E,5.18p,12.52p
+41.3,"Ames, Colo.|MP_AMES_CO",0,E,5.29p,12.41p
+45.0,"Ophir, Colo.|MP_OPHIR_CO",0,E,5.47p,12.30p
+46.7,"Matterhorn, Colo.|MP_MATTERHORN_CO",0,E,5.52p,12.24p
+49.1,"Trout Lake, Colo.|MP_TROUT_LAKE_CO",0,E,6.03p,12.16p
+52.6,"Lizard Head, Colo.|MP_LIZARD_HEAD_CO",0,E,6.15p,12.05p
+55.7,"Gallagher, Colo.|MP_GALLAGHER_CO",0,E,6.23p,11.54a
+66.2,"Rico, Colo.|MP_RICO_CO",0,E,6.56p,11.20a
+74.5,"King, Colo.|MP_KING_CO",0,E,7.16p,10.49a
+80.2,"Bear Creek, Colo.|MP_BEAR_CREEK_CO",0,E,7.30p,10.34a
+85.9,"Muldoon, Colo.|MP_MULDOON_CO",0,E,7.43p,10.18a
+96.3,"Stapleton, Colo.|MP_STAPLETON_CO",0,E,8.07p,9.47a
+102.3,"Dolores, Colo.|MP_DOLORES_CO",1,E,8.21p,9.30a

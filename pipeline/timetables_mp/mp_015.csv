@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 15 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=125 dir=down days="daily" kind=passenger
+#train col=c1 num=124 dir=up days="daily" kind=passenger name="Rainbow Special"
+mile,station,principal,tz,c0,c1
+0.0,"Fort Smith, Ark.|MP_FORT_SMITH_AR",1,E,6.03p,10.16p
+4.4,"Greenwood Junction, Ark.|MP_GREENWOOD_JUNCTION_AR",0,E,6.12p,10.05p
+10.7,"Van Buren, Ark.|MP_VAN_BUREN_AR",1,E,6.22p,9.55p
+19.2,"Alma, Ark.|MP_ALMA_AR",1,E,6.49p,9.20p
+28.9,"Mulberry, Ark.|MP_MULBERRY_AR",0,E,,9.08p
+43.9,"Ozark, Ark.|MP_OZARK_AR",1,E,7.25p,8.50p
+52.2,"Alix, Ark.|MP_ALIX_AR",0,E,,8.38p
+67.8,"Clarksville, Ark.|MP_CLARKSVILLE_AR",1,E,8.15p,8.15p
+73.2,"Lamar, Ark.|MP_LAMAR_AR",0,E,,7.59p
+93.8,"Russellville, Ark.|MP_RUSSELLVILLE_AR",1,E,9.05p,7.30p
+99.5,"Pottsville, Ark.|MP_POTTSVILLE_AR",1,E,,7.14p
+105.8,"Atkins, Ark.|MP_ATKINS_AR",1,E,9.21p,7.06p
+119.1,"Morrilton, Ark.|MP_MORRILTON_AR",1,E,9.40p,6.41p
+124.8,"Plumerville, Ark.|MP_PLUMERVILLE_AR",0,E,,6.34p
+138.5,"Conway, Ark.|MP_CONWAY_AR",1,E,10.05p,6.15p
+168.9,"Little Rock, Ark.|MP_LITTLE_ROCK_AR",1,E,10.50p,5.30p

@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 43 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=891 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=890 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"McGehee, Ark.|MP_MCGEHEE_AR",1,E,8.15a,3.30p
+7.5,"Dermott, Ark.|MP_DERMOTT_AR",1,E,ar 8.30a / lv 8.35a,ar 3.05p / lv 3.10p
+11.3,"Baxter, Ark.|MP_BAXTER_AR",0,E,8.50a,2.55p
+23.2,"Deane, Ark.|MP_DEANE_AR",0,E,9.25a,2.15p
+30.2,"Monticello, Ark.|MP_MONTICELLO_AR",1,E,10.15a,1.50p
+38.8,"Wilmar, Ark.|MP_WILMAR_AR",0,E,11.00a,1.20p
+46.3,"Warren, Ark.|MP_WARREN_AR",1,E,11.45a,1.01p

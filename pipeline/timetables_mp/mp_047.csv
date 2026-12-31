@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 47 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=t69e_1x num= dir=down days="daily" kind=motor
+#train col=t69e_2x num= dir=down days="daily" kind=motor
+#train col=t69w_3x num= dir=up days="daily" kind=motor
+#train col=t69w_4x num= dir=up days="daily" kind=motor
+mile,station,principal,tz,t69e_1x,t69e_2x,t69w_3x,t69w_4x
+0.0,"McCarty Avenue, Tex.|MP_MCCARTY_AVENUE_TX",1,E,10.19a,6.59p,10.21a,6.56p
+6.6,"Greens Bayou, Tex.|MP_GREENS_BAYOU_TX",0,E,10.37a,7.17p,10.03a,6.38p
+10.6,"Ridlon, Tex.|MP_RIDLON_TX",0,E,10.48a,7.28p,9.52a,6.27p
+15.3,"Highlands, Tex.|MP_HIGHLANDS_TX",1,E,11.01a,7.41p,9.39a,6.14p
+18.1,"McNair, Tex.|MP_MCNAIR_TX",0,E,11.08a,7.48p,9.32a,6.07p
+19.3,"Coady, Tex.|MP_COADY_TX",0,E,11.11a,7.51p,9.29a,6.04p
+23.0,"S. J. Siding, Tex.|MP_S_J_SIDING_TX",0,E,11.21a,8.01p,9.19a,5.54p
+26.2,"Baytown, Tex.|MP_BAYTOWN_TX",1,E,11.30a,8.10p,9.10a,5.45p

@@ -1,0 +1,14 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 49 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=841 dir=down days="daily" kind=motor
+#train col=c1 num=840 dir=up days="daily" kind=motor
+#train col=c2 num=891 dir=down days="ex Sun" kind=mixed
+#train col=c3 num=890 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Helena, Ark.|MP_HELENA_AR",1,E,7.50p,9.50a,,
+11.9,"Barton Junction, Ark.|MP_BARTON_JUNCTION_AR",0,E,8.24p,9.20a,8.15a,5.45p
+12.4,"Barton, Ark.|MP_BARTON_AR",0,E,8.26p,9.15a,8.25a,5.35p
+17.1,"Poplar Grove, Ark.|MP_POPLAR_GROVE_AR",0,E,8.35p,9.04a,9.04a,5.15p
+20.7,"Marvell, Ark.|MP_MARVELL_AR",0,E,8.42p,8.55a,9.25a,5.00p
+31.6,"Brinkley Branch Junction, Ark.|MP_BRINKLEY_BRANCH_JUNCTION_AR",1,E,9.03p,8.31a,ar 10.50a / lv 1.50p,4.18p
+37.2,"Holly Grove, Ark.|MP_HOLLY_GROVE_AR",0,E,9.15p,8.19a,2.18p,4.00p
+47.4,"Clarendon, Ark.|MP_CLARENDON_AR",1,E,9.45p,8.00a,2.50p,3.30p

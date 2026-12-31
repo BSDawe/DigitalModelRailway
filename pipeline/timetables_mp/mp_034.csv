@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 34 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=821 dir=down days="daily" kind=passenger
+#train col=c1 num=822 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Gurdon, Ark.|MP_GURDON_AR",1,E,7.20a,10.15p
+6.5,"Whelen Springs, Ark.|MP_WHELEN_SPRINGS_AR",0,E,7.32a,9.56p
+11.6,"Reader, Ark.|MP_READER_AR",0,E,7.40a,9.48p
+18.5,"Chidester, Ark.|MP_CHIDESTER_AR",0,E,7.52a,9.35p
+25.9,"Lester, Ark.|MP_LESTER_AR",0,E,8.04a,9.20p
+33.7,"Camden, Ark.|MP_CAMDEN_AR",1,E,8.20a,9.02p
+48.1,"Louann, Ark.|MP_LOUANN_AR",0,E,8.43a,8.34p
+50.0,"Griffin, Ark.|MP_GRIFFIN_AR",0,E,8.47a,8.31p
+52.5,"Smackover, Ark.|MP_SMACKOVER_AR",0,E,8.53a,8.27p
+58.1,"Norphlet, Ark.|MP_NORPHLET_AR",0,E,9.04a,8.13p
+66.5,"El Dorado, Ark.|MP_EL_DORADO_AR",1,E,9.30a,8.00p

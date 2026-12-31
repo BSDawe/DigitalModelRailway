@@ -1,0 +1,804 @@
+# written by tools/mp_gen/gen.py
+
+@table t71s T71 San Antonio - Odem - Corpus Christi (San Antonio, Uvalde & Gulf)
+@cols 215 205 211-o 212-p
+@days daily daily daily daily
+@start 10.40p 8.35a 5.05p 11.55a
+@section A C
+0.0 | San Antonio | 10.40 8.35 . .
+6.7 | San Jose | - - . .
+12.6 | Cassin | - - . .
+27.0 | Leming | 11.37 - . .
+33.7 | North Pleasanton | 11.52 9.39 . .
+34.3 | Pleasanton (Texas) | 12.02 9.45 . .
+38.8 | Coughran | - - . .
+46.3 | McCoy | - - . .
+55.2 | Campbellton | - 10.21 . .
+63.3 | Whitsett | - - . .
+68.0 | Suniland | - - . .
+77.4 | Three Rivers | 1.15 10.56 . .
+88.1 | George West | 1.31 11.15 . .
+93.5 | Mikeska | - - . .
+100.6 | Dinero | - - . .
+103.8 | Mount Lucas | - - . .
+107.3 | Cornelia | - - . .
+113.0 | Mathis | 2.15 11.56 . .
+126.1 | Edroy | - - . .
+131.4 | Odem ar | 2.55 - . .
+131.4 | Odem lv | 4.10 12.25 5.05 11.55
+141.2 | Viola | - - - -
+149.5 | Corpus Christi | 5.00 1.10 5.50 12.40
+
+@table t71n T71 San Antonio - Odem - Corpus Christi (San Antonio, Uvalde & Gulf)
+@cols 216 206-c 212-o 211-p
+@days daily daily daily daily
+@start 11.45p 2.00p 12.55p 6.05p
+@section A C
+0.0 | Corpus Christi | 11.45 2.00 12.55 6.05
+8.3 | Viola | - - - -
+18.1 | Odem ar | 12.15 - 1.25 6.35
+18.1 | Odem lv | 1.15 2.35 . .
+23.4 | Edroy | - - . .
+36.5 | Mathis | 1.50 3.01 . .
+42.2 | Cornelia | - - . .
+45.7 | Mount Lucas | - - . .
+48.9 | Dinero | - - . .
+56.0 | Mikeska | - - . .
+61.4 | George West | - 3.46 . .
+72.1 | Three Rivers | 3.21 4.02 . .
+81.5 | Suniland | - - . .
+86.2 | Whitsett | - - . .
+94.3 | Campbellton | - 4.32 . .
+103.2 | McCoy | - - . .
+110.7 | Coughran | - - . .
+115.2 | Pleasanton (Texas) | 4.57 5.06 . .
+115.8 | North Pleasanton | 5.07 5.10 . .
+122.5 | Leming | - - . .
+136.9 | Cassin | - - . .
+142.8 | San Jose | - - . .
+149.5 | San Antonio | 6.45 6.20 . .
+
+@table t71bw T71b Harlingen - Mission
+@cols 115
+@days daily
+@start 7.50a
+@section A C
+0.0 | Harlingen | 7.50
+4.3 | Stuart Place | -
+6.2 | Adams Gardens | -
+8.4 | La Feria | 8.08
+14.0 | Mercedes | 8.20
+18.7 | Weslaco | 8.32
+23.1 | Donna | 8.42
+27.0 | Alamo | 8.50
+29.4 | San Juan | 8.56
+31.1 | Pharr | 9.03
+34.2 | McAllen | 9.15
+39.9 | Mission | 9.25
+
+@table t71be T71b Harlingen - Mission
+@cols 116-h
+@days daily
+@start 6.30p
+@section A C
+0.0 | Mission | 6.30
+5.7 | McAllen | 6.45
+8.8 | Pharr | 6.55
+10.5 | San Juan | 7.02
+12.9 | Alamo | 7.12
+16.8 | Donna | 7.25
+21.2 | Weslaco | 7.40
+25.9 | Mercedes | 8.05
+31.5 | La Feria | 8.15
+33.7 | Adams Gardens | -
+35.6 | Stuart Place | -
+39.9 | Harlingen | 8.50
+
+@table t72s T72 Bismarck - Charleston
+@cols M893
+@days exSun
+@start 5.30a
+@section A C
+0.0 | Bismarck | 5.30
+11.5 | De Lassus | 6.05
+19.5 | Knob Lick | 6.25
+26.2 | Mine La Motte | 6.40
+29.1 | Fredericktown | 7.20
+36.3 | Cornwall | 7.35
+42.7 | Marquand | 7.50
+48.9 | Bessville | 8.10
+55.9 | Glen Allen | 8.35
+58.0 | Lutesville | 9.00
+63.3 | Laflin | 9.15
+69.2 | White Water | 9.30
+71.7 | Allenville | 9.45
+74.1 | Delta | 10.10
+79.3 | Caney Creek | 10.25
+82.8 | Oran | 10.55
+86.6 | Morley | 11.10
+92.1 | Blodgett | 11.25
+98.2 | Diehlstadt | 11.45
+102.9 | Charleston (Mo.) | 12.05
+
+@table t72n T72 Bismarck - Charleston
+@cols M892
+@days exSun
+@start 11.30a
+@section A C
+0.0 | Charleston (Mo.) | 11.30
+4.7 | Diehlstadt | 11.45
+10.8 | Blodgett | 12.05
+16.3 | Morley | 12.20
+20.1 | Oran | 12.30
+23.6 | Caney Creek | 12.40
+28.8 | Delta | 1.30
+31.2 | Allenville | 1.45
+33.7 | White Water | 1.55
+39.6 | Laflin | 2.10
+44.9 | Lutesville | 2.30
+47.0 | Glen Allen | 2.40
+54.0 | Bessville | 2.55
+60.2 | Marquand | 3.15
+66.6 | Cornwall | 3.35
+73.8 | Fredericktown | 4.10
+76.7 | Mine La Motte | 4.30
+83.4 | Knob Lick | 4.55
+91.4 | De Lassus | 5.35
+102.9 | Bismarck | 7.00
+
+@table t73w T73 McGehee - Dermott - Warren
+@cols M891-w
+@days exSun
+@start 7.15a
+@section A C
+0.0 | McGehee | 7.15
+7.5 | Dermott ar | 7.30
+7.5 | Dermott lv | 7.35
+11.3 | Baxter | 7.50
+15.3 | Collins (Ark.) | -
+18.9 | Cominto | -
+23.2 | Deane | 8.25
+30.2 | Monticello | 9.15
+38.8 | Wilmar | 10.00
+46.3 | Warren | 10.45
+
+@table t73e T73 McGehee - Dermott - Warren
+@cols M890-w
+@days exSun
+@start 12.01p
+@section A C
+0.0 | Warren | 12.01
+7.5 | Wilmar | 12.20
+16.1 | Monticello | 12.50
+23.1 | Deane | 1.15
+27.4 | Cominto | -
+31.0 | Collins (Ark.) | -
+35.0 | Baxter | 1.55
+38.8 | Dermott ar | 2.05
+38.8 | Dermott lv | 2.10
+46.3 | McGehee | 2.30
+
+@table t75w T75 Charleston - Dexter - Poplar Bluff
+@cols M891-p
+@days exSun
+@start 12.45p
+@section A C
+0.0 | Charleston (Mo.) | 12.45
+5.2 | Bertrand | 12.59
+15.3 | Sikeston | 1.30
+19.4 | Morehouse | 1.45
+24.6 | Gray Ridge | 1.56
+29.1 | Essex | 2.10
+34.7 | Dexter (Mo.) | 3.05
+48.7 | Fisk | 3.35
+52.3 | Junland | -
+59.2 | Poplar Bluff | 4.10
+
+@table t75e T75 Charleston - Dexter - Poplar Bluff
+@cols M890-p
+@days exSun
+@start 7.00a
+@section A C
+0.0 | Poplar Bluff | 7.00
+6.9 | Junland | -
+10.5 | Fisk | 7.30
+24.5 | Dexter (Mo.) | 8.00
+30.1 | Essex | 9.20
+34.6 | Gray Ridge | 9.30
+39.8 | Morehouse | 9.45
+43.9 | Sikeston | 10.15
+54.0 | Bertrand | 10.30
+59.2 | Charleston (Mo.) | 10.45
+
+@table t76s T76 Benton - Sheridan - Pine Bluff
+@cols M885
+@days exSun
+@start 9.30a
+@section A C
+0.0 | Benton | 9.30
+7.0 | Detonti | -
+13.5 | Belfast | 10.12
+22.3 | Sheridan | 10.35
+29.2 | Prague (Ark.) | 11.00
+33.5 | Doylestown | 11.15
+36.6 | Hardin (Ark.) | 11.25
+46.1 | Pine Bluff | 11.59
+
+@table t76n T76 Benton - Sheridan - Pine Bluff
+@cols M884
+@days exSun
+@start 2.00p
+@section A C
+0.0 | Pine Bluff | 2.00
+9.5 | Hardin (Ark.) | 2.32
+12.6 | Doylestown | 2.42
+16.9 | Prague (Ark.) | 2.57
+23.8 | Sheridan | 3.35
+32.6 | Belfast | 4.05
+39.1 | Detonti | -
+46.1 | Benton | 5.10
+
+@table t77n T77 Delta - Allenville - Jackson
+@cols M895-j M897-j
+@days exSun exSun
+@start 10.10a 2.45p
+@section A C
+0.0 | Delta | 10.10 .
+2.4 | Allenville | 10.30 2.45
+13.0 | Gordonville | 10.55 3.10
+18.4 | Jackson | 11.10 3.25
+
+@table t77s T77 Delta - Allenville - Jackson
+@cols M894-j M896
+@days exSun exSun
+@start 9.00a 1.55p
+@section A C
+0.0 | Jackson | 9.00 1.55
+5.4 | Gordonville | 9.12 2.10
+16.0 | Allenville | 9.35 2.35
+18.4 | Delta | 9.45 .
+
+@table t79s T79 Van Buren - Fort Smith - Paris
+@cols M790 M795
+@days exSun exSun
+@start 7.40a 8.15a
+@section A C
+0.0 | Van Buren | 7.40 .
+5.6 | Fort Smith | 8.15 8.15
+10.6 | South Fort Smith | . 8.40
+15.6 | Barling | . 8.55
+18.6 | Central City (Ark.) | . 9.05
+23.5 | Lavaca | . 9.20
+28.6 | Ursula | . 9.35
+33.6 | Charleston (Ark.) | . 9.50
+34.4 | Thessing | . 9.55
+38.6 | Branch | . 10.05
+42.6 | Ratcliff | . 10.15
+51.6 | Paris | . 10.40
+
+@table t79n T79 Van Buren - Fort Smith - Paris
+@cols M797 M796-f
+@days exSun exSun
+@start 1.00p 11.00a
+@section A C
+0.0 | Paris | . 11.00
+9.0 | Ratcliff | . 11.22
+13.0 | Branch | . 11.32
+17.2 | Thessing | . 11.42
+18.0 | Charleston (Ark.) | . 11.45
+23.0 | Ursula | . 11.55
+28.1 | Lavaca | . 12.10
+33.0 | Central City (Ark.) | . 12.20
+36.0 | Barling | . 12.30
+41.0 | South Fort Smith | . 12.45
+46.0 | Fort Smith | 1.00 1.00
+51.6 | Van Buren | 1.35 .
+
+@table t80s T80 St. Louis - Gorham - Bush - Marion
+@cols 335-e
+@days daily
+@start 6.15p
+@note motor 335-e
+@section A C
+0.0 | St. Louis | 6.15
+13.6 | Dupo | 6.38
+15.6 | Bixby | -
+22.6 | Warnock | 6.51
+25.0 | Fountain | 6.55
+30.1 | Valmeyer | 7.05
+35.5 | Maeystown | 7.15
+41.1 | Fults | 7.25
+44.7 | Renault | 7.31
+49.2 | Prairie du Rocher | 7.40
+53.2 | Modoc (Ill.) | 7.47
+56.7 | Flinton | 7.53
+61.6 | Reily Lake | 8.01
+63.4 | Fort Gage | -
+68.1 | Menard | 8.11
+69.1 | Chester | 8.18
+78.0 | Rockwood | 8.30
+79.2 | Cora | 8.33
+84.7 | Raddle | 8.43
+88.4 | Jacob | 8.49
+91.7 | Gorham ar | 8.55
+91.7 | Gorham lv | 9.00
+94.0 | Grimsby | 9.06
+101.7 | Murphysboro | 9.20
+104.0 | Harrison | 9.24
+110.1 | De Soto (Ill.) | 9.34
+115.7 | Bush | 9.44
+119.5 | Clifford | 9.51
+122.5 | Herrin | 9.58
+129.8 | Johnston City | 10.16
+135.0 | Marion (Ill.) | 10.45
+
+@table t80n T80 St. Louis - Gorham - Bush - Marion
+@cols 336
+@days daily
+@start 7.00a
+@note motor 336
+@section A C
+0.0 | Marion (Ill.) | 7.00
+5.2 | Johnston City | 7.17
+12.5 | Herrin | 7.35
+15.5 | Clifford | 7.41
+19.3 | Bush | 7.49
+24.9 | De Soto (Ill.) | 7.57
+31.0 | Harrison | 8.06
+33.3 | Murphysboro | 8.16
+41.0 | Grimsby | 8.25
+43.3 | Gorham | 8.33
+46.6 | Jacob | 8.40
+50.3 | Raddle | 8.46
+55.8 | Cora | 8.57
+57.0 | Rockwood | 8.59
+65.9 | Chester | 9.14
+66.9 | Menard | 9.17
+71.6 | Fort Gage | -
+73.4 | Reily Lake | 9.29
+78.3 | Flinton | 9.37
+81.8 | Modoc (Ill.) | 9.43
+85.8 | Prairie du Rocher | 9.51
+90.3 | Renault | 9.59
+93.9 | Fults | 10.06
+99.5 | Maeystown | 10.15
+104.9 | Valmeyer | 10.26
+110.0 | Fountain | 10.35
+112.4 | Warnock | 10.40
+119.4 | Bixby | -
+121.4 | Dupo | 10.59
+135.0 | St. Louis | 11.25
+
+@table t81e T81 Menard - Mt. Vernon
+@cols 831
+@days exSun
+@start 1.05p
+@note motor 831
+@section A C
+0.0 | Menard | 1.05
+1.3 | Chester | 1.15
+11.3 | Welge | 1.40
+16.7 | Steeleville | 1.55
+18.9 | Percy | 2.02
+22.1 | Cutler | 2.07
+23.2 | Jamestown (Ill.) | 2.11
+26.9 | Conants | 2.16
+32.0 | Pinckneyville | 2.26
+42.3 | Tamaroa | 2.49
+50.6 | Scheller | 3.06
+54.0 | Waltonville | 3.16
+59.7 | Marcoe | 3.26
+64.4 | Mt. Vernon | 3.50
+
+@table t81w T81 Menard - Mt. Vernon
+@cols 832
+@days exSun
+@start 8.45a
+@note motor 832
+@section A C
+0.0 | Mt. Vernon | 8.45
+4.7 | Marcoe | 9.00
+10.4 | Waltonville | 9.10
+13.8 | Scheller | 9.18
+22.1 | Tamaroa | 9.37
+32.4 | Pinckneyville | 9.59
+37.5 | Conants | 10.09
+41.2 | Jamestown (Ill.) | 10.13
+42.3 | Cutler | 10.21
+45.5 | Percy | 10.27
+47.7 | Steeleville | 10.33
+53.1 | Welge | 10.44
+63.1 | Chester | 11.18
+64.4 | Menard | 11.25
+
+@table t82w T82 Helena - Clarendon
+@cols 841-h M891-h
+@days daily exSun
+@start 6.50p 7.15a
+@note motor 841-h
+@section A C
+0.0 | Helena | 6.50 .
+11.9 | Barton Junction | 7.24 7.15
+12.4 | Barton (Ark.) | 7.26 7.25
+17.1 | Poplar Grove | 7.35 8.04
+20.7 | Marvell | 7.42 8.25
+31.6 | Brinkley Branch Junction ar | - 9.50
+31.6 | Brinkley Branch Junction lv | 8.03 12.50
+37.2 | Holly Grove | 8.15 1.18
+47.4 | Clarendon | 8.45 1.50
+
+@table t82e T82 Helena - Clarendon
+@cols 840 M890-h
+@days daily exSun
+@start 7.00a 2.30p
+@note motor 840
+@section A C
+0.0 | Clarendon | 7.00 2.30
+10.2 | Holly Grove | 7.19 3.00
+15.8 | Brinkley Branch Junction | 7.31 3.18
+26.7 | Marvell | 7.55 4.00
+30.3 | Poplar Grove | 8.04 4.15
+35.0 | Barton (Ark.) | 8.15 4.35
+35.5 | Barton Junction | 8.20 4.45
+47.4 | Helena | 8.50 .
+
+@table t82bn T82b Brinkley Branch Junction - Brinkley
+@cols M895-h
+@days exSun
+@start 9.50a
+@section A C
+0.0 | Brinkley Branch Junction | 9.50
+6.0 | Blackton | 10.10
+10.6 | Monroe (Ark.) | 10.30
+23.0 | Brinkley | 11.10
+
+@table t82bs T82b Brinkley Branch Junction - Brinkley
+@cols M894-h
+@days exSun
+@start 11.25a
+@section A C
+0.0 | Brinkley | 11.25
+12.4 | Monroe (Ark.) | 12.05
+17.0 | Blackton | 12.25
+23.0 | Brinkley Branch Junction | 12.50
+
+@table t87w T87 San Benito - Mission - Monte Christo (San Benito & Rio Grande Valley)
+@cols M751 M763
+@days exSun Sat
+@start 9.45a 1.30p
+@section A C
+0.0 | San Benito | 9.45 .
+4.4 | La Paloma Junction | 10.20 .
+9.4 | Los Indios | 10.37 .
+10.4 | Rangerville | 10.53 .
+16.5 | Santa Maria | 11.17 .
+23.5 | Progreso | 11.39 .
+43.6 | Hidalgo | 12.40 .
+51.5 | Madero | 1.01 .
+55.5 | Mission | 1.20 1.30
+59.7 | Alton (Texas) | . 1.45
+62.7 | Cantu | . 2.00
+68.5 | Monte Christo | . 2.25
+
+@table t87e T87 San Benito - Mission - Monte Christo (San Benito & Rio Grande Valley)
+@cols M750 M762
+@days exSun Sat
+@start 3.30p 2.25p
+@section A C
+0.0 | Monte Christo | . 2.25
+5.8 | Cantu | . 2.50
+8.8 | Alton (Texas) | . 2.58
+13.0 | Mission | 3.30 3.20
+17.0 | Madero | 3.50 .
+24.9 | Hidalgo | 4.20 .
+45.0 | Progreso | 5.15 .
+52.0 | Santa Maria | 5.37 .
+58.1 | Rangerville | 6.00 .
+59.1 | Los Indios | 6.20 .
+64.1 | La Paloma Junction | 6.40 .
+68.5 | San Benito | 7.10 .
+
+@table t87as T87a La Paloma Junction - La Paloma
+@cols M753
+@days exSun
+@start 10.10a
+@section A C
+0.0 | La Paloma Junction | 10.10
+0.2 | La Paloma | 10.15
+
+@table t87an T87a La Paloma Junction - La Paloma
+@cols M752
+@days exSun
+@start 10.15a
+@section A C
+0.0 | La Paloma | 10.15
+0.2 | La Paloma Junction | 10.20
+
+@table t88n T88 San Benito - Rio Hondo
+@cols M757
+@days exSun
+@start 10.00a
+@section A C
+0.0 | San Benito | 10.00
+2.0 | Place Junction | -
+9.0 | Rio Hondo | 10.40
+
+@table t88s T88 San Benito - Rio Hondo
+@cols M756
+@days exSun
+@start 11.10a
+@section A C
+0.0 | Rio Hondo | 11.10
+7.0 | Place Junction | 11.37
+9.0 | San Benito | 11.59
+
+@table t95s T95 Hargill - Edcouch - Weslaco
+@cols M655 M653
+@days Sat Mon,Tue,Wed,Thu,Fri
+@start 1.15p 12.15p
+@section A C
+0.0 | Hargill | 1.15 12.15
+5.8 | Monte Alto | 1.30 12.30
+11.0 | Edcouch | 1.45 12.55
+21.0 | Weslaco | 2.20 .
+
+@table t95n T95 Hargill - Edcouch - Weslaco
+@cols M652 M656
+@days Mon,Tue,Wed,Thu,Fri Sat
+@start 1.00p 2.20p
+@section A C
+0.0 | Weslaco | . 2.20
+10.0 | Edcouch | 1.00 3.05
+15.2 | Monte Alto | 1.25 3.25
+21.0 | Hargill | 1.40 3.40
+
+@table t96s T96 Victoria - Bloomington
+@cols M549
+@days exSun
+@start 9.00a
+@section A C
+0.0 | Victoria | 9.00
+4.5 | Hughes (Texas) | 9.30
+8.4 | Dernal | -
+13.6 | Bloomington | 10.00
+
+@table t96n T96 Victoria - Bloomington
+@cols M548
+@days exSun
+@start 6.30a
+@section A C
+0.0 | Bloomington | 6.30
+5.2 | Dernal | -
+9.1 | Hughes (Texas) | 7.00
+13.6 | Victoria | 7.30
+
+@table t96as T96a Bloomington - Heyser - Austwell
+@cols M553
+@days exSun
+@start 8.00a
+@section A C
+0.0 | Bloomington | 8.00
+5.0 | Heyser | 8.20
+15.5 | Tivoli | 9.05
+17.7 | Maudlow | 9.15
+21.4 | Austwell | 9.35
+
+@table t96an T96a Bloomington - Heyser - Austwell
+@cols M554
+@days exSun
+@start 9.45a
+@section A C
+0.0 | Austwell | 9.45
+3.7 | Maudlow | 10.05
+5.9 | Tivoli | 10.15
+16.4 | Heyser | 11.00
+21.4 | Bloomington | .
+
+@table t96bs T96b Bloomington - Heyser - Seadrift
+@cols M555
+@days exSun
+@start 11.00a
+@section A C
+0.0 | Bloomington | .
+5.0 | Heyser | 11.00
+10.3 | Green Lake | 11.21
+14.0 | Long Mott | 11.35
+19.7 | Seadrift | 11.59
+
+@table t96bn T96b Bloomington - Heyser - Seadrift
+@cols M552
+@days exSun
+@start 12.25p
+@section A C
+0.0 | Seadrift | 12.25
+5.7 | Long Mott | 12.50
+9.4 | Green Lake | 1.05
+14.7 | Heyser | 1.26
+19.7 | Bloomington | 1.50
+
+@table t201s T201 Salem - Kellogg (Missouri-Illinois)
+@cols 1-m
+@days exSun
+@start 8.50a
+@section A C
+0.0 | Salem | 8.50
+3.1 | Selmaville | 8.58
+6.6 | Robinett | 9.07
+11.1 | Branch Junction | -
+12.0 | Central City | 9.24
+13.6 | Centralia | 9.28
+18.2 | Noltings | 9.40
+20.8 | Alda | 9.45
+23.2 | Hoyleton | 9.50
+26.8 | Huegely | 9.58
+32.6 | L. & N. Junction | 10.10
+33.2 | Nashville | 10.15
+35.6 | Kempside | 10.22
+37.6 | Cordes | 10.26
+40.9 | Oakdale (Ill.) | 10.32
+44.4 | McKinley | 10.39
+48.7 | Coulterville | 10.47
+56.0 | Sparta | 11.00
+57.5 | Mo.-Ill. Shops | 11.10
+60.9 | Schulines | 11.16
+64.8 | Walsh | 11.23
+68.5 | Pautler | 11.30
+69.7 | Evansville (Ill.) | 11.35
+71.1 | Clark | 11.39
+75.8 | Collins (Ill.) | 11.48
+76.9 | Roots | 11.53
+78.5 | Flinton | 11.57
+81.8 | Kellogg | 12.05
+
+@table t201n T201 Salem - Kellogg (Missouri-Illinois)
+@cols 2-m
+@days exSun
+@start 12.50p
+@section A C
+0.0 | Kellogg | 12.50
+3.4 | Flinton | 1.02
+4.9 | Roots | 1.06
+6.0 | Collins (Ill.) | 1.10
+10.7 | Clark | 1.20
+12.2 | Evansville (Ill.) | 1.27
+13.3 | Pautler | 1.32
+17.0 | Walsh | 1.39
+21.0 | Schulines | 1.45
+24.4 | Mo.-Ill. Shops | 1.52
+25.9 | Sparta | 1.58
+33.1 | Coulterville ar | 2.12
+33.1 | Coulterville lv | 2.40
+37.5 | McKinley | 2.49
+40.9 | Oakdale (Ill.) | 2.56
+44.2 | Cordes | 3.03
+46.3 | Kempside | 3.08
+48.6 | Nashville | 3.17
+49.2 | L. & N. Junction | 3.21
+55.0 | Huegely | 3.31
+58.6 | Hoyleton | 3.38
+61.1 | Alda | 3.44
+63.6 | Noltings | 3.50
+68.3 | Centralia | 4.07
+69.8 | Central City | 4.10
+70.7 | Branch Junction | -
+75.3 | Robinett | 4.26
+78.8 | Selmaville | 4.36
+81.8 | Salem | 4.45
+
+@table t202w T202 Thomure - Bismarck (Missouri-Illinois)
+@cols M93
+@days daily
+@start 12.35a
+@section A C
+0.0 | Thomure | 12.35
+2.0 | Ste. Genevieve | 1.20
+4.1 | Mosher | 1.30
+6.8 | Marlo | 1.40
+8.7 | Zell | 1.50
+12.7 | New Offenburg | 2.10
+14.5 | Weingarten | 2.20
+18.6 | Millers | 2.40
+22.1 | Sprott | 3.00
+27.8 | Ogborn | 3.15
+29.9 | Hurryville | 3.20
+32.3 | Esther | 3.25
+33.5 | Flat River | 3.30
+34.1 | Central | 3.35
+34.7 | Elvins | 3.37
+35.2 | Derby (Mo.) | 3.40
+43.1 | Bismarck | 4.06
+
+@table t202e T202 Thomure - Bismarck (Missouri-Illinois)
+@cols M92-m
+@days daily
+@start 5.00a
+@section A C
+0.0 | Bismarck | 5.00
+7.9 | Derby (Mo.) | 5.35
+8.4 | Elvins | 5.38
+9.0 | Central | 6.05
+9.6 | Flat River | 6.10
+10.9 | Esther | 6.15
+13.3 | Hurryville | 6.30
+15.4 | Ogborn | 6.40
+21.0 | Sprott | 7.00
+24.5 | Millers | 7.08
+28.7 | Weingarten | 7.20
+30.4 | New Offenburg | 7.25
+34.5 | Zell | 7.35
+36.4 | Marlo | 7.40
+39.1 | Mosher | 7.50
+41.1 | Ste. Genevieve | 8.00
+43.1 | Thomure | 8.10
+
+@table t203s T203 Ridgway - Rico - Dolores (Rio Grande Southern)
+@cols 371
+@days daily
+@start 12.50p
+@note motor 371
+@section A M
+0.0 | Ridgway | 12.50
+5.2 | Hagen | 1.04
+9.6 | Valley View | 1.31
+13.3 | Peak | 1.53
+22.2 | Brown | 2.20
+26.6 | Placerville | 2.40
+29.1 | Fall Creek | 2.46
+32.6 | Wilson | 2.56
+37.8 | Vance Junction | 3.18
+41.3 | Ames | 3.29
+45.0 | Ophir | 3.47
+46.7 | Matterhorn | 3.52
+49.1 | Trout Lake | 4.03
+52.6 | Lizard Head | 4.15
+55.7 | Gallagher | 4.23
+66.2 | Rico | 4.56
+74.5 | King | 5.16
+80.2 | Bear Creek | 5.30
+85.9 | Muldoon | 5.43
+96.3 | Stapleton | 6.07
+102.3 | Dolores | 6.21
+
+@table t203n T203 Ridgway - Rico - Dolores (Rio Grande Southern)
+@cols 372
+@days daily
+@start 7.30a
+@note motor 372
+@section A M
+0.0 | Dolores | 7.30
+6.0 | Stapleton | 7.47
+16.4 | Muldoon | 8.18
+22.1 | Bear Creek | 8.34
+27.8 | King | 8.49
+36.1 | Rico | 9.20
+46.6 | Gallagher | 9.54
+49.7 | Lizard Head | 10.05
+53.2 | Trout Lake | 10.16
+55.6 | Matterhorn | 10.24
+57.3 | Ophir | 10.30
+61.0 | Ames | 10.41
+64.5 | Vance Junction | 10.52
+69.7 | Wilson | 11.07
+73.2 | Fall Creek | 11.17
+75.7 | Placerville | 11.40
+80.1 | Brown | 11.54
+89.0 | Peak | 12.30
+92.7 | Valley View | 12.39
+97.1 | Hagen | 12.52
+102.3 | Ridgway | 1.05
+
+@table t204e T204 Searcy - Kensett (Doniphan, Kensett & Searcy)
+@cols t204e_1x t204e_2x
+@days exSun exSun
+@start 6.00a 8.30a
+@section A C
+0.0 | Searcy | 6.00 8.30
+4.0 | Kensett | ~6.15 ~8.45
+
+@table t204w T204 Searcy - Kensett (Doniphan, Kensett & Searcy)
+@cols t204w_3x t204w_4x
+@days exSun exSun
+@start 6.45a 10.45a
+@section A C
+0.0 | Kensett | 6.45 10.45
+4.0 | Searcy | ~7.00 ~11.00

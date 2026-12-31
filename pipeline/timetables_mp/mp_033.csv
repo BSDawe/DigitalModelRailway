@@ -1,0 +1,16 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 33 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=695 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=696 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Sedalia, Mo.|MP_SEDALIA_MO",1,E,7.00a,11.45a
+4.0,"Georgetown, Mo.|MP_GEORGETOWN_MO",0,E,7.10a,11.10a
+10.6,"Hughesville, Mo.|MP_HUGHESVILLE_MO",0,E,7.30a,10.55a
+16.2,"Houstonia, Mo.|MP_HOUSTONIA_MO",0,E,7.55a,10.40a
+22.7,"Sweet Springs, Mo.|MP_SWEET_SPRINGS_MO",0,E,8.20a,10.20a
+27.0,"Emma, Mo.|MP_EMMA_MO",0,E,8.40a,10.05a
+31.0,"Concordia, Mo.|MP_CONCORDIA_MO",0,E,9.05a,9.50a
+38.2,"Aullville, Mo.|MP_AULLVILLE_MO",0,E,9.30a,9.30a
+43.0,"Higginsville, Mo.|MP_HIGGINSVILLE_MO",1,E,9.50a,9.00a
+51.7,"Argonne, Mo.|MP_ARGONNE_MO",0,E,10.15a,8.10a
+55.5,"Lexington, Mo.|MP_LEXINGTON_MO",1,E,10.30a,7.50a
+57.7,"Myrick, Mo.|MP_MYRICK_MO",1,E,10.45a,7.30a

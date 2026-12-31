@@ -1,0 +1,28 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 19 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=18 dir=down days="daily" kind=passenger
+#train col=c1 num=17 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Houston, Tex.|ATSF_HOUSTON_TX",1,E,10.25a,5.30p
+12.0,"Aldine, Tex.|MP_ALDINE_TX",1,E,10.50a,4.57p
+23.0,"Spring, Tex.|MP_SPRING_TX",1,E,11.08a,4.40p
+30.0,"Hufsmith, Tex.|MP_HUFSMITH_TX",0,E,11.27a,4.21p
+45.0,"Magnolia, Tex.|MP_MAGNOLIA_TX",0,E,11.45a,4.03p
+55.0,"Stoneham, Tex.|MP_STONEHAM_TX",0,E,12.08p,3.40p
+72.0,"Navasota, Tex.|MP_NAVASOTA_TX",1,E,12.27p,3.21p
+97.0,"College Station, Tex.|MP_COLLEGE_STATION_TX",1,E,1.16p,2.38p
+101.0,"Bryan, Tex.|MP_BRYAN_TX",1,E,1.23p,2.27p
+115.0,"Mumford, Tex.|MP_MUMFORD_TX",0,E,1.49p,2.02p
+124.0,"Valley Junction, Tex.|MP_VALLEY_JUNCTION_TX",0,E,2.10p,1.45p
+127.0,"Goodland, Tex.|MP_GOODLAND_TX",0,E,2.17p,1.30p
+146.0,"Highbank, Tex.|MP_HIGHBANK_TX",0,E,2.58p,12.54p
+162.0,"Marlin, Tex.|MP_MARLIN_TX",1,E,3.13p,12.38p
+182.0,"Mart, Tex.|MP_MART_TX",0,E,4.00p,12.05p
+197.0,"Waco, Tex.|MP_WACO_TX",1,E,4.25p,11.35a
+225.0,"Malone, Tex.|MP_MALONE_TX",0,E,5.06p,10.53a
+230.0,"Irene, Tex.|MP_IRENE_TX",0,E,5.16p,10.44a
+236.0,"Mertens, Tex.|MP_MERTENS_TX",0,E,5.24p,10.37a
+244.0,"Italy, Tex.|MP_ITALY_TX",0,E,5.36p,10.25a
+257.0,"Maypearl, Tex.|MP_MAYPEARL_TX",0,E,5.58p,10.05a
+268.0,"Venus, Tex.|MP_VENUS_TX",1,E,6.13p,9.49a
+275.0,"Lillian, Tex.|MP_LILLIAN_TX",0,E,6.23p,9.37a
+295.0,"Fort Worth, Tex.|RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX",1,E,7.10p,9.00a

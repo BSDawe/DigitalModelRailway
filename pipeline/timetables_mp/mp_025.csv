@@ -1,0 +1,19 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 25 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=719 dir=down days="daily" kind=passenger
+#train col=c1 num=720 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Coffeyville, Kan.|MP_COFFEYVILLE_KS",1,E,8.30a,5.50p
+5.3,"Dearing, Kan.|MP_DEARING_KS",0,E,8.40a,5.40p
+11.8,"Tyro, Kan.|MP_TYRO_KS",0,E,8.53a,5.28p
+18.8,"Caney, Kan.|MP_CANEY_KS",0,E,9.05a,5.15p
+24.4,"Niotaze, Kan.|MP_NIOTAZE_KS",0,E,9.15a,5.02p
+29.9,"Peru, Kan.|MP_PERU_KS",0,E,9.25a,4.52p
+35.5,"Sedan, Kan.|MP_SEDAN_KS",0,E,9.37a,4.42p
+44.4,"Lowe, Kan.|MP_LOWE_KS",0,E,9.54a,4.21p
+49.0,"Wauneta, Kan.|MP_WAUNETA_KS",0,E,10.04a,4.11p
+57.6,"Cedar Vale, Kan.|MP_CEDAR_VALE_KS",0,E,10.23a,3.55p
+61.5,"Taussig, Kan.|MP_TAUSSIG_KS",0,E,10.30a,3.45p
+67.4,"Hooser, Kan.|MP_HOOSER_KS",0,E,10.45a,3.35p
+74.3,"Dexter, Kan.|MP_DEXTER_KS",0,E,11.00a,3.20p
+90.1,"Silverdale, Kan.|MP_SILVERDALE_KS",0,E,11.30a,2.49p
+99.5,"Arkansas City, Kan.|MP_ARKANSAS_CITY_KS",1,E,11.50a,2.30p

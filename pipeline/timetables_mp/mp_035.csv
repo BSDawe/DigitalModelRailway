@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 35 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=803 dir=down days="daily" kind=motor
+#train col=c1 num=816 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"El Dorado, Ark.|MP_EL_DORADO_AR",1,E,5.00p,10.15a
+11.2,"Lawson, Ark.|MP_LAWSON_AR",0,E,5.25p,9.54a
+15.9,"Payne, Ark.|MP_PAYNE_AR",0,E,5.35p,9.42a
+20.8,"Strong, Ark.|MP_STRONG_AR",0,E,5.45p,9.33a
+26.1,"Lapile, Ark.|MP_LAPILE_AR",0,E,5.54p,9.24a
+32.9,"Felsenthal, Ark.|MP_FELSENTHAL_AR",1,E,6.09p,9.10a
+44.0,"White, La.|MP_WHITE_LA",0,E,6.31p,8.49a
+51.0,"Stevenson, La.|MP_STEVENSON_LA",0,E,6.44p,8.36a
+61.5,"Bastrop, La.|MP_BASTROP_LA",1,E,7.03p,8.15a
+68.1,"Collinston, La.|MP_COLLINSTON_LA",0,E,ar 7.20p / lv 7.30p,ar 7.50a / lv 8.00a
+88.4,"Monroe, La.|MP_MONROE_LA",1,E,8.10p,7.20a

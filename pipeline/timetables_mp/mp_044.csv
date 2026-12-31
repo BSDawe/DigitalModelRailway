@@ -1,0 +1,13 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 44 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=751 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=750 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"San Benito, Tex.|MP_SAN_BENITO_TX",1,E,10.45a,8.10p
+4.4,"La Paloma Junction, Tex.|MP_LA_PALOMA_JUNCTION_TX",1,E,11.20a,7.40p
+9.4,"Los Indios, Tex.|MP_LOS_INDIOS_TX",0,E,11.37a,7.20p
+10.4,"Rangerville, Tex.|MP_RANGERVILLE_TX",0,E,11.53a,7.00p
+16.5,"Santa Maria, Tex.|MP_SANTA_MARIA_TX",0,E,12.17p,6.37p
+23.5,"Progreso, Tex.|MP_PROGRESO_TX",1,E,12.39p,6.15p
+43.6,"Hidalgo, Tex.|MP_HIDALGO_TX",1,E,1.40p,5.20p
+51.5,"Madero, Tex.|MP_MADERO_TX",0,E,2.01p,4.50p
+55.5,"Mission, Tex.|MP_MISSION_TX",1,E,2.20p,4.30p

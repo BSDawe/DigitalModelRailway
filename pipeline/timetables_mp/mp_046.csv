@@ -1,0 +1,12 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 46 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=899 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=898 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Eudora, Ark.|MP_EUDORA_AR",1,E,1.01p,11.00a
+8.3,"Kilbourne, La.|MP_KILBOURNE_LA",0,E,1.25p,10.25a
+18.6,"Oak Grove, La.|MP_OAK_GROVE_LA",0,E,2.15p,9.55a
+23.7,"Forest, La.|MP_FOREST_LA",0,E,2.30p,9.20a
+27.4,"Pioneer, La.|MP_PIONEER_LA",0,E,2.45p,8.55a
+31.9,"Darnell, La.|MP_DARNELL_LA",0,E,3.00p,8.42a
+37.2,"Epps, La.|MP_EPPS_LA",0,E,3.15p,8.27a
+47.4,"Delhi, La.|MP_DELHI_LA",1,E,4.00p,8.00a

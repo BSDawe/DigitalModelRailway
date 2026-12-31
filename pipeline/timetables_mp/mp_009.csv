@@ -1,0 +1,71 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 9 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=17 dir=down days="daily" kind=passenger
+#train col=c1 num=25 dir=down days="daily" kind=passenger name="The Texan"
+#train col=c2 num=7 dir=down days="daily" kind=passenger name="The Southerner"
+#train col=c3 num=31 dir=down days="daily" kind=passenger name="The Sunshine Special"
+#train col=c4 num=21 dir=down days="daily" kind=passenger name="The Sunshine Special"
+#train col=c5 num=1 dir=down days="daily" kind=passenger name="The Sunshine Special"
+#train col=c6 num=22 dir=up days="daily" kind=passenger name="The Sunshine Special"
+#train col=c7 num=32 dir=up days="daily" kind=passenger name="The Sunshine Special"
+#train col=c8 num=2 dir=up days="daily" kind=passenger name="The Sunshine Special"
+#train col=c9 num=4 dir=up days="daily" kind=passenger
+#train col=c10 num=8 dir=up days="daily" kind=passenger name="The Southerner"
+#train col=c11 num=26 dir=up days="daily" kind=passenger name="The Texan"
+#train col=c12 num=3 dir=down days="daily" kind=passenger
+#train col=c13 num=18 dir=up days="daily" kind=passenger
+#train col=c14 num=97 dir=down days="ex Sun" kind=mixed
+#train col=c15 num=94 dir=up days="ex Sun" kind=mixed
+#train col=c16 num=91 dir=down days="ex Sun" kind=mixed
+#train col=c17 num=38 dir=up days="daily" kind=passenger
+#train col=c18 num=92 dir=up days="ex Sun" kind=mixed
+#train col=c19 num=95 dir=down days="ex Sun" kind=mixed
+#train col=c20 num=96 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7,c8,c9,c10,c11,c12,c13,c14,c15,c16,c17,c18,c19,c20
+0.0,"St. Louis, Mo.|NYC_ST_LOUIS_UNION_STATION_MO",1,E,12.00a,3.10p,2.30a,6.30p,6.30p,6.30p,9.30a,9.30a,9.30a,6.50p,12.15a,12.30p,9.05a,8.10a,,,,,,,
+2.9,"Tower Grove, Mo.|MP_TOWER_GROVE_MO",0,E,12.10a,3.19p,2.39a,6.46p,6.44p,6.41p,8.50a,9.00a,9.09a,6.30p,11.58p,12.14p,9.13a,7.41a,,,,,,,
+14.5,"Broadway, Mo.|MP_BROADWAY_MO",0,E,12.25a,3.34p,2.54a,7.03p,,,8.35a,,,6.09p,11.44p,11.55a,9.28a,7.21a,,,,,,,
+17.7,"Jefferson Barracks, Mo.|MP_JEFFERSON_BARRACKS_MO",0,E,,,,,,,,,,,,11.50a,9.35a,,,,,,,,
+28.9,"Kimmswick, Mo.|MP_KIMMSWICK_MO",0,E,,,,,,,,,,5.35p,,,,,,,,,,,
+31.0,"Sulphur Springs, Mo.|MP_SULPHUR_SPRINGS_MO",1,E,,,,,,,,,,5.29p,,,9.53a,,,,,,,,
+34.6,"Riverside, Mo.|MP_RIVERSIDE_MO",1,E,,,,,,,,,,5.23p,,,9.58a,,,,,,,,
+50.3,"De Soto, Mo.|MP_DE_SOTO_MO",1,E,1.12a,4.19p,3.37a,7.52p,,,7.36a,,,5.00p,,10.50a,10.21a,6.00a,,,,,,12.45p,12.45p
+59.2,"Blackwell, Mo.|MP_BLACKWELL_MO",0,E,,,,,,,,,,4.45p,,,10.34a,,,,,,,1.15p,11.00a
+69.0,"Mineral Point, Mo.|MP_MINERAL_POINT_MO",0,E,1.35a,,,,,,,,,4.31p,,10.22a,10.51a,,,,,,,1.55p,ar 9.05a / lv 10.22a
+77.7,"Irondale, Mo.|MP_IRONDALE_MO",0,E,,,,,,,,,,4.17p,,10.10a,11.05a,,,,,,,2.35p,8.45a
+83.5,"Bismarck, Mo.|MP_BISMARCK_MO",1,E,2.00a,5.08p,4.27a,8.40p,8.30p,8.21p,6.50a,7.00a,7.15a,4.07p,10.18p,10.02a,11.22a,5.10a,8.00a,1.55p,,,,3.30p,8.35a
+88.9,"Iron Mountain, Mo.|MP_IRON_MOUNTAIN_MO",0,E,,,4.34a,,,,,,,3.53p,,,11.30a,4.54a,8.20a,1.25p,,,,,
+91.3,"Middlebrook, Mo.|MP_MIDDLEBROOK_MO",0,E,,,,,,,,,,,,,11.34a,,8.30a,12.59p,,,,,
+96.8,"Arcadia, Mo.|MP_ARCADIA_MO",0,E,2.18a,5.26p,4.45a,8.59p,,,6.22a,,,3.41p,9.58p,9.38a,11.42a,4.37a,9.00a,12.10p,,,,,
+116.0,"Annapolis, Mo.|MP_ANNAPOLIS_MO",0,E,,5.53p,5.13a,,,,,,,3.10p,,9.09a,12.18p,4.10a,10.25a,11.00a,,,,,
+123.7,"Des Arc, Mo.|MP_DES_ARC_MO",0,E,,,,,,,,,,2.58p,,,12.28p,4.00a,10.50a,10.30a,,,,,
+134.8,"Piedmont, Mo.|MP_PIEDMONT_MO",0,E,,6.17p,5.46a,9.58p,,,,,,2.42p,,8.42a,12.48p,3.45a,11.30a,10.05a,,,,,
+141.3,"Leeper, Mo.|MP_LEEPER_MO",0,E,,,5.56a,,,,,,,2.33p,,,12.58p,3.35a,11.50a,9.35a,,,,,
+153.6,"Williamsville, Mo.|MP_WILLIAMSVILLE_MO",0,E,,6.42p,6.17a,,,,,,,2.14p,,8.17a,1.20p,3.16a,12.20p,9.00a,,,,,
+160.7,"Hendrickson, Mo.|MP_HENDRICKSON_MO",0,E,,,,,,,,,,2.02p,,,1.33p,,12.40p,8.40a,,,,,
+173.7,"Poplar Bluff, Mo.|MP_POPLAR_BLUFF_MO",1,E,4.25a,ar 7.10p / lv 7.20p,7.40a,11.10p,11.00p,10.40p,4.35a,4.50a,5.10a,ar 1.40p / lv 1.45p,8.15p,7.50a,2.05p,2.50a,1.30p,8.15a,8.20a,,3.45p,,
+181.3,"Harviell, Mo.|MP_HARVIELL_MO",0,E,,,,,,,,,,,,,,,,,8.35a,,2.50p,,
+188.7,"Neelyville, Mo.|MP_NEELYVILLE_MO",1,E,,,,,,,,,,1.10p,,,2.26p,,,,8.50a,,2.30p,,
+200.1,"Corning, Ark.|MP_CORNING_AR",1,E,4.55a,7.45p,8.10a,,,,,,,12.52p,7.35p,6.50a,2.40p,2.01a,,,9.30a,,1.45p,,
+206.6,"Knobel, Ark.|MP_KNOBEL_AR",1,E,5.05a,8.00p,,,,,,,,12.42p,,,2.55p,1.50a,,,10.30a,,1.15p,,
+233.0,"Walnut Ridge, Ark.|MP_WALNUT_RIDGE_AR",1,E,,,,,,,,,,,,,,,,,12.05p,,11.30a,,
+234.4,"Hoxie, Ark.|MP_HOXIE_AR",1,E,5.40a,8.36p,8.50a,,,11.40p,,,,12.02p,7.00p,6.10a,3.38p,1.10a,,,12.30p,,10.40a,,
+260.0,"Tuckerman, Ark.|MP_TUCKERMAN_AR",0,E,,,9.20a,,,,,,,11.30a,,,4.11p,12.15a,,,2.10p,,8.32a,,
+269.8,"Newport, Ark.|MP_NEWPORT_AR",1,E,6.35a,9.19p,9.35a,12.40a,12.30a,12.15a,2.30a,2.52a,3.15a,11.15a,6.25p,5.25a,4.30p,12.00a,,,3.00p,,8.00a,,
+286.2,"Bradford, Ark.|MP_BRADFORD_AR",0,E,,,,,,,,,,,,,4.54p,11.30p,,,,,,,
+296.3,"Bald Knob, Ark.|MP_BALD_KNOB_AR",1,E,7.10a,,10.05a,,,,,,,10.27a,,,5.10p,11.20p,,,,,,,
+300.7,"Judsonia, Ark.|MP_JUDSONIA_AR",0,E,,,,,,,,,,10.18a,,,5.20p,11.11p,,,,,,,
+304.5,"Kensett, Ark.|MP_KENSETT_AR",1,E,7.30a,,10.20a,,,,,,,10.13a,5.48p,,5.27p,11.05p,,,,,,,
+307.8,"Higginson, Ark.|MP_HIGGINSON_AR",0,E,,,,,,,,,,,,,5.35p,10.54p,,,,,,,
+320.8,"Beebe, Ark.|MP_BEEBE_AR",1,E,7.50a,,,,,,,,,9.54a,,,5.55p,10.40p,,,,,,,
+331.1,"Cabot, Ark.|MP_CABOT_AR",1,E,8.03a,,,,,,,,,,,,6.10p,,,,,,,,
+340.2,"Jacksonville, Ark.|MP_JACKSONVILLE_AR",1,E,8.20a,,,,,,,,,,,,,,,,,,,,
+352.3,"North Little Rock, Ark.|MP_NORTH_LITTLE_ROCK_AR",1,E,,,,,,,,,,,,,,,,,,,,,
+353.9,"Little Rock, Ark.|MP_LITTLE_ROCK_AR",1,E,ar 8.45a / lv 9.25a,ar 11.00p / lv 11.30p,ar 11.20a / lv 12.25p,ar 2.25a / lv 3.15a,ar 2.15a / lv 3.05a,ar 1.45a / lv 2.50a,ar 12.25a / lv 12.55a,ar 12.35a / lv 1.15a,ar 12.50a / lv 1.40a,ar 8.50a / lv 9.15a,ar 4.40p / lv 5.00p,ar 3.15a / lv 3.40a,6.45p,10.00p,,,,4.00p,,,
+376.9,"Benton, Ark.|MP_BENTON_AR",1,E,10.05a,,,,,,,,,8.05a,,,,,,,,,,,
+396.9,"Malvern, Ark.|MP_MALVERN_AR",1,E,10.35a,12.17a,1.07p,,,,,,,7.40a,3.47p,,,,,,,2.55p,,,
+407.8,"Donaldson, Ark.|MP_DONALDSON_AR",0,E,10.53a,,,,,,,,,7.22a,,,,,,,,,,,
+419.2,"Arkadelphia, Ark.|MP_ARKADELPHIA_AR",1,E,11.15a,12.44a,1.32p,,,,10.50p,,,7.05a,3.25p,,,,,,,2.20p,,,
+434.5,"Gurdon, Ark.|MP_GURDON_AR",1,E,11.40a,1.05a,1.55p,4.35a,4.25a,4.10a,10.35p,10.45p,11.13p,6.45a,3.10p,1.38a,,,,,,1.58p,,,
+450.6,"Prescott, Ark.|MP_PRESCOTT_AR",1,E,12.04p,,2.15p,4.50a,,,,10.20p,,6.20a,,1.18a,,,,,,1.37p,,,
+466.0,"Hope, Ark.|SLSF_HOPE_AR",1,E,12.45p,1.45a,2.35p,5.15a,5.05a,,,,10.33p,5.57a,2.35p,,,,,,,1.15p,,,
+498.4,"Texarkana, Tex.|SSW_TEXARKANA_UNION_STATION_TX",1,E,1.45p,2.45a,3.30p,6.30a,6.15a,6.00a,9.15p,9.25p,9.53p,5.15a,1.55p,12.25a,,,,,,12.35p,,,

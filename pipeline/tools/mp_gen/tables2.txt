@@ -1,0 +1,200 @@
+# The Missouri Pacific Lines, Official Guide, May 1948, pages 742 - 747 (tables of September 1947 to April 1948). All Central time. Buses left out, also where a bus stands in a train's column. The trains of the Texas & Pacific (Texarkana - Longview, Alexandria - New Orleans) wait for that railway's own pages.
+= T39 Little Rock - Monroe - Alexandria - Lake Charles
+!C
+0 Little Rock;6.4 Sweet Home;12.5 Wrightsville;17.6 Woodson;23.8 Redfield (Ark.);28.5 Jefferson Springs;33.9 Dexter (Ark.);43.3 Pine Bluff;53.3 Noble Lake;57.4 Moscow (Ark.);64.5 Grady;69.9 Varner;74.8 Gould (Ark.);82.7 Dumas;85.8 Pickens;90.6 Winchester (Ark.);95.3 Tillar;102.0 McGehee;109.5 Dermott;118.6 Jerome;121.2 Boydell;125.7 Montrose;130.2 Portland;138.8 Parkdale;143.3 Wilmot;151.0 Jones;154.6 Bonita;161.0 Galion;167.3 Mer Rouge;174.9 Collinston;195.2 Monroe;206.2 Fondale;220.2 Riverton;224.3 Columbia;228.9 Grayson;231.2 Clarks;235.2 Kelly;242.4 Olla;246.9 Urania;250.3 Tullos;253.3 Rochelle;255.3 Georgetown (La.);270.6 Antonia;275.2 Pollock;280.7 Simms;286.3 Tioga;292.7 Alexandria;304.4 Woodworth;309.5 Bringhurst;312.0 Forest Hill;315.0 Long Leaf;317.5 Glenmora;329.5 Oakdale;344.2 Oberlin;354.8 Kinder;364.5 Fenton;390.6 Lake Charles
+> t39s
+103 D p: Little Rock 6.15;Pine Bluff 7.25;Grady 7.51;Gould (Ark.) 8.05;Dumas 8.18;McGehee 8.55/9.10;Dermott 9.25;Montrose 9.50;Portland 9.57;Parkdale 10.10;Wilmot 10.19;Bonita 10.35;Mer Rouge 10.50;Collinston 11.10;Monroe 11.50;Columbia 12.27;Clarks 12.41;Georgetown (La.) 1.21;Alexandria 2.35
+101 D a: Little Rock 2.15;Pine Bluff 3.25;Dumas 4.11;McGehee 4.40/4.55;Dermott 5.10;Montrose 5.35;Portland 5.42;Mer Rouge 6.28;Collinston 6.50;Monroe 7.35;Columbia 8.11;Grayson 8.17;Clarks 8.24;Urania 8.46;Georgetown (La.) 9.02;Pollock 9.27;Alexandria 10.00/10.15;Woodworth 10.38;Bringhurst 10.48;Forest Hill 10.52;Long Leaf 10.57;Glenmora 11.05;Oakdale 11.22;Oberlin 11.44;Kinder 12.05;Fenton 12.18;Lake Charles 1.15
+> t39n up
+102 D p: Little Rock 11.15;Pine Bluff 10.05;Dumas 9.14;McGehee 8.40/8.50;Dermott 8.25;Montrose 8.01;Portland 7.55;Mer Rouge 7.10;Collinston 7.00;Monroe 6.25;Columbia 5.35;Clarks 5.24;Urania 5.00;Georgetown (La.) 4.48;Alexandria 3.40/3.55;Woodworth 3.09;Bringhurst 3.01;Forest Hill 2.56;Long Leaf 2.51;Glenmora 2.47;Oakdale 2.30;Oberlin 2.05;Kinder 1.35/1.50;Fenton 1.14;Lake Charles 12.35
+116 D a: Little Rock 9.40;Dexter (Ark.) 8.48;Pine Bluff 8.30;Grady 7.59;Gould (Ark.) 7.45;Dumas 7.34;McGehee 7.00/7.10;Dermott 6.40;Montrose 6.10;Portland 6.03;Parkdale 5.54;Wilmot 5.45;Collinston 5.00;Monroe 4.25;Columbia 3.35;Clarks 3.25;Georgetown (La.) 2.49;Alexandria 1.55
+= T42 Atchison - Concordia - Downs - Lenora
+!C
+48.5 Atchison;54.8 Parnell;61.2 Farmington (Kan.);63.3 Monrovia;66.1 Effingham;73.3 Muscotah;79.6 Whiting;85.2 Netawaka;90.8 Wetmore;97.9 Goff;103.8 Corning (Kan.);111.0 Centralia (Kan.);118.5 Vermillion;122.0 Vleits;127.0 Frankfort;129.7 Barrett (Kan.);133.5 Bigelow;139.8 Irving;143.8 Blue Rapids;148.6 Waterville;155.8 Barnes;161.6 Greenleaf;168.7 Linn;173.4 Palmer;177.4 Day;182.4 Clifton;189.0 Clyde;191.7 Ames (Kan.);197.7 Rice;203.3 Concordia (Kan.);208.2 Yuma;214.3 Jamestown (Kan.);220.8 Scottsville;227.5 Gilbert (Kan.);232.4 Beloit;237.2 Solomon Rapids;243.6 Glen Elder;250.9 Cawker City;256.6 Downs;265.7 Portis;270.8 Harlan;275.7 Gaylord;280.9 Cedar;285.7 Claudell;290.7 Kirwin;301.6 Glade;307.8 Speed;316.6 Logan;326.6 Densmore;330.9 Edmond;341.3 Lenora
+> t42w
+519 D a: @Atchison 2.30 2.49 2.57 - 3.07 3.20 3.31 3.45 3.59 4.10 4.24 4.40 4.52 4.57 5.18 5.25 5.31 5.45 5.53 6.01 6.13 6.26 6.37 6.46 6.53 7.00 7.14 7.20 7.30 7.45/8.10 8.19 8.28 8.40 8.50 9.10 9.18 9.28 9.38 9.50
+619 D a motor: @Downs 10.30 10.52 11.05 11.19 11.33 11.44 11.56 12.20 12.34 12.53 1.14 1.30 2.00
+> t42e up
+512 D p: @Atchison 4.00 3.35 3.20 - 3.07 2.50 2.36 2.25 2.10 1.55 1.43 1.30 1.17 1.10 1.00 12.41 12.35 12.20 12.13 11.56 11.42 11.30 11.18 11.10 11.02 10.44 10.30 10.22 10.12 9.35/10.00 9.22 9.12 9.00 8.45 8.35 8.25 8.15 8.00 7.45
+612 D p motor: @Downs 7.00 6.30 6.20 6.11 6.01 5.53 5.44 5.20 5.08 4.50 4.30 4.20 4.00
+= T43 Montrose - Crossett
+!C
+0 Montrose;19.2 Hamburg (Ark.);30.9 Crossett
+> t43w
+M851 S a: @Montrose 7.00 8.40 9.40
+> t43e up
+M850 S a: @Montrose 12.30 11.10 10.30
+# Table 46: beyond Little Rock Nos. 3 and 7's Hot Springs times, and No. 3's to Texarkana, are buses' ("r")
+= T46 St. Louis - Poplar Bluff - Little Rock - Texarkana
+!C
+0 St. Louis;2.9 Tower Grove (Mo.);9.6 Broadway;12.8 Jefferson Barracks;24.0 Kimmswick;26.1 Sulphur Springs (Mo.);29.7 Riverside (Mo.);45.4 De Soto (Mo.);54.3 Blackwell (Mo.);64.1 Mineral Point;72.8 Irondale (Mo.);78.6 Bismarck;84.0 Iron Mountain (Mo.);86.4 Middlebrook;91.9 Arcadia (Mo.);111.1 Annapolis (Mo.);118.8 Des Arc (Mo.);129.9 Piedmont (Mo.);136.4 Leeper;148.7 Williamsville;155.8 Hendrickson;168.8 Poplar Bluff;176.4 Harviell;183.8 Neelyville;195.2 Corning (Ark.);201.7 Knobel;228.1 Walnut Ridge;229.5 Hoxie;255.1 Tuckerman;264.9 Newport;281.3 Bradford;291.4 Bald Knob;295.8 Judsonia;299.6 Kensett;302.9 Higginson;315.9 Beebe;326.2 Cabot;335.3 Jacksonville (Ark.);347.4 North Little Rock;348.9 Little Rock;371.9 Benton;391.9 Malvern;402.8 Donaldson;414.2 Arkadelphia;429.5 Gurdon;445.6 Prescott;461.0 Hope;493.4 Texarkana
+> t46s
+17 D p: St. Louis 11.00;Tower Grove (Mo.) 11.10;Broadway 11.25;De Soto (Mo.) 12.12;Mineral Point 12.35;Bismarck 1.00;Arcadia (Mo.) 1.18;Poplar Bluff 3.25;Corning (Ark.) 3.55;Knobel 4.05;Hoxie 4.40;Newport 5.35;Bald Knob 6.10;Kensett 6.30;Beebe 6.50;Cabot 7.03;Jacksonville (Ark.) 7.20;Little Rock 7.45/8.25;Benton 9.05;Malvern 9.35;Donaldson 9.53;Arkadelphia 10.15;Gurdon 10.40;Prescott 11.04;Hope 11.45;Texarkana 12.45
+25 D p The Texan: St. Louis 2.10;Tower Grove (Mo.) 2.19;Broadway 2.34;De Soto (Mo.) 3.19;Bismarck 4.08;Arcadia (Mo.) 4.26;Annapolis (Mo.) 4.53;Piedmont (Mo.) 5.17;Williamsville 5.42;Poplar Bluff 6.10/6.20;Corning (Ark.) 6.45;Knobel 7.00;Hoxie 7.36;Newport 8.19;Little Rock 10.00/10.30;Malvern 11.17;Arkadelphia 11.44;Gurdon 12.05;Hope 12.45;Texarkana 1.45
+3 D a: St. Louis 8.05;Tower Grove (Mo.) 8.13;Broadway 8.28;Jefferson Barracks 8.35;Sulphur Springs (Mo.) 8.53;Riverside (Mo.) 8.58;De Soto (Mo.) 9.21;Blackwell (Mo.) 9.34;Mineral Point 9.51;Irondale (Mo.) 10.05;Bismarck 10.22;Iron Mountain (Mo.) 10.30;Middlebrook 10.34;Arcadia (Mo.) 10.42;Annapolis (Mo.) 11.18;Des Arc (Mo.) 11.28;Piedmont (Mo.) 11.48;Leeper 11.58;Williamsville 12.20;Hendrickson 12.33;Poplar Bluff 1.05;Neelyville 1.26;Corning (Ark.) 1.40;Knobel 1.55;Hoxie 2.38;Tuckerman 3.11;Newport 3.30;Bradford 3.54;Bald Knob 4.10;Judsonia 4.20;Kensett 4.27;Higginson 4.35;Beebe 4.55;Cabot 5.10;Little Rock 5.45
+7 D a The Southerner: St. Louis 1.30;Tower Grove (Mo.) 1.39;Broadway 1.54;De Soto (Mo.) 2.37;Bismarck 3.27;Iron Mountain (Mo.) 3.34;Arcadia (Mo.) 3.45;Annapolis (Mo.) 4.13;Piedmont (Mo.) 4.46;Leeper 4.56;Williamsville 5.17;Poplar Bluff 6.40;Corning (Ark.) 7.10;Hoxie 7.50;Tuckerman 8.20;Newport 8.35;Bald Knob 9.05;Kensett 9.20;Little Rock 10.20/11.25;Malvern 12.07;Arkadelphia 12.32;Gurdon 12.55;Prescott 1.15;Hope 1.35;Texarkana 2.30
+31 D p The Sunshine Special: St. Louis 5.30;Tower Grove (Mo.) 5.46;Broadway 6.03;De Soto (Mo.) 6.52;Bismarck 7.40;Arcadia (Mo.) 7.59;Piedmont (Mo.) 8.58;Poplar Bluff 10.10;Newport 11.40;Little Rock 1.25/2.15;Gurdon 3.35;Prescott 3.50;Hope 4.15;Texarkana 5.30
+21 D p The Sunshine Special: St. Louis 5.30;Tower Grove (Mo.) 5.44;Bismarck 7.30;Poplar Bluff 10.00;Newport 11.30;Little Rock 1.15/2.05;Gurdon 3.25;Hope 4.05;Texarkana 5.15
+1 D p The Sunshine Special: St. Louis 5.30;Tower Grove (Mo.) 5.41;Bismarck 7.21;Poplar Bluff 9.40;Hoxie 10.40;Newport 11.15;Little Rock 12.45/1.50;Gurdon 3.10;Texarkana 5.00
+M97 S a: Bismarck 7.00;Iron Mountain (Mo.) 7.20;Middlebrook 7.30;Arcadia (Mo.) 8.00;Annapolis (Mo.) 9.25;Des Arc (Mo.) 9.50;Piedmont (Mo.) 10.30;Leeper 10.50;Williamsville 11.20;Hendrickson 11.40;Poplar Bluff 12.30
+M95 S a: De Soto (Mo.) 11.45;Blackwell (Mo.) 12.15;Mineral Point 12.55;Irondale (Mo.) 1.35;Bismarck 2.30
+M91 S a: Poplar Bluff 7.20;Harviell 7.35;Neelyville 7.50;Corning (Ark.) 8.30;Knobel 9.30;Walnut Ridge 11.05;Hoxie 11.30;Tuckerman 1.10;Newport 2.00
+> t46n up
+22 D p The Sunshine Special: St. Louis 8.30;Tower Grove (Mo.) 7.50;Broadway 7.35;De Soto (Mo.) 6.36;Bismarck 5.50;Arcadia (Mo.) 5.22;Poplar Bluff 3.35;Newport 1.30;Little Rock 11.25/11.55;Gurdon 9.35;Arkadelphia 9.50;Texarkana 8.15
+32 D p The Sunshine Special: St. Louis 8.30;Tower Grove (Mo.) 8.00;Bismarck 6.00;Poplar Bluff 3.50;Newport 1.52;Little Rock 11.35/12.15;Gurdon 9.45;Prescott 9.20;Texarkana 8.25
+2 D p The Sunshine Special: St. Louis 8.30;Tower Grove (Mo.) 8.09;Bismarck 6.15;Poplar Bluff 4.10;Newport 2.15;Little Rock 11.50/12.40;Gurdon 10.13;Hope 9.33;Texarkana 8.53
+4 D a: St. Louis 5.50;Tower Grove (Mo.) 5.30;Broadway 5.09;Kimmswick 4.35;Sulphur Springs (Mo.) 4.29;Riverside (Mo.) 4.23;De Soto (Mo.) 4.00;Blackwell (Mo.) 3.45;Mineral Point 3.31;Irondale (Mo.) 3.17;Bismarck 3.07;Iron Mountain (Mo.) 2.53;Arcadia (Mo.) 2.41;Annapolis (Mo.) 2.10;Des Arc (Mo.) 1.58;Piedmont (Mo.) 1.42;Leeper 1.33;Williamsville 1.14;Hendrickson 1.02;Poplar Bluff 12.40/12.45;Neelyville 12.10;Corning (Ark.) 11.52;Knobel 11.42;Hoxie 11.02;Tuckerman 10.30;Newport 10.15;Bald Knob 9.27;Judsonia 9.18;Kensett 9.13;Beebe 8.54;Little Rock 7.50/8.15;Benton 7.05;Malvern 6.40;Donaldson 6.22;Arkadelphia 6.05;Gurdon 5.45;Prescott 5.20;Hope 4.57;Texarkana 4.15
+38 D a: Little Rock 3.00;Malvern 1.55;Arkadelphia 1.20;Gurdon 12.58;Prescott 12.37;Hope 12.15;Texarkana 11.35
+8 D p The Southerner: St. Louis 11.15;Tower Grove (Mo.) 10.58;Broadway 10.44;Bismarck 9.18;Arcadia (Mo.) 8.58;Poplar Bluff 7.15;Corning (Ark.) 6.35;Hoxie 6.00;Newport 5.25;Kensett 4.48;Little Rock 3.40/4.00;Malvern 2.47;Arkadelphia 2.25;Gurdon 2.10;Hope 1.35;Texarkana 12.55
+18 D p: St. Louis 7.10;Tower Grove (Mo.) 6.41;Broadway 6.21;De Soto (Mo.) 5.00;Bismarck 4.10;Iron Mountain (Mo.) 3.54;Arcadia (Mo.) 3.37;Annapolis (Mo.) 3.10;Des Arc (Mo.) 3.00;Piedmont (Mo.) 2.45;Leeper 2.35;Williamsville 2.16;Poplar Bluff 1.50;Corning (Ark.) 1.01;Knobel 12.50;Hoxie 12.10;Tuckerman 11.15;Newport 11.00;Bradford 10.30;Bald Knob 10.20;Judsonia 10.11;Kensett 10.05;Higginson 9.54;Beebe 9.40;Little Rock 9.00
+26 D p The Texan: St. Louis 11.30;Tower Grove (Mo.) 11.14;Broadway 10.55;Jefferson Barracks 10.50;De Soto (Mo.) 9.50;Mineral Point 9.22;Irondale (Mo.) 9.10;Bismarck 9.02;Arcadia (Mo.) 8.38;Annapolis (Mo.) 8.09;Piedmont (Mo.) 7.42;Williamsville 7.17;Poplar Bluff 6.50;Corning (Ark.) 5.50;Hoxie 5.10;Newport 4.25;Little Rock 2.15/2.40;Gurdon 12.38;Prescott 12.18;Texarkana 11.25
+M96 S a: De Soto (Mo.) 11.45;Blackwell (Mo.) 10.00;Mineral Point 8.05/9.22;Irondale (Mo.) 7.45;Bismarck 7.35
+M94 S a: Bismarck 12.55;Iron Mountain (Mo.) 12.25;Middlebrook 11.59;Arcadia (Mo.) 11.10;Annapolis (Mo.) 10.00;Des Arc (Mo.) 9.30;Piedmont (Mo.) 9.05;Leeper 8.35;Williamsville 8.00;Hendrickson 7.40;Poplar Bluff 7.15
+M92 S a: Poplar Bluff 2.45;Harviell 1.50;Neelyville 1.30;Corning (Ark.) 12.45;Knobel 12.15;Walnut Ridge 10.30;Hoxie 9.40;Tuckerman 7.32;Newport 7.00
+# No. 231 (to Newport) and No. 232 are in Table 11
+= T47 Memphis - Bald Knob - Little Rock - Hot Springs (with Table 62)
+!C
+0 Memphis;2.8 Bridge Junction;17.3 Crawfordsville;26.6 Earle;32.0 Parkin;41.3 Levesque;46.1 Wynne;59.0 Fair Oaks;69.5 McCrory;71.4 Patterson;78.7 New Augusta;85.1 Rio Vista;91.5 Bald Knob;99.7 Kensett;103.0 Higginson;116.0 Beebe;149.0 Little Rock;172.0 Benton;181.2 Slocomb;185.9 Lonsdale;191.8 High Point;194.9 Gulpha;202.6 Hot Springs
+> t47w
+201 D p Sunshine Special: Memphis 9.15;Wynne 10.30;Bald Knob 11.20;Little Rock 12.30
+225 D p: Memphis 6.35;Crawfordsville 7.01;Earle 7.12;Parkin 7.20;Wynne 7.42;McCrory 8.08;New Augusta 8.19;Bald Knob 8.35;Kensett 8.45;Beebe 9.03;Little Rock 9.45
+219 D a: Memphis 8.10;Wynne 9.08;New Augusta 9.44;Bald Knob 10.02;Kensett 10.12;Little Rock 11.05/11.20;Benton 11.46;Hot Springs 12.45
+817 D a: Little Rock 8.15;Benton 8.55;Lonsdale 9.17;Hot Springs 9.55
+> t47e up
+220 D p: Memphis 7.10;Earle 6.19;Wynne 5.53;McCrory 5.25;New Augusta 5.13;Bald Knob 4.53/4.55;Kensett 4.39;Little Rock 3.20/3.50;Benton 2.48;Hot Springs 2.00
+226 D a Sunshine Special: Memphis 6.50;Crawfordsville 6.04;Earle 5.51;Parkin 5.43;Wynne 5.18;Fair Oaks 4.48;McCrory 4.35;New Augusta 4.25;Bald Knob 4.00/4.05;Kensett 3.45;Little Rock 2.45
+224 D a: Memphis 11.59;Earle 11.11;Parkin 11.02;Wynne 10.42;McCrory 10.17;New Augusta 10.05;Bald Knob 9.40;Kensett 9.23;Beebe 9.05;Little Rock 8.25
+818 D p: Little Rock 8.30;Benton 7.55;Lonsdale 7.26;Hot Springs 7.00
+= T48 Longview - Palestine - San Antonio - Laredo
+!C
+0 Longview;12 Kilgore;22 Overton;29 Arp;36 Troup;42 Gould (Texas);48 Tecula;54 Jacksonville (Texas);58 Hume;65 Prices;70 Neches;77 Wells Creek;81 Palestine;91 Tucker;99 Oakwood;107 Keechi;118 Buffalo (Texas);125 Jewett;136 Marquez;145 Ridge;150 Easterly;154 New Baden;158 Franklin;171 Hearne;175 Valley Junction;181 Gause;191 Milano;200 Rockdale;214 Thorndale;220 Thrall;226 Taylor;235 Hutto;243 Round Rock;248 McNeil;261 Austin;271 Manchaca;276 Buda;282 Kyle;291 San Marcos;298 Hunter;309 New Braunfels;322 Bracken;329 Wetmore (Texas);337 Monte Vista;340 San Antonio;353 Von Ormy;356 Kirk;363 Lytle;368 Natalia;373 Devine;382 Moore;394 Pearsall;403 Derby;410 Dilley;417 Millett;421 Gardendale;427 Cotulla;438 Artesia Wells;440 Pacific (Texas);455 Encinal;494 Laredo
+> t48s
+37 D p: @Longview 7.10 7.30 7.50 8.05 8.20 - - 8.45 - - 9.13 - 9.40/10.20 10.33 10.47 11.01 11.14 11.30 11.46 11.57 12.05 12.12 12.19 12.50 1.10 1.21 1.43 1.59 2.24 2.40 3.05 3.25 3.37 3.49 4.35 4.57 5.06 5.18 5.39 5.52 6.08 6.29 6.40 7.00 7.10/8.30 8.58 - 9.16 9.25 9.35 9.49 10.09 10.22 10.42 10.53 11.03 11.14 11.32 - 11.58 1.00
+25 D a The Texan: Longview 4.40;Kilgore 4.58;Overton 5.13;Troup 5.34;Jacksonville (Texas) 5.57;Palestine 6.45
+21 D a The Sunshine Special: Longview 7.45;Kilgore 8.03;Overton 8.21;Troup 8.43;Jacksonville (Texas) 9.07;Palestine 9.55/10.20;Jewett 11.24;Franklin 12.08;Hearne 12.30;Valley Junction 12.45;Milano 1.14;Rockdale 1.28;Taylor 2.10;Austin 3.20;San Marcos 4.12;New Braunfels 4.36;Monte Vista 5.22;San Antonio 5.35/6.00;Devine 6.58;Pearsall 7.27;Dilley 7.48;Gardendale 8.06;Cotulla 8.17;Encinal 9.03;Laredo 10.00
+> t48n up
+22 D a The Sunshine Special: Longview 5.45;Kilgore 5.23;Overton 5.08;Troup 4.47;Jacksonville (Texas) 4.22;Palestine 3.20/3.40;Jewett 2.20;Franklin 1.36;Hearne 1.20;Valley Junction 1.10;Milano 12.36;Rockdale 12.25;Taylor 11.50;Austin 10.50;San Marcos 9.53;New Braunfels 9.27;Monte Vista 8.49;San Antonio 8.05/8.40;Devine 6.54;Pearsall 6.19;Dilley 5.57;Gardendale 5.36;Cotulla 5.26;Encinal 4.44;Laredo 3.40
+26 D p The Texan: Longview 8.30;Kilgore 8.06;Overton 7.50;Arp 7.35;Troup 7.25;Jacksonville (Texas) 6.59;Palestine 6.15
+38 D p: @Longview 7.45 7.20 6.57 6.41 6.29 - - 5.57 - - 5.24 - 4.35/5.05 4.04 3.48 3.29 3.17 3.00 2.37 2.22 2.12 2.03 1.55 1.35 1.20 1.02 12.41 12.29 12.08 11.57 11.45 11.19 11.06 - 10.30 9.46 9.38 9.26 9.10 8.59 8.45 8.26 8.16 8.04 7.10/7.55 6.32 - 6.17 6.07 5.57 5.43 5.22 5.08 4.54 4.43 4.35 4.25 4.09 - 3.44 2.45
+# Nos. 31 and 32 run Houston - Galveston over the Galveston, Houston & Henderson, whose own table (March 1948) calls them Nos. 21 and 22; the same times
+= T51 Palestine - Houston - Galveston
+!C
+81 Palestine;93 Elkhart;106 Grapeland;112 Latexo;119 Crockett;132 Lovelady;137 Red Branch;147 Trinity;153 Riverside (Texas);161 Dodge;165 Phelps;177 New Waverly;186 Willis (Texas);193 Conroe;196 Grand Lake;201 Tamina;209 Spring;213 Westfield (Texas);220 Aldine;232 Houston;238 Harrisburg;243 Dumont;247 Genoa;254 Webster;257 League City;261 Dickinson;269 La Marque;271 Texas City Junction;282 Galveston
+> t51s
+27 D p: @Palestine 11.59 12.24 12.48 1.01 1.15 1.47 1.57 2.15 2.37 2.53 3.15 3.36 3.53 4.03 4.20 4.35 4.50 5.00 5.10 5.45
+25 D a The Texan: Palestine 7.00;Grapeland 7.35;Crockett 7.56;Trinity 8.33;Conroe 9.34;Houston 10.45
+31 D a The Sunshine Special: Palestine 10.15;Crockett 11.07;Trinity 11.45;Phelps 12.14;Conroe 1.00;Houston 2.00/2.25;Dumont 2.51;Genoa 2.59;Webster 3.13;League City 3.18;Dickinson 3.26;La Marque 3.38;Texas City Junction 3.45;Galveston 4.10
+> t51n up
+32 D a The Sunshine Special: Palestine 3.25;Crockett 2.15;Trinity 1.39;Phelps 1.14;Conroe 12.37;Houston 11.15/11.45;Harrisburg 10.54;Dumont 10.46;Genoa 10.40;Webster 10.27;League City 10.22;Dickinson 10.16;La Marque 10.05;Texas City Junction 10.01;Galveston 9.40
+26 D p The Texan: Palestine 6.00;Elkhart 5.34;Grapeland 5.16;Crockett 4.55;Lovelady 4.40;Trinity 4.24;Phelps 4.00;New Waverly 3.43;Conroe 3.23;Houston 2.30
+28 D p: @Palestine 4.10 3.42 3.21 3.11 2.58 2.39 2.28 2.15 1.59 1.48 1.39 1.17 1.07 12.55 12.47 12.40 12.31 12.24 12.15 11.50
+= T52 Houston - Valley Junction - Waco - Fort Worth
+!C
+0 Houston;13 Aldine;23 Spring;30 Hufsmith;45 Magnolia;55 Stoneham;72 Navasota;97 College Station;101 Bryan;115 Mumford;124 Valley Junction;127 Goodland;146 Highbank;162 Marlin;182 Mart;197 Waco;225 Malone;230 Irene;236 Mertens;244 Italy;257 Maypearl;268 Venus;275 Lillian;295 Fort Worth
+> t52n
+18-i D a: @Houston 9.25 9.50 10.08 10.27 10.45 11.08 11.27 12.16 12.23 12.49 1.10 1.17 1.58 2.13 3.00 3.25 4.06 4.16 4.24 4.36 4.58 5.13 5.23 6.10
+> t52s up
+17-i D a: @Houston 4.30 3.57 3.40 3.21 3.03 2.40 2.21 1.38 1.27 1.02 12.45 12.30 11.54 11.38 11.05 10.35 9.53 9.44 9.37 9.25 9.05 8.49 8.37 8.00
+= T54 Memphis - Helena - McGehee - Tallulah
+!C
+0 Memphis;7.8 Wimef;28.9 Hughes;38.1 Brickeys;50.8 Marianna;63.2 Lexa;76.3 Helena;94.1 Oneida (Ark.);98.7 Lake View;105.9 Elaine;115.4 Mellwood;128.7 Snow Lake;134.8 Mozart;146.9 Watson;156.2 Rohwer;162.3 McArthur;167.9 McGehee;172.6 Trippe Junction;177.0 Halley;184.4 Macon Lake;191.5 Lake Village;196.6 Jennie;200.3 Chicot;207.0 Eudora;210.9 Readland;213.8 Arkla;218.1 Millikin;223.5 Shelburn;230.5 Lake Providence;239.0 Transylvania;243.1 Alsatia;246.0 Roosevelt;247.9 Sondheimer;249.3 Enoka;253.8 Mansford;258.9 Tallulah
+> t54s
+335-d D p Delta Eagle: Memphis 4.00;Wimef 4.15;Hughes 4.42;Brickeys 4.53;Marianna 5.10;Lexa 5.29;Helena 5.54/6.00;Oneida (Ark.) 6.38;Elaine 6.59;Mellwood 7.13;Snow Lake 7.37;Mozart 7.49;Watson 8.13;Rohwer 8.26;McArthur 8.35;McGehee 8.45/9.10;Lake Village 9.45;Chicot 9.57;Eudora 10.06;Lake Providence 10.37;Transylvania 10.48;Sondheimer 11.00;Tallulah 11.20
+331 D a motor: @Memphis 9.00 9.23 10.05 10.27 11.05 11.30 11.59
+> t54n up
+334 D a Delta Eagle: Memphis 11.59;Wimef 11.34;Hughes 11.07;Brickeys 10.51;Marianna 10.33;Lexa 10.15;Helena 9.49/9.53;Oneida (Ark.) 9.10;Elaine 8.51;Mellwood 8.37;Snow Lake 8.14;Mozart 8.04;Watson 7.43;Rohwer 7.30;McArthur 7.22;McGehee 7.05/7.15;Lake Village 6.31;Chicot 6.18;Eudora 6.10;Lake Providence 5.39;Transylvania 5.28;Sondheimer 5.16;Tallulah 5.00
+330 D p motor: @Memphis 6.00 5.24 4.15 3.55 3.32 3.10 2.45
+= T55 Concordia - Superior - Hastings
+!C
+0 Concordia (Kan.);4.9 Yuma;12.2 Norway;19.4 Scandia;23.7 Sherdahl;28.2 Republic;35.5 Warwick;44.2 Superior;52.9 Abdal;61.0 Mt. Clare;70.1 Lawrence (Neb.);81.7 Pauline;88.2 Muriel;94.1 Hastings (Neb.)
+> t55n
+M699 X a: @Concordia (Kan.) 9.40 9.50 10.25 10.50 11.05 11.25 11.50 12.30 1.05 1.45 2.10 2.40 - 3.30
+> t55s up
+M692 S a: @Concordia (Kan.) 2.10 2.00 1.35 1.00 12.35 12.20 11.50 11.15 9.35 8.55 8.20 7.50 - 7.00
+# Gulf Coast Lines; the printed miles run the other way (New Orleans 738.9, Houston 371.5)
+= T58 New Orleans - Baton Rouge - Beaumont - Houston
+!C
+0 New Orleans;4.3 Carrollton Avenue;10.6 Kenner;30.3 La Place;37.5 Garyville;42.5 Lutcher;50.5 Convent;61.6 Burnside;75.1 St. Gabriel;89.5 Baton Rouge;95.0 Anchorage;99.2 Westover;107.4 Erwinville;116.5 Livonia;121.7 Lottie;128.5 Krotz Springs;136.9 Cortableau;141.3 Port Barre;148.2 Opelousas;154.7 Lawtell;162.7 Savoy;168.6 Eunice;173.8 Tyrone;179.4 Basile;185.3 Elton;190.0 Coverdale;194.6 Kinder;200.7 Le Blanc;206.6 Reaves;212.5 Edith;218.0 Ragley;223.6 Gordon;230.9 De Quincy;261.2 Mauriceville;277.9 Beaumont;283.8 Elizabeth;291.3 Westbury;297.6 Grayburg;302.1 Hathaway;306.3 Strain;311.7 Hull;316.5 Hardin;320.3 Sandune;325.3 Kenefick;329.9 Martha;335.8 Eastgate;340.1 Huffman;346.1 Harmaston;350.3 Victor;353.9 Dyersdale;367.4 Houston
+> t58w
+9-g D p The Houstonian: New Orleans 9.45;Carrollton Avenue 9.52;Kenner 10.05;La Place 10.34;Garyville 10.44;Lutcher 10.51;Convent 11.01;Burnside 11.15;St. Gabriel 11.31;Baton Rouge 12.05;Anchorage 12.42;Lottie 1.10;Opelousas 1.49;Eunice 2.27;Basile 2.44;Elton 2.51;Kinder 3.05;De Quincy 3.55;Mauriceville 4.50;Beaumont 5.15/5.25;Hull 6.23;Houston 7.45
+3-g D a The Orleanean: New Orleans 8.10;Carrollton Avenue 8.17;Kenner 8.30;La Place 8.58;Garyville 9.08;Lutcher 9.15;Convent 9.27;Burnside 9.41;St. Gabriel 9.58;Baton Rouge 10.30;Anchorage 11.07;Westover 11.10;Erwinville 11.19;Livonia 11.31;Lottie 11.40;Krotz Springs 11.54;Port Barre 12.12;Opelousas 12.20;Lawtell 12.35;Eunice 12.56;Basile 1.09;Elton 1.23;Kinder 1.45/1.55;Le Blanc 2.10;Reaves 2.19;De Quincy 2.55;Mauriceville 3.50;Beaumont 4.15/4.25;Westbury 4.58;Grayburg 5.07;Strain 5.18;Hull 5.24;Hardin 5.33;Kenefick 5.43;Eastgate 5.54;Huffman 6.00;Harmaston 6.07;Dyersdale 6.15;Houston 6.45
+> t58e up
+4-g D a The Orleanean: New Orleans 7.05;Carrollton Avenue 6.56;Kenner 6.42;La Place 6.12;Garyville 6.03;Lutcher 5.55;Convent 5.43;Burnside 5.30;St. Gabriel 5.13;Baton Rouge 4.55;Anchorage 4.03;Westover 3.55;Erwinville 3.44;Livonia 3.33;Lottie 3.25;Krotz Springs 3.06;Port Barre 2.49;Opelousas 2.39;Lawtell 2.19;Eunice 1.57;Basile 1.34;Elton 1.23;Kinder 1.10;Le Blanc 12.45;Reaves 12.38;De Quincy 12.10;Mauriceville 11.15;Beaumont 10.40/10.50;Westbury 10.17;Grayburg 10.09;Strain 9.57;Hull 9.51;Hardin 9.41;Kenefick 9.31;Eastgate 9.19;Huffman 9.14;Harmaston 9.05;Dyersdale 8.57;Houston 8.30
+10-g D p The Houstonian: New Orleans 7.20;Carrollton Avenue 7.11;Kenner 6.57;La Place 6.27;Garyville 6.18;Lutcher 6.10;Convent 5.58;Burnside 5.45;St. Gabriel 5.28;Baton Rouge 5.10;Anchorage 4.23;Lottie 3.50;Opelousas 3.07;Eunice 2.27;Basile 2.08;Elton 2.01;Kinder 1.50;De Quincy 1.00;Mauriceville 12.10;Beaumont 11.34/11.45;Hull 10.42;Houston 9.30
+= T60 Houston - Kingsville - Brownsville
+!C
+0 Houston;28.3 Algoa;35.9 Chocolate Bayou;38.1 Liverpool;44.2 Danbury;50.6 Angleton;55.2 Edmonds;62.9 Brazoria;70.7 Sweeny;79.8 Allenhurst;87.7 Bay City;96.3 Buckeye;101.8 Elmaton;106.9 Blessing;114.2 Francitas;121.8 Laward;126.6 Lolita;131.4 Vanderbilt;147.3 Placedo;152.2 Bloomington;162.1 McFaddin;165.8 Inari;173.3 Vidauri;178.3 Greta;185.5 Refugio;191.5 Woodsboro;197.9 Cranell;202.6 Ewelder;209.4 Sinton;217.0 Odem;223.4 Calallen;230.1 Robstown;239.4 Driscoll;246.6 Bishop;252.9 Kingsville;259.4 Ricardo;268.4 Riviera;273.9 Sarita;280.8 Mifflin;288.7 Turcotte;294.5 Armstrong;303.9 Norias;311.0 Rudolph;319.1 Yturria;325.1 Raymondville;330.1 Lyford;334.8 Sebastian;341.3 Combes;346.7 Harlingen;352.5 San Benito;357.4 Russelltown;362.5 Olmito;371.5 Brownsville
+> t60s
+15-g D p The Pioneer: Houston 9.45;Algoa 10.35;Angleton 11.09;Brazoria 11.27;Sweeny 11.40;Bay City 12.10;Blessing 12.44;Vanderbilt 1.19;Bloomington 1.49;Refugio 2.44;Sinton 3.20;Odem 3.35/3.55;Robstown 4.22;Bishop 4.41;Kingsville 4.55/5.05;Armstrong 6.01;Raymondville 6.50;Harlingen 7.30/7.40;San Benito 7.58;Brownsville 8.30
+11-g D a: @Houston 11.05 11.55 - 12.10 12.20 12.32 12.38 12.52 1.05 1.18 1.33 1.47 1.55 2.05 2.16 2.27 2.35 2.45 3.10 3.18 3.35 3.40 3.49 3.55 4.09 4.19 4.30 4.37 4.49 5.00/6.40 6.50 7.05 7.17 7.25 7.40/7.50 8.00 8.10 8.19 - - 8.44 - 9.03 - 9.30 9.40 9.49 9.59 10.20 10.35 10.47 11.00 11.25
+> t60n up
+12-g D a: @Houston 7.50 7.00 - 6.46 6.35 6.18 6.12 6.02 5.47 5.30 5.20 5.00 4.51 4.42 4.31 4.20 4.10 4.00 3.27 3.18 2.59 2.51 2.41 2.34 2.23 2.11 2.01 1.55 1.46 11.50/1.30 11.33 11.22 11.07 10.56 10.36/10.45 10.25 10.15 10.07 - - 9.40 - 9.19 - 8.59 8.46 8.37 8.27 8.18 7.58 7.50 7.43 7.30
+16-g D p The Pioneer: Houston 7.30;Algoa 6.30;Angleton 5.41;Brazoria 5.27;Bay City 4.49;Vanderbilt 3.30;Bloomington 2.52;Refugio 1.53;Sinton 1.19;Odem 12.40/1.05;Robstown 12.20;Kingsville 11.30/11.40;Armstrong 10.35;Raymondville 9.55;Harlingen 9.15;San Benito 8.41;Brownsville 8.15
+# Table 64: No. 325 is No. 232 from Wynne to Memphis (Table 11), No. 304 leaves Wynne after No. 231; Wynne - Helena is a bus. Nettleton is printed with Jonesboro
+= T64 Knobel - Paragould - Wynne
+!C
+201.7 Knobel;214.5 Gainesville;222.5 Paragould;234.5 Brookland;241.4 Nettleton;254.9 Greenfield;260.0 Harrisburg (Ark.);265.5 Whitehall;271.1 Cherry Valley;277.4 Vanndale;283.5 Wynne
+> t64s
+325 D p: @Knobel 7.10 7.28 7.54 8.15 8.27 8.50 9.00 9.09 9.19 9.29 9.40
+> t64n up
+304 D a: @Knobel 11.20 10.53 10.40 10.08 9.55 9.34 9.25 9.15 9.05 8.56 8.45
+= T65 Norman - Pike Junction - Gurdon
+!C
+0 Norman (Ark.);5.1 Caddo Gap;12.4 Glenwood;16.2 Rosboro;20.6 Amity;27.4 Twin Bridges;30.0 Shawmut;39.4 Pike Junction;44.9 Okolona;49.3 Burtsell;59.6 Gurdon
+> t65e
+M880 S a: @Norman (Ark.) 11.00 11.20 11.45 12.05 12.25 12.50 1.05 1.55/2.50 3.10 3.25 4.05
+> t65w up
+M881 S a: @Norman (Ark.) 10.40 10.20 9.55 9.40 9.20 8.55 8.45 8.10 7.51 7.35 7.00
+= T65b Delight - Pike Junction
+!C
+0 Delight;5.5 Pike Junction
+> t65be
+M886 S a: Delight 9.00;Pike Junction 9.25
+> t65bw up
+M887 S a: Delight 8.40;Pike Junction 8.15
+= T66 Felsenthal - Litroe - Monroe
+!C
+0 Felsenthal;2.4 Huttig;5.6 Litroe;12.6 Dean;18.0 Haile;23.8 Spencer (La.);29.3 Sterlington;33.2 Phillips;36.8 Lamkin;40.1 Idevan;44.6 Monroe
+> t66s
+M199 S p: @Felsenthal 12.30 12.40 12.50 1.10 1.35 1.55 2.25 2.40 2.50 3.00 3.30
+> t66n up
+M196 S a: @Felsenthal 8.00 7.40 7.25 7.00 6.40 6.20 6.00 5.42 5.31 5.20 5.00
+= T66b Felsenthal - Litroe - Farmerville
+!C
+0 Felsenthal;2.4 Huttig;5.6 Litroe;13.8 Marion (La.);27.3 Farmerville
+> t66bs
+M197 S a: @Felsenthal 8.45 8.55 9.05 9.30 10.10
+> t66bn up
+M198 S a: @Felsenthal 12.15 12.05 11.55 11.25 10.45
+# The Houston North Shore, the electric division of the Beaumont, Sour Lake & Western: a bus Houston Union Station - McCarty Avenue, then the electric cars. Printed: the leaving times at each end and an hour and a half for the run; the rest worked out by the miles
+= T69 McCarty Avenue - Baytown (Houston North Shore)
+!C
+7.2 McCarty Avenue;13.8 Greens Bayou;17.8 Ridlon;22.5 Highlands;25.3 McNair;26.5 Coady;30.2 S. J. Siding;33.4 Baytown
+> t69e
+X1 D a motor: @McCarty Avenue ~9.19 ~9.37 ~9.48 ~10.01 ~10.08 ~10.11 ~10.21 ~10.30
+X2 D p motor: @McCarty Avenue ~5.59 ~6.17 ~6.28 ~6.41 ~6.48 ~6.51 ~7.01 ~7.10
+> t69w up
+X3 D a motor: @McCarty Avenue ~9.21 ~9.03 ~8.52 ~8.39 ~8.32 ~8.29 ~8.19 8.10
+X4 D p motor: @McCarty Avenue ~5.56 ~5.38 ~5.27 ~5.14 ~5.07 ~5.04 ~4.54 4.45
+= T70 Gurdon - Camden - El Dorado
+!C
+0 Gurdon;6.5 Whelen Springs;11.6 Reader;18.5 Chidester;25.9 Lester;33.7 Camden (Ark.);42.9 Elliott;48.1 Louann;50.0 Griffin;52.5 Smackover;58.1 Norphlet;66.5 El Dorado
+> t70s
+821 D a: @Gurdon 6.20 6.32 6.40 6.52 7.04 7.20 - 7.43 7.47 7.53 8.04 8.30
+> t70n up
+822 D p: @Gurdon 9.15 8.56 8.48 8.35 8.20 8.02 - 7.34 7.31 7.27 7.13 7.00
+= T70b El Dorado - Bastrop - Collinston - Monroe
+!C
+66.5 El Dorado;77.7 Lawson;82.4 Payne;87.3 Strong;92.6 Lapile;99.4 Felsenthal;110.5 White;117.5 Stevenson;128.0 Bastrop;134.6 Collinston;145.3 Swartz;154.9 Monroe
+> t70bs
+803 D p motor: @El Dorado 4.00 4.25 4.35 4.45 4.54 5.09 5.31 5.44 6.03 6.20/6.30 - 7.10
+> t70bn up
+816 D a motor: @El Dorado 9.15 8.54 8.42 8.33 8.24 8.10 7.49 7.36 7.15 6.50/7.00 - 6.20
+# Tables 70 and 85: Vidalia - Natchez is a bus
+= T85 Bastrop - Collinston - Ferriday - Vidalia
+!C
+13.7 Bastrop;20.3 Collinston;27.4 Oak Ridge;37.8 Rayville;46.7 Archibald;49.5 Mangham;53.4 Baskin;60.4 Winnsboro;69.4 Gilbert (La.);74.4 Wisner;83.4 Sicily Island;96.1 Clayton (La.);97.2 Clayton Junction;102.8 Ferriday;112.2 Vidalia
+> t85s
+841 D a: @Bastrop 6.20 6.35/7.05 7.20 7.50 8.08 8.15 8.23 8.43 9.05 9.15 9.35 10.02 - 10.25 10.45
+> t85n up
+842 D p: @Bastrop 7.20 6.00/7.05 5.45 5.20 5.02 4.52 4.44 4.32 4.07 3.57 3.40 3.15 - 3.00 2.25

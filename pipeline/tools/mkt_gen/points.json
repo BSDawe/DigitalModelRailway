@@ -123,8 +123,7 @@
 "Steedman (Okla.)": "Steedman",
 "Durant (KOG)": "Durant",
 "Denison (KOG)": "Denison",
-"S a motor: @Muskogee (KOG)": "S a motor: @Muskogee",
-"S p motor: @Muskogee (KOG)": "S p motor: @Muskogee"
+"S a motor: @Muskogee (KOG)": "S a motor: @Muskogee"
 },
 "_st": {
 "Carbon (Texas)": "TX",
@@ -144,7 +143,6 @@
 "Durant (KOG)": "OK",
 "Denison (KOG)": "TX",
 "S a motor: @Muskogee (KOG)": "OK",
-"S p motor: @Muskogee (KOG)": "OK",
 "St. Louis": "MO",
 "Washington Avenue": "MO",
 "Machens": "MO",
@@ -860,8 +858,8 @@
 30.00638
 ],
 "Houston": [
--95.357132,
-29.765068
+-95.358644,
+29.7663
 ]
 }
 },

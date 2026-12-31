@@ -1,0 +1,10 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 51 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=693 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=694 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Auburn, Nebr.|MP_AUBURN_NE",1,E,6.30a,2.45p
+13.8,"Talmage, Nebr.|MP_TALMAGE_NE",0,E,7.24a,1.30p
+23.7,"Cook, Nebr.|MP_COOK_NE",0,E,8.10a,12.35p
+37.3,"Douglas, Nebr.|MP_DOUGLAS_NE",0,E,9.10a,11.35a
+51.4,"Hickman, Nebr.|MP_HICKMAN_NE",0,E,10.35a,10.35a
+71.9,"Crete, Nebr.|MP_CRETE_NE",1,E,12.20p,9.00a

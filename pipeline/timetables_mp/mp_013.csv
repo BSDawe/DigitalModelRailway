@@ -1,0 +1,34 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 13 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=119 dir=down days="daily" kind=passenger name="The Sunflower"
+#train col=c1 num=105 dir=down days="daily" kind=passenger name="Missouri River Eagle"
+#train col=c2 num=106 dir=up days="daily" kind=passenger name="Missouri River Eagle"
+#train col=c3 num=110 dir=up days="daily" kind=passenger name="The Missourian"
+mile,station,principal,tz,c0,c1,c2,c3
+0.0,"Kansas City, Mo.|MILW_KANSAS_CITY_MO",1,E,1.25a,3.25p,1.05p,10.20p
+2.9,"Kansas City, Kansas (Central Avenue), Kan.|MP_KANSAS_CITY_KANSAS_CENTRAL_AVENUE_KS",0,E,,3.30p,12.59p,10.10p
+16.9,"Wolcott, Kan.|MP_WOLCOTT_KS",0,E,1.50a,,,
+27.5,"Leavenworth, Kan.|MP_LEAVENWORTH_KS",1,E,2.20a,4.00p,12.23p,9.35p
+30.1,"Fort Leavenworth, Kan.|MP_FORT_LEAVENWORTH_KS",0,E,2.27a,4.05p,12.16p,9.25p
+48.5,"Atchison, Kan.|ATSF_ATCHISON_U_D_KS",1,E,3.05a,4.30p,11.55a,9.00p
+56.0,"Shannon, Kan.|MP_SHANNON_KS",0,E,3.20a,,,
+59.2,"Lancaster, Kan.|MP_LANCASTER_KS",0,E,3.27a,,,
+64.6,"Huron, Kan.|MP_HURON_KS",0,E,3.36a,,,
+69.6,"Everest, Kan.|MP_EVEREST_KS",0,E,3.46a,,,
+76.1,"Willis, Kan.|MP_WILLIS_KS",0,E,3.57a,,,
+80.1,"Baker, Kan.|MP_BAKER_KS",0,E,4.02a,,,
+88.1,"Hiawatha, Kan.|MP_HIAWATHA_KS",1,E,4.30a,5.14p,11.12a,8.10p
+93.2,"Padonia, Kan.|MP_PADONIA_KS",0,E,4.40a,,,
+97.0,"Reserve, Kan.|MP_RESERVE_KS",0,E,4.47a,,,
+102.7,"Falls City, Nebr.|MP_FALLS_CITY_NE",1,E,5.03a,5.32p,10.57a,7.45p
+112.7,"Verdon, Nebr.|MP_VERDON_NE",0,E,5.20a,,,
+119.1,"Stella, Nebr.|MP_STELLA_NE",0,E,5.30a,,,
+126.3,"Howe, Nebr.|MP_HOWE_NE",0,E,5.40a,,,
+131.9,"Auburn, Nebr.|MP_AUBURN_NE",1,E,6.00a,6.00p,10.29a,7.05p
+141.3,"Julian, Nebr.|MP_JULIAN_NE",0,E,6.15a,,,
+146.6,"Paul, Nebr.|MP_PAUL_NE",0,E,6.25a,,,
+153.8,"Nebraska City, Nebr.|MP_NEBRASKA_CITY_NE",1,E,6.45a,6.25p,10.04a,6.35p
+165.2,"Union, Nebr.|MP_UNION_NE",1,E,7.15a,6.45p,9.48a,6.10p
+172.5,"Murray, Nebr.|MP_MURRAY_NE",0,E,7.30a,,,
+180.1,"Plattsmouth, Nebr.|MP_PLATTSMOUTH_NE",1,E,7.42a,7.05p,9.31a,5.45p
+189.0,"Fort Crook, Nebr.|MP_FORT_CROOK_NE",0,E,8.00a,7.16p,9.19a,5.33p
+199.0,"Omaha, Nebr.|MILW_OMAHA_NE",1,E,8.30a,7.40p,9.00a,5.10p

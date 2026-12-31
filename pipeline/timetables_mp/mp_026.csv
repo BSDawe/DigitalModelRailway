@@ -1,0 +1,18 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 26 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=841 dir=down days="daily" kind=passenger
+#train col=c1 num=842 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Bastrop, La.|MP_BASTROP_LA",1,E,7.20a,8.20p
+6.6,"Collinston, La.|MP_COLLINSTON_LA",0,E,ar 7.35a / lv 8.05a,ar 7.00p / lv 8.05p
+13.7,"Oak Ridge, La.|MP_OAK_RIDGE_LA",0,E,8.20a,6.45p
+24.1,"Rayville, La.|MP_RAYVILLE_LA",1,E,8.50a,6.20p
+33.0,"Archibald, La.|MP_ARCHIBALD_LA",0,E,9.08a,6.02p
+35.8,"Mangham, La.|MP_MANGHAM_LA",0,E,9.15a,5.52p
+39.7,"Baskin, La.|MP_BASKIN_LA",0,E,9.23a,5.44p
+46.7,"Winnsboro, La.|MP_WINNSBORO_LA",1,E,9.43a,5.32p
+55.7,"Gilbert, La.|MP_GILBERT_LA",0,E,10.05a,5.07p
+60.7,"Wisner, La.|MP_WISNER_LA",0,E,10.15a,4.57p
+69.7,"Sicily Island, La.|MP_SICILY_ISLAND_LA",0,E,10.35a,4.40p
+82.4,"Clayton, La.|MP_CLAYTON_LA",0,E,11.02a,4.15p
+89.1,"Ferriday, La.|MP_FERRIDAY_LA",1,E,11.25a,4.00p
+98.5,"Vidalia, La.|MP_VIDALIA_LA",1,E,11.45a,3.25p

@@ -1,0 +1,20 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 21 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=215 dir=down days="daily" kind=passenger
+#train col=c1 num=205 dir=down days="daily" kind=passenger
+#train col=c2 num=216 dir=up days="daily" kind=passenger
+#train col=c3 num=206 dir=up days="daily" kind=passenger
+#train col=c4 num=211 dir=down days="daily" kind=passenger
+#train col=c5 num=212 dir=down days="daily" kind=passenger
+#train col=c6 num=212 dir=up days="daily" kind=passenger
+#train col=c7 num=211 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5,c6,c7
+0.0,"San Antonio, Tex.|MP_SAN_ANTONIO_TX",1,E,11.40p,9.35a,7.45a,7.20p,,,,
+27.0,"Leming, Tex.|MP_LEMING_TX",0,E,12.37a,,,,,,,
+33.7,"North Pleasanton, Tex.|MP_NORTH_PLEASANTON_TX",0,E,12.52a,10.39a,6.07a,6.10p,,,,
+34.3,"Pleasanton, Tex.|MP_PLEASANTON_TX",1,E,1.02a,10.45a,5.57a,6.06p,,,,
+55.2,"Campbellton, Tex.|MP_CAMPBELLTON_TX",0,E,,11.21a,,5.32p,,,,
+77.4,"Three Rivers, Tex.|MP_THREE_RIVERS_TX",0,E,2.15a,11.56a,4.21a,5.02p,,,,
+88.1,"George West, Tex.|MP_GEORGE_WEST_TX",1,E,2.31a,12.15p,,4.46p,,,,
+113.0,"Mathis, Tex.|MP_MATHIS_TX",1,E,3.15a,12.56p,2.50a,4.01p,,,,
+131.4,"Odem, Tex.|MP_ODEM_TX",0,E,ar 3.55a / lv 5.10a,1.25p,ar 1.15a / lv 2.15a,3.35p,6.05p,12.55p,2.25p,7.35p
+149.5,"Corpus Christi, Tex.|MP_CORPUS_CHRISTI_TX",1,E,6.00a,2.10p,12.45a,3.00p,6.50p,1.40p,1.55p,7.05p

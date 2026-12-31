@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 37 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=325 dir=down days="daily" kind=passenger
+#train col=c1 num=304 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1
+0.0,"Knobel, Ark.|MP_KNOBEL_AR",1,E,8.10p,12.20p
+12.8,"Gainesville, Ark.|MP_GAINESVILLE_AR",0,E,8.28p,11.53a
+20.8,"Paragould, Ark.|MP_PARAGOULD_AR",1,E,8.54p,11.40a
+32.8,"Brookland, Ark.|MP_BROOKLAND_AR",1,E,9.15p,11.08a
+39.7,"Nettleton, Ark.|MP_NETTLETON_AR",0,E,9.27p,10.55a
+53.2,"Greenfield, Ark.|MP_GREENFIELD_AR",0,E,9.50p,10.34a
+58.3,"Harrisburg, Ark.|MP_HARRISBURG_AR",0,E,10.00p,10.25a
+63.8,"Whitehall, Ark.|MP_WHITEHALL_AR",0,E,10.09p,10.15a
+69.4,"Cherry Valley, Ark.|MP_CHERRY_VALLEY_AR",0,E,10.19p,10.05a
+75.7,"Vanndale, Ark.|MP_VANNDALE_AR",0,E,10.29p,9.56a
+81.8,"Wynne, Ark.|MP_WYNNE_AR",1,E,10.40p,9.45a

@@ -1,0 +1,11 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 50 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=780 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=760 dir=down days="daily" kind=mixed
+#train col=c2 num=781 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1,c2
+0.0,"Springfield, Mo.|MP_SPRINGFIELD_MO",1,E,3.40p,11.00a,3.30p
+9.4,"Battlefield, Mo.|MP_BATTLEFIELD_MO",1,E,4.02p,11.22a,3.08p
+11.8,"Terrell, Mo.|MP_TERRELL_MO",0,E,,11.34a,
+18.3,"Clever, Mo.|MP_CLEVER_MO",1,E,4.23p,11.47a,2.45p
+27.2,"Hurley, Mo.|MP_HURLEY_MO",0,E,4.41p,12.07p,2.25p
+34.1,"Crane, Mo.|MP_CRANE_MO",1,E,4.55p,12.30p,2.10p

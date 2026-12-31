@@ -5942,3 +5942,16 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - Stations: the Katy's own at Houston (Main Street), Waco, San Antonio, Denison and Oklahoma City; Texas & Pacific Station, Fort Worth; Bartlesville with the Santa Fe; Joplin Union Depot with the Kansas City Southern; Rampart Street Station, New Orleans (chicagorailfan.com, donsdepot.irm.org, nolahistoryguy.com, Wikipedia).
 - Read or judged: No. 32 at Woodbine, 10.40 p.m. after Whitesboro at 10.25, a misprint, left out; Table 21's last times, printed beside Garvin, put at Parsons.
 - Left out: buses, taxis, freight-only and irregular service (Beaver, Meade & Englewood).
+
+## Version 582 (30 December 2026)
+- The Missouri Pacific Lines (Official Guide, May 1948, pages 736 - 750; Brendan's images), with the International-Great Northern, the Gulf Coast Lines and the Houston North Shore: St. Louis - Kansas City - Omaha / Pueblo, St. Louis / Memphis - Little Rock - Texarkana / Lake Charles, Longview - San Antonio - Laredo, Houston - Brownsville and New Orleans, and the branches. 223 trains on 69 lines with the three railways below. New step mp_build. All lines carry the one name. Track: Mississippi Rails' KMZ, with the Colorado, Arkansas, Nebraska and Texas state maps.
+- The Missouri-Illinois and the Doniphan, Kensett & Searcy, in the Missouri Pacific's colour; the Rio Grande Southern, as motor trains, in the Rio Grande's.
+- The Galveston, Houston & Henderson's trains are the Missouri Pacific's Nos. 31 and 32, drawn once.
+- The Kansas City-Florida Special runs through: Frisco 105 - 106, Southern 7 - 8, joined at Birmingham (Brendan).
+- The Katy's station at Houston moved to Brendan's point.
+- The Gulf Coast Lines trains that came with the Illinois Central (ic_t040gcl) are now in mp_build.
+- Drawn as mixed trains: "Local freight" and "Mixed train" (the pages have a separate sign for "Freight service only", left out); Missouri-Illinois Nos. 92 and 93, which stop on signal for passengers.
+- Estimated: the Houston North Shore's times (1 1/2 hours a run is printed), the Doniphan, Kensett & Searcy's arrivals (15 minutes).
+- The trains over the Texas & Pacific (Texarkana - Longview, Alexandria - New Orleans) wait for its own pages.
+- Left out: Table 24 ("consult agent") and Table 32 (no times).
+- Holes of up to 450 m where one line leaves another's track are closed (160 before): track_tidy.join.

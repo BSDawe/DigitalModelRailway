@@ -1,0 +1,8 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 58 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=897 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=898 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Neelyville, Mo.|MP_NEELYVILLE_MO",1,E,2.30p,12.30p
+5.9,"Naylor, Mo.|MP_NAYLOR_MO",0,E,2.45p,11.30a
+10.9,"Oxly, Mo.|MP_OXLY_MO",0,E,3.00p,11.10a
+20.0,"Doniphan, Mo.|MP_DONIPHAN_MO",1,E,4.00p,10.40a

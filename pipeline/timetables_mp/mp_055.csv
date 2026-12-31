@@ -1,0 +1,9 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 55 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=553 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=554 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Bloomington, Tex.|MP_BLOOMINGTON_TX",1,E,9.00a,
+5.0,"Heyser, Tex.|MP_HEYSER_TX",0,E,9.20a,12.00p
+15.5,"Tivoli, Tex.|MP_TIVOLI_TX",0,E,10.05a,11.15a
+17.7,"Maudlow, Tex.|MP_MAUDLOW_TX",0,E,10.15a,11.05a
+21.4,"Austwell, Tex.|MP_AUSTWELL_TX",1,E,10.35a,10.45a

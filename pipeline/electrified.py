@@ -27,6 +27,7 @@ COLLINWOOD = (-81.5695, 41.5585)       # N.Y.C. Collinwood engine terminal, the 
 STRETCHES = [
     ('ndm_*', 'NDM_ESPERANZA_PUE', 'NDM_PASO_DEL_MACHO_VER'),       # the Mexican Railway's wires, 103 km (Brendan, 28 Dec 2026)
       # (line key, from, to): a station gid or a (lon, lat) point; None = the line's end
+    ('mp_*', 'MP_MCCARTY_AVENUE_TX', 'MP_BAYTOWN_TX'),       # the Houston North Shore, the Missouri Pacific's electric division (Table 69, V582)
     ('vgn_w', 'VGN_ROANOKE_VA', 'VGN_MULLENS_VA'),       # the Virginian, Roanoke - Mullens (Elmore Yard) (Brendan, 26 Dec 2026)
     ('oncn070', 'CN_MONTREAL_CENTRAL', 'CN_ST_EUSTACHE_SUR_LE_LAC'),
     ('oncn064m', 'CN_MONTREAL_CENTRAL', 'CN_MONTREAL_NORD'),

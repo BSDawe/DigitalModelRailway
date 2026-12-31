@@ -1,0 +1,17 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 32 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=619 dir=down days="daily" kind=motor
+#train col=c1 num=612 dir=up days="daily" kind=motor
+mile,station,principal,tz,c0,c1
+0.0,"Downs, Kan.|MP_DOWNS_KS",1,E,11.30a,8.00p
+9.1,"Portis, Kan.|MP_PORTIS_KS",0,E,11.52a,7.30p
+14.2,"Harlan, Kan.|MP_HARLAN_KS",0,E,12.05p,7.20p
+19.1,"Gaylord, Kan.|MP_GAYLORD_KS",0,E,12.19p,7.11p
+24.3,"Cedar, Kan.|MP_CEDAR_KS",0,E,12.33p,7.01p
+29.1,"Claudell, Kan.|MP_CLAUDELL_KS",0,E,12.44p,6.53p
+34.1,"Kirwin, Kan.|MP_KIRWIN_KS",0,E,12.56p,6.44p
+45.0,"Glade, Kan.|MP_GLADE_KS",0,E,1.20p,6.20p
+51.2,"Speed, Kan.|MP_SPEED_KS",0,E,1.34p,6.08p
+60.0,"Logan, Kan.|MP_LOGAN_KS",0,E,1.53p,5.50p
+70.0,"Densmore, Kan.|MP_DENSMORE_KS",0,E,2.14p,5.30p
+74.3,"Edmond, Kan.|MP_EDMOND_KS",0,E,2.30p,5.20p
+84.7,"Lenora, Kan.|MP_LENORA_KS",1,E,3.00p,5.00p

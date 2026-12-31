@@ -1,0 +1,2705 @@
+{
+"_pt": {
+"St. Louis": [
+-90.207959,
+38.629009
+],
+"Kansas City": [
+-94.585725,
+39.085712
+],
+"Omaha": [
+-95.9287,
+41.25119
+],
+"Pueblo": [
+-104.61332,
+38.26129
+],
+"Memphis": [
+-90.0556,
+35.13245
+],
+"Texarkana": [
+-94.04189,
+33.41829
+],
+"New Orleans": [
+-90.07759,
+29.94581
+],
+"Baton Rouge": [
+-91.18996,
+30.44102
+],
+"Beaumont": [
+-94.09334,
+30.08049
+],
+"Houston": [
+-95.35671,
+29.75679
+],
+"Galveston": [
+-94.80058,
+29.30265
+],
+"Fort Worth": [
+-97.3262,
+32.7462
+],
+"Alexandria": [
+-92.444,
+31.308
+],
+"Austin": [
+-97.74324,
+30.26684
+],
+"Centralia": [
+-89.1359,
+38.52883
+],
+"Nashville": [
+-89.38426,
+38.34817
+],
+"Atchison": [
+-95.12144,
+39.56025
+],
+"Hope": [
+-93.5965,
+33.6739
+],
+"Lincoln": [
+-96.71114,
+40.82074
+],
+"Waco": [
+-97.094,
+31.555
+],
+"Salina": [
+-97.61693,
+38.84745
+],
+"Chester": [
+-89.83729,
+37.90646
+],
+"Little Rock": [
+-92.2862,
+34.7497
+],
+"San Antonio": [
+-98.507,
+29.4275
+],
+"Kenner": [
+-90.250475,
+29.976532
+],
+"Carrollton Avenue": [
+-90.113286,
+29.9646
+],
+"St. Gabriel": [
+-91.09916,
+30.25774
+],
+"Burnside": [
+-90.923821,
+30.138873
+],
+"Convent": [
+-90.82216,
+30.024969
+],
+"Lutcher": [
+-90.698151,
+30.0409
+],
+"Garyville": [
+-90.620463,
+30.058463
+],
+"La Place": [
+-90.489112,
+30.063709
+],
+"Algoa": [
+-95.177666,
+29.402453
+],
+"San Marcos": [
+-97.93859,
+29.880595
+],
+"Mauriceville": [
+-93.865576,
+30.203675
+]
+},
+"_gid": {
+"St. Louis": "NYC_ST_LOUIS_UNION_STATION_MO",
+"Kansas City": "MILW_KANSAS_CITY_MO",
+"Omaha": "MILW_OMAHA_NE",
+"Pueblo": "ATSF_PUEBLO_CO",
+"Memphis": "SSW_MEMPHIS_UNION_STATION_TN",
+"Texarkana": "SSW_TEXARKANA_UNION_STATION_TX",
+"New Orleans": "SP_NEW_ORLEANS_UNION_STATION_LA",
+"Baton Rouge": "IC_BATON_ROUGE_LA",
+"Beaumont": "MKT_BEAUMONT_TX",
+"Houston": "ATSF_HOUSTON_TX",
+"Galveston": "SP_GALVESTON_UNION_STATION_TX",
+"Fort Worth": "RI_FORT_WORTH_TEXAS_PACIFIC_STATION_TX",
+"Alexandria": "RI_ALEXANDRIA_LA",
+"Austin": "MKT_AUSTIN_TX",
+"Centralia": "IC_CENTRALIA_IL",
+"Nashville": "LN_NASHVILLE_IL",
+"Atchison": "ATSF_ATCHISON_U_D_KS",
+"Hope": "SLSF_HOPE_AR",
+"Chester": "SSW_CHESTER_IL",
+"Mauriceville": "MKT_MAURICEVILLE_TX",
+"Algoa": "ATSF_ALGOA_TX",
+"St. Gabriel": "IC_ST_GABRIEL_LA",
+"Burnside": "IC_BURNSIDE_LA",
+"Convent": "IC_CONVENT_LA",
+"Lutcher": "IC_LUTCHER_LA",
+"Garyville": "IC_GARYVILLE_LA",
+"La Place": "IC_LA_PLACE_LA",
+"Kenner": "IC_KENNER_LA",
+"Carrollton Avenue": "IC_CARROLLTON_AVENUE_LA",
+"San Marcos": "MKT_SAN_MARCOS_TX"
+},
+"_names": {
+"Redfield (Ark.)": "Redfield",
+"Dexter (Ark.)": "Dexter",
+"Moscow (Ark.)": "Moscow",
+"Gould (Ark.)": "Gould",
+"Winchester (Ark.)": "Winchester",
+"Georgetown (La.)": "Georgetown",
+"Farmington (Kan.)": "Farmington",
+"Corning (Kan.)": "Corning",
+"Centralia (Kan.)": "Centralia",
+"Barrett (Kan.)": "Barrett",
+"Ames (Kan.)": "Ames",
+"Concordia (Kan.)": "Concordia",
+"Jamestown (Kan.)": "Jamestown",
+"Gilbert (Kan.)": "Gilbert",
+"Hamburg (Ark.)": "Hamburg",
+"Tower Grove (Mo.)": "Tower Grove",
+"Sulphur Springs (Mo.)": "Sulphur Springs",
+"Riverside (Mo.)": "Riverside",
+"De Soto (Mo.)": "De Soto",
+"Blackwell (Mo.)": "Blackwell",
+"Irondale (Mo.)": "Irondale",
+"Iron Mountain (Mo.)": "Iron Mountain",
+"Arcadia (Mo.)": "Arcadia",
+"Annapolis (Mo.)": "Annapolis",
+"Des Arc (Mo.)": "Des Arc",
+"Piedmont (Mo.)": "Piedmont",
+"Corning (Ark.)": "Corning",
+"Jacksonville (Ark.)": "Jacksonville",
+"Gould (Texas)": "Gould",
+"Jacksonville (Texas)": "Jacksonville",
+"Buffalo (Texas)": "Buffalo",
+"Wetmore (Texas)": "Wetmore",
+"Pacific (Texas)": "Pacific",
+"Riverside (Texas)": "Riverside",
+"Willis (Texas)": "Willis",
+"Westfield (Texas)": "Westfield",
+"Oneida (Ark.)": "Oneida",
+"Lawrence (Neb.)": "Lawrence",
+"Hastings (Neb.)": "Hastings",
+"Harrisburg (Ark.)": "Harrisburg",
+"Norman (Ark.)": "Norman",
+"Spencer (La.)": "Spencer",
+"Marion (La.)": "Marion",
+"Camden (Ark.)": "Camden",
+"Gilbert (La.)": "Gilbert",
+"Clayton (La.)": "Clayton",
+"Eureka (Mo.)": "Eureka",
+"Marion (Mo.)": "Marion",
+"Overton (Mo.)": "Overton",
+"Marshall (Mo.)": "Marshall",
+"Rock Hill (Mo.)": "Rock Hill",
+"Hope (Kan.)": "Hope",
+"Baxter (Colo.)": "Baxter",
+"Springfield (Mo.)": "Springfield",
+"Concordia (Mo.)": "Concordia",
+"Pleasanton (Kan.)": "Pleasanton",
+"Mound City (Kan.)": "Mound City",
+"Batesville (Kan.)": "Batesville",
+"Benton (Kan.)": "Benton",
+"Panama (Mo.)": "Panama",
+"Lamar (Mo.)": "Lamar",
+"Caney (Kan.)": "Caney",
+"Dexter (Kan.)": "Dexter",
+"Lancaster (Kan.)": "Lancaster",
+"Stilwell (Kan.)": "Stilwell",
+"Vernon (Kan.)": "Vernon",
+"Buffalo (Kan.)": "Buffalo",
+"Independence (Kan.)": "Independence",
+"Neodesha (Okla.)": "Neodesha",
+"Lamar (Ark.)": "Lamar",
+"Washington (Ark.)": "Washington",
+"Nashville (Ark.)": "Nashville",
+"Bloomington (Kan.)": "Bloomington",
+"Alton (Kan.)": "Alton",
+"Oak Grove (La.)": "Oak Grove",
+"Forest (La.)": "Forest",
+"Pleasanton (Texas)": "Pleasanton",
+"Charleston (Mo.)": "Charleston",
+"Collins (Ark.)": "Collins",
+"Dexter (Mo.)": "Dexter",
+"Prague (Ark.)": "Prague",
+"Hardin (Ark.)": "Hardin",
+"Central City (Ark.)": "Central City",
+"Charleston (Ark.)": "Charleston",
+"Modoc (Ill.)": "Modoc",
+"De Soto (Ill.)": "De Soto",
+"Marion (Ill.)": "Marion",
+"Jamestown (Ill.)": "Jamestown",
+"Barton (Ark.)": "Barton",
+"Monroe (Ark.)": "Monroe",
+"Alton (Texas)": "Alton",
+"Hughes (Texas)": "Hughes",
+"Oakdale (Ill.)": "Oakdale",
+"Evansville (Ill.)": "Evansville",
+"Collins (Ill.)": "Collins",
+"Derby (Mo.)": "Derby"
+},
+"_st": {
+"Redfield (Ark.)": "AR",
+"Dexter (Ark.)": "AR",
+"Moscow (Ark.)": "AR",
+"Gould (Ark.)": "AR",
+"Winchester (Ark.)": "AR",
+"Georgetown (La.)": "LA",
+"Farmington (Kan.)": "KS",
+"Corning (Kan.)": "KS",
+"Centralia (Kan.)": "KS",
+"Barrett (Kan.)": "KS",
+"Ames (Kan.)": "KS",
+"Concordia (Kan.)": "KS",
+"Jamestown (Kan.)": "KS",
+"Gilbert (Kan.)": "KS",
+"Hamburg (Ark.)": "AR",
+"Tower Grove (Mo.)": "MO",
+"Sulphur Springs (Mo.)": "MO",
+"Riverside (Mo.)": "MO",
+"De Soto (Mo.)": "MO",
+"Blackwell (Mo.)": "MO",
+"Irondale (Mo.)": "MO",
+"Iron Mountain (Mo.)": "MO",
+"Arcadia (Mo.)": "MO",
+"Annapolis (Mo.)": "MO",
+"Des Arc (Mo.)": "MO",
+"Piedmont (Mo.)": "MO",
+"Corning (Ark.)": "AR",
+"Jacksonville (Ark.)": "AR",
+"Gould (Texas)": "TX",
+"Jacksonville (Texas)": "TX",
+"Buffalo (Texas)": "TX",
+"Wetmore (Texas)": "TX",
+"Pacific (Texas)": "TX",
+"Riverside (Texas)": "TX",
+"Willis (Texas)": "TX",
+"Westfield (Texas)": "TX",
+"Oneida (Ark.)": "AR",
+"Lawrence (Neb.)": "NE",
+"Hastings (Neb.)": "NE",
+"Harrisburg (Ark.)": "AR",
+"Norman (Ark.)": "AR",
+"Spencer (La.)": "LA",
+"Marion (La.)": "LA",
+"Camden (Ark.)": "AR",
+"Gilbert (La.)": "LA",
+"Clayton (La.)": "LA",
+"Eureka (Mo.)": "MO",
+"Marion (Mo.)": "MO",
+"Overton (Mo.)": "MO",
+"Marshall (Mo.)": "MO",
+"Rock Hill (Mo.)": "MO",
+"Hope (Kan.)": "KS",
+"Baxter (Colo.)": "CO",
+"Springfield (Mo.)": "MO",
+"Concordia (Mo.)": "MO",
+"Pleasanton (Kan.)": "KS",
+"Mound City (Kan.)": "KS",
+"Batesville (Kan.)": "KS",
+"Benton (Kan.)": "KS",
+"Panama (Mo.)": "MO",
+"Lamar (Mo.)": "MO",
+"Caney (Kan.)": "KS",
+"Dexter (Kan.)": "KS",
+"Lancaster (Kan.)": "KS",
+"Stilwell (Kan.)": "KS",
+"Vernon (Kan.)": "KS",
+"Buffalo (Kan.)": "KS",
+"Independence (Kan.)": "KS",
+"Neodesha (Okla.)": "OK",
+"Lamar (Ark.)": "AR",
+"Washington (Ark.)": "AR",
+"Nashville (Ark.)": "AR",
+"Bloomington (Kan.)": "KS",
+"Alton (Kan.)": "KS",
+"Oak Grove (La.)": "LA",
+"Forest (La.)": "LA",
+"Pleasanton (Texas)": "TX",
+"Charleston (Mo.)": "MO",
+"Collins (Ark.)": "AR",
+"Dexter (Mo.)": "MO",
+"Prague (Ark.)": "AR",
+"Hardin (Ark.)": "AR",
+"Central City (Ark.)": "AR",
+"Charleston (Ark.)": "AR",
+"Modoc (Ill.)": "IL",
+"De Soto (Ill.)": "IL",
+"Marion (Ill.)": "IL",
+"Jamestown (Ill.)": "IL",
+"Barton (Ark.)": "AR",
+"Monroe (Ark.)": "AR",
+"Alton (Texas)": "TX",
+"Hughes (Texas)": "TX",
+"Oakdale (Ill.)": "IL",
+"Evansville (Ill.)": "IL",
+"Collins (Ill.)": "IL",
+"Derby (Mo.)": "MO",
+"St. Louis": "MO",
+"Tower Grove": "MO",
+"Maplewood": "MO",
+"Webster Groves": "MO",
+"Kirkwood": "MO",
+"Barrett": "MO",
+"Valley Park": "MO",
+"Jedburg": "MO",
+"Glencoe": "MO",
+"Allenton": "MO",
+"Pacific": "MO",
+"Gray Summit": "MO",
+"Labadie": "MO",
+"Washington": "MO",
+"New Haven": "MO",
+"Etlah": "MO",
+"Berger": "MO",
+"Hermann": "MO",
+"Gasconade": "MO",
+"Morrison": "MO",
+"Chamois": "MO",
+"St. Aubert": "MO",
+"Bonnot's Mill": "MO",
+"Osage": "MO",
+"Jefferson City": "MO",
+"California": "MO",
+"Tipton": "MO",
+"Sedalia": "MO",
+"Knobnoster": "MO",
+"Warrensburg": "MO",
+"Centerview": "MO",
+"Holden": "MO",
+"Pleasant Hill": "MO",
+"Greenwood": "MO",
+"Lee's Summit": "MO",
+"Little Blue": "MO",
+"Independence": "MO",
+"Kansas City": "MO",
+"Cole": "MO",
+"McKinney": "MO",
+"Sandy Hook": "MO",
+"Lupus": "MO",
+"Woolridge": "MO",
+"Merna": "MO",
+"Boonville": "MO",
+"Blackwater": "MO",
+"Nelson": "MO",
+"Napton": "MO",
+"Lake Junction": "MO",
+"Brentwood": "MO",
+"Litzinger Road": "MO",
+"Dwyer": "MO",
+"Chaminade": "MO",
+"Malcolm": "MO",
+"Ballas Road": "MO",
+"Chapman": "MO",
+"Paola": "KS",
+"Osawatomie": "KS",
+"Rantoul": "KS",
+"Ottawa": "KS",
+"Pomona": "KS",
+"Lomax": "KS",
+"Lyndon": "KS",
+"Osage City": "KS",
+"Admire": "KS",
+"Allen": "KS",
+"Bushong": "KS",
+"Council Grove": "KS",
+"Wilsey": "KS",
+"Delavan": "KS",
+"Herington": "KS",
+"Dillon": "KS",
+"Elmo": "KS",
+"Carlton": "KS",
+"Gypsum": "KS",
+"Kipp": "KS",
+"Salina": "KS",
+"Smolan": "KS",
+"Falun": "KS",
+"Marquette": "KS",
+"Langley": "KS",
+"Crawford": "KS",
+"Geneseo": "KS",
+"Frederick": "KS",
+"Bushton": "KS",
+"Claflin": "KS",
+"Red Wing": "KS",
+"Hoisington": "KS",
+"Boyd": "KS",
+"Olmitz": "KS",
+"Otis": "KS",
+"Bison": "KS",
+"La Crosse": "KS",
+"Hargrave": "KS",
+"McCracken": "KS",
+"Brownell": "KS",
+"Ransom": "KS",
+"Arnold": "KS",
+"Utica": "KS",
+"Pendennis": "KS",
+"Shields": "KS",
+"Healy": "KS",
+"Scott City": "KS",
+"Modoc": "KS",
+"Marienthal": "KS",
+"Coronado": "KS",
+"Leoti": "KS",
+"Selkirk": "KS",
+"Tribune": "KS",
+"Horace": "KS",
+"Towner": "CO",
+"Sheridan Lake": "CO",
+"Brandon": "CO",
+"Chivington": "CO",
+"Eads": "CO",
+"Galatea": "CO",
+"Haswell": "CO",
+"Arlington": "CO",
+"Sugar City": "CO",
+"Ordway": "CO",
+"Crowley": "CO",
+"Olney Springs": "CO",
+"Nepesta": "CO",
+"Boone": "CO",
+"Avondale": "CO",
+"Pueblo": "CO",
+"Lindsborg": "KS",
+"Battlefield": "MO",
+"Terrell": "MO",
+"Clever": "MO",
+"Hurley": "MO",
+"Crane": "MO",
+"Georgetown": "MO",
+"Hughesville": "MO",
+"Houstonia": "MO",
+"Sweet Springs": "MO",
+"Emma": "MO",
+"Aullville": "MO",
+"Higginsville": "MO",
+"Argonne": "MO",
+"Lexington": "MO",
+"Myrick": "MO",
+"Carthage": "MO",
+"La Russell": "MO",
+"Stotts City": "MO",
+"Hoberg": "MO",
+"Aurora": "MO",
+"Elsey": "MO",
+"Galena": "MO",
+"Reeds Springs": "MO",
+"Roark": "MO",
+"Branson": "MO",
+"Hollister": "MO",
+"Cricket": "MO",
+"Myrtle": "AR",
+"Bergman": "AR",
+"Zinc": "AR",
+"Pyatt": "AR",
+"Yellville": "AR",
+"Flippin": "AR",
+"Cotter": "AR",
+"Buffalo": "AR",
+"Cartney": "AR",
+"Norfork": "AR",
+"Berry": "AR",
+"Calico Rock": "AR",
+"Mount Olive": "AR",
+"Sylamore": "AR",
+"Guion": "AR",
+"O'Neal": "AR",
+"Cushman Junction": "AR",
+"Batesville": "AR",
+"Moorefield": "AR",
+"Sulphur Rock": "AR",
+"Newark": "AR",
+"Paroquet": "AR",
+"Diaz": "AR",
+"Newport": "AR",
+"Bald Knob": "AR",
+"Rio Vista": "AR",
+"New Augusta": "AR",
+"Patterson": "AR",
+"McCrory": "AR",
+"Fair Oaks": "AR",
+"Wynne": "AR",
+"Levesque": "AR",
+"Parkin": "AR",
+"Earle": "AR",
+"Crawfordsville": "AR",
+"Bridge Junction": "AR",
+"Memphis": "TN",
+"Lyons": "KS",
+"Sterling": "KS",
+"Nickerson": "KS",
+"Hutchinson": "KS",
+"Elmer": "KS",
+"Yoder": "KS",
+"Haven": "KS",
+"Mt. Hope": "KS",
+"Andale": "KS",
+"Colwich": "KS",
+"Maize": "KS",
+"Wichita": "KS",
+"Butler": "MO",
+"Nyhart": "MO",
+"Foster": "MO",
+"Ore": "MO",
+"Harrisonville": "MO",
+"Lone Tree": "MO",
+"Archie": "MO",
+"Adrian": "MO",
+"Passaic": "MO",
+"Athol": "MO",
+"Rich Hill": "MO",
+"Metz": "MO",
+"Richards": "MO",
+"Fort Scott": "KS",
+"Marmaton": "KS",
+"Redfield": "KS",
+"Uniontown": "KS",
+"Bronson": "KS",
+"Moran": "KS",
+"La Harpe": "KS",
+"Iola": "KS",
+"Piqua": "KS",
+"Athens": "KS",
+"Durand": "KS",
+"Yates Center": "KS",
+"Toronto": "KS",
+"Neal": "KS",
+"Eureka": "KS",
+"Reece": "KS",
+"Sallyards": "KS",
+"Rosalia": "KS",
+"Pontiac": "KS",
+"Eldorado": "KS",
+"Midian": "KS",
+"Towanda": "KS",
+"Greenwich": "KS",
+"Arthur": "MO",
+"Horton": "MO",
+"Nevada": "MO",
+"Milo": "MO",
+"Sheldon": "MO",
+"Irwin": "MO",
+"Boston": "MO",
+"Jasper": "MO",
+"Webb City": "MO",
+"Joplin": "MO",
+"Coffeyville": "KS",
+"Dearing": "KS",
+"Tyro": "KS",
+"Niotaze": "KS",
+"Peru": "KS",
+"Sedan": "KS",
+"Lowe": "KS",
+"Wauneta": "KS",
+"Cedar Vale": "KS",
+"Taussig": "KS",
+"Hooser": "KS",
+"Silverdale": "KS",
+"Arkansas City": "KS",
+"Kansas City, Kansas (Central Avenue)": "KS",
+"Wolcott": "KS",
+"Leavenworth": "KS",
+"Fort Leavenworth": "KS",
+"Oak Mills": "KS",
+"Atchison": "KS",
+"Shannon": "KS",
+"Huron": "KS",
+"Everest": "KS",
+"Willis": "KS",
+"Baker": "KS",
+"Hiawatha": "KS",
+"Padonia": "KS",
+"Reserve": "KS",
+"Falls City": "NE",
+"Verdon": "NE",
+"Stella": "NE",
+"Howe": "NE",
+"Auburn": "NE",
+"Julian": "NE",
+"Paul": "NE",
+"Nebraska City": "NE",
+"Wyoming": "NE",
+"Union": "NE",
+"Murray": "NE",
+"Mynard": "NE",
+"Plattsmouth": "NE",
+"La Platte": "NE",
+"Fort Crook": "NE",
+"Omaha": "NE",
+"Talmage": "NE",
+"Cook": "NE",
+"Douglas": "NE",
+"Hickman": "NE",
+"Crete": "NE",
+"Nehawka": "NE",
+"Weeping Water": "NE",
+"Wabash": "NE",
+"Elmwood": "NE",
+"Eagle": "NE",
+"Walton": "NE",
+"Lincoln": "NE",
+"Centropolis": "MO",
+"Leeds": "MO",
+"Dodson": "MO",
+"Martin City": "MO",
+"Bucyrus": "KS",
+"Chiles": "KS",
+"Wagstaff": "KS",
+"Lane": "KS",
+"Greeley": "KS",
+"Garnett": "KS",
+"Mont Ida": "KS",
+"Westphalia": "KS",
+"Le Roy": "KS",
+"Roper": "KS",
+"Benedict": "KS",
+"Altoona": "KS",
+"Neodesha": "KS",
+"Sycamore": "KS",
+"South Coffeyville": "OK",
+"Lenapah": "OK",
+"Delaware": "OK",
+"Nowata": "OK",
+"Talala": "OK",
+"Oologah": "OK",
+"Claremore": "OK",
+"Inola": "OK",
+"Wagoner": "OK",
+"Okay": "OK",
+"Fort Gibson": "OK",
+"Braggs": "OK",
+"Gore": "OK",
+"Vian": "OK",
+"Sallisaw": "OK",
+"Hanson": "OK",
+"Muldrow": "OK",
+"Roland": "OK",
+"Greenwood Junction": "AR",
+"Fort Smith": "AR",
+"Van Buren": "AR",
+"Alma": "AR",
+"Dyer": "AR",
+"Mulberry": "AR",
+"Ozark": "AR",
+"Alix": "AR",
+"Hartman": "AR",
+"Montana": "AR",
+"Clarksville": "AR",
+"Knoxville": "AR",
+"London": "AR",
+"Russellville": "AR",
+"Pottsville": "AR",
+"Atkins": "AR",
+"Blackville": "AR",
+"Morrilton": "AR",
+"Plumerville": "AR",
+"Menifee": "AR",
+"Gleason": "AR",
+"Conway": "AR",
+"Mayflower": "AR",
+"Palarm": "AR",
+"Marche": "AR",
+"Levy": "AR",
+"North Little Rock": "AR",
+"Little Rock": "AR",
+"Hope": "AR",
+"Ozan": "AR",
+"Downs": "KS",
+"Osborne": "KS",
+"Woodston": "KS",
+"Stockton": "KS",
+"Eudora": "AR",
+"Kilbourne": "LA",
+"Pioneer": "LA",
+"Darnell": "LA",
+"Epps": "LA",
+"Delhi": "LA",
+"Neelyville": "MO",
+"Naylor": "MO",
+"Oxly": "MO",
+"Doniphan": "MO",
+"Sweet Home": "AR",
+"Wrightsville": "AR",
+"Woodson": "AR",
+"Jefferson Springs": "AR",
+"Pine Bluff": "AR",
+"Noble Lake": "AR",
+"Grady": "AR",
+"Varner": "AR",
+"Dumas": "AR",
+"Pickens": "AR",
+"Tillar": "AR",
+"McGehee": "AR",
+"Dermott": "AR",
+"Jerome": "AR",
+"Boydell": "AR",
+"Montrose": "AR",
+"Portland": "AR",
+"Parkdale": "AR",
+"Wilmot": "AR",
+"Jones": "LA",
+"Bonita": "LA",
+"Galion": "LA",
+"Mer Rouge": "LA",
+"Collinston": "LA",
+"Monroe": "LA",
+"Fondale": "LA",
+"Riverton": "LA",
+"Columbia": "LA",
+"Grayson": "LA",
+"Clarks": "LA",
+"Kelly": "LA",
+"Olla": "LA",
+"Urania": "LA",
+"Tullos": "LA",
+"Rochelle": "LA",
+"Antonia": "LA",
+"Pollock": "LA",
+"Simms": "LA",
+"Tioga": "LA",
+"Alexandria": "LA",
+"Woodworth": "LA",
+"Bringhurst": "LA",
+"Forest Hill": "LA",
+"Long Leaf": "LA",
+"Glenmora": "LA",
+"Oakdale": "LA",
+"Oberlin": "LA",
+"Kinder": "LA",
+"Fenton": "LA",
+"Lake Charles": "LA",
+"Parnell": "KS",
+"Monrovia": "KS",
+"Effingham": "KS",
+"Muscotah": "KS",
+"Whiting": "KS",
+"Netawaka": "KS",
+"Wetmore": "KS",
+"Goff": "KS",
+"Vermillion": "KS",
+"Vleits": "KS",
+"Frankfort": "KS",
+"Bigelow": "KS",
+"Irving": "KS",
+"Blue Rapids": "KS",
+"Waterville": "KS",
+"Barnes": "KS",
+"Greenleaf": "KS",
+"Linn": "KS",
+"Palmer": "KS",
+"Day": "KS",
+"Clifton": "KS",
+"Clyde": "KS",
+"Rice": "KS",
+"Yuma": "KS",
+"Scottsville": "KS",
+"Beloit": "KS",
+"Solomon Rapids": "KS",
+"Glen Elder": "KS",
+"Cawker City": "KS",
+"Portis": "KS",
+"Harlan": "KS",
+"Gaylord": "KS",
+"Cedar": "KS",
+"Claudell": "KS",
+"Kirwin": "KS",
+"Glade": "KS",
+"Speed": "KS",
+"Logan": "KS",
+"Densmore": "KS",
+"Edmond": "KS",
+"Lenora": "KS",
+"Crossett": "AR",
+"Broadway": "MO",
+"Jefferson Barracks": "MO",
+"Kimmswick": "MO",
+"Mineral Point": "MO",
+"Bismarck": "MO",
+"Middlebrook": "MO",
+"Leeper": "MO",
+"Williamsville": "MO",
+"Hendrickson": "MO",
+"Poplar Bluff": "MO",
+"Harviell": "MO",
+"Knobel": "AR",
+"Walnut Ridge": "AR",
+"Hoxie": "AR",
+"Tuckerman": "AR",
+"Bradford": "AR",
+"Judsonia": "AR",
+"Kensett": "AR",
+"Higginson": "AR",
+"Beebe": "AR",
+"Cabot": "AR",
+"Benton": "AR",
+"Malvern": "AR",
+"Donaldson": "AR",
+"Arkadelphia": "AR",
+"Gurdon": "AR",
+"Prescott": "AR",
+"Texarkana": "TX",
+"Slocomb": "AR",
+"Lonsdale": "AR",
+"High Point": "AR",
+"Gulpha": "AR",
+"Hot Springs": "AR",
+"Longview": "TX",
+"Kilgore": "TX",
+"Overton": "TX",
+"Arp": "TX",
+"Troup": "TX",
+"Tecula": "TX",
+"Hume": "TX",
+"Prices": "TX",
+"Neches": "TX",
+"Wells Creek": "TX",
+"Palestine": "TX",
+"Tucker": "TX",
+"Oakwood": "TX",
+"Keechi": "TX",
+"Jewett": "TX",
+"Marquez": "TX",
+"Ridge": "TX",
+"Easterly": "TX",
+"New Baden": "TX",
+"Franklin": "TX",
+"Hearne": "TX",
+"Valley Junction": "TX",
+"Gause": "TX",
+"Milano": "TX",
+"Rockdale": "TX",
+"Thorndale": "TX",
+"Thrall": "TX",
+"Taylor": "TX",
+"Hutto": "TX",
+"Round Rock": "TX",
+"McNeil": "TX",
+"Austin": "TX",
+"Manchaca": "TX",
+"Buda": "TX",
+"Kyle": "TX",
+"San Marcos": "TX",
+"Hunter": "TX",
+"New Braunfels": "TX",
+"Bracken": "TX",
+"Monte Vista": "TX",
+"San Antonio": "TX",
+"Von Ormy": "TX",
+"Kirk": "TX",
+"Lytle": "TX",
+"Natalia": "TX",
+"Devine": "TX",
+"Moore": "TX",
+"Pearsall": "TX",
+"Derby": "TX",
+"Dilley": "TX",
+"Millett": "TX",
+"Gardendale": "TX",
+"Cotulla": "TX",
+"Artesia Wells": "TX",
+"Encinal": "TX",
+"Laredo": "TX",
+"Elkhart": "TX",
+"Grapeland": "TX",
+"Latexo": "TX",
+"Crockett": "TX",
+"Lovelady": "TX",
+"Red Branch": "TX",
+"Trinity": "TX",
+"Dodge": "TX",
+"Phelps": "TX",
+"New Waverly": "TX",
+"Conroe": "TX",
+"Grand Lake": "TX",
+"Tamina": "TX",
+"Spring": "TX",
+"Aldine": "TX",
+"Houston": "TX",
+"Harrisburg": "TX",
+"Dumont": "TX",
+"Genoa": "TX",
+"Webster": "TX",
+"League City": "TX",
+"Dickinson": "TX",
+"La Marque": "TX",
+"Texas City Junction": "TX",
+"Galveston": "TX",
+"Hufsmith": "TX",
+"Magnolia": "TX",
+"Stoneham": "TX",
+"Navasota": "TX",
+"College Station": "TX",
+"Bryan": "TX",
+"Mumford": "TX",
+"Goodland": "TX",
+"Highbank": "TX",
+"Marlin": "TX",
+"Mart": "TX",
+"Waco": "TX",
+"Malone": "TX",
+"Irene": "TX",
+"Mertens": "TX",
+"Italy": "TX",
+"Maypearl": "TX",
+"Venus": "TX",
+"Lillian": "TX",
+"Fort Worth": "TX",
+"Wimef": "AR",
+"Hughes": "AR",
+"Brickeys": "AR",
+"Marianna": "AR",
+"Lexa": "AR",
+"Helena": "AR",
+"Lake View": "AR",
+"Elaine": "AR",
+"Mellwood": "AR",
+"Snow Lake": "AR",
+"Mozart": "AR",
+"Watson": "AR",
+"Rohwer": "AR",
+"McArthur": "AR",
+"Trippe Junction": "AR",
+"Halley": "AR",
+"Macon Lake": "AR",
+"Lake Village": "AR",
+"Jennie": "AR",
+"Chicot": "AR",
+"Readland": "AR",
+"Arkla": "AR",
+"Millikin": "LA",
+"Shelburn": "LA",
+"Lake Providence": "LA",
+"Transylvania": "LA",
+"Alsatia": "LA",
+"Roosevelt": "LA",
+"Sondheimer": "LA",
+"Enoka": "LA",
+"Mansford": "LA",
+"Tallulah": "LA",
+"Norway": "KS",
+"Scandia": "KS",
+"Sherdahl": "KS",
+"Republic": "KS",
+"Warwick": "KS",
+"Superior": "NE",
+"Abdal": "NE",
+"Mt. Clare": "NE",
+"Pauline": "NE",
+"Muriel": "NE",
+"New Orleans": "LA",
+"Carrollton Avenue": "LA",
+"Kenner": "LA",
+"La Place": "LA",
+"Garyville": "LA",
+"Lutcher": "LA",
+"Convent": "LA",
+"Burnside": "LA",
+"St. Gabriel": "LA",
+"Baton Rouge": "LA",
+"Anchorage": "LA",
+"Westover": "LA",
+"Erwinville": "LA",
+"Livonia": "LA",
+"Lottie": "LA",
+"Krotz Springs": "LA",
+"Cortableau": "LA",
+"Port Barre": "LA",
+"Opelousas": "LA",
+"Lawtell": "LA",
+"Savoy": "LA",
+"Eunice": "LA",
+"Tyrone": "LA",
+"Basile": "LA",
+"Elton": "LA",
+"Coverdale": "LA",
+"Le Blanc": "LA",
+"Reaves": "LA",
+"Edith": "LA",
+"Ragley": "LA",
+"Gordon": "LA",
+"De Quincy": "LA",
+"Mauriceville": "TX",
+"Beaumont": "TX",
+"Elizabeth": "TX",
+"Westbury": "TX",
+"Grayburg": "TX",
+"Hathaway": "TX",
+"Strain": "TX",
+"Hull": "TX",
+"Hardin": "TX",
+"Sandune": "TX",
+"Kenefick": "TX",
+"Martha": "TX",
+"Eastgate": "TX",
+"Huffman": "TX",
+"Harmaston": "TX",
+"Victor": "TX",
+"Dyersdale": "TX",
+"Algoa": "TX",
+"Chocolate Bayou": "TX",
+"Liverpool": "TX",
+"Danbury": "TX",
+"Angleton": "TX",
+"Edmonds": "TX",
+"Brazoria": "TX",
+"Sweeny": "TX",
+"Allenhurst": "TX",
+"Bay City": "TX",
+"Buckeye": "TX",
+"Elmaton": "TX",
+"Blessing": "TX",
+"Francitas": "TX",
+"Laward": "TX",
+"Lolita": "TX",
+"Vanderbilt": "TX",
+"Placedo": "TX",
+"Bloomington": "TX",
+"McFaddin": "TX",
+"Inari": "TX",
+"Vidauri": "TX",
+"Greta": "TX",
+"Refugio": "TX",
+"Woodsboro": "TX",
+"Cranell": "TX",
+"Ewelder": "TX",
+"Sinton": "TX",
+"Odem": "TX",
+"Calallen": "TX",
+"Robstown": "TX",
+"Driscoll": "TX",
+"Bishop": "TX",
+"Kingsville": "TX",
+"Ricardo": "TX",
+"Riviera": "TX",
+"Sarita": "TX",
+"Mifflin": "TX",
+"Turcotte": "TX",
+"Armstrong": "TX",
+"Norias": "TX",
+"Rudolph": "TX",
+"Yturria": "TX",
+"Raymondville": "TX",
+"Lyford": "TX",
+"Sebastian": "TX",
+"Combes": "TX",
+"Harlingen": "TX",
+"San Benito": "TX",
+"Russelltown": "TX",
+"Olmito": "TX",
+"Brownsville": "TX",
+"Gainesville": "AR",
+"Paragould": "AR",
+"Brookland": "AR",
+"Nettleton": "AR",
+"Greenfield": "AR",
+"Whitehall": "AR",
+"Cherry Valley": "AR",
+"Vanndale": "AR",
+"Caddo Gap": "AR",
+"Glenwood": "AR",
+"Rosboro": "AR",
+"Amity": "AR",
+"Twin Bridges": "AR",
+"Shawmut": "AR",
+"Pike Junction": "AR",
+"Okolona": "AR",
+"Burtsell": "AR",
+"Delight": "AR",
+"Felsenthal": "AR",
+"Huttig": "AR",
+"Litroe": "LA",
+"Dean": "LA",
+"Haile": "LA",
+"Sterlington": "LA",
+"Phillips": "LA",
+"Lamkin": "LA",
+"Idevan": "LA",
+"Farmerville": "LA",
+"McCarty Avenue": "TX",
+"Greens Bayou": "TX",
+"Ridlon": "TX",
+"Highlands": "TX",
+"McNair": "TX",
+"Coady": "TX",
+"S. J. Siding": "TX",
+"Baytown": "TX",
+"Whelen Springs": "AR",
+"Reader": "AR",
+"Chidester": "AR",
+"Lester": "AR",
+"Elliott": "AR",
+"Louann": "AR",
+"Griffin": "AR",
+"Smackover": "AR",
+"Norphlet": "AR",
+"El Dorado": "AR",
+"Lawson": "AR",
+"Payne": "AR",
+"Strong": "AR",
+"Lapile": "AR",
+"White": "LA",
+"Stevenson": "LA",
+"Bastrop": "LA",
+"Swartz": "LA",
+"San Jose": "TX",
+"Cassin": "TX",
+"Leming": "TX",
+"North Pleasanton": "TX",
+"Coughran": "TX",
+"McCoy": "TX",
+"Campbellton": "TX",
+"Whitsett": "TX",
+"Suniland": "TX",
+"Three Rivers": "TX",
+"George West": "TX",
+"Mikeska": "TX",
+"Dinero": "TX",
+"Mount Lucas": "TX",
+"Cornelia": "TX",
+"Mathis": "TX",
+"Edroy": "TX",
+"Viola": "TX",
+"Corpus Christi": "TX",
+"Stuart Place": "TX",
+"Adams Gardens": "TX",
+"La Feria": "TX",
+"Mercedes": "TX",
+"Weslaco": "TX",
+"Donna": "TX",
+"Alamo": "TX",
+"San Juan": "TX",
+"Pharr": "TX",
+"McAllen": "TX",
+"Mission": "TX",
+"De Lassus": "MO",
+"Knob Lick": "MO",
+"Mine La Motte": "MO",
+"Fredericktown": "MO",
+"Cornwall": "MO",
+"Marquand": "MO",
+"Bessville": "MO",
+"Glen Allen": "MO",
+"Lutesville": "MO",
+"Laflin": "MO",
+"White Water": "MO",
+"Allenville": "MO",
+"Delta": "MO",
+"Caney Creek": "MO",
+"Oran": "MO",
+"Morley": "MO",
+"Blodgett": "MO",
+"Diehlstadt": "MO",
+"Baxter": "AR",
+"Cominto": "AR",
+"Deane": "AR",
+"Monticello": "AR",
+"Wilmar": "AR",
+"Warren": "AR",
+"Bertrand": "MO",
+"Sikeston": "MO",
+"Morehouse": "MO",
+"Gray Ridge": "MO",
+"Essex": "MO",
+"Fisk": "MO",
+"Junland": "MO",
+"Detonti": "AR",
+"Belfast": "AR",
+"Sheridan": "AR",
+"Doylestown": "AR",
+"Gordonville": "MO",
+"Jackson": "MO",
+"South Fort Smith": "AR",
+"Barling": "AR",
+"Lavaca": "AR",
+"Ursula": "AR",
+"Thessing": "AR",
+"Branch": "AR",
+"Ratcliff": "AR",
+"Paris": "AR",
+"Dupo": "IL",
+"Bixby": "IL",
+"Warnock": "IL",
+"Fountain": "IL",
+"Valmeyer": "IL",
+"Maeystown": "IL",
+"Fults": "IL",
+"Renault": "IL",
+"Prairie du Rocher": "IL",
+"Flinton": "IL",
+"Reily Lake": "IL",
+"Fort Gage": "IL",
+"Menard": "IL",
+"Chester": "IL",
+"Rockwood": "IL",
+"Cora": "IL",
+"Raddle": "IL",
+"Jacob": "IL",
+"Gorham": "IL",
+"Grimsby": "IL",
+"Murphysboro": "IL",
+"Harrison": "IL",
+"Bush": "IL",
+"Clifford": "IL",
+"Herrin": "IL",
+"Johnston City": "IL",
+"Welge": "IL",
+"Steeleville": "IL",
+"Percy": "IL",
+"Cutler": "IL",
+"Conants": "IL",
+"Pinckneyville": "IL",
+"Tamaroa": "IL",
+"Scheller": "IL",
+"Waltonville": "IL",
+"Marcoe": "IL",
+"Mt. Vernon": "IL",
+"Barton Junction": "AR",
+"Poplar Grove": "AR",
+"Marvell": "AR",
+"Brinkley Branch Junction": "AR",
+"Holly Grove": "AR",
+"Clarendon": "AR",
+"Blackton": "AR",
+"Brinkley": "AR",
+"Oak Ridge": "LA",
+"Rayville": "LA",
+"Archibald": "LA",
+"Mangham": "LA",
+"Baskin": "LA",
+"Winnsboro": "LA",
+"Wisner": "LA",
+"Sicily Island": "LA",
+"Clayton Junction": "LA",
+"Ferriday": "LA",
+"Vidalia": "LA",
+"La Paloma Junction": "TX",
+"Los Indios": "TX",
+"Rangerville": "TX",
+"Santa Maria": "TX",
+"Progreso": "TX",
+"Hidalgo": "TX",
+"Madero": "TX",
+"Cantu": "TX",
+"Monte Christo": "TX",
+"La Paloma": "TX",
+"Place Junction": "TX",
+"Rio Hondo": "TX",
+"Hargill": "TX",
+"Monte Alto": "TX",
+"Edcouch": "TX",
+"Victoria": "TX",
+"Dernal": "TX",
+"Heyser": "TX",
+"Tivoli": "TX",
+"Maudlow": "TX",
+"Austwell": "TX",
+"Green Lake": "TX",
+"Long Mott": "TX",
+"Seadrift": "TX",
+"Salem": "IL",
+"Selmaville": "IL",
+"Robinett": "IL",
+"Branch Junction": "IL",
+"Central City": "IL",
+"Centralia": "IL",
+"Noltings": "IL",
+"Alda": "IL",
+"Hoyleton": "IL",
+"Huegely": "IL",
+"L. & N. Junction": "IL",
+"Nashville": "IL",
+"Kempside": "IL",
+"Cordes": "IL",
+"McKinley": "IL",
+"Coulterville": "IL",
+"Sparta": "IL",
+"Mo.-Ill. Shops": "IL",
+"Schulines": "IL",
+"Walsh": "IL",
+"Pautler": "IL",
+"Clark": "IL",
+"Roots": "IL",
+"Kellogg": "IL",
+"Thomure": "MO",
+"Ste. Genevieve": "MO",
+"Mosher": "MO",
+"Marlo": "MO",
+"Zell": "MO",
+"New Offenburg": "MO",
+"Weingarten": "MO",
+"Millers": "MO",
+"Sprott": "MO",
+"Ogborn": "MO",
+"Hurryville": "MO",
+"Esther": "MO",
+"Flat River": "MO",
+"Central": "MO",
+"Elvins": "MO",
+"Ridgway": "CO",
+"Hagen": "CO",
+"Valley View": "CO",
+"Peak": "CO",
+"Brown": "CO",
+"Placerville": "CO",
+"Fall Creek": "CO",
+"Wilson": "CO",
+"Vance Junction": "CO",
+"Ames": "CO",
+"Ophir": "CO",
+"Matterhorn": "CO",
+"Trout Lake": "CO",
+"Lizard Head": "CO",
+"Gallagher": "CO",
+"Rico": "CO",
+"King": "CO",
+"Bear Creek": "CO",
+"Muldoon": "CO",
+"Stapleton": "CO",
+"Dolores": "CO",
+"Searcy": "AR"
+},
+"states": {
+"t01": "MO",
+"t02": "MO",
+"t03": "MO",
+"t05": "MO KS CO",
+"t05a": "MO KS CO",
+"t06": "MO",
+"t08": "MO",
+"t11": "MO AR TN",
+"t12": "KS",
+"t15": "MO KS",
+"t17": "MO KS",
+"t19": "MO",
+"t20": "KS",
+"t23": "MO KS NE",
+"t25": "NE",
+"t28": "NE",
+"t33": "MO KS OK AR",
+"t33b": "AR",
+"t35": "AR",
+"t36": "KS",
+"t37": "AR LA",
+"t38": "MO",
+"t39": "AR LA",
+"t42": "KS",
+"t43": "AR",
+"t46": "MO AR TX",
+"t47": "TN AR",
+"t48": "TX",
+"t51": "TX",
+"t52": "TX",
+"t54": "TN AR LA",
+"t55": "KS NE",
+"t58": "LA TX",
+"t60": "TX",
+"t64": "AR",
+"t65": "AR",
+"t65b": "AR",
+"t66": "AR LA",
+"t66b": "AR LA",
+"t69": "TX",
+"t70": "AR",
+"t70b": "AR LA",
+"t71": "TX",
+"t71b": "TX",
+"t72": "MO",
+"t73": "AR",
+"t75": "MO",
+"t76": "AR",
+"t77": "MO",
+"t79": "AR",
+"t80": "MO IL",
+"t81": "IL",
+"t82": "AR",
+"t82b": "AR",
+"t85": "LA",
+"t87": "TX",
+"t87a": "TX",
+"t88": "TX",
+"t95": "TX",
+"t96": "TX",
+"t96a": "TX",
+"t96b": "TX",
+"t201": "IL",
+"t202": "MO",
+"t203": "CO",
+"t204": "AR"
+},
+"bases": {
+"t01": {
+"pt": {
+"Jefferson City": [
+-92.170387,
+38.579348
+],
+"Sedalia": [
+-93.225952,
+38.710961
+],
+"Pleasant Hill": [
+-94.272949,
+38.784366
+]
+}
+},
+"t02": {
+"pt": {
+"Jefferson City": [
+-92.170387,
+38.579348
+],
+"Marshall (Mo.)": [
+-93.196939,
+39.123701
+]
+}
+},
+"t03": {
+"pt": {
+"Lake Junction": [
+-90.336282,
+38.607252
+],
+"Chapman": [
+-90.46638,
+38.675685
+]
+}
+},
+"t05": {
+"pt": {
+"Paola": [
+-94.883639,
+38.576496
+],
+"Osawatomie": [
+-94.952254,
+38.497044
+],
+"Ottawa": [
+-95.267024,
+38.61715
+],
+"Osage City": [
+-95.825372,
+38.638835
+],
+"Council Grove": [
+-96.490376,
+38.658814
+],
+"Herington": [
+-96.942707,
+38.672266
+],
+"Gypsum": [
+-97.42709,
+38.70667
+],
+"Marquette": [
+-97.833684,
+38.558747
+],
+"Geneseo": [
+-98.15619,
+38.51478
+],
+"Hoisington": [
+-98.777076,
+38.511249
+],
+"La Crosse": [
+-99.308355,
+38.532211
+],
+"Scott City": [
+-100.906652,
+38.487095
+],
+"Leoti": [
+-101.359506,
+38.485563
+],
+"Horace": [
+-101.79141,
+38.47288
+],
+"Eads": [
+-102.782623,
+38.478668
+],
+"Sugar City": [
+-103.6637,
+38.23406
+],
+"Ordway": [
+-103.754847,
+38.215807
+]
+}
+},
+"t05a": {
+"pt": {
+"Paola": [
+-94.883639,
+38.576496
+],
+"Osawatomie": [
+-94.952254,
+38.497044
+],
+"Ottawa": [
+-95.267024,
+38.61715
+],
+"Osage City": [
+-95.825372,
+38.638835
+],
+"Council Grove": [
+-96.490376,
+38.658814
+],
+"Herington": [
+-96.942707,
+38.672266
+],
+"Gypsum": [
+-97.42709,
+38.70667
+],
+"Marquette": [
+-97.833684,
+38.558747
+],
+"Geneseo": [
+-98.15619,
+38.51478
+],
+"Hoisington": [
+-98.777076,
+38.511249
+],
+"La Crosse": [
+-99.308355,
+38.532211
+],
+"Scott City": [
+-100.906652,
+38.487095
+],
+"Leoti": [
+-101.359506,
+38.485563
+],
+"Horace": [
+-101.79141,
+38.47288
+],
+"Eads": [
+-102.782623,
+38.478668
+],
+"Sugar City": [
+-103.6637,
+38.23406
+],
+"Ordway": [
+-103.754847,
+38.215807
+]
+}
+},
+"t06": {
+"pt": {
+"Springfield (Mo.)": [
+-93.29828,
+37.210113
+],
+"Crane": [
+-93.572712,
+36.903205
+]
+}
+},
+"t08": {
+"pt": {
+"Sedalia": [
+-93.225952,
+38.710961
+],
+"Myrick": [
+-93.89937,
+39.178303
+]
+}
+},
+"t11": {
+"pt": {
+"Carthage": [
+-94.308939,
+37.180899
+],
+"Crane": [
+-93.572712,
+36.903205
+],
+"Newport": [
+-91.283408,
+35.606777
+],
+"Bald Knob": [
+-91.566933,
+35.309079
+],
+"McCrory": [
+-91.200253,
+35.255719
+],
+"Wynne": [
+-90.786558,
+35.22487
+],
+"Parkin": [
+-90.568729,
+35.266584
+],
+"Earle": [
+-90.467057,
+35.269498
+]
+}
+},
+"t12": {
+"pt": {
+"Geneseo": [
+-98.15619,
+38.51478
+],
+"Wichita": [
+-97.340646,
+37.692222
+]
+}
+},
+"t15": {
+"pt": {
+"Butler": [
+-94.344949,
+38.258621
+],
+"Mound City (Kan.)": [
+-94.814526,
+38.147317
+]
+}
+},
+"t17": {
+"pt": {
+"Pleasant Hill": [
+-94.272949,
+38.784366
+],
+"Harrisonville": [
+-94.353194,
+38.660011
+],
+"Archie": [
+-94.353228,
+38.481241
+],
+"Adrian": [
+-94.353101,
+38.397957
+],
+"Butler": [
+-94.344949,
+38.258621
+],
+"Rich Hill": [
+-94.360884,
+38.096032
+],
+"Durand": [
+-95.694364,
+37.890657
+],
+"Wichita": [
+-97.340646,
+37.692222
+]
+}
+},
+"t19": {
+"pt": {
+"Pleasant Hill": [
+-94.272949,
+38.784366
+],
+"Harrisonville": [
+-94.353194,
+38.660011
+],
+"Archie": [
+-94.353228,
+38.481241
+],
+"Adrian": [
+-94.353101,
+38.397957
+],
+"Butler": [
+-94.344949,
+38.258621
+],
+"Rich Hill": [
+-94.360884,
+38.096032
+],
+"Carthage": [
+-94.308939,
+37.180899
+],
+"Joplin": [
+-94.512703,
+37.080082
+]
+}
+},
+"t20": {
+"pt": {
+"Coffeyville": [
+-95.616441,
+37.030427
+],
+"Dearing": [
+-95.71454,
+37.0559
+],
+"Arkansas City": [
+-97.044346,
+37.059734
+]
+}
+},
+"t23": {
+"pt": {
+"Auburn": [
+-95.832835,
+40.396935
+],
+"Union": [
+-95.9245,
+40.81312
+]
+}
+},
+"t25": {
+"pt": {
+"Auburn": [
+-95.832835,
+40.396935
+],
+"Crete": [
+-96.962358,
+40.621925
+]
+}
+},
+"t28": {
+"pt": {
+"Union": [
+-95.9245,
+40.81312
+]
+}
+},
+"t33": {
+"pt": {
+"Paola": [
+-94.883639,
+38.576496
+],
+"Osawatomie": [
+-94.952254,
+38.497044
+],
+"Durand": [
+-95.694364,
+37.890657
+],
+"Dearing": [
+-95.71454,
+37.0559
+],
+"Coffeyville": [
+-95.616441,
+37.030427
+],
+"Greenwood Junction": [
+-94.443342,
+35.447507
+],
+"Fort Smith": [
+-94.43125,
+35.38928
+]
+}
+},
+"t33b": {
+"pt": {
+"Fort Smith": [
+-94.43125,
+35.38928
+],
+"Greenwood Junction": [
+-94.443342,
+35.447507
+],
+"Van Buren": [
+-94.345743,
+35.429729
+],
+"North Little Rock": [
+-92.270053,
+34.768193
+]
+}
+},
+"t35": {
+"pt": {
+"Nashville (Ark.)": [
+-93.84548,
+33.946022
+]
+}
+},
+"t36": {
+"pt": {
+"Downs": [
+-98.541704,
+39.50254
+],
+"Stockton": [
+-99.262576,
+39.435
+]
+}
+},
+"t37": {
+"pt": {
+"Eudora": [
+-91.261087,
+33.10921
+],
+"Delhi": [
+-91.498004,
+32.457206
+]
+}
+},
+"t38": {
+"pt": {
+"Neelyville": [
+-90.50658,
+36.55903
+],
+"Doniphan": [
+-90.822094,
+36.617464
+]
+}
+},
+"t39": {
+"pt": {
+"Pine Bluff": [
+-92.003267,
+34.225988
+],
+"McGehee": [
+-91.396283,
+33.630513
+],
+"Dermott": [
+-91.432935,
+33.525093
+],
+"Montrose": [
+-91.49375,
+33.29959
+],
+"Collinston": [
+-91.87024,
+32.68924
+],
+"Monroe": [
+-92.115781,
+32.514313
+],
+"Kinder": [
+-92.849769,
+30.484296
+],
+"Lake Charles": [
+-93.204092,
+30.212824
+]
+}
+},
+"t42": {
+"pt": {
+"Concordia (Kan.)": [
+-97.66205,
+39.573512
+],
+"Yuma": [
+-97.74888,
+39.59005
+],
+"Downs": [
+-98.541704,
+39.50254
+],
+"Lenora": [
+-99.99924,
+39.61608
+]
+}
+},
+"t43": {
+"pt": {
+"Montrose": [
+-91.49375,
+33.29959
+],
+"Crossett": [
+-91.962053,
+33.135693
+]
+}
+},
+"t46": {
+"pt": {
+"Bismarck": [
+-90.625983,
+37.768534
+],
+"Poplar Bluff": [
+-90.391142,
+36.755909
+],
+"Neelyville": [
+-90.50658,
+36.55903
+],
+"Knobel": [
+-90.60314,
+36.3221
+],
+"Newport": [
+-91.283408,
+35.606777
+],
+"Bald Knob": [
+-91.566933,
+35.309079
+],
+"Kensett": [
+-91.667883,
+35.231972
+],
+"Higginson": [
+-91.714507,
+35.196155
+],
+"Beebe": [
+-91.878779,
+35.070718
+],
+"North Little Rock": [
+-92.270053,
+34.768193
+],
+"Benton": [
+-92.586575,
+34.555089
+],
+"Gurdon": [
+-93.152811,
+33.920093
+]
+}
+},
+"t47": {
+"pt": {
+"Earle": [
+-90.467057,
+35.269498
+],
+"Parkin": [
+-90.568729,
+35.266584
+],
+"Wynne": [
+-90.786558,
+35.22487
+],
+"McCrory": [
+-91.200253,
+35.255719
+],
+"Bald Knob": [
+-91.566933,
+35.309079
+],
+"Kensett": [
+-91.667883,
+35.231972
+],
+"Higginson": [
+-91.714507,
+35.196155
+],
+"Beebe": [
+-91.878779,
+35.070718
+],
+"Benton": [
+-92.586575,
+34.555089
+],
+"Hot Springs": [
+-93.050501,
+34.503584
+]
+}
+},
+"t48": {
+"pt": {
+"Longview": [
+-94.730793,
+32.493249
+],
+"Palestine": [
+-95.631182,
+31.761232
+],
+"Valley Junction": [
+-96.639589,
+30.843545
+],
+"Laredo": [
+-99.516663,
+27.506349
+]
+}
+},
+"t51": {
+"pt": {
+"Palestine": [
+-95.631182,
+31.761232
+],
+"Spring": [
+-95.417152,
+30.079871
+],
+"Aldine": [
+-95.380178,
+29.931963
+]
+}
+},
+"t52": {
+"pt": {
+"Aldine": [
+-95.380178,
+29.931963
+],
+"Spring": [
+-95.417152,
+30.079871
+],
+"Valley Junction": [
+-96.639589,
+30.843545
+]
+}
+},
+"t54": {
+"pt": {
+"Helena": [
+-90.590004,
+34.523529
+],
+"McGehee": [
+-91.396283,
+33.630513
+],
+"Eudora": [
+-91.261087,
+33.10921
+],
+"Tallulah": [
+-91.190427,
+32.411547
+]
+}
+},
+"t55": {
+"pt": {
+"Concordia (Kan.)": [
+-97.66205,
+39.573512
+],
+"Yuma": [
+-97.74888,
+39.59005
+],
+"Hastings (Neb.)": [
+-98.390171,
+40.582068
+]
+}
+},
+"t58": {
+"pt": {
+"Kinder": [
+-92.849769,
+30.484296
+],
+"De Quincy": [
+-93.43224,
+30.44535
+]
+}
+},
+"t60": {
+"pt": {
+"Bloomington": [
+-96.89203,
+28.647266
+],
+"Odem": [
+-97.581277,
+27.950238
+],
+"Harlingen": [
+-97.696648,
+26.190477
+],
+"San Benito": [
+-97.632,
+26.13204
+],
+"Brownsville": [
+-97.506178,
+25.901649
+]
+}
+},
+"t64": {
+"pt": {
+"Knobel": [
+-90.60314,
+36.3221
+],
+"Wynne": [
+-90.786558,
+35.22487
+]
+}
+},
+"t65": {
+"pt": {
+"Norman (Ark.)": [
+-93.67553,
+34.447957
+],
+"Pike Junction": [
+-93.4112,
+34.03524
+],
+"Gurdon": [
+-93.152811,
+33.920093
+]
+}
+},
+"t65b": {
+"pt": {
+"Delight": [
+-93.50315,
+34.03019
+],
+"Pike Junction": [
+-93.4112,
+34.03524
+]
+}
+},
+"t66": {
+"pt": {
+"Felsenthal": [
+-92.16196,
+33.05955
+],
+"Huttig": [
+-92.181869,
+33.039302
+],
+"Litroe": [
+-92.19453,
+32.99398
+],
+"Monroe": [
+-92.115781,
+32.514313
+]
+}
+},
+"t66b": {
+"pt": {
+"Felsenthal": [
+-92.16196,
+33.05955
+],
+"Huttig": [
+-92.181869,
+33.039302
+],
+"Litroe": [
+-92.19453,
+32.99398
+],
+"Farmerville": [
+-92.398199,
+32.771995
+]
+}
+},
+"t69": {
+"pt": {
+"McCarty Avenue": [
+-95.289285,
+29.773561
+],
+"Baytown": [
+-94.973978,
+29.726683
+]
+}
+},
+"t70": {
+"pt": {
+"Gurdon": [
+-93.152811,
+33.920093
+],
+"El Dorado": [
+-92.661919,
+33.207387
+]
+}
+},
+"t70b": {
+"pt": {
+"El Dorado": [
+-92.661919,
+33.207387
+],
+"Felsenthal": [
+-92.16196,
+33.05955
+],
+"Bastrop": [
+-91.911226,
+32.777907
+],
+"Collinston": [
+-91.87024,
+32.68924
+],
+"Monroe": [
+-92.115781,
+32.514313
+]
+}
+},
+"t85": {
+"pt": {
+"Bastrop": [
+-91.911226,
+32.777907
+],
+"Collinston": [
+-91.87024,
+32.68924
+],
+"Vidalia": [
+-91.43027,
+31.557686
+]
+}
+},
+"t71": {
+"pt": {
+"Odem": [
+-97.581277,
+27.950238
+],
+"Corpus Christi": [
+-97.398325,
+27.801307
+]
+}
+},
+"t71b": {
+"pt": {
+"Harlingen": [
+-97.696648,
+26.190477
+],
+"Weslaco": [
+-97.990891,
+26.159758
+],
+"Mission": [
+-98.324942,
+26.214235
+]
+}
+},
+"t72": {
+"pt": {
+"Bismarck": [
+-90.625983,
+37.768534
+],
+"Allenville": [
+-89.75907,
+37.22222
+],
+"Delta": [
+-89.73723,
+37.1968
+],
+"Charleston (Mo.)": [
+-89.351988,
+36.91999
+]
+}
+},
+"t73": {
+"pt": {
+"McGehee": [
+-91.396283,
+33.630513
+],
+"Dermott": [
+-91.432935,
+33.525093
+],
+"Warren": [
+-92.064567,
+33.615371
+]
+}
+},
+"t75": {
+"pt": {
+"Charleston (Mo.)": [
+-89.351988,
+36.91999
+],
+"Poplar Bluff": [
+-90.391142,
+36.755909
+]
+}
+},
+"t76": {
+"pt": {
+"Benton": [
+-92.586575,
+34.555089
+],
+"Pine Bluff": [
+-92.003267,
+34.225988
+]
+}
+},
+"t77": {
+"pt": {
+"Delta": [
+-89.73723,
+37.1968
+],
+"Allenville": [
+-89.75907,
+37.22222
+],
+"Jackson": [
+-89.663573,
+37.380615
+]
+}
+},
+"t79": {
+"pt": {
+"Van Buren": [
+-94.345743,
+35.429729
+],
+"Fort Smith": [
+-94.43125,
+35.38928
+],
+"Paris": [
+-93.730754,
+35.286747
+]
+}
+},
+"t80": {
+"pt": {
+"Menard": [
+-89.853244,
+37.918765
+],
+"Gorham": [
+-89.48568,
+37.71469
+],
+"Marion (Ill.)": [
+-88.926187,
+37.733765
+]
+}
+},
+"t81": {
+"pt": {
+"Menard": [
+-89.853244,
+37.918765
+],
+"Mt. Vernon": [
+-88.907649,
+38.310275
+]
+}
+},
+"t82": {
+"pt": {
+"Helena": [
+-90.590004,
+34.523529
+],
+"Brinkley Branch Junction": [
+-91.103709,
+34.581409
+],
+"Clarendon": [
+-91.311388,
+34.687352
+]
+}
+},
+"t82b": {
+"pt": {
+"Brinkley Branch Junction": [
+-91.103709,
+34.581409
+],
+"Brinkley": [
+-91.190779,
+34.885907
+]
+}
+},
+"t87": {
+"pt": {
+"San Benito": [
+-97.632,
+26.13204
+],
+"La Paloma Junction": [
+-97.67457,
+26.05669
+],
+"Mission": [
+-98.324942,
+26.214235
+],
+"Monte Christo": [
+-98.296131,
+26.389015
+]
+}
+},
+"t87a": {
+"pt": {
+"La Paloma Junction": [
+-97.67457,
+26.05669
+],
+"La Paloma": [
+-97.665639,
+26.047529
+]
+}
+},
+"t88": {
+"pt": {
+"San Benito": [
+-97.632,
+26.13204
+],
+"Rio Hondo": [
+-97.577554,
+26.234875
+]
+}
+},
+"t95": {
+"pt": {
+"Hargill": [
+-98.002619,
+26.4419
+],
+"Weslaco": [
+-97.990891,
+26.159758
+]
+}
+},
+"t96": {
+"pt": {
+"Victoria": [
+-96.999851,
+28.7929
+],
+"Bloomington": [
+-96.89203,
+28.647266
+]
+}
+},
+"t96a": {
+"pt": {
+"Bloomington": [
+-96.89203,
+28.647266
+],
+"Heyser": [
+-96.83824,
+28.587637
+],
+"Austwell": [
+-96.839908,
+28.382388
+]
+}
+},
+"t96b": {
+"pt": {
+"Bloomington": [
+-96.89203,
+28.647266
+],
+"Heyser": [
+-96.83824,
+28.587637
+],
+"Seadrift": [
+-96.712194,
+28.415947
+]
+}
+},
+"t201": {
+"pt": {
+"Salem": [
+-88.945387,
+38.620312
+],
+"Kellogg": [
+-90.050577,
+38.012683
+]
+}
+},
+"t202": {
+"pt": {
+"Thomure": [
+-90.057445,
+38.002198
+],
+"Bismarck": [
+-90.625983,
+37.768534
+]
+}
+},
+"t203": {
+"pt": {
+"Ridgway": [
+-107.757316,
+38.158415
+],
+"Dolores": [
+-108.504732,
+37.473075
+]
+}
+},
+"t204": {
+"pt": {
+"Searcy": [
+-91.735996,
+35.24509
+],
+"Kensett": [
+-91.667883,
+35.231972
+]
+}
+}
+}
+}

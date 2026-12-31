@@ -1,0 +1,15 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 38 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=880 dir=down days="ex Sun" kind=mixed
+#train col=c1 num=881 dir=up days="ex Sun" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Norman, Ark.|MP_NORMAN_AR",1,E,12.00p,11.40a
+5.1,"Caddo Gap, Ark.|MP_CADDO_GAP_AR",0,E,12.20p,11.20a
+12.4,"Glenwood, Ark.|MP_GLENWOOD_AR",0,E,12.45p,10.55a
+16.2,"Rosboro, Ark.|MP_ROSBORO_AR",0,E,1.05p,10.40a
+20.6,"Amity, Ark.|MP_AMITY_AR",0,E,1.25p,10.20a
+27.4,"Twin Bridges, Ark.|MP_TWIN_BRIDGES_AR",0,E,1.50p,9.55a
+30.0,"Shawmut, Ark.|MP_SHAWMUT_AR",0,E,2.05p,9.45a
+39.4,"Pike Junction, Ark.|MP_PIKE_JUNCTION_AR",1,E,ar 2.55p / lv 3.50p,9.10a
+44.9,"Okolona, Ark.|MP_OKOLONA_AR",0,E,4.10p,8.51a
+49.3,"Burtsell, Ark.|MP_BURTSELL_AR",0,E,4.25p,8.35a
+59.6,"Gurdon, Ark.|MP_GURDON_AR",1,E,5.05p,8.00a

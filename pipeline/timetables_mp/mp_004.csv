@@ -1,0 +1,57 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 4 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=231 dir=down days="daily" kind=passenger name="Southern Scenic"
+#train col=c1 num=232 dir=up days="daily" kind=passenger name="Southern Scenic"
+#train col=c2 num=221 dir=down days="daily" kind=passenger
+#train col=c3 num=206 dir=up days="daily" kind=passenger
+#train col=c4 num=243 dir=down days="daily" kind=passenger
+#train col=c5 num=244 dir=up days="daily" kind=passenger
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Pleasant Hill, Mo.|MP_PLEASANT_HILL_MO",1,E,10.05a,9.05p,1.40a,1.50p,,
+10.2,"Harrisonville, Mo.|MP_HARRISONVILLE_MO",1,E,10.20a,8.47p,2.05a,1.24p,,
+23.1,"Archie, Mo.|MP_ARCHIE_MO",0,E,10.34a,,2.28a,12.59p,,
+29.0,"Adrian, Mo.|MP_ADRIAN_MO",0,E,10.40a,8.23p,2.37a,12.50p,,
+34.2,"Passaic, Mo.|MP_PASSAIC_MO",0,E,,,2.44a,12.42p,,
+38.5,"Butler, Mo.|MP_BUTLER_MO",1,E,10.51a,8.13p,2.50a,12.34p,,
+50.4,"Rich Hill, Mo.|MP_RICH_HILL_MO",0,E,11.06a,7.54p,3.18a,12.10p,,
+58.8,"Horton, Mo.|MP_HORTON_MO",0,E,,,3.32a,12.00p,,
+68.8,"Nevada, Mo.|MP_NEVADA_MO",1,E,11.33a,7.30p,4.10a,11.50a,,
+75.5,"Milo, Mo.|MP_MILO_MO",0,E,11.42a,,4.21a,11.30a,,
+82.3,"Sheldon, Mo.|MP_SHELDON_MO",0,E,11.50a,,4.31a,11.22a,,
+87.1,"Irwin, Mo.|MP_IRWIN_MO",0,E,11.56a,,4.40a,11.16a,,
+93.6,"Lamar, Mo.|MP_LAMAR_MO",1,E,12.06p,6.49p,4.53a,11.07a,,
+99.1,"Boston, Mo.|MP_BOSTON_MO",0,E,,,5.01a,11.01a,,
+104.9,"Jasper, Mo.|MP_JASPER_MO",0,E,12.20p,,5.12a,10.55a,,
+115.5,"Carthage, Mo.|MP_CARTHAGE_MO",1,E,ar 12.34p / lv 12.45p,6.14p,5.40a,10.34a,,
+130.2,"La Russell, Mo.|MP_LA_RUSSELL_MO",0,E,1.05p,5.55p,,,,
+136.5,"Stotts City, Mo.|MP_STOTTS_CITY_MO",0,E,1.13p,,,,,
+144.3,"Hoberg, Mo.|MP_HOBERG_MO",0,E,1.23p,5.36p,,,,
+154.3,"Aurora, Mo.|MP_AURORA_MO",1,E,1.41p,5.18p,,,,
+165.5,"Crane, Mo.|MP_CRANE_MO",1,E,2.07p,4.58p,,,,
+169.4,"Elsey, Mo.|MP_ELSEY_MO",0,E,2.13p,,,,,
+175.3,"Galena, Mo.|MP_GALENA_MO",0,E,2.21p,4.41p,,,,
+182.6,"Reeds Springs, Mo.|MP_REEDS_SPRINGS_MO",0,E,2.33p,4.30p,,,,
+196.0,"Branson, Mo.|MP_BRANSON_MO",1,E,2.56p,4.10p,,,,
+197.7,"Hollister, Mo.|MP_HOLLISTER_MO",1,E,3.01p,4.01p,,,,
+210.7,"Cricket, Mo.|MP_CRICKET_MO",0,E,3.23p,3.40p,,,,
+220.2,"Myrtle, Ark.|MP_MYRTLE_AR",0,E,3.42p,3.24p,,,,
+227.8,"Bergman, Ark.|MP_BERGMAN_AR",0,E,3.55p,3.13p,,,,
+234.8,"Zinc, Ark.|MP_ZINC_AR",0,E,4.05p,3.03p,,,,
+240.4,"Pyatt, Ark.|MP_PYATT_AR",0,E,4.14p,2.55p,,,,
+251.0,"Yellville, Ark.|MP_YELLVILLE_AR",0,E,4.32p,2.39p,,,,
+256.9,"Flippin, Ark.|MP_FLIPPIN_AR",0,E,4.43p,2.28p,,,,
+261.8,"Cotter, Ark.|MP_COTTER_AR",0,E,ar 4.59p / lv 5.10p,ar 2.08p / lv 2.18p,,,,
+273.3,"Buffalo, Ark.|MP_BUFFALO_AR",1,E,5.28p,1.52p,,,,
+277.4,"Cartney, Ark.|MP_CARTNEY_AR",0,E,5.35p,1.47p,,,,
+285.9,"Norfork, Ark.|MP_NORFORK_AR",0,E,5.45p,1.36p,,,,
+301.8,"Calico Rock, Ark.|MP_CALICO_ROCK_AR",0,E,6.05p,1.16p,,,,
+313.6,"Mount Olive, Ark.|MP_MOUNT_OLIVE_AR",0,E,6.26p,12.58p,,,,
+318.3,"Sylamore, Ark.|MP_SYLAMORE_AR",0,E,6.34p,12.52p,,,,
+330.8,"Guion, Ark.|MP_GUION_AR",0,E,6.54p,12.36p,,,,
+344.3,"O'Neal, Ark.|MP_ONEAL_AR",0,E,7.12p,,,,,
+357.4,"Batesville, Ark.|MP_BATESVILLE_AR",1,E,7.40p,11.57a,,,3.20p,8.45a
+362.5,"Moorefield, Ark.|MP_MOOREFIELD_AR",0,E,,,,,3.34p,8.21a
+366.8,"Sulphur Rock, Ark.|MP_SULPHUR_ROCK_AR",0,E,,,,,3.44p,8.12a
+372.8,"Newark, Ark.|MP_NEWARK_AR",0,E,8.10p,,,,3.58p,7.56a
+377.8,"Paroquet, Ark.|MP_PAROQUET_AR",0,E,,,,,4.07p,7.48a
+384.2,"Diaz, Ark.|MP_DIAZ_AR",0,E,,,,,4.20p,7.35a
+386.7,"Newport, Ark.|MP_NEWPORT_AR",1,E,8.30p,11.10a,,,4.25p,7.30a

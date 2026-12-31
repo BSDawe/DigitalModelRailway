@@ -1,0 +1,21 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 24 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=93 dir=down days="daily" kind=mixed
+#train col=c1 num=92 dir=up days="daily" kind=mixed
+mile,station,principal,tz,c0,c1
+0.0,"Thomure, Mo.|MP_THOMURE_MO",1,E,1.35a,9.10a
+2.0,"Ste. Genevieve, Mo.|MP_STE_GENEVIEVE_MO",0,E,2.20a,9.00a
+4.1,"Mosher, Mo.|MP_MOSHER_MO",0,E,2.30a,8.50a
+6.8,"Marlo, Mo.|MP_MARLO_MO",0,E,2.40a,8.40a
+8.7,"Zell, Mo.|MP_ZELL_MO",0,E,2.50a,8.35a
+12.7,"New Offenburg, Mo.|MP_NEW_OFFENBURG_MO",0,E,3.10a,8.25a
+14.5,"Weingarten, Mo.|MP_WEINGARTEN_MO",0,E,3.20a,8.20a
+18.6,"Millers, Mo.|MP_MILLERS_MO",0,E,3.40a,8.08a
+22.1,"Sprott, Mo.|MP_SPROTT_MO",0,E,4.00a,8.00a
+27.8,"Ogborn, Mo.|MP_OGBORN_MO",0,E,4.15a,7.40a
+29.9,"Hurryville, Mo.|MP_HURRYVILLE_MO",0,E,4.20a,7.30a
+32.3,"Esther, Mo.|MP_ESTHER_MO",0,E,4.25a,7.15a
+33.5,"Flat River, Mo.|MP_FLAT_RIVER_MO",1,E,4.30a,7.10a
+34.1,"Central, Mo.|MP_CENTRAL_MO",0,E,4.35a,7.05a
+34.7,"Elvins, Mo.|MP_ELVINS_MO",0,E,4.37a,6.38a
+35.2,"Derby, Mo.|MP_DERBY_MO",0,E,4.40a,6.35a
+43.1,"Bismarck, Mo.|MP_BISMARCK_MO",1,E,5.06a,6.00a

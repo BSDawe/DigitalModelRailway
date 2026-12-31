@@ -1,0 +1,62 @@
+# Pennsylvania Railroad, Official Guide, May 1948: line 2 of tools/mp_lines.py (the notes are with the transcriptions, timetables_mp/src). EASTERN STANDARD TIME throughout (Central an hour added).
+#train col=c0 num=37 dir=down days="daily" kind=passenger
+#train col=c1 num=21 dir=down days="daily" kind=passenger name="The Sunshine Special"
+#train col=c2 num=22 dir=up days="daily" kind=passenger name="The Sunshine Special"
+#train col=c3 num=38 dir=up days="daily" kind=passenger
+#train col=c4 num=25 dir=down days="daily" kind=passenger name="The Texan"
+#train col=c5 num=26 dir=up days="daily" kind=passenger name="The Texan"
+mile,station,principal,tz,c0,c1,c2,c3,c4,c5
+0.0,"Longview, Tex.|MP_LONGVIEW_TX",1,E,8.10p,8.45a,6.45p,8.45a,5.40a,9.30p
+12.0,"Kilgore, Tex.|MP_KILGORE_TX",1,E,8.30p,9.03a,6.23p,8.20a,5.58a,9.06p
+22.0,"Overton, Tex.|MP_OVERTON_TX",1,E,8.50p,9.21a,6.08p,7.57a,6.13a,8.50p
+29.0,"Arp, Tex.|MP_ARP_TX",0,E,9.05p,,,7.41a,,8.35p
+36.0,"Troup, Tex.|MP_TROUP_TX",0,E,9.20p,9.43a,5.47p,7.29a,6.34a,8.25p
+54.0,"Jacksonville, Tex.|MP_JACKSONVILLE_TX",1,E,9.45p,10.07a,5.22p,6.57a,6.57a,7.59p
+70.0,"Neches, Tex.|MP_NECHES_TX",0,E,10.13p,,,6.24a,,
+81.0,"Palestine, Tex.|MP_PALESTINE_TX",1,E,ar 10.40p / lv 11.20p,ar 10.55a / lv 11.20a,ar 4.20p / lv 4.40p,ar 5.35a / lv 6.05a,7.45a,7.15p
+91.0,"Tucker, Tex.|MP_TUCKER_TX",0,E,11.33p,,,5.04a,,
+99.0,"Oakwood, Tex.|MP_OAKWOOD_TX",0,E,11.47p,,,4.48a,,
+107.0,"Keechi, Tex.|MP_KEECHI_TX",0,E,12.01a,,,4.29a,,
+118.0,"Buffalo, Tex.|MP_BUFFALO_TX",0,E,12.14a,,,4.17a,,
+125.0,"Jewett, Tex.|MP_JEWETT_TX",0,E,12.30a,12.24p,3.20p,4.00a,,
+136.0,"Marquez, Tex.|MP_MARQUEZ_TX",0,E,12.46a,,,3.37a,,
+145.0,"Ridge, Tex.|MP_RIDGE_TX",0,E,12.57a,,,3.22a,,
+150.0,"Easterly, Tex.|MP_EASTERLY_TX",0,E,1.05a,,,3.12a,,
+154.0,"New Baden, Tex.|MP_NEW_BADEN_TX",0,E,1.12a,,,3.03a,,
+158.0,"Franklin, Tex.|MP_FRANKLIN_TX",0,E,1.19a,1.08p,2.36p,2.55a,,
+171.0,"Hearne, Tex.|MP_HEARNE_TX",1,E,1.50a,1.30p,2.20p,2.35a,,
+175.0,"Valley Junction, Tex.|MP_VALLEY_JUNCTION_TX",0,E,2.10a,1.45p,2.10p,2.20a,,
+181.0,"Gause, Tex.|MP_GAUSE_TX",0,E,2.21a,,,2.02a,,
+191.0,"Milano, Tex.|MP_MILANO_TX",0,E,2.43a,2.14p,1.36p,1.41a,,
+200.0,"Rockdale, Tex.|MP_ROCKDALE_TX",1,E,2.59a,2.28p,1.25p,1.29a,,
+214.0,"Thorndale, Tex.|MP_THORNDALE_TX",0,E,3.24a,,,1.08a,,
+220.0,"Thrall, Tex.|MP_THRALL_TX",0,E,3.40a,,,12.57a,,
+226.0,"Taylor, Tex.|MP_TAYLOR_TX",1,E,4.05a,3.10p,12.50p,12.45a,,
+235.0,"Hutto, Tex.|MP_HUTTO_TX",1,E,4.25a,,,12.19a,,
+243.0,"Round Rock, Tex.|MP_ROUND_ROCK_TX",1,E,4.37a,,,12.06a,,
+248.0,"McNeil, Tex.|MP_MCNEIL_TX",0,E,4.49a,,,,,
+261.0,"Austin, Tex.|MKT_AUSTIN_TX",1,E,5.35a,4.20p,11.50a,11.30p,,
+271.0,"Manchaca, Tex.|MP_MANCHACA_TX",0,E,5.57a,,,10.46p,,
+276.0,"Buda, Tex.|MP_BUDA_TX",1,E,6.06a,,,10.38p,,
+282.0,"Kyle, Tex.|MP_KYLE_TX",1,E,6.18a,,,10.26p,,
+291.0,"San Marcos, Tex.|MKT_SAN_MARCOS_TX",1,E,6.39a,5.12p,10.53a,10.10p,,
+298.0,"Hunter, Tex.|MP_HUNTER_TX",0,E,6.52a,,,9.59p,,
+309.0,"New Braunfels, Tex.|MP_NEW_BRAUNFELS_TX",1,E,7.08a,5.36p,10.27a,9.45p,,
+322.0,"Bracken, Tex.|MP_BRACKEN_TX",0,E,7.29a,,,9.26p,,
+329.0,"Wetmore, Tex.|MP_WETMORE_TX",0,E,7.40a,,,9.16p,,
+337.0,"Monte Vista, Tex.|MP_MONTE_VISTA_TX",0,E,8.00a,6.22p,9.49a,9.04p,,
+340.0,"San Antonio, Tex.|MP_SAN_ANTONIO_TX",1,E,ar 8.10a / lv 9.30a,ar 6.35p / lv 7.00p,ar 9.05a / lv 9.40a,ar 8.10p / lv 8.55p,,
+353.0,"Von Ormy, Tex.|MP_VON_ORMY_TX",0,E,9.58a,,,7.32p,,
+363.0,"Lytle, Tex.|MP_LYTLE_TX",1,E,10.16a,,,7.17p,,
+368.0,"Natalia, Tex.|MP_NATALIA_TX",0,E,10.25a,,,7.07p,,
+373.0,"Devine, Tex.|MP_DEVINE_TX",1,E,10.35a,7.58p,7.54a,6.57p,,
+382.0,"Moore, Tex.|MP_MOORE_TX",0,E,10.49a,,,6.43p,,
+394.0,"Pearsall, Tex.|MP_PEARSALL_TX",1,E,11.09a,8.27p,7.19a,6.22p,,
+403.0,"Derby, Tex.|MP_DERBY_TX",0,E,11.22a,,,6.08p,,
+410.0,"Dilley, Tex.|MP_DILLEY_TX",1,E,11.42a,8.48p,6.57a,5.54p,,
+417.0,"Millett, Tex.|MP_MILLETT_TX",0,E,11.53a,,,5.43p,,
+421.0,"Gardendale, Tex.|MP_GARDENDALE_TX",0,E,12.03p,9.06p,6.36a,5.35p,,
+427.0,"Cotulla, Tex.|MP_COTULLA_TX",1,E,12.14p,9.17p,6.26a,5.25p,,
+438.0,"Artesia Wells, Tex.|MP_ARTESIA_WELLS_TX",0,E,12.32p,,,5.09p,,
+455.0,"Encinal, Tex.|MP_ENCINAL_TX",0,E,12.58p,10.03p,5.44a,4.44p,,
+494.0,"Laredo, Tex.|MP_LAREDO_TX",1,E,2.00p,11.00p,4.40a,3.45p,,
