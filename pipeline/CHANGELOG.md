@@ -5958,3 +5958,6 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 
 ## Version 583 (30 December 2026)
 - St. Louis: the Missouri Pacific's Texas trains turn south at Tower Grove, over the line from Iron Mountain Junction to Davis Junction (Brendan noticed them running back past Union Station to the river). 9.6 miles St. Louis - Broadway as printed, 14.5 before. The piece was on file (Missouri_Pacific.kmz, no. 765) and had been left out.
+
+## Version 584 (30 December 2026)
+- The electric line McCarty Avenue (Houston) - Baytown carries the name Beaumont, Sour Lake & Western (Brendan), as the Guide heads it, in the Missouri Pacific's colour; its trains' notes name it as a Missouri Pacific subsidiary, lessee of the Houston North Shore. Electric, as the timetable says (Brendan); the wires came down on 25 September 1948 (tundria.com).

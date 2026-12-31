@@ -7,6 +7,7 @@ HERE = P.HERE; D = os.path.join(HERE, 'timetables_mp'); S = json.load(open(os.pa
 _W = 'https://en.wikipedia.org/wiki/'
 R = dict(mp=('MZ', 'Missouri Pacific', 'MP', '3A78C2', 'Missouri Pacific Lines', _W + 'Missouri_Pacific_Railroad'),
          mi=('MJ', 'Missouri-Illinois', 'MI', '3A78C2', 'Missouri-Illinois Railroad', _W + 'Missouri-Illinois_Railroad'),
+         bslw=('BW', 'Beaumont, Sour Lake & Western', 'BSLW', '3A78C2', 'Beaumont, Sour Lake & Western Railway (Missouri Pacific Lines)', _W + 'Beaumont,_Sour_Lake_and_Western_Railway'),      # the Houston North Shore's interurban, under its lessee's name (Brendan, 30 Dec 2026)
          dks=('DJ', 'Doniphan, Kensett & Searcy', 'DKS', '3A78C2', 'Doniphan, Kensett & Searcy Railway', _W + 'Doniphan,_Kensett_and_Searcy_Railway'),
          rgs=('RS', 'Rio Grande Southern', 'RGS', '2F6F4F', 'Rio Grande Southern Railroad', _W + 'Rio_Grande_Southern_Railroad'))
 for r, (kind, label, ag, col, *_x) in R.items():
@@ -18,8 +19,8 @@ def spec(L):
     fn = os.path.join('timetables_mp', L['key'] + '.csv'); T = ab_lines.ab_table.load(os.path.join(HERE, fn)); n = [r['station'] for r in T['rows']]; e = L['ends']; kind, label, ag, *_x = R[L['road']]
     short = lambda x: re.sub(r' \((Terminal Station|Main Street Station|Union Station|Union Terminal)\)$', '', x); t = sorted({tab(b) for b in L['src']}, key=int)
     return dict(key=L['key'], rail=L['road'], graph='sk:mp', legs=[dict(csv=fn)], dirs=['to ' + short(e[1]), 'to ' + short(e[0])], short=ag, label=label, long=f'{short(e[0])} – {short(e[1])}',
-                src=f"{R[L['road']][4]}, Official Guide, May 1948" + (f" (Table{'s' if len(t) > 1 else ''} {', '.join(t)})" if L['road'] == 'mp' else ''), cols=None, shift=-10800, tzrows=True, tznote=' Eastern and Central Standard Time as printed, shown in Pacific time.',
-                names={x['col']: x.get('name', '') for x in T['trains']}, notes={}, via=(), noplace=(), force=tuple(x for a, b in zip(n, n[1:]) for x in ((a, b), (b, a))), ends=True, realends=True)
+                src=f"{R[L['road']][4]}, Official Guide, May 1948" + (f" (Table{'s' if len(t) > 1 else ''} {', '.join(t)})" if L['road'] in ('mp', 'bslw') else ''), cols=None, shift=-10800, tzrows=True, tznote=' Eastern and Central Standard Time as printed, shown in Pacific time.',
+                names={x['col']: x.get('name', '') for x in T['trains']}, notes={x['col']: "The Houston North Shore's electric line, leased to the Beaumont, Sour Lake & Western, a Missouri Pacific subsidiary. Four trains in all; the times between are estimated from the printed hour and a half a run." for x in T['trains']} if L['road'] == 'bslw' else {}, via=(), noplace=(), force=tuple(x for a, b in zip(n, n[1:]) for x in ((a, b), (b, a))), ends=True, realends=True)
 if __name__ == '__main__':
     LS = [spec(L) for L in S['lines']]
     if os.environ.get('MP_DRY'):

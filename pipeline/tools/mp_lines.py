@@ -6,7 +6,7 @@ if __name__ == '__main__': subprocess.run([sys.executable, '-W', 'ignore', os.pa
 import prr_lines as Q
 from prr_lines import RUN, INFO, T, dist, build_lines, write
 MOTOR = {(k, n) for k, t in T.items() for x in t['notes'] if x.startswith('motor ') for n in x.split()[1:]}
-ROAD = dict(t20='mp', t201='mi', t202='mi', t203='rgs', t204='dks')
+ROAD = dict(t20='mp', t69='bslw', t201='mi', t202='mi', t203='rgs', t204='dks')
 def road(r): return ROAD.get(re.match(r't\d+', next(iter(r['bases'])))[0], 'mp')
 if __name__ == '__main__':
     if '-v' in sys.argv: print('\n'.join(Q.LOG))
