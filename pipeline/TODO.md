@@ -60,6 +60,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## Tonight, Thursday 31 Dec 2026, after 9 p.m. (Brendan)
 - [ ] The dashed links and the junction list against the state maps (as set on 29 Dec; the scheduled message comes at 9.05 p.m.).
+  Then send Brendan what is still dashed in the U.S.: a list and a KML (railway, ends, miles, coordinates), longest first; he will look through them himself (31 Dec 2026).
 - [ ] Then a check of the whole map for thoroughness and consistency (Brendan, 31 Dec 2026). Claude's list: every railway's Guide pages against what is drawn (tables left out, and why; freight-only and irregular ones named); trains with a number missing its partner; stations two railways shared drawn apart, and the reverse; one town spelt two ways;
   station levels; names, colours and labels of subsidiaries; mixed, motor and electric signs treated alike; joins (the scheme below); neighbours wrongly marked electric; slits and doubled track (tools/track_scan.py, audit.py, find_doubles.py, find_shadows.py, find_backtracks.py, town_moves.py); credits for every railway in sources.html; docs in step with the map.
 
