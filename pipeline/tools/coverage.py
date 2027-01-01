@@ -7,10 +7,11 @@ key = lambda n: re.sub(r'[^a-z]', '', re.sub(r'\bsaint\b', 'st', n.split(',')[0]
 V = json.load(open('viz_data.json')); S = defaultdict(set)
 for L in V['lines']:
     n = [key(s['name']) for s in L['stations']]; z = [key(s.get('zname') or s['name']) for s in L['stations']]
+    y = [key(s['name'].split(', ', 1)[1] if ', ' in s['name'] else s.get('city') or s['name']) for s in L['stations']]; w = [key(s.get('city') or s['name']) for s in L['stations']]      # 'Union Station, Atlanta' (V542): by the town too
     for t in L['trips']:
         for st in t['stops']:
             for x in st[1:3]:
-                if x is not None: m = int(x // 60) % 1440; S[n[st[0]]].add(m); S[z[st[0]]].add(m)
+                if x is not None: m = int(x // 60) % 1440; [S[q[st[0]]].add(m) for q in (n, z, y, w)]
 OFF = {'E': 180, 'C': 120, 'M': 60, 'P': 0, 'A': 240}
 def mins(x):
     m = re.search(r'(\d+)\.(\d\d)\s*([ap])', x); return None if not m else int(m[1]) % 12 * 60 + int(m[2]) + (720 if m[3] == 'p' else 0)

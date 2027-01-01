@@ -6040,3 +6040,10 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 - St. Joseph: every railway into Union Depot on one track; the Union Pacific over the bridge to it and one station with the others. Sioux City: one place for Union Depot.
 - Junctions: 28 more pins of tools/junctions_v558.kml answered (tools/junctions_done.json): a smooth curve on file between the two arms, not missing a station where the trains stop, and the miles no worse.
 - tools/dashed_us_kml.py: what is still dashed in the U.S. (25 pieces, 98 miles).
+
+## Version 597 (31 December 2026)
+- The check for thoroughness and consistency (Brendan, 31 Dec 2026). tools/coverage.py: since V542 it missed stations named for a terminal ("Union Station, Atlanta"); mended, it finds no American train of the timetable files missing. Left on its list: Alaska and Newfoundland (clocks it does not know), the simulated Key System, the Pacific Great Eastern's 1949 tables, buses, and columns kept out on purpose.
+  tools/audit.py, find_doubles.py, find_shadows.py and check_joins.py run again, the railways added since 24 December looked at first: the hops that stand out are mixed and suburban trains as printed.
+- Drawn twice, now once: the Northern Pacific's Tacoma section of Nos. 1 and 3; the Louisiana & Arkansas's No. 205, Minden - Shreveport (No. 6).
+- One place under two ids: East Fort Madison, Ill.; Franklin Street, Madison; Brooten, Minn.; Nipper's Harbour.
+- One name for one train on a railway whose tables print it with and without "The" (names.py TRAIN); the misprint "The Pennsylvania[n]"; the Lackawanna's mixed No. 47 had the railway's name as its own.

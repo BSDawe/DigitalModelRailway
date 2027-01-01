@@ -51,7 +51,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Traces wanted (dashed now; Overpass or a drawing): the Mexican Railway's branches Munoz - Chignahuapan, San Marcos - Acatzingo - Rosendo Marquez - Ixcaquixtla, Ometusco - Zempoala - Pachuca, Cordoba - Coscomatepec, and Buenavista - La Villa - Xalostoc;
   Calles - El Mante; Gregorio Garcia - Arcinas - Horizonte - Tlahualilo (the export of 28 Dec 2026 has only the roads); Santa Rosalia - La Boquilla; the old alignments south of Saltillo, near San Luis Potosi and near Jalapa.
 - [ ] Confirm: the number changes at Hipolito and Oriental (Claude's reading); the Short Line by San Agustin. Colours but the Mexican Railway's are Claude's.
-- [ ] Planner: Perry, N.Y. - Lexington, Va. comes out one minute later than the plain search finds (V556; harmless).
+- [ ] Planner: Perry, N.Y. - Lexington, Va. comes out one minute later than the plain search finds (V556; harmless); Manchester, Mass. - Crisfield, Md., nine minutes later (V597): look at what the quick search leaves out.
 - [ ] Offered: planner crossings Brownsville - Matamoros (5.3 km) and Eagle Pass - Piedras Negras (3.6 km), as at Suchiate (V557).
 - [ ] Offered: the Interoceanico and the Mexicano del Sur in colours of their own.
 - [ ] Not in: Ferrocarriles Unidos de Yucatan, the Sureste, Tables 32, 44, 48 (traffic suspended).
@@ -59,8 +59,8 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 ## Tonight, Thursday 31 Dec 2026, after 9 p.m. (Brendan)
 - [ ] Brendan is looking through what is still dashed in the U.S. (25 pieces, 98 miles; list and KML sent 31 Dec 2026, tools/dashed_us_kml.py).
-- [ ] Then a check of the whole map for thoroughness and consistency (Brendan, 31 Dec 2026). Claude's list: every railway's Guide pages against what is drawn (tables left out, and why; freight-only and irregular ones named); trains with a number missing its partner; stations two railways shared drawn apart, and the reverse; one town spelt two ways;
-  station levels; names, colours and labels of subsidiaries; mixed, motor and electric signs treated alike; joins (the scheme below); neighbours wrongly marked electric; slits and doubled track (tools/track_scan.py, audit.py, find_doubles.py, find_shadows.py, find_backtracks.py, town_moves.py); credits for every railway in sources.html; docs in step with the map.
+- [x] Check for thoroughness and consistency (V597): every train in the timetable files for the United States is on the map (tools/coverage.py); what each railway's pages have that is not drawn, and why, is in CHANGELOG.md under its version. Not done: reading the scans a second time for tables never transcribed.
+  Left for Brendan: the Boston & Maine's No. 123, Plymouth section of the Down Easter (Mondays and Sundays), has the times of Nos. 4308 - 24 and 26: one train? Mixed trains are named "Mixed" in Canada and a few western tables, and have no name elsewhere. Same town, one railway and its parent, drawn apart: Kenmare, N. Dak. (C.P. / Soo Line, 650 m).
 
 
 ## Through trains, through cars, connections (Brendan, 30 and 31 Dec 2026)

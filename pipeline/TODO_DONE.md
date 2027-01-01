@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V597, 31 Dec 2026
+- [x] The check for thoroughness and consistency: what it found is in CHANGELOG.
+
 ## V596, 31 Dec 2026
 - [x] The dashed links and the junction list against the Mississippi Rails state maps and railway files (Brendan): 50 stretches and 28 pins.
 - [x] The Santa Fe Fort Worth - Dallas on the Texas & Pacific; the Rock Island into Alexandria on the same.

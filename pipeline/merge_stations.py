@@ -43,6 +43,7 @@ MERGE += [['TORONTO_UNION', 'CN_TORONTO_UNION', 'CP_TORONTO_UNION']]   # Toronto
 MERGE += [['NYC_WINTON_PLACE_OHIO', 'PRR_WINTON_PLACE_CINCINNATI_OH']]   # Winton Place, Cincinnati: B. & O., N.Y.C., P.R.R. and N. & W. one station; the B. & O.'s other one is on its Dayton line (Brendan, 28 Dec 2026)
 MERGE += [['SOU_JASPER_AL', 'IC_JASPER_AL']]   # Jasper, Ala.: the I.C. ran Haleyville - Jasper on the Southern's track, and stops at its station (Brendan's question, 28 Dec 2026)
 MERGE += [['ATSF_ST_JOSEPH_MO', 'UP_ST_JOSEPH_MO']]   # St. Joseph Union Depot: the Union Pacific's trains came over the bridge to it (31 Dec 2026)
+MERGE += [['ATSF_EAST_FT_MADISON_IL', 'ATSF_EAST_FORT_MADISON_IL'], ['NF_NIPPER_S_HARBOUR_49_79', 'NF_NIPPER_S_HR_49_79'], ['MILW_MADISON_FRANKLIN_STREET_WI', 'MILW_FRANKLIN_STREET_WI'], ['CP_BROOTEN_MINN', 'CP_BROOTEN']]   # one place under two ids (the consistency check, 31 Dec 2026)
 MERGE_AFTER = [['CN_ROSEDALE_CN_168', 'CP_ROSEDALE'], ['CN_BEDFORD', 'CP_BEDFORD_ONCP900']]   # Bedford, N.S.: CN and the DAR one station (Brendan, 10 Nov 2026)
 TO = {g: grp[0] for grp in MERGE for g in grp[1:]}
 

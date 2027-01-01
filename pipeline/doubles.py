@@ -81,6 +81,7 @@ RULES = _nyc() + [
     ('PRR-706', None, 'PRR-736'), ('PRR-704', None, 'PRR-732'), ('PRR-109-832x', None, 'PRR-781', 'conn'), ('PRR-109-835x', None, 'PRR-788', 'conn'),
     ('PRR-168', None, 'CV-21-b'), ('PRR-169', None, 'CV-20-b'), ('PRR-Adv.118', ('end', 'Philadelphia (30th'), 'SOU-118'), ('PRR-182', None, 'NH-182'), ('PRR-188', None, 'NH-188'), ('PRR-183', None, ['NH-183', 'NH-183-T004WP']), ('PRR-189', None, 'NH-189'),
     ('BM-78', None, 'BM-78-T016E'), ('BM-505', None, 'BM-5507'), ('BM-Train-T012W', None, 'BM-2207'),
+    ('NP-Train-TAC', None, 'NP-1-TAC'), ('LNA-205', None, 'LNA-6'),        # one Tacoma section for Nos. 1 and 3 (the page prints the same times twice); the Shreveport - Hope table repeats No. 6 from Minden (31 Dec 2026)
 ]
 LINK = [('NYC-97-NYCUST012', 'NYC-63-NYCUST009'), ('NYC-446-NYCUST014', 'NYC-446'), ('MILW-9-MILWMW20', 'DSSA-9'), ('DSSA-10', 'MILW-2-MILWMW20'), ('UP-53-UPMW1D', 'UP-53-UPMW23A'), ('UP-29', 'UP-49'),
         ('IRCA-IRCACHAMPERICO-T2', 'IRCA-IRCAAYUTLA-T9'), ('IRCA-IRCACHAMPERICO-T3', 'IRCA-IRCAAYUTLA-T7')]   # follow on (one way where the second already has its own first part)
