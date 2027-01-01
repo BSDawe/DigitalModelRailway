@@ -6062,3 +6062,7 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
   Printed miles now met within about a mile: Colfax - Bowman - Auburn - Newcastle - Loomis - Roseville and back.
   Not drawn: the second track of 1948 where NTAD has one line today (Emigrant Gap - Cisco, taken up since); it lay beside the other.
 - CHANGELOG: Version 598's commit had cut everything before it out of this file; put back.
+
+## Version 600 (1 January 2027)
+- Tucson: the link of 1925, 36th Street - South Line Junction, on Brendan's trace (2.5 miles; it meets the track on file within 4 m at both ends) in place of the straight dashed line. Nothing is dashed now on the paired track Tucson - Mescal.
+- Trains and boats smaller at the middle zooms (Brendan): they were 48 px long at every zoom between about 30 km across and the dots. They now shorten steadily (sizeAt, FULL_K in page_template.html) to about 20 px, a little narrower, where the dots begin; a selected train keeps its full size.

@@ -1054,12 +1054,15 @@ function drawDots(dots) {
   ctx.beginPath(); for (const l of dots.values()) shape(ctx, l, R_ + 1); ctx.fillStyle = colors.paper; ctx.fill();
   for (const [c, l] of dots) { ctx.beginPath(); shape(ctx, l, R_); ctx.fillStyle = c; ctx.fill(); }
 }
+// Trains and boats taper between the close zooms and the dots (Brendan, 1 Jan 2027: at middle zooms they were too big, 48 px a train wherever it was): 1 at FULL_K and closer, 0 where the dots begin.
+const FULL_K = 0.02;
+const sizeAt = k => Math.max(0, Math.min(1, Math.log(k / DOT_K) / Math.log(FULL_K / DOT_K)));
 function drawBoat(t, st) {
   // a small hull pointing the way it is going: dark hull, white upperworks, funnel in the line's colour
   const [x, y] = toScreen(st.x, st.y), ang = st.ang + (t.dir === 0 ? 0 : Math.PI);
   const len = Math.max(18, Math.min(26, 18 + (view.k - 0.01) * 200)), wid = 8, col = colors[BOAT_COLOR[t.livery] || 'cp'];
   const selected = S.sel?.kind === 'train' && S.sel.id === t.id;
-  ctx.save(); ctx.translate(x, y); ctx.rotate(ang);
+  ctx.save(); ctx.translate(x, y); ctx.rotate(ang); const bz = selected ? 1 : 0.72 + 0.28 * sizeAt(view.k); ctx.scale(bz, bz);
   const hull = () => { ctx.beginPath(); ctx.moveTo(len / 2, 0); ctx.quadraticCurveTo(len / 4, -wid / 2, -len / 2 + 2, -wid / 2); ctx.lineTo(-len / 2, -wid / 2 + 2); ctx.lineTo(-len / 2, wid / 2 - 2);
                        ctx.lineTo(-len / 2 + 2, wid / 2); ctx.quadraticCurveTo(len / 4, wid / 2, len / 2, 0); ctx.closePath(); };
   hull(); ctx.fillStyle = t.livery === 'cnjf' ? col : colors.loco; ctx.fill();   // the Jersey Central's ferries in its blue (Brendan, 23 Dec 2026)
@@ -1077,24 +1080,24 @@ function drawBoat(t, st) {
 function drawConsist(t, st) {
   // locomotive + cars laid along the track behind the head; true-ish length when zoomed in, readable when zoomed out
   const k = view.k, RR = ROUTES[t.rk];
-  const seg = Math.max(24, 6 / k), back = t.dir === 0 ? -1 : 1;
+  const selected = S.sel?.kind === 'train' && S.sel.id === t.id, z = selected ? 1 : sizeAt(k);
+  const seg = Math.max(24, (5 + z) / k), back = t.dir === 0 ? -1 : 1;
   // locals shorter than the named trains; keep the whole train under ~48 px when zoomed far out
   const inter = t.kind === 'PI' || t.kind === 'HM' || t.kind === 'RT' || t.kind === 'LW' || t.kind === 'CW' || t.kind === 'WC' || t.kind === 'DC' || t.kind === 'HF' || t.kind === 'CI' || t.kind === 'IT' || t.kind === 'FD' || t.kind === 'BM' || t.kind === 'PE' || t.kind === 'KY' || t.kind === 'P' || t.kind === 'E' || t.kind === 'M' || t.kind === 'N' || t.kind === 'Q' || t.kind === 'X' || t.kind === 'Y' || t.kind === 'Z' || t.kind === 'F' || t.kind === 'H' || t.kind === 'I' || t.kind === 'LB' || t.kind === 'HC' || !t.mainline || t.motor;   // motor trains: the interurban cars in the railway's colour, on the railway's track (Brendan, 6 Nov 2026)   // electric interurbans: B.C. Electric, L&PS, GRR, L&N                                   // an electric interurban (the London & Port Stanley): four cars, no locomotive
-  const n = inter ? 3 : Math.max(2, Math.min(/local/i.test(t.label || '') || isMixedTrain(t) ? 4 : 7, Math.floor(48 / (seg * k)) - 1));
+  const n = Math.round((inter ? 2 : 3) + z * ((inter ? 3 : Math.max(2, Math.min(/local/i.test(t.label || '') || isMixedTrain(t) ? 4 : 7, Math.floor(48 / (seg * k)) - 1))) - (inter ? 2 : 3)));
   const col = colors[t.livery || KIND_COLOR[t.kind]];             // a line may carry its own livery (the Spokane International)
-  const selected = S.sel?.kind === 'train' && S.sel.id === t.id;
   const mixed = isMixedTrain(t);
   for (let i = n; i >= 0; i--) {
     const c = Math.min(Math.max(st.d + back * (i + 0.5) * seg, 0), RR.len);   // cars that would run off the end of the line (a train standing at its terminal) are drawn at the end, not left out (Brendan, 20 Dec 2026)
     const p = along(c, t.rk), ca = Math.cos(p.ang), sa = Math.sin(p.ang), sd = aside(t.rk, c, k); let [x, y] = toScreen(p.x, p.y); x -= sa * sd; y += ca * sd;
     ctx.setTransform(DPR * ca, DPR * sa, -DPR * sa, DPR * ca, DPR * x, DPR * y);   // cheaper than save / translate / rotate / restore (25 Nov 2026)
-    const L = seg * k * 0.86, Wd = i === 0 ? 8 : 7;
+    const L = seg * k * 0.86, Wd = (i === 0 ? 8 : 7) - 0.8 * (1 - z), bw = 1 + z;
     if (L < 7) { ctx.beginPath(); ctx.rect(-L / 2, -Wd / 2, L, Wd); } else roundRect(-L / 2, -Wd / 2, L, Wd, 2);   // tiny cars (zoomed far out): square corners
     ctx.fillStyle = i === 0 && !inter ? colors.loco : (mixed && i < n) ? colors.freight : col; ctx.fill();
     ctx.lineWidth = selected ? 2 : 1; ctx.strokeStyle = selected ? col : colors.paper; ctx.stroke();
-    if (t.livery && i > 0 && L > 5) { ctx.fillStyle = colors[t.livery + '-gold']; ctx.fillRect(-L / 2 + 1.5, -1, L - 3, 2); }   // the band along the cars
-    if (!t.livery && KIND_COLOR[t.kind] === 'bcer' && L > 5) { ctx.fillStyle = colors['bcer-cream']; ctx.fillRect(-L / 2 + 1.5, -1, L - 3, 2); }   // B.C. Electric: red and cream
-    if (t.kind === 'P' && L > 5) { ctx.fillStyle = colors['lps-gold']; ctx.fillRect(-L / 2 + 1.5, -1, L - 3, 2); }
+    if (t.livery && i > 0 && L > 4.6) { ctx.fillStyle = colors[t.livery + '-gold']; ctx.fillRect(-L / 2 + 0.9 + 0.6 * z, -bw / 2, L - 1.8 - 1.2 * z, bw); }   // the band along the cars
+    if (!t.livery && KIND_COLOR[t.kind] === 'bcer' && L > 4.6) { ctx.fillStyle = colors['bcer-cream']; ctx.fillRect(-L / 2 + 0.9 + 0.6 * z, -bw / 2, L - 1.8 - 1.2 * z, bw); }   // B.C. Electric: red and cream
+    if (t.kind === 'P' && L > 4.6) { ctx.fillStyle = colors['lps-gold']; ctx.fillRect(-L / 2 + 0.9 + 0.6 * z, -bw / 2, L - 1.8 - 1.2 * z, bw); }
     if (inter && i === 0) { ctx.beginPath(); ctx.arc(-back * (L / 2 - 2.5), 0, 1.6, 0, Math.PI * 2); ctx.fillStyle = colors.paper; ctx.fill(); }   // direction nose
   }
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
@@ -1102,7 +1105,7 @@ function drawConsist(t, st) {
   if (view.k >= FAR_K || selected) {
   ctx.font = `700 11px ${getFont('ui')}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.lineWidth = 3; ctx.strokeStyle = colors.paper;
-  const lx = hx + Math.sin(st.ang) * 14, ly = hy - Math.abs(Math.cos(st.ang)) * 14 - 2;
+  const lx = hx + Math.sin(st.ang) * (11 + 3 * z), ly = hy - Math.abs(Math.cos(st.ang)) * (11 + 3 * z) - 2;
   ctx.strokeText(t.short, lx, ly); ctx.fillStyle = col === colors.co ? colors['co-ink'] : col === colors.rock ? colors['rock-ink'] : col; ctx.fillText(t.short, lx, ly);
   ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic';
   }

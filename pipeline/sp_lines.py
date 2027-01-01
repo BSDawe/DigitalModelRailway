@@ -116,7 +116,7 @@ def _graph(way=None):
         for f in T('sp', 'new_orleans_ic_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'ic')     # Illinois Central (Brendan)
         for f in T('sp', 'fort_worth_atsf_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # Santa Fe track into Fort Worth Union Station (Brendan)
         for f in T('sp', 'san_diego_atsf.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # the Santa Fe's track into its San Diego station (Brendan, 24 Dec 2026)
-        if way == 'W': [add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'est:sp') for f in T('sp', 'tucson_south_line_link.geojson')]     # the link of 1925, 36th Street - South Line Junction
+        if way == 'W': [add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'sp') for f in T('sp', 'tucson_south_line_link.geojson')]     # the link of 1925, 36th Street - South Line Junction (Brendan's trace)
         for f in T('sp', 'nopb.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
         for f in T('spm', 'spm_mexlist.geojson'):                    # the Southern Pacific of Mexico (MexList, Lowell G. McManus; tools/spm_import.py)
             if not f['properties'].get('est'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'sp')     # (the Oso branch placeholder: replaced by Brendan's Quila - Eldorado trace)
