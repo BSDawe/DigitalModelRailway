@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V598, 1 Jan 2027
+- [x] S.P. / E.P.&S.W. at Tucson (Brendan).
+
 ## V597, 31 Dec 2026
 - [x] The check for thoroughness and consistency: what it found is in CHANGELOG.
 

@@ -1,0 +1,27 @@
+{
+ "type": "FeatureCollection",
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "name": "36th St to South Line Jct, Tucson",
+    "own": "sp",
+    "est": true,
+    "note": "opened 6 December 1925 (branchline.uk, El Paso & Southwestern); no trace on file: straight, Claude, 1 Jan 2027"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -110.911629,
+      32.18802
+     ],
+     [
+      -110.905102,
+      32.15609
+     ]
+    ]
+   }
+  }
+ ]
+}

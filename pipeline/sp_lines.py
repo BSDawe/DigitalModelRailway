@@ -15,7 +15,10 @@ up_lines._RX = re.compile(r'^(.*?),\s*(' + '|'.join(re.escape(k) for k in up_lin
 split = up_lines.split
 ab_lines.RAILS['spsys'] = dict(kind='SP', label='Southern Pacific', own='sp', agency='SP', color='B22234', pfx='SP')
 dms = lambda d, m, s: d + m / 60 + s / 3600
-HAND = {('san diego', 'CA'): (-117.170028, 32.717059, 'San Diego: the Santa Fe station, used by the San Diego & Arizona Eastern too (Brendan, 24 Dec 2026)', 300),
+HAND = {('tucson', 'AZ'): (-110.9662, 32.2230, 'Tucson, the SP depot on Toole Avenue, used by the El Paso & Southwestern trains too from November 1924 (Claude, 1 Jan 2027; the town point had gone to the E.P.&S.W. track)', 500),
+        ('vail', 'AZ'): (-110.7120, 32.0480, 'Vail, on the SP\'s own track (Claude, 1 Jan 2027, approximate)', 600), ('pantano', 'AZ'): (-110.58623, 31.99995, 'Pantano, on the SP\'s own track, by the miles (Claude, 1 Jan 2027)', 600),
+        ('mescal', 'AZ'): (-110.42941, 31.99166, 'Mescal, where the SP and the E.P.&S.W. meet (Claude, 1 Jan 2027)', 300), ('fairbank', 'AZ'): (-110.1872, 31.7212, 'Fairbank, each line at its own track (Claude, 1 Jan 2027)', 500),
+        ('san diego', 'CA'): (-117.170028, 32.717059, 'San Diego: the Santa Fe station, used by the San Diego & Arizona Eastern too (Brendan, 24 Dec 2026)', 300),
         ('nogales', 'AZ'): (-dms(110, 56, 31.23), dms(31, 19, 59.07), 'Nogales, Ariz., the SP station near the border (Brendan, 15 Dec 2026)', 300),
         ('shreveport union station', 'LA'): (-93.755141, 32.497117, 'Shreveport Union Station (Cotton Belt, SP (T&NO), KCS, L&A, IC; Brendan, 15 Dec 2026), by the IC track', 300),
         ('houston grand central station', 'TX'): (-dms(95, 21, 54.74), dms(29, 45, 57.67), 'Houston, Grand Central Station, the SP\'s own (Brendan, 3 Dec 2026)', 500),
@@ -81,14 +84,24 @@ def _colma_cut(c):
         else: cur.append(p)
     if len(cur) > 1: out.append(cur)
     return out
-def _graph():
+# Tucson - Mescal (Brendan, 1 Jan 2027): the E.P.&S.W. was the westbound track, the SP's own of 1880 the eastbound (from about 1926 to 1952, when the air base had the SP's moved beside the other);
+# South Line Junction - South Yard Junction by the E.P.&S.W.'s own Tucson station was given up on 25 January 1942. 'way' W or E leaves the other track out.
+MESCAL = [-110.42941036, 31.99166478]                                  # where the two cross
+OUT = {'W': {'36th St to Vail Crossovers': 'all', 'Vail Crossovers AZ to AZ/NM State Line': 'west'}, 'E': {'Mescal Jct AZ to South Line Jct': 'all', 'Benson Jct AZ to Mescal Jct': 'west'}}
+def _tucson(f, way):
+    c, n = f['geometry']['coordinates'], f['properties'].get('name'); k = 'all' if n == 'South Line Jct to Tucson AZ' else OUT.get(way, {}).get(n)
+    if way and n == 'Fairbank old mainline?': k = 'all'
+    if not k: return c
+    if k == 'all': return None
+    e = [p for p in c if p[0] > MESCAL[0]]; return [MESCAL] + e if c[0][0] < c[-1][0] else e + [MESCAL]
+def _graph(way=None):
     def feed(add):
         T = lambda *a: json.load(open(os.path.join(HERE, 'traces', *a)))['features']
         for f in T('sp', 'sp_system.geojson'):
-            for r in up_lines._mr_cut(f['geometry']['coordinates']):
+            for r in up_lines._mr_cut(_tucson(f, way) or []):
                 for rr in _colma_cut(r): add(ab_lines._xy(rr), 1.0, 'b', 'sp')
         for f in T('sp', 'sp_system_extra.geojson'):                  # pieces the import set apart (undated abandonment, yards, spurs): only where needed
-            for r in up_lines._mr_cut(f['geometry']['coordinates']):
+            for r in up_lines._mr_cut(_tucson(f, way) or []):
                 for rr in _colma_cut(r): add(ab_lines._xy(rr), 1.3, 'b', 'sp')
         for f in T('sp', 'bayshore_cutoff_ntad.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'n', 'sp')    # Brendan: SP trains reach Third Street by the Bayshore Cutoff
         for f in T('sp', 'sp_overland.geojson'):
@@ -103,6 +116,7 @@ def _graph():
         for f in T('sp', 'new_orleans_ic_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'ic')     # Illinois Central (Brendan)
         for f in T('sp', 'fort_worth_atsf_approach.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # Santa Fe track into Fort Worth Union Station (Brendan)
         for f in T('sp', 'san_diego_atsf.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'atsf')     # the Santa Fe's track into its San Diego station (Brendan, 24 Dec 2026)
+        if way == 'W': [add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'est:sp') for f in T('sp', 'tucson_south_line_link.geojson')]     # the link of 1925, 36th Street - South Line Junction
         for f in T('sp', 'nopb.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
         for f in T('spm', 'spm_mexlist.geojson'):                    # the Southern Pacific of Mexico (MexList, Lowell G. McManus; tools/spm_import.py)
             if not f['properties'].get('est'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 'b', 'sp')     # (the Oso branch placeholder: replaced by Brendan's Quila - Eldorado trace)
@@ -111,7 +125,7 @@ def _graph():
         for f in T('up', 'la_union_access.geojson'): add(ab_lines._xy(f['geometry']['coordinates']), 1.0, 't', 'union')
         for c in _map_pieces(): add(ab_lines._xy(c), 1.05, 'b', 'none')
     return lambda: ab_lines.make_graph(feed, tie_end=150, tie_loose=60, tie_each=True)
-ab_lines.EXT_GRAPH['sk:spsys'] = _graph()
+ab_lines.EXT_GRAPH['sk:spsys'] = _graph(); ab_lines.EXT_GRAPH['sk:spsysw'] = _graph('W'); ab_lines.EXT_GRAPH['sk:spsyse'] = _graph('E')
 NOTOWN = {('reagan', 'TX'), ('palm springs', 'CA')}     # town point off the line (Table 69): by printed mileage
 _ANCH = {}
 _SN = {'AZ', 'CA', 'NV', 'OR', 'NM', 'TX', 'LA', 'UT'}

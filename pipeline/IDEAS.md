@@ -17,6 +17,9 @@ Started 27 November 2026 (Brendan: "an ideas md for things like this").
   Dark mode: S.P. #e2503f / #ffab45; U.P. #ffc929 / #6b7278; Santa Fe #5b86ea / #ffd84d; B.&O. #5f86ec / #c3cfdb; P.R.R. #a83a46 / #f0cc74 (turns salmon from afar: to be mended); R.F.&P. #3557ae / #f4f7fb;
   W.&O.D. #ff7f35 / #1c1a18; Southern #36a866 / #ffd95a. Timed: no slower to draw. First tried on the Virginian (V531). Easiest next: the railways with a second colour on their cars (Spokane International, White Pass, Fort Dodge, Bamberger). Code: commit "Version 531", page_template.html renderBase, the line for owner 'vgn'.
 
+- **2026 against 1948** (Brendan, 1 Jan 2027: "an idea to hold on to"). A switch on the page: the same view, day and clock with today's trains. The map writes GTFS and does not read it, so it wants an importer; a second data file, loaded only when asked for.
+  Trains put on our track where the line survives, the feed's own shape elsewhere; stations of the two years matched (moved ones by hand); the week of 6 - 12 July 2026 (the same weekdays), from archived feeds. First intercity and commuter trains, then ferries; the lines of 1948 left as a faint grey ghost; trains per day then and now by station and line. Trial: Amtrak and VIA only.
+
 ## Panels and interaction (16 Nov 2026 review)
 - Station boards in the station's own time, opening at the next departure.
 

@@ -107,6 +107,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   Junction, where the table has the P.&L.E.
 - [ ] P.R.R.: the last mile into Louisville; Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).
 - [ ] V596, to look at when convenient: Milwaukee Table 27a, Bridge Junction - Maple Avenue measures 7.8 miles by the track on file, 4.0 printed. The Union Pacific's St. Joseph trains are put into Union Depot over the bridge (Claude; 5.8 miles to Wathena, 5.0 printed), and the depot's point is on the track, 190 m south of where it was. Drury - Bluff City and Ashton, Portland, Geuda Springs, Kan., placed by printed miles.
+- [ ] Tucson (V598): the link of 1925 from 36th Street to South Line Junction, 2.2 miles, dashed (the Union Pacific's main line today). Pantano's and Mescal's points are Claude's, by the miles.
 - [ ] Valley Junction, St. Louis (Cotton Belt, 0.5 mi).
 - [ ] Central Vermont, St. Johns - St. Alexander. Rutland: Burlington station track. L.S.&I.: Marquette - West Yard. Newfoundland Railway into Port aux Basques.
 - [ ] Central Pacific trace at Wells (he will correct it). Detroit River Tunnel portals and the electrification limit at Windsor Towers 2 and 3. CN Turcot yard limit.

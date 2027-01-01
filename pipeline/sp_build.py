@@ -18,6 +18,7 @@ FORCE = {'sp_t010a': [('Weimar, Tex.', 'Glidden, Tex.'), ('Glidden, Tex.', 'Colu
          'sp_t053a': (('Edinburg, Tex.', 'La Blanca, Tex.'),)}   # printed 13 mi; the 1927 Edinburg - Rogers Lacy line (Mississippi Rails, on file) is about 8.5 (Brendan, 4 Dec 2026)     # printed whole miles 123 / 124; the track between Brendan's points is 2.3 mi
 LABEL = {'spm_t006': 'Nacozari Railroad', 'sp_tic01': 'Inter-California', 'spm': 'Southern Pacific of Mexico', 'nwp': 'Northwestern Pacific', 'sp_t867h': 'San Diego & Arizona Eastern', 'sp_t868e': 'San Diego & Arizona Eastern'}
 TNO = re.compile(r'sp_t0(07|10|37|39|45|53|54|57|62|64|67|68|69|73|74|75|77|83)')    # Texas & New Orleans (SP Lines in Texas and Louisiana)
+WAY = {'sp_t867a_lordsburg': 'sk:spsysw', 'sp_t867b_douglas': 'sk:spsysw', 'sp_t868i_douglas': 'sk:spsyse', 'sp_t868j_lordsburg': 'sk:spsyse'}     # Tucson - Mescal, a track for each way (sp_lines.py)
 PAGE = lambda s: re.search(r'page (\d+)', s)
 _ST = r',\s*(' + '|'.join(re.escape(k) for k in sp_lines.up_lines.STATES) + r')$'
 sh = lambda s: re.sub(_ST, '', s)
@@ -28,7 +29,7 @@ def spec(stem):
     short = ('NWP' if stem.startswith('nwp') else 'SP de M' if stem.startswith('spm') else 'SP') + (' Table ' + m.group(1) if m and not stem.startswith('nwp') else '')
     if stem == 'spm_t006': short = 'Nacozari RR'      # Nacozari Railroad Co., an SP of Mexico affiliate (Official Guide, May 1948)
     label = LABEL.get(stem[:8]) or LABEL.get(stem[:3]) or ('Texas & New Orleans' if TNO.match(stem) else None)
-    return dict(key='spsys' + stem.replace('sp_t', '').replace('_', ''), rail='spsys', graph='sk:spsys', legs=[dict(csv=fn)], dirs=['to ' + sh(b), 'to ' + sh(a)], short=short,
+    return dict(key='spsys' + stem.replace('sp_t', '').replace('_', ''), rail='spsys', graph=WAY.get(stem, 'sk:spsys'), legs=[dict(csv=fn)], dirs=['to ' + sh(b), 'to ' + sh(a)], short=short,
                 label=label, long=f'{sh(a)} – {sh(b)}', src=f"{short} (Official Guide, May 1948{', page ' + pg.group(1) if pg else ''})", cols=[t['col'] for t in tab['trains'] if t['col'] not in EXCL[stem]] if stem in EXCL else None, shift=-3600, tzrows=True,
                 tznote=TZ, names={t['col']: t['name'] for t in tab['trains'] if t.get('name')}, notes={}, via=(), noplace=(), force=FORCE.get(stem, ()), drop=None, ends=True, realends=True)
 STEMS = sorted(os.path.basename(f)[:-4] for f in glob.glob(os.path.join(HERE, 'timetables_sp', '*.csv')))
