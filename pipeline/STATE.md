@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 1 January 2027 (Version 600). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 1 January 2027 (Version 601). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -520,6 +520,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 601: trains smaller still at the middle zooms; train numbers never one over another (numFits).
 - 600: the Southern Pacific's 1925 link at Tucson on Brendan's trace; trains and boats shorter at the middle zooms (sizeAt in page_template.html).
 - 599: the Southern Pacific in the Sierra as paired track: westbound on the original Central Pacific line, eastbound on the Harriman line; Auburn has a station on each.
 - 598: the Southern Pacific at Tucson: the right depot, and Tucson - Mescal as paired track (westbound on the E.P.&S.W., eastbound on the line of 1880).

@@ -1033,7 +1033,7 @@ function draw(states, now = performance.now()) {
   drawSelRoute(S.T);
 
   // trains
-  trainHits = [];
+  trainHits = []; numBoxes = [];
   states = [...states].sort((a, b) => (b.t.local ? 1 : 0) - (a.t.local ? 1 : 0));
   const dots = k < DOT_K ? new Map() : null;                         // the widest zooms: one dot a train, drawn colour by colour
   for (const { t, st } of states) {
@@ -1055,7 +1055,14 @@ function drawDots(dots) {
   for (const [c, l] of dots) { ctx.beginPath(); shape(ctx, l, R_); ctx.fillStyle = c; ctx.fill(); }
 }
 // Trains and boats taper between the close zooms and the dots (Brendan, 1 Jan 2027: at middle zooms they were too big, 48 px a train wherever it was): 1 at FULL_K and closer, 0 where the dots begin.
-const FULL_K = 0.02;
+const FULL_K = 0.04;
+const numPx = z => Math.round(18 + 4 * z) / 2;                         // a train's number, 9 to 11 px
+let numBoxes = [];                                                  // the numbers drawn this frame: one that would lie over another is left out (Brendan's New York screenshot, 1 Jan 2027)
+function numFits(x, y, text, px, always) {
+  const w = text.length * px * 0.31 + 1, h = px * 0.5;
+  if (!always) for (const b of numBoxes) if (Math.abs(b[0] - x) < b[2] + w && Math.abs(b[1] - y) < b[3] + h) return false;
+  numBoxes.push([x, y, w, h]); return true;
+}
 const sizeAt = k => Math.max(0, Math.min(1, Math.log(k / DOT_K) / Math.log(FULL_K / DOT_K)));
 function drawBoat(t, st) {
   // a small hull pointing the way it is going: dark hull, white upperworks, funnel in the line's colour
@@ -1084,14 +1091,14 @@ function drawConsist(t, st) {
   const seg = Math.max(24, (5 + z) / k), back = t.dir === 0 ? -1 : 1;
   // locals shorter than the named trains; keep the whole train under ~48 px when zoomed far out
   const inter = t.kind === 'PI' || t.kind === 'HM' || t.kind === 'RT' || t.kind === 'LW' || t.kind === 'CW' || t.kind === 'WC' || t.kind === 'DC' || t.kind === 'HF' || t.kind === 'CI' || t.kind === 'IT' || t.kind === 'FD' || t.kind === 'BM' || t.kind === 'PE' || t.kind === 'KY' || t.kind === 'P' || t.kind === 'E' || t.kind === 'M' || t.kind === 'N' || t.kind === 'Q' || t.kind === 'X' || t.kind === 'Y' || t.kind === 'Z' || t.kind === 'F' || t.kind === 'H' || t.kind === 'I' || t.kind === 'LB' || t.kind === 'HC' || !t.mainline || t.motor;   // motor trains: the interurban cars in the railway's colour, on the railway's track (Brendan, 6 Nov 2026)   // electric interurbans: B.C. Electric, L&PS, GRR, L&N                                   // an electric interurban (the London & Port Stanley): four cars, no locomotive
-  const n = Math.round((inter ? 2 : 3) + z * ((inter ? 3 : Math.max(2, Math.min(/local/i.test(t.label || '') || isMixedTrain(t) ? 4 : 7, Math.floor(48 / (seg * k)) - 1))) - (inter ? 2 : 3)));
+  const n = Math.round((inter ? 1 : 2) + z * z * ((inter ? 3 : Math.max(2, Math.min(/local/i.test(t.label || '') || isMixedTrain(t) ? 4 : 7, Math.floor(48 / (seg * k)) - 1))) - (inter ? 1 : 2)));
   const col = colors[t.livery || KIND_COLOR[t.kind]];             // a line may carry its own livery (the Spokane International)
   const mixed = isMixedTrain(t);
   for (let i = n; i >= 0; i--) {
     const c = Math.min(Math.max(st.d + back * (i + 0.5) * seg, 0), RR.len);   // cars that would run off the end of the line (a train standing at its terminal) are drawn at the end, not left out (Brendan, 20 Dec 2026)
     const p = along(c, t.rk), ca = Math.cos(p.ang), sa = Math.sin(p.ang), sd = aside(t.rk, c, k); let [x, y] = toScreen(p.x, p.y); x -= sa * sd; y += ca * sd;
     ctx.setTransform(DPR * ca, DPR * sa, -DPR * sa, DPR * ca, DPR * x, DPR * y);   // cheaper than save / translate / rotate / restore (25 Nov 2026)
-    const L = seg * k * 0.86, Wd = (i === 0 ? 8 : 7) - 0.8 * (1 - z), bw = 1 + z;
+    const L = seg * k * 0.86, Wd = (i === 0 ? 8 : 7) - 1.4 * (1 - z), bw = 1 + z;
     if (L < 7) { ctx.beginPath(); ctx.rect(-L / 2, -Wd / 2, L, Wd); } else roundRect(-L / 2, -Wd / 2, L, Wd, 2);   // tiny cars (zoomed far out): square corners
     ctx.fillStyle = i === 0 && !inter ? colors.loco : (mixed && i < n) ? colors.freight : col; ctx.fill();
     ctx.lineWidth = selected ? 2 : 1; ctx.strokeStyle = selected ? col : colors.paper; ctx.stroke();
@@ -1103,10 +1110,10 @@ function drawConsist(t, st) {
   ctx.setTransform(DPR, 0, 0, DPR, 0, 0);
   const [hx, hy] = toScreen(st.x, st.y);
   if (view.k >= FAR_K || selected) {
-  ctx.font = `700 11px ${getFont('ui')}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+  const px = numPx(z); ctx.font = `700 ${px}px ${getFont('ui')}`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.lineWidth = 3; ctx.strokeStyle = colors.paper;
   const lx = hx + Math.sin(st.ang) * (11 + 3 * z), ly = hy - Math.abs(Math.cos(st.ang)) * (11 + 3 * z) - 2;
-  ctx.strokeText(t.short, lx, ly); ctx.fillStyle = col === colors.co ? colors['co-ink'] : col === colors.rock ? colors['rock-ink'] : col; ctx.fillText(t.short, lx, ly);
+  if (numFits(lx, ly, t.short, px, selected)) { ctx.strokeText(t.short, lx, ly); ctx.fillStyle = col === colors.co ? colors['co-ink'] : col === colors.rock ? colors['rock-ink'] : col; ctx.fillText(t.short, lx, ly); }
   ctx.textAlign = 'start'; ctx.textBaseline = 'alphabetic';
   }
   trainHits.push({ t, x: hx, y: hy });
