@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 31 December 2026 (Version 595). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 31 December 2026 (Version 596). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -520,6 +520,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 596: dashed links and junction pins against the state maps: 50 dashed stretches and 28 junction pins put on real track; 25 dashed pieces (98 miles) left in the U.S. (tools/dashed_us_kml.py lists them).
 - 595: the Louisiana & Arkansas into Rampart Street Station, New Orleans, on real track; tools/export_frequency_all.py (trains per day, whole map, KML).
 - 594: the Santa Fe into Houston Union Station past Grand Central, by the G.H.&H.'s connection (the printed miles agree).
 - 593: the Santa Fe into Houston by the T. & N. O.'s Harrisburg line and the Houston Belt & Terminal; that railway from Belt Junction to Union Station on Brendan's trace.

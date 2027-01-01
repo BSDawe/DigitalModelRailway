@@ -1,6 +1,7 @@
 """Untidy track put right at assembly, by a list (track_tidy.json; Version 508, Brendan, 24 December 2026: "a whole system scan for track duplicates, misleading spurs, unclean junctions"). Called after track_fixes.
-tools/track_scan.py finds the places; what is done about each was decided by the printed miles, by whether trains call there, and by eye. Three kinds of entry:
+tools/track_scan.py finds the places; what is done about each was decided by the printed miles, by whether trains call there, and by eye. Kinds of entry:
   relay     a line put on other points between two of its own: a wye curve that was on file and not used, a run out to a misplaced station or a loose siding and back, a sideways jog between two traces
+  lay       a whole line on other track, with its stations (V596)
   corridor  one railway's track drawn two or three times from different traces: every line that passes both ends is put on the one track
   heal      after that, track that only a moved line had been drawing is drawn by another line that uses it
 An entry that no longer fits (a line rebuilt, a new trace) is left alone and reported. Plain Python: runs on the deploy machine."""
@@ -43,6 +44,26 @@ def relay(L, a, b, pts, ha=None, hb=None, tol=30.0, station=None, own=None, est=
     if own: L['segments'] = [dict(owner=own, a=round(ca, 1), b=round(c, 1), **({'est': 1} if est else {}))] + L.get('segments', [])
     if segs: L['segments'] = [dict(owner=o, a=round(ca + x, 1), b=round(min(ca + y, c), 1), **({'est': 1} if q else {})) for o, x, y, q in segs] + L.get('segments', [])      # by metres from a: owner, from, to, dashed
     return True
+
+def put(L, e, lo=-1.0, hi=9e12):
+    """the stations of a line moved on to new track: e['sts'], [gid, [lon, lat]] (V596); returns the old places"""
+    out = []
+    for g, p in e.get('sts', []):
+        for s in L['stations']:
+            if s['gid'] != g or sum(t['gid'] == g for t in L['stations']) > 1 and not lo - 400 <= s['chain'] <= hi + 400: continue
+            out.append((g, (s['lon'], s['lat']), p)); s['lon'], s['lat'] = p; s['chain'] = round(near(L['route'], p, min(max(s['chain'], lo), hi), 30000.0)[1], 1)
+    return out
+
+def lay(L, e):
+    """a whole line put on other track: its points, its stations, whose track (V596)"""
+    c = 0.0; q = None; R = []
+    for p in e['pts']:
+        if q: c += D(p, q)
+        q = p; R.append([p[0], p[1], round(c, 1)])
+    k = c / (L['route'][-1][2] or 1); L['route'] = R
+    for s in L['stations']: s['chain'] = round(s['chain'] * k, 1)
+    L['segments'] = [dict(owner=o, a=x, b=y, **({'est': 1} if q else {})) for o, x, y, q in e['segs']]; L.pop('par', None)
+    return put(L, e)
 
 def ends(L, e):
     """a line's end put on other track: from the point 'at' on its route the points 'pts', out to the new end (the station 'st')"""
@@ -162,21 +183,29 @@ def apply(viz, gt=None):
         if not L: miss.append(e['key']); continue
         old = next(((s['lon'], s['lat']) for s in L['stations'] if e.get('st') and s['gid'] == e['st'][0] and e['ha'] - 60 <= s['chain'] <= e['hb'] + 60), None)
         ok = relay(L, e['a'], e['b'], e['pts'], e['ha'], e['hb'], station=e.get('st'), own=e.get('own'), est=e.get('est'), clear=e.get('clear'), segs=e.get('segs')); n += ok; spots.append(e['a'])
+        if ok and e.get('sts'):
+            c = near(L['route'], e['a'], e['ha'])[1]
+            for g, p, q in put(L, e, c, c + sum(D(x, y) for x, y in zip([e['a']] + e['pts'], e['pts'] + [e['b']]))): restation(viz, g, p, q, e['key']); spots.append(p)
         if ok and old: restation(viz, e['st'][0], old, e['st'][1], e['key']); spots.append(old)
         if not ok: miss.append(f"{e['key']} {e['at']}")
+    for e in T.get('lay', []):
+        if e['key'] not in K: miss.append('lay ' + e['key']); continue
+        for g, p, q in lay(K[e['key']], e): spots += [p, q]
+        spots += e['pts'][::6]; n += 1
     J = T.get('returns', {})                                                     # Brendan's answers to the junction file (V558; tools/junction_traces.py)
     for e in J.get('split', []):
         if not split(viz, e): miss.append('split ' + e['key'])
         spots += [e['a'], e['b']]
     for e in J.get('ends', []) + T.get('ends', []):
         if e['key'] not in K or not ends(K[e['key']], e): miss.append('end ' + e['key'])
+        elif e.get('sts'): put(K[e['key']], e)
         spots += [e['at'], *e.get('was', []), *e['pts'][::4]]
     for e in J.get('restop', []): restop(viz, gt, e)
     for g, p, tol in J.get('place', []):
         if not place(viz, g, p, tol): miss.append('station ' + g)
     if gt and J:
         import csv, io
-        s = list(csv.reader(io.StringIO(''.join(gt['stops.txt'])))); h = s[0]; P = {g: p for g, p, _ in J.get('place', [])} | {e['st'][0]: e['st'][1] for e in J.get('ends', []) + T.get('ends', [])}
+        s = list(csv.reader(io.StringIO(''.join(gt['stops.txt'])))); h = s[0]; P = {g: p for g, p, _ in J.get('place', [])} | {e['st'][0]: e['st'][1] for e in J.get('ends', []) + T.get('ends', [])} | {g: p for e in T['relay'] + T.get('lay', []) for g, p in e.get('sts', [])}
         for x in s[1:]:
             if x[h.index('stop_id')] in P: x[h.index('stop_lon')], x[h.index('stop_lat')] = map(str, P[x[h.index('stop_id')]])
         o = io.StringIO(); csv.writer(o, lineterminator='\n').writerows(s); gt['stops.txt'] = o.getvalue().splitlines(keepends=True)
