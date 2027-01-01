@@ -92,7 +92,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] The Guide's railways after the B.&O. in order.
 - [ ] Southern: traces for the dashed links (Cochran - Hawkinsville, Jellico - Holton, Elberton). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now).
 - [ ] Names (V542), suggested to Brendan, not done: landings with no name of their own beside a railway station of the town (Albany, Kingston, Toledo and some 35 more) still show the town; the Bronx stations' two names (Fordham (190th Street)); the union stations named by Claude (list in CHANGELOG, V542) to be checked.
-- When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. S.P. Harriman second track in the Sierra. Salton Sea reroute (his NTAD export is on file).
+- When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track
 - [ ] The Rock Island's branch Milan - Taylor Ridge - Reynolds - Southern Junction, Ill. (18 miles, used by the Rock Island Southern): dashed town to town, not in the Rock Island's file or on the Illinois map.

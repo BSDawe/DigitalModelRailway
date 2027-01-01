@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 31 December 2026 (Version 598). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 1 January 2027 (Version 599). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -520,6 +520,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 599: the Southern Pacific in the Sierra as paired track: westbound on the original Central Pacific line, eastbound on the Harriman line; Auburn has a station on each.
 - 598: the Southern Pacific at Tucson: the right depot, and Tucson - Mescal as paired track (westbound on the E.P.&S.W., eastbound on the line of 1880).
 - 597: small things from the consistency check (two trains drawn twice, four places under two ids, train names with and without "The"); tools/coverage.py reads the renamed union stations.
 - 596: dashed links and junction pins against the state maps: 50 dashed stretches and 28 junction pins put on real track; 25 dashed pieces (98 miles) left in the U.S. (tools/dashed_us_kml.py lists them).

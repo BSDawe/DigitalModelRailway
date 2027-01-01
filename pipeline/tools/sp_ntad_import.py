@@ -9,6 +9,13 @@ import json, os, sys
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SUBS = {'ROSEVILLE', 'NEVADA', 'ELKO', 'SHAFTER', 'LAKESIDE', 'WINNEMUCCA', 'ELKO TRACK 1', 'ELKO TRACK 2', 'SHAFTER TRACK 1', 'SHAFTER TRACK 2'}
 DONNER_NEW = {328707, 337941, 344850}
+# Roseville - Colfax and beyond: the original Central Pacific line (track 1, westbound) and the Harriman line of 1909-15 (track 2, eastbound) (Brendan asked for both, 1 Jan 2027).
+# Told apart by the 1888 Central Pacific line of Mississippi Rails: the original line is within a few metres of it. West of Colfax: the westbound by Loomis, Penryn and East Auburn,
+# the eastbound by the easier grade west of Loomis and Nevada Street, Auburn. At Cape Horn the westbound takes the tunnels (HAER CA-206: Tunnel 34 carries only westbound trains),
+# the eastbound the old ledge; near Cisco and Verdi by right-hand running. CROSSOVERS: short links between the two, left out.
+HARRIMAN_E = {345605, 344206, 330183, 345603, 342442, 343570, 341478, 345602, 331852, 343566, 326402, 329122, 335824}
+ORIGINAL_W = {536135, 536134, 345604, 336000, 342826, 333914, 534380, 345892, 343372, 329755, 329234, 326981, 337503, 340609, 343985, 336551, 343599}
+CROSSOVERS = {345893, 343351}
 CARLIN_SP = {329943, 330329, 330842, 337051, 337226, 337972, 343845}   # through Carlin, NTAD's plain ELKO pieces (the SP side): westbound only (Brendan, 2 Dec 2026)
 CARLIN_WP = {324817, 330764, 338391}      # TRACK 2 through Carlin: Brendan's WP trace instead (traces/sp/wp_carlin.geojson)
 WP_WINNEMUCCA = {326715, 332943, 335317, 335173, 340841}     # the WP west of the Weso crossover (ELKO 342476), through Winnemucca: SP trains used the SP depot there
@@ -32,9 +39,9 @@ def clip(l, a, b):
 out = []
 for f in json.load(open(sys.argv[1]))['features']:
     p = f['properties']
-    if p['NET'] != 'M' or p['SUBDIV'] not in SUBS or p['FRAARCID'] in WP_WINNEMUCCA | CARLIN_WP: continue
+    if p['NET'] != 'M' or p['SUBDIV'] not in SUBS or p['FRAARCID'] in WP_WINNEMUCCA | CARLIN_WP | CROSSOVERS: continue
     sub = p['SUBDIV']
-    d, own = ('e', 'wp') if sub.endswith('TRACK 2') else ('w', 'sp') if sub.endswith('TRACK 1') else ('e', 'sp') if p['FRAARCID'] in DONNER_NEW else ('w', 'sp') if p['FRAARCID'] in CARLIN_SP else ('b', 'sp')
+    d, own = ('e', 'wp') if sub.endswith('TRACK 2') else ('w', 'sp') if sub.endswith('TRACK 1') else ('e', 'sp') if p['FRAARCID'] in DONNER_NEW | HARRIMAN_E else ('w', 'sp') if p['FRAARCID'] in CARLIN_SP | ORIGINAL_W else ('b', 'sp')
     for l in [r for l0 in f['geometry']['coordinates'] for r in (clip(l0, *CUT[d]) if sub.endswith(('TRACK 1', 'TRACK 2')) else [l0])]:
         out.append(dict(type='Feature', properties=dict(dir=d, own=own, sub=sub, arc=p['FRAARCID'], src='NTAD (U.S. DOT), North American Rail Network Lines'),
                         geometry=dict(type='LineString', coordinates=[[round(x, 7), round(y, 7)] for x, y in l])))

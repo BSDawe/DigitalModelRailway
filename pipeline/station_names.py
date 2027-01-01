@@ -23,6 +23,7 @@ def INNER(n):
 # 1948 names of named stations (gid -> (zoomed-in name, city)); Brendan's list of 22 Nov 2026 and the terminals already on the map
 NAMED = {
     'BO_NEW_CASTLE_PA': ('New Castle Junction', 'New Castle'), 'IC_LOUISVILLE_KY': ('Central Station', 'Louisville'), 'PRR_AKRON_OH': ('Union Depot', 'Akron'), 'NYC_PITTSBURGH_PA': ('P. & L. E. Station', 'Pittsburgh'), 'BO_PITTSBURGH_B_O_STATION_PA': ('B. & O. Station', 'Pittsburgh'),
+    'SP_AUBURN_CA': ('Auburn', 'Auburn'), 'SP_AUBURN_NEVADA_STREET_CA': ('Nevada Street', 'Auburn'),   # Auburn, Calif.: westbound on the original line, eastbound on the Harriman line (1 Jan 2027)
     'CNJ_COMMUNIPAW_NJ': ('Communipaw', 'Communipaw'),   # the Jersey Central's terminal (customary names: Brendan, 21 Dec 2026)
     'CNJ_NEWARK_BROAD_STREET_NJ': ('Broad Street', 'Newark'), 'CNJ_NEWARK_FERRY_STREET_NJ': ('Ferry Street', 'Newark'), 'CNJ_NEWARK_EAST_FERRY_STREET_NJ': ('East Ferry Street', 'Newark'),
     'RDG_READING_PA': ('Outer Station', 'Reading'),   # beside the Franklin Street station and the P.R.R.'s at Front and Penn Streets

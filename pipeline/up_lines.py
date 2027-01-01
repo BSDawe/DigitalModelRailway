@@ -127,11 +127,16 @@ HAND = {
         ('wells', 'NV'): (-dmsx(114, 57, 47.76), dmsx(41, 6, 43.72), 'Wells, the Southern Pacific depot (Brendan, 2 Dec 2026: 41 6 43.72 N, 114 57 47.76 W; the Central Pacific trace there is off, Brendan to correct)', 2500),
         ('golconda', 'NV'): (-117.4925, 40.957, 'Golconda (the town; the U.S. Cities point is 13 km east)', 1500),
         ('norden', 'CA'): (-120.3577, 39.3173, 'Norden, at the summit where the 1925 line (eastbound) leaves the line through Summit Tunnel No. 1 (westbound) (Claude: the U.S. Cities point is 4 km west)', 300),
+        ('colfax', 'CA'): (-120.9530, 39.0992, 'Colfax, the SP depot, now the Amtrak station (Claude, 1 Jan 2027: the town point is a mile south)', 300),
+        ('newcastle', 'CA'): (-121.1345, 38.8760, 'Newcastle, in the town by the double-track tunnel (Claude, 1 Jan 2027, approximate: the U.S. Cities point is a mile east)', 300),
         ('alazon', 'NV'): (-115.0284896, 41.1335577, 'Alazon, the east end of the paired track, where the eastbound (former WP) track joins (NTAD)', 300),
         ('davis', 'CA'): (-121.737733, 38.543093, 'Davis, Southern Pacific station on the main line beside the depot at 2nd and H Streets, by the Woodland branch junction (Brendan, 2 Dec 2026; the depot is the Amtrak station today)'),
         ('oakland pier', 'CA'): (-(122 + 19 / 60 + 49.43 / 3600), 37 + 48 / 60 + 31.76 / 3600, 'Oakland Pier station, Southern Pacific (Brendan, 3 Dec 2026: 37 48 31.76 N, 122 19 49.43 W)'),
         ('sacramento', 'CA'): (-(121 + 30 / 60 + 1.88 / 3600), 38 + 35 / 60 + 3.42 / 3600, 'Sacramento, the SP station (Brendan, 3 Dec 2026: 38 35 3.42 N, 121 30 1.88 W)', 300),
         ('denver', 'CO'): (-dmsx(105, 0, 2.24), dmsx(39, 45, 12.88), 'Denver Union Station, Denver Union Terminal Railway (Brendan, 2 Dec 2026: 39 45 12.88 N, 105 00 02.24 W)')}
+# Auburn, Calif.: a station on each line (1 Jan 2027). Westbound: the SP depot of 1902 on the original line, 601 Lincoln Way (38 54.146 N, 121 3.961 W, Historical Marker Database).
+# Eastbound: the Harriman line at Nevada Street, where the Amtrak station is today (38.903725 N, 121.083353 W).
+AUBURN = {False: (-121.06602, 38.90243), True: (-121.083353, 38.903725)}
 SHARE = {('chicago', 'IL'): 'CP_CHICAGO', ('omaha', 'NE'): 'MILW_OMAHA_NE', ('kansas city', 'MO'): 'MILW_KANSAS_CITY_MO', ('spokane', 'WA'): 'WA_SPOKANE_UNION_STATION', ('butte', 'MT'): 'BUTTE_UNION_MT', ('pendleton', 'OR'): 'UP_PENDLETON',
          ('portland', 'OR'): 'PORTLAND_UNION_STATION', ('colfax', 'WA'): 'UP_COLFAX', ('tekoa', 'WA'): 'UP_TEKOA', ('seattle', 'WA'): 'WA_SEATTLE_UNION_STATION'}
 _MAPX = {}
@@ -215,6 +220,7 @@ def place(name, gk='sk:upmw', east=False):
             G, nodes, tree = ab_lines.graph(gk); d, i = tree.query(ab_lines.fwd(*t))
             if d <= 10000: x = ab_lines.inv(*nodes[i]); return (x[0], x[1], 'hand', 200)
         return None
+    if (c, st) == ('auburn', 'CA') and gk in ('sk:spw', 'sk:spe'): return (*AUBURN[east], 'hand', 300)
     if (c, st) in HAND: h = HAND[(c, st)]; return (h[0], h[1], 'hand', h[3] if len(h) > 3 else 700)
     m = _map().get(ab_lines.EXT_GID.get(('spmw', name)) if gk in ('sk:spw', 'sk:spe') else gid(name))    # the eastbound SP line: the westbound line's stations
     if m: return (m[0], m[1], 'map', 300)
@@ -236,6 +242,7 @@ class _G(dict):
         if k[0] in ('spmw', 'spme'):
             n, st = split(k[1]); c = canon(n)
             if k[0] == 'spme' and st == 'NV' and c in PAIRED: return 'WP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st     # the Western Pacific depot
+            if (c, st) == ('auburn', 'CA') and k[0] == 'spme': return 'SP_AUBURN_NEVADA_STREET_CA'
             if (c, st) == ('ogden', 'UT'): return gid(k[1])      # Ogden Union Station
             return 'SP_' + re.sub(r'\W+', '_', c.upper()).strip('_') + '_' + st
         return gid(k[1]) if k[0] == 'upmw' else _G0(k, d)

@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V599, 1 Jan 2027
+- [x] The S.P.'s Harriman line and the original Central Pacific right of way, Roseville - Colfax - Reno (Brendan).
+
 ## V598, 1 Jan 2027
 - [x] S.P. / E.P.&S.W. at Tucson (Brendan).
 
