@@ -2089,14 +2089,6 @@
       ]
     },
     {
-      "name": "us_boats_build",
-      "script": "us_boats_build.py",
-      "needs": [
-        "prr_build",
-        "co_ferry_build"
-      ]
-    },
-    {
       "name": "ri_build",
       "script": "ri_build.py",
       "needs": [
@@ -2207,6 +2199,14 @@
       ],
       "input_globs": [
         "timetables_sou/sou_*.csv"
+      ]
+    },
+    {
+      "name": "us_boats_build",
+      "script": "us_boats_build.py",
+      "needs": [
+        "prr_build",
+        "co_ferry_build"
       ]
     },
     {

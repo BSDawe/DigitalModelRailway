@@ -113,22 +113,25 @@ DESC = 'Chesapeake & Ohio boats. Times on the Pacific clock, as printed.'
 LUD = port('Ludington (C&O dock)', -86.4530, 43.9480, 'The Pere Marquette (C&O) car ferry dock, Ludington (the point APPROXIMATE, Claude).'); MTW = port('Manitowoc', -87.6500, 44.0930, 'Manitowoc car ferry slip (the point APPROXIMATE, Claude).')
 MIL = port('Milwaukee (Maple Street)', -87.9030, 43.0102, 'The car ferry slip at the foot of Maple Street (the St. Paul slip), Milwaukee (the point APPROXIMATE, Claude).'); JON = port('Milwaukee (Jones Island)', -87.8960, 43.0215, 'The car ferry slip on Jones Island, Milwaukee (the point APPROXIMATE, Claude).')
 NOR = port('Norfolk (C&O pier)', -76.2965, 36.8480, 'The C. & O. steamer landing, Norfolk (the point APPROXIMATE, Claude).'); NEW = port('Newport News (C&O pier)', -76.4350, 36.9700, 'The C. & O. pier at Newport News (the point APPROXIMATE, Claude).')
+POR = port('Portsmouth (High Street)', -76.2972, 36.8353, 'The ferry landing at the foot of High Street, Portsmouth, Va. (the point APPROXIMATE, Claude).')     # two of the boats run to and from Portsmouth (the top row of Table 1; Brendan, 2 Jan 2027)
 MAY = 'Subject to cancellation, the page says.'
 BOATS = [('manitowoc', LUD, MTW, 'Ludington – Manitowoc', [(0, '5.15a', '9.00a', ''), (0, '7.00p', '10.30p', ''), (1, '11.50a', '5.30p', ''), (1, '11.55p', '5.30a', '')]),
          ('milwaukee', LUD, MIL, 'Ludington – Milwaukee (Maple Street)', [(0, '1.00p', '6.30p', ''), (0, '9.00p', '2.30a', ''), (1, '4.00a', '11.30a', ''), (1, '8.15p', '3.45a', '')]),
          ('jones', LUD, JON, 'Ludington – Milwaukee (Jones Island)', [(0, '5.00a', '10.15a', ''), (0, '8.30a', '2.45p', MAY), (1, '11.45a', '7.00p', ''), (1, '7.30p', '3.45a', MAY)]),
-         ('norfolk', NOR, NEW, 'Norfolk – Newport News', [(0, '9.15a', '10.12a', 'Meets No. 47.'), (0, '3.45p', '4.42p', 'Meets No. 41.'), (0, '6.45p', '7.42p', 'Meets No. 43.'), (1, '10.37a', '11.40a', 'From No. 42.'), (1, '3.12p', '4.10p', 'From No. 46.'), (1, '8.37p', '9.35p', 'From No. 48.')])]
+         ('norfolk', NOR, NEW, 'Portsmouth – Norfolk – Newport News', [(0, '9.15a', '10.12a', 'Meets No. 47.'), (0, '3.45p', '4.42p', 'Meets No. 41.'), (0, '6.45p', '7.42p', 'Meets No. 43.'), (1, '10.37a', '11.40a', 'From No. 42.'), (1, '3.12p', '4.10p', 'From No. 46.'), (1, '8.37p', '9.35p', 'From No. 48.')])]
 for key, A, B, lab, RUNS in BOATS:
-    r, s = water_route([A, B], 300 if key != 'norfolk' else 120, 600.0 if key != 'norfolk' else 200.0); T = []; west = key != 'norfolk'
+    west = key != 'norfolk'; r, s = water_route([A, B] if west else [POR, A, B], 300 if west else 120, 600.0 if west else 200.0); T = []; k0 = 0 if west else 1
     for d, lv, ar, rem in RUNS:
         P, Q = (A, B) if d == 0 else (B, A); off = lambda p: 2 * H if west and p is B else 3 * H
         t0, t1 = hm(lv) - off(P), hm(ar) - off(Q); wk = '1111111'
         while t0 < 0: t0 += D; t1 += D
         while t1 <= t0: t1 += D
         z = lambda p: 'Central' if west and p is B else 'Eastern'; w = lambda x: f"{x[:-1]} {'a.m.' if x[-1] == 'a' else 'p.m.'}"
-        T.append(dict(id=f"COF-{key[:4].upper()}{'IO'[d == 0]}{lv.replace('.', '').upper()}", num='C&O Ferry', name='C&O Ferry', svc='W_' + wk, dir=d, stops=[[0 if d == 0 else 1, t0, t0, 1], [1 if d == 0 else 0, t1, t1, 1]],
+        T.append(dict(id=f"COF-{key[:4].upper()}{'IO'[d == 0]}{lv.replace('.', '').upper()}", num='C&O Ferry', name='C&O Ferry', svc='W_' + wk, dir=d, stops=[[k0 + (d != 0), t0, t0, 1], [k0 + (d == 0), t1, t1, 1]],
                       note=(f"Chesapeake & Ohio {'car ferry (Pere Marquette District)' if west else 'steamer'}, {P['name']} to {Q['name']}: leaves {w(lv)} {z(P)}, arrives {w(ar)} {z(Q)} standard time as printed. {rem}").strip() + ' Shown in Pacific time.'))
-    mkline('cof_' + key, lab + ' (C&O ferry)', r, s, T, ['to ' + B['name'], 'to ' + A['name']], SRC + (', Table 55' if west else ', Table 1 (November 30, 1947)'), 'cof', 'CO', DESC)
+        if not west and lv == '9.15a': T[-1]['stops'].insert(0, [0, hm('8.40a') - 3 * H, hm('8.40a') - 3 * H, 1]); T[-1]['note'] = T[-1]['note'].replace(' Shown in', ' From Portsmouth 8.40 a.m. Shown in')
+        if not west and ar == '9.35p': T[-1]['stops'].append([0, hm('10.00p') - 3 * H, hm('10.00p') - 3 * H, 1]); T[-1]['note'] = T[-1]['note'].replace(' Shown in', ' On to Portsmouth, 10.00 p.m. Shown in')
+    mkline('cof_' + key, lab + ' (C&O ferry)', r, s, T, ['to ' + B['name'], 'to ' + (A if west else POR)['name']], SRC + (', Table 55' if west else ', Table 1 (November 30, 1947)'), 'cof', 'CO', DESC)
 json.dump(CACHE, open(_CF, 'w'))
 
 keys = {L['key'] for L in LINES}

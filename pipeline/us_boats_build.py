@@ -338,6 +338,24 @@ for d, ts in ((0, '3.00a 5.45a 7.15a 8.45a 10.15a 11.45a 1.15p 2.45p 4.15p 5.45p
 mkline('vfc', 'Cape Charles – Little Creek (Virginia Ferry Corporation)', vf_route, vf_st, VF, ['to Little Creek', 'to Cape Charles'],
        'Virginia Ferry Corporation: Official Guide, May 1948, Pennsylvania Railroad Table 79', 'vfc', 'VFC',
        'Virginia Ferry Corporation, Cape Charles - Little Creek, 1948. Times on the Pacific clock, three hours earlier than the Eastern standard time printed.')
+# ---------------- Norfolk harbour: the ferries printed with trains (Brendan, 2 Jan 2027: the ones that have times). The Guide gives the hour at Norfolk and the train's hour across the water; the boat's own hour there is estimated.
+NCP = port('Norfolk (Commercial Place)', -76.2915, 36.8443, 'The Portsmouth ferry landing, foot of Commercial Place, Norfolk (the point APPROXIMATE, Claude).')
+PHS = port('Portsmouth (High Street)', -76.2972, 36.8353, 'The ferry landing at the foot of High Street, Portsmouth, Va. (the point APPROXIMATE, Claude).')
+NSF = port('Norfolk (Southern Railway ferry)', -76.2985, 36.8515, 'The Southern Railway ferry landing, Norfolk (the point APPROXIMATE, Claude).')
+PPT = dict(name='Pinners Point, Va.', gid='SOU_PINNERS_POINT_VA', lon=-76.312716, lat=36.853373, note='Pinners Point, Va.: the Southern Railway terminal and its ferry.')
+np_route, np_st = water_route([NCP, PHS], 60, 100.0)
+NPN = (' The ferry Norfolk - Portsmouth, as the Seaboard Air Line prints it with its trains (Official Guide, May 1948, pages 605 and 606): the hour at Norfolk as printed, the hour at Portsmouth ESTIMATED (Claude). Only the boats printed with trains are shown; others ran between them. Eastern standard time.')
+NP = [trip(f'NPF-{i}', 'Ferry', 'Norfolk - Portsmouth ferry', SVC['daily'], d, c, EST, w + NPN) for i, d, c, w in (
+      ('S1', 0, [(0, None, '9.40a'), (1, '~9.52a', None)], 'Norfolk 9.40 a.m., for Seaboard No. 13, Portsmouth 10.00 a.m.'), ('S2', 0, [(0, None, '4.50p'), (1, '~5.02p', None)], 'Norfolk 4.50 p.m., for Seaboard No. 17, Portsmouth 5.10 p.m.'),
+      ('N1', 1, [(1, None, '~10.23a'), (0, '10.35a', None)], 'From Seaboard No. 18, Portsmouth 10.20 a.m., to Norfolk 10.35 a.m.'), ('N2', 1, [(1, None, '~7.18p'), (0, '7.30p', None)], 'From Seaboard No. 14, Portsmouth 7.15 p.m., to Norfolk 7.30 p.m.'))]
+mkline('npf', 'Norfolk – Portsmouth (ferry, with the Seaboard trains)', np_route, np_st, NP, ['to Portsmouth', 'to Norfolk'], 'Seaboard Air Line Railroad: Official Guide, May 1948, pages 605 and 606', 'npf', 'NPF',
+       'The ferry Norfolk - Portsmouth, the sailings printed with the Seaboard trains, 1948. Times on the Pacific clock, three hours earlier than the Eastern standard time printed.')
+sf_route, sf_st = water_route([NSF, PPT], 60, 100.0)
+SFN = (' Southern Railway ferry Norfolk - Pinners Point (Official Guide, May 1948, Table 5, January 18, 1948): the hour at Norfolk as printed, the hour at Pinners Point ESTIMATED (Claude). Eastern standard time.')
+SF = [trip('SOUF-S', 'Southern Ferry', 'Southern Ferry', SVC['daily'], 0, [(0, None, '7.00p'), (1, '~7.12p', None)], EST, 'Norfolk 7.00 p.m., for No. 3, Pinners Point 7.20 p.m.' + SFN),
+      trip('SOUF-N', 'Southern Ferry', 'Southern Ferry', SVC['daily'], 1, [(1, None, '~8.18a'), (0, '8.30a', None)], EST, 'From No. 4, Pinners Point 8.05 a.m., to Norfolk 8.30 a.m.' + SFN)]
+mkline('souf', 'Norfolk – Pinners Point (Southern ferry)', sf_route, sf_st, SF, ['to Pinners Point', 'to Norfolk'], 'Southern Railway, Official Guide, May 1948 (Table 5)', 'souf', 'SOU',
+       'The Southern Railway ferry Norfolk - Pinners Point, 1948. Times on the Pacific clock, three hours earlier than the Eastern standard time printed.')
 # ---------------- Peninsular & Occidental Steamship Co., S.S. Florida
 MIA = port('Miami (Municipal Pier No. 2)', -80.1845, 25.7800, 'Municipal Pier No. 2, Miami, Fla. (the point APPROXIMATE, Claude).')
 HAV = port('Havana (Arsenal wharf)', -82.3512, 23.1305, 'Espigon del Arsenal, Havana, by the Central Station (the point APPROXIMATE, Claude).')
@@ -415,11 +433,11 @@ AG = {'MML': ('Moore-McCormack Lines', 'https://en.wikipedia.org/wiki/Moore-McCo
       'HRDL': ('Hudson River Day Line', 'https://en.wikipedia.org/wiki/Hudson_River_Day_Line'),
       'CISL': ('Catalina Island Steamship Line', 'https://en.wikipedia.org/wiki/SS_Catalina'),
       'MATSON': ('Matson Lines', 'https://en.wikipedia.org/wiki/Matson,_Inc.'),
-      'PRR': ('Pennsylvania Railroad', 'https://en.wikipedia.org/wiki/Pennsylvania_Railroad'), 'VFC': ('Virginia Ferry Corporation', 'https://en.wikipedia.org/wiki/Little_Creek-Cape_Charles_Ferry'),
+      'PRR': ('Pennsylvania Railroad', 'https://en.wikipedia.org/wiki/Pennsylvania_Railroad'), 'NPF': ('Norfolk - Portsmouth ferry', 'https://en.wikipedia.org/wiki/Elizabeth_River_Ferry'), 'SOU': ('Southern Railway', 'https://en.wikipedia.org/wiki/Southern_Railway_(U.S.)'), 'VFC': ('Virginia Ferry Corporation', 'https://en.wikipedia.org/wiki/Little_Creek-Cape_Charles_Ferry'),
       'OBL': ('Baltimore Steam Packet Company', 'https://en.wikipedia.org/wiki/Baltimore_Steam_Packet_Company'),
       'PNO': ('Peninsular & Occidental Steamship Company', 'https://en.wikipedia.org/wiki/Peninsular_and_Occidental_Steamship_Company'),
       'IOP': ('Isle of Pines Steamship Company', 'https://en.wikipedia.org/wiki/Isla_de_la_Juventud')}
-COL = {'PRR': '7C3030', 'VFC': '2A6B73', 'MML': '2F6B4A', 'UFC': 'A87A12', 'OBL': 'A63A2A', 'PNO': '1F4E79', 'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
+COL = {'PRR': '7C3030', 'VFC': '2A6B73', 'NPF': '2A6B73', 'SOU': '1F6B3A', 'MML': '2F6B4A', 'UFC': 'A87A12', 'OBL': 'A63A2A', 'PNO': '1F4E79', 'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
 ah = have('agency.txt')
 for a, (n, u) in AG.items():
     if a not in ah: app('agency.txt', [[a, n, u, 'America/Vancouver', 'en', '']])
@@ -427,7 +445,7 @@ gseen = have('stops.txt')
 for L, ag, desc in GT_ROWS:
     rid = L['key'].upper(); st = L['stations']
     app('routes.txt', [[rid, ag, L['label'], ' – '.join(s['name'] for s in st), 4, COL[ag], 'FFFFFF', desc]])
-    new = [[s['gid'], s['name'] + ('' if s['gid'].startswith('PRR_') else ' (steamer landing)'), f"{s['lat']:.6f}", f"{s['lon']:.6f}", s['note']] for s in st if s['gid'] not in gseen]
+    new = [[s['gid'], s['name'] + ('' if s['gid'].startswith(('PRR_', 'SOU_')) else ' (steamer landing)'), f"{s['lat']:.6f}", f"{s['lon']:.6f}", s['note']] for s in st if s['gid'] not in gseen]
     gseen |= {r[0] for r in new}; app('stops.txt', new)
     for t in L['trips']:
         i0, i1 = t['stops'][0][0], t['stops'][-1][0]

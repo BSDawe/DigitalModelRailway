@@ -6087,3 +6087,9 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
   Cape Charles is one place with the station, Little Creek at Brendan's point. Norfolk, Brooke Avenue, is taken as one landing for the C. & O. and the Pennsylvania (they had a joint station there), position approximate.
 - Basemap: the inlet at Little Creek (water patch little_creek, by hand).
 - Rule put right: road ferries are not barred; left out unless they add to the railway network.
+
+## Version 604 (2 January 2027)
+- Norfolk harbour: the ferries printed in the railways' own pages with times (Brendan: "the ones that have times").
+  Norfolk - Pinners Point, the Southern's (Table 5): 7.00 p.m. for No. 3, 8.30 a.m. from No. 4. Norfolk - Portsmouth, with the Seaboard's four trains (Guide pages 605 and 606, condensed pages not read for boats before). In both the hour at Norfolk is printed and the hour across the water estimated. us_boats_build.
+  The C. & O.'s boats to Portsmouth (Table 1): the 9.15 a.m. from Norfolk starts at Portsmouth 8.40, the 9.35 p.m. goes on to Portsmouth 10.00. co_ferry_build; drg_build run again after it.
+  Landings approximate (Claude). The Coast Line had a bus Norfolk - Portsmouth: not drawn.

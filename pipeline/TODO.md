@@ -5,6 +5,7 @@ is TODO_ARCHIVE.md: look there before starting an item. Done items go to TODO_DO
 Before a rebuild of a step, look here for work filed for it. Brendan's "queue", "hold", "it can wait": put under "Fixes queued" and ask before the next rebuild.
 
 ## Remind Brendan
+- [ ] Ferries that joined railways, no times on file (2 Jan 2027; he asked to be reminded): Staten Island Ferry, Whitehall Street - St. George, and Tottenville - Perth Amboy (both named in the S.I.R.T.'s entry, "via Ferry"; the trains there connect with nothing else on the map); Newburgh - Beacon (the N.Y.C. tables: all the year); the P.R.R.'s Jersey City ferry, Cortlandt Street - Exchange Place (until 1949). Wanted: a 1948 schedule, or simulated from a frequency as the H. & M. was.
 (24 Dec 2026: he will come back to the B.&O. headings, the 60 waiting trains, Bay City and Saginaw, and the missing S.P. tables; as they are for now.)
 - [ ] The B.&O.'s double headings at Washington (109-11, 27-9, 10-510, 26-6 ...): two trains, or one through train? Drawn as two, not joined. (He asked to be reminded, 23 Dec 2026.)
 - [ ] No. 82 The Genesee and No. 12 Southwestern Limited (N.Y.C., Buffalo - New York): one train? The Guide's Pullman lists, pages 168 - 176, may settle it. And Nos. 315 / 316 with 347 / 348
