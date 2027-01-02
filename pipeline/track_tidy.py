@@ -201,11 +201,11 @@ def apply(viz, gt=None):
         elif e.get('sts'): put(K[e['key']], e)
         spots += [e['at'], *e.get('was', []), *e['pts'][::4]]
     for e in J.get('restop', []): restop(viz, gt, e)
-    for g, p, tol in J.get('place', []):
+    for g, p, tol in J.get('place', []) + T.get('place', []):
         if not place(viz, g, p, tol): miss.append('station ' + g)
     if gt and J:
         import csv, io
-        s = list(csv.reader(io.StringIO(''.join(gt['stops.txt'])))); h = s[0]; P = {g: p for g, p, _ in J.get('place', [])} | {e['st'][0]: e['st'][1] for e in J.get('ends', []) + T.get('ends', [])} | {g: p for e in T['relay'] + T.get('lay', []) for g, p in e.get('sts', [])}
+        s = list(csv.reader(io.StringIO(''.join(gt['stops.txt'])))); h = s[0]; P = {g: p for g, p, _ in J.get('place', []) + T.get('place', [])} | {e['st'][0]: e['st'][1] for e in J.get('ends', []) + T.get('ends', [])} | {g: p for e in T['relay'] + T.get('lay', []) for g, p in e.get('sts', [])}
         for x in s[1:]:
             if x[h.index('stop_id')] in P: x[h.index('stop_lon')], x[h.index('stop_lat')] = map(str, P[x[h.index('stop_id')]])
         o = io.StringIO(); csv.writer(o, lineterminator='\n').writerows(s); gt['stops.txt'] = o.getvalue().splitlines(keepends=True)

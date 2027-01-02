@@ -13,18 +13,18 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
   station (main line on the south bank, the branch train from the north bank now)? Motor trains 240 - 243? Ferry slips at Ludington, Milwaukee, Norfolk and Newport News are approximate.
 - [ ] Files that Mississippi Rails has lost (23 Dec 2026; Brendan has copies in his folder): a note to Tony Howe and David Price, if he wants one drafted.
 
-- [ ] Rio Grande (V540): trace wanted, Denver Union Station - the Moffat line (0.5 mile). Station points placed by Claude: Colorado Springs, Alamosa, Durango, Silverton, Grand Junction, Provo, Montrose, Craig. Colour: green, Claude's pick.
+- [ ] Rio Grande (V540): station points placed by Claude: Colorado Springs, Alamosa, Durango, Silverton, Grand Junction, Provo, Montrose, Craig. Colour: green, Claude's pick.
 - [ ] Owners of union stations to check (V553; the station's circle takes the owner's colour). Drawn joint by Claude, least sure first: Englewood, Phoenix, Winston-Salem, Durham, Meridian, Marion, Akron, Columbus. Drawn with one owner, taken from the track: Galveston (S.P.), Waco (S.P.), Shreveport (I.C.), Louisville Central Station (I.C.), Sioux City (Milwaukee), Grand Rapids and Terre Haute (P.R.R.), Erie (N.Y.C.), Columbia, Augusta and Charleston (Southern), Oklahoma City and Cedar Rapids (Rock Island), Wichita and Tulsa (Santa Fe), Lynchburg (N.&W.).
 - [ ] Burlington (V550), to check: stations placed by Claude at Cheyenne (at the junction west of town), Lincoln, La Crosse and Quincy. (Omaha, the Burlington Station across the tracks from Union Station: probably fine, Brendan, 27 Dec 2026.) Did the Burlington have stations of its own at Centralia, Moline and Beardstown, as drawn, or share the others'?
   The Rock Island at Colorado Springs: the D.&R.G.W. station (Brendan, 27 Dec 2026) is about 2 miles beyond the printed mileage, which fits a stop at Roswell better: look at the source for the joint station again. Colour: steel grey, Claude's pick.
-  Traces wanted (dashed): Rulo - Napier over the Missouri (9 miles). The Chicago - Aurora suburban trains are from the folder of July 2, 1949 (V552): replace them if one of summer 1948 turns up.
+  The Chicago - Aurora suburban trains are from the folder of July 2, 1949 (V552): replace them if one of summer 1948 turns up.
 - [ ] Rock Island (V533), traces wanted: the curve at Memphis to Central Station.
   Station points to confirm: Rock Island's own at Topeka, Kansas City, Kan., Lincoln, Cedar Rapids. The Louisiana Southern: 17.6 miles of track for 14.6 printed.
 
 
 ## V566 (Atlantic Coast Line, Clinchfield, short lines of the southeast)
 
-- [ ] Traces wanted (dashed): Grimes - Headland - Abbeville, Ala. (23 miles, not in the A. C. L. file or the Alabama map); Havelock - Cherry Point, N. C. (2.6 miles, the spur to the air station).
+- [ ] Cherry Point, N. C.: the station is put at the end of the spur that fits the printed 2 miles (V602).
 - [ ] Florida East Coast: the Havana Special is two trains at Jacksonville (Tampa and Miami): the planner changes there.
 - [ ] Through cars Wilmington / Florence - Augusta - Atlanta and Macon with the Georgia Railroad (A. C. L. 51, 55, 54, 50 with Ga. 1, 3, 4, 2): one train or a change at Augusta? Shown as separate trains now.
 - [ ] Mixed No. 433 / 447 (Sanford - Umatilla - Leesburg) is printed daily, its return except Sunday: as printed.
@@ -43,7 +43,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 
 - [ ] Chicago & North Western suburban trains (Brendan, 30 Dec 2026): the Guide leaves nearly all of them out on the West line (Galena Division, to Geneva) and the Northwest line (Wisconsin Division, to Crystal Lake and Harvard); on the North line (Milwaukee Division) the 37 "Additional Trains" Chicago - Waukegan have estimated stops, and any that turned back short of Waukegan are missing.
   Wanted: the division suburban folders, 1948, or 1947 - 1949 as a stand-in. Leads: Northwestern University Library, "Galena division suburban service, 1st ed, 1948" (catalogue only seen; also 1947 and 1949 editions); edgewaterhistory.org, C. & N. W. timetables, Nov. 30, 1949 (Oct. 5, 1948 "to be added"); jonroma.net/rail/ptt, Wisconsin Division, Dec. 20, 1959 (stations only). When in: the folder's trains replace the estimated X trains of tools/cnw_gen/tables8.txt.
-- [ ] Chicago & North Western (V572): which stations it shared (Sioux City with the Illinois Central? Fremont and Norfolk with the Union Pacific? Negaunee, Ishpeming, Merrillan?); Trempealeau - Galesville has no track on file; the numbers in columns with several (Tables 42, 44, 46); the second stations at Kaukauna and Appleton; pier of the Moore-McCormack Lines at New York (32, Claude's).
+- [ ] Chicago & North Western (V572): which stations it shared (Sioux City with the Illinois Central? Fremont and Norfolk with the Union Pacific? Negaunee, Ishpeming, Merrillan?); the numbers in columns with several (Tables 42, 44, 46); the second stations at Kaukauna and Appleton; pier of the Moore-McCormack Lines at New York (32, Claude's).
 - [ ] S.S. Corsair (Pacific Cruise Lines): hours and dates of the calls at Ketchikan, Juneau, Sitka and Whittier, and the special train Whittier - Mt. McKinley Park, are not in the brochure photograph; a newspaper (Daily Alaska Empire, July 1948) would have them.
 - [ ] Wharves to confirm (Claude's points): Old Bay Line at Baltimore and Norfolk, Municipal Pier No. 2 at Miami, the Arsenal at Havana. R.F. & P. blue is Claude's pick.
 
@@ -58,7 +58,8 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Sonora - Baja California: the track is on file (MexList), no table on the Guide's Mexican pages (1181 - 1186). Look in the May 1948 Guide's index, or use a later timetable. Did it carry passengers in July 1948?
 
 ## Tonight, Thursday 31 Dec 2026, after 9 p.m. (Brendan)
-- [ ] Brendan is looking through what is still dashed in the U.S. (25 pieces, 98 miles; list and KML sent 31 Dec 2026, tools/dashed_us_kml.py).
+- [ ] Still dashed in the U.S. after Brendan's traces (V602; 5 pieces, 5 miles): Point Lick Junction - Rensford (Campbell's Creek), Wheelwright Junction - Wheelwright (C. & O.), the Burlington's last half mile into Denver Union Station, and the M. P. and the T. & P. into Alexandria Union Station.
+- [ ] From his file, to ask: the unnamed station pin at Anderson, Ind. (40.0983, -85.6790, on the Central Indiana's track; not used); the Rock Island Southern's stub Southern Junction - Preemption (no train printed there, not drawn); is Milan - Southern Junction the Rock Island's own branch, as drawn?
 - [x] Check for thoroughness and consistency (V597): every train in the timetable files for the United States is on the map (tools/coverage.py); what each railway's pages have that is not drawn, and why, is in CHANGELOG.md under its version. Not done: reading the scans a second time for tables never transcribed.
   Left for Brendan: the Boston & Maine's No. 123, Plymouth section of the Down Easter (Mondays and Sundays), has the times of Nos. 4308 - 24 and 26: one train? Mixed trains are named "Mixed" in Canada and a few western tables, and have no name elsewhere. Same town, one railway and its parent, drawn apart: Kenmare, N. Dak. (C.P. / Soo Line, 650 m).
 
@@ -90,22 +91,20 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] Gulf, Mobile & Ohio (V576), to look at when convenient: Mexico, Mo. as one station with the Wabash; its own station at Jackson, Miss. and Jackson, Tenn. (way through Jackson, Tenn. over the N. C. & St. L., Claude's); the stop "Washington Avenue" of trains over the Merchants Bridge.
 - [ ] Seaboard (V574), to look at when convenient: Wilmington, Plant City, Ocala, Montgomery as shared stations; the St. Petersburg trace, about 2 miles shorter than the timetable; the straight 0.4 mile at Tallahassee between the Cuthbert line and the main line.
 - [ ] The Guide's railways after the B.&O. in order.
-- [ ] Southern: traces for the dashed links (Cochran - Hawkinsville, Jellico - Holton, Elberton). Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now).
+- [ ] Southern: Louisville: in which month of 1948 did the Southern move to Fourth Street? Charlotte: how the trains got from the old Columbia line through South End to the West Trade Street station (run past the junction and back now).
 - [ ] Names (V542), suggested to Brendan, not done: landings with no name of their own beside a railway station of the town (Albany, Kingston, Toledo and some 35 more) still show the town; the Bronx stations' two names (Fordham (190th Street)); the union stations named by Claude (list in CHANGELOG, V542) to be checked.
 - When they come in: Washington south of Union Station is the P.R.R.'s track to Potomac Yard, electrified (his ruling, 23 Dec 2026). C.&N.W. stops for the U.P.'s Chicago - Omaha trains. Salton Sea reroute (his NTAD export is on file).
 
 ## Wanted from Brendan: track
-- [ ] The Rock Island's branch Milan - Taylor Ridge - Reynolds - Southern Junction, Ill. (18 miles, used by the Rock Island Southern): dashed town to town, not in the Rock Island's file or on the Illinois map.
 - [ ] Toluca & Zitacuaro: Zitacuaro - Los Cedros, 15 miles, except Sunday 7.00 - 9.40 a.m., back 4.00 - 6.20 p.m. Potosi & Rio Verde: San Luis Potosi - Canon Verde, 36 miles, Wednesday 6.00 - 9.15 a.m., back 9.45 a.m. - 1.00 p.m. Times in hand, no track, places not found.
 - [ ] Junctions with a curve probably missing: tools/junctions_v558.kml (sent 28 Dec 2026; the same numbers as the Version 524 list, whose copies are still good), 757 pins J007 - J848 in four folders by how sure it is: 1 trains go round the corner without a stop (220); 2 the printed miles leave no room for the
   run in and back (98); 3 trains stop there and may have backed (245); 4 real or probably real (194). 24 done from his first return (V524), 43 more from his second (V558), 28 found in the state maps and railway files (V596; about 730 pins left). To confirm: J346 South Portage and J629 Brighton (sketch taken out, no note), read as no curve. When a file comes back: put the new traces in traces/junctions/, run tools/junction_traces.py --write on a
   viz_data.json without them, add the numbers to tools/junctions_done.json, assemble, tools/track_review/raw.py and run.sh, then tools/junction_list.py for the next file. Doubtful long runs in and back kept for now: Kennewick 1.65 km, Prinham,
   St. Cloud, Prairie du Chien, Sioux Falls Junction, Nyssa, Weyburn, Franklin (NYC), Anderson, Hamilton & Wenham, Greenfield, Jovellanos.
-- [ ] Santa Fe (dashed): El Paso Union Depot (and the National Railways of Mexico over the river to it).
 - [ ] Erie: Youngstown, the P.&L.E. - Erie connection. D.T.&I.: Springfield station (a mile short of the printed mile).
-- [ ] B.&O.: Watson - New Albany, Guyandotte - Huntington - Kenova, West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
+- [ ] B.&O.: West Marietta - Marietta. The Washingtonian (21, 22) is on the B.&O. west of New Castle
   Junction, where the table has the P.&L.E.
-- [ ] P.R.R.: the last mile into Louisville; Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).
+- [ ] P.R.R.: Camden, the last mile to the ferry; the Elmira gap; Toledo (270 m) and Delray (510 m).
 - [ ] V596, to look at when convenient: Milwaukee Table 27a, Bridge Junction - Maple Avenue measures 7.8 miles by the track on file, 4.0 printed. The Union Pacific's St. Joseph trains are put into Union Depot over the bridge (Claude; 5.8 miles to Wathena, 5.0 printed), and the depot's point is on the track, 190 m south of where it was. Drury - Bluff City and Ashton, Portland, Geuda Springs, Kan., placed by printed miles.
 - [ ] Tucson (V598): Pantano's and Mescal's points are Claude's, by the miles.
 - [ ] Valley Junction, St. Louis (Cotton Belt, 0.5 mi).

@@ -6069,3 +6069,13 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
 
 ## Version 601 (1 January 2027)
 - Trains smaller again at the middle zooms (Brendan's phone screenshot of New York): the taper starts closer in (FULL_K 0.04) and ends at a locomotive and two cars; train numbers 9 to 11 px by zoom, and a number that would lie over one already drawn is left out (numFits in page_template.html; the selected train's is always drawn).
+
+## Version 602 (1 January 2027)
+- What was still dashed in the United States, on Brendan's traces (his returned file: traces/junctions/still_dashed_us_brendan_2027-01-01.kmz; entries in track_tidy.json, why "Brendan's trace (returned ...)"): from 25 pieces and 98 miles to 5 pieces and 5 miles.
+  By his numbers: 1 Grimes - Abbeville (27.0 miles, 26.9 printed); 2 Rock Island Southern Milan - Matherville; 3 B. & O. Guyandotte - Kenova, with the Huntington station, and Kenova Union Station for the B. & O., C. & O. and N. & W.; 4 Cochran - Hawkinsville; 5 Napier - Rulo; 6 Trempealeau - Galesville; 7 B. & O. New Albany - Charlestown;
+  8 the Southern from Jellico over the L. & N. by Lot to its tunnel line; 9 Cherry Point (the station at the end of the spur that meets the printed 2 miles); 11 Elberton over the Seaboard; 13 Foley with its wye (the junction moved to the wye); 14 Cloquet, one station for the N. P. and the G. N. (Scanlon - Cloquet 2.9 and 3.1 miles, 3 printed);
+  15, 21, 25 El Paso Union Station, the Santa Fe's way in, and the old bridge to Juarez, from which trains back in; 16 the Pennsylvania into Louisville Union Station, backing in; 17 Brush Street, Detroit; 18 the New York Central through Anderson, Ind. on its main line, with the station; the Michigan trains go in and back out; 19 the Rio Grande (and Colorado & Southern) into Denver Union Station;
+  20 International Falls; 22 Sault Ste. Marie (the dashed track is right: solid).
+  Also from the file: the Southern's loop onto the K. & I. bridge and its New Albany station, the wyes at the Louisville end of the bridge and at Louisville Union Station, the Jeffersonville station, the L. & A. station at Alexandria.
+- Still dashed: Campbell's Creek to Rensford, Wheelwright, the Burlington's last half mile into Denver (it had been drawn by the Rio Grande's line), and the Missouri Pacific's and the Texas & Pacific's ways into Alexandria Union Station.
+- track_tidy.py: 'place' entries outside 'returns' (station moved on every line).
