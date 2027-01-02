@@ -311,6 +311,33 @@ mkline('obl', 'Baltimore – Norfolk (Old Bay Line)', ob_route, ob_st, OB, ['to 
        'Baltimore Steam Packet Co. (Old Bay Line): Official Guide, May 1948 (Brendan); daylight time printed, shown in standard time', 'obl', 'OBL',
        'Baltimore Steam Packet Company, the Old Bay Line, 1948. Times on the Pacific clock, four hours earlier than the daylight saving time printed.')
 
+# ---------------- Cape Charles - Norfolk: the Pennsylvania's own steamer and the Virginia Ferry Corporation (Official Guide, May 1948, page 311; transcribed at the head of timetables_prr/src/p311_312_delmarva.txt; Brendan, 2 Jan 2027: both)
+CCH = dict(name='Cape Charles, Va.', gid='PRR_CAPE_CHARLES_VA', lon=-76.018853, lat=37.265403, note='Cape Charles, Va.: the Pennsylvania station and the ferry terminal beside it, as in 1948 (Brendan, 2 Jan 2027).')
+NBA = dict(name='Norfolk (C&O pier)', gid='PORT_NORFOLK_C_O_PIER', lon=-76.2965, lat=36.8480, note='The landing at the foot of Brooke Avenue, Norfolk, a joint station of the C. & O. and the Pennsylvania (the point APPROXIMATE, Claude).')
+LCK = port('Little Creek', -76.1800, 36.909803, 'Little Creek, Va., the Virginia Ferry Corporation terminal (Brendan, 2 Jan 2027, from Wikipedia); bus to Norfolk.')
+pc_route, pc_st = water_route([CCH, OPC, NBA], 150, 1500.0)
+PCN = (' The Pennsylvania Railroad\'s own steamer Cape Charles - Old Point Comfort - Norfolk, daily, printed with the trains it meets (Official Guide, May 1948, Table 78). Eastern standard time as printed.'
+       ' The ship, the Elisha Lee, is not named there: she was on the run in 1948 but for repairs, by the P.R.R. chronology of the P.R.R. Technical & Historical Society.')
+PC = [trip(f'PRRS-{i}', 'Elisha Lee', 'PRR steamer', SVC['daily'], d, c, EST, w + PCN, 'Elisha Lee') for i, d, c, w in (
+      ('S1', 0, [(0, None, '6.55a'), (1, '8.55a', '8.55a'), (2, '9.45a', None)], 'Cape Charles 6.55 a.m. to Norfolk 9.45 a.m., from The Cavalier (No. 469).'),
+      ('S2', 0, [(0, None, '3.55p'), (1, '5.55p', '5.55p'), (2, '6.50p', None)], 'Cape Charles 3.55 p.m. to Norfolk 6.50 p.m., from the Del-Mar-Va Express (No. 455).'),
+      ('N1', 1, [(2, None, '10.20a'), (1, '11.20a', '11.20a'), (0, '1.20p', None)], 'Norfolk 10.20 a.m. to Cape Charles 1.20 p.m., for the Del-Mar-Va Express (No. 454).'),
+      ('N2', 1, [(2, None, '7.45p'), (1, '8.40p', '8.40p'), (0, '10.40p', None)], 'Norfolk 7.45 p.m. to Cape Charles 10.40 p.m., for The Cavalier (No. 468).'))]
+mkline('prrs', 'Cape Charles – Old Point Comfort – Norfolk (PRR steamer)', pc_route, pc_st, PC, ['to Norfolk', 'to Cape Charles'],
+       'Pennsylvania Railroad steamer: Official Guide, May 1948, Table 78 (April 25, 1948)', 'prrf', 'PRR',
+       'The Pennsylvania Railroad steamer Cape Charles - Norfolk, 1948. Times on the Pacific clock, three hours earlier than the Eastern standard time printed.')
+vf_route, vf_st = water_route([CCH, LCK], 150, 1500.0)
+VFN = (' Virginia Ferry Corporation, Cape Charles - Little Creek, daily, 1 hour 45 minutes; bus between Little Creek and Norfolk (Official Guide, May 1948, Pennsylvania Railroad Table 79). Eastern standard time as printed.'
+       ' Which ship made which sailing is not printed.')
+VF = []
+for d, ts in ((0, '3.00a 5.45a 7.15a 8.45a 10.15a 11.45a 1.15p 2.45p 4.15p 5.45p 7.15p 8.45p 10.15p 11.45p'), (1, '3.30a 5.00a 6.30a 8.00a 9.30a 11.00a 12.30p 2.00p 3.30p 5.00p 6.30p 8.00p 9.30p 11.00p')):
+    for x in ts.split():
+        e = hm(x) + 6300; ar = f"{(e // 3600 - 1) % 12 + 1}.{e % 3600 // 60:02d}{'p' if e % D >= 43200 else 'a'}"; ar = ('+' if e >= D else '') + ar
+        add = ' An additional sailing, printed without its arrival (estimated).' if x == '3.30a' else ''; a, b = (0, 1) if d == 0 else (1, 0)
+        VF.append(trip(f"VFC-{'SN'[d]}{hm(x) // 60:04d}", '', 'Virginia Ferry steamer', SVC['daily'], d, [(a, None, x), (b, ('~' if add else '') + ar, None)], EST, f"{('Cape Charles', 'Little Creek')[d]} {x[:-1]} {x[-1]}.m. to {('Little Creek', 'Cape Charles')[d]}." + add + VFN))
+mkline('vfc', 'Cape Charles – Little Creek (Virginia Ferry Corporation)', vf_route, vf_st, VF, ['to Little Creek', 'to Cape Charles'],
+       'Virginia Ferry Corporation: Official Guide, May 1948, Pennsylvania Railroad Table 79', 'vfc', 'VFC',
+       'Virginia Ferry Corporation, Cape Charles - Little Creek, 1948. Times on the Pacific clock, three hours earlier than the Eastern standard time printed.')
 # ---------------- Peninsular & Occidental Steamship Co., S.S. Florida
 MIA = port('Miami (Municipal Pier No. 2)', -80.1845, 25.7800, 'Municipal Pier No. 2, Miami, Fla. (the point APPROXIMATE, Claude).')
 HAV = port('Havana (Arsenal wharf)', -82.3512, 23.1305, 'Espigon del Arsenal, Havana, by the Central Station (the point APPROXIMATE, Claude).')
@@ -388,10 +415,11 @@ AG = {'MML': ('Moore-McCormack Lines', 'https://en.wikipedia.org/wiki/Moore-McCo
       'HRDL': ('Hudson River Day Line', 'https://en.wikipedia.org/wiki/Hudson_River_Day_Line'),
       'CISL': ('Catalina Island Steamship Line', 'https://en.wikipedia.org/wiki/SS_Catalina'),
       'MATSON': ('Matson Lines', 'https://en.wikipedia.org/wiki/Matson,_Inc.'),
+      'PRR': ('Pennsylvania Railroad', 'https://en.wikipedia.org/wiki/Pennsylvania_Railroad'), 'VFC': ('Virginia Ferry Corporation', 'https://en.wikipedia.org/wiki/Little_Creek-Cape_Charles_Ferry'),
       'OBL': ('Baltimore Steam Packet Company', 'https://en.wikipedia.org/wiki/Baltimore_Steam_Packet_Company'),
       'PNO': ('Peninsular & Occidental Steamship Company', 'https://en.wikipedia.org/wiki/Peninsular_and_Occidental_Steamship_Company'),
       'IOP': ('Isle of Pines Steamship Company', 'https://en.wikipedia.org/wiki/Isla_de_la_Juventud')}
-COL = {'MML': '2F6B4A', 'UFC': 'A87A12', 'OBL': 'A63A2A', 'PNO': '1F4E79', 'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
+COL = {'PRR': '7C3030', 'VFC': '2A6B73', 'MML': '2F6B4A', 'UFC': 'A87A12', 'OBL': 'A63A2A', 'PNO': '1F4E79', 'ESL': '7A2430', 'NWSB': '2E5E3E', 'HRDL': '7A5C12', 'CISL': '1F6F8B', 'MATSON': '2B5C9E', 'IOP': '8B3A62'}
 ah = have('agency.txt')
 for a, (n, u) in AG.items():
     if a not in ah: app('agency.txt', [[a, n, u, 'America/Vancouver', 'en', '']])
@@ -399,7 +427,7 @@ gseen = have('stops.txt')
 for L, ag, desc in GT_ROWS:
     rid = L['key'].upper(); st = L['stations']
     app('routes.txt', [[rid, ag, L['label'], ' – '.join(s['name'] for s in st), 4, COL[ag], 'FFFFFF', desc]])
-    new = [[s['gid'], s['name'] + ' (steamer landing)', f"{s['lat']:.6f}", f"{s['lon']:.6f}", s['note']] for s in st if s['gid'] not in gseen]
+    new = [[s['gid'], s['name'] + ('' if s['gid'].startswith('PRR_') else ' (steamer landing)'), f"{s['lat']:.6f}", f"{s['lon']:.6f}", s['note']] for s in st if s['gid'] not in gseen]
     gseen |= {r[0] for r in new}; app('stops.txt', new)
     for t in L['trips']:
         i0, i1 = t['stops'][0][0], t['stops'][-1][0]

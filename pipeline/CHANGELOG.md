@@ -6079,3 +6079,11 @@ The Royal Palm (410 - 3, 4 - 437) and the Ponce de Leon (303 - 1, 2 - 312) run t
   Also from the file: the Southern's loop onto the K. & I. bridge and its New Albany station, the wyes at the Louisville end of the bridge and at Louisville Union Station, the Jeffersonville station, the L. & A. station at Alexandria.
 - Still dashed: Campbell's Creek to Rensford, Wheelwright, the Burlington's last half mile into Denver (it had been drawn by the Rio Grande's line), and the Missouri Pacific's and the Texas & Pacific's ways into Alexandria Union Station.
 - track_tidy.py: 'place' entries outside 'returns' (station moved on every line).
+
+## Version 603 (2 January 2027)
+- Across the mouth of the Chesapeake (Brendan: he missed them; the times had been copied from Guide page 311 with the Delmarva tables in December and never built), both in us_boats_build:
+  the Pennsylvania's own steamer Cape Charles - Old Point Comfort - Norfolk, two round trips daily, meeting The Cavalier and the Del-Mar-Va Express; the Elisha Lee (the name from the P.R.R.T.&H.S. chronology, not the Guide);
+  the Virginia Ferry Corporation, Cape Charles - Little Creek (Table 79), 14 sailings each way daily, one of them (3.30 a.m. from Little Creek) with its arrival estimated. The bus Little Creek - Norfolk is not drawn.
+  Cape Charles is one place with the station, Little Creek at Brendan's point. Norfolk, Brooke Avenue, is taken as one landing for the C. & O. and the Pennsylvania (they had a joint station there), position approximate.
+- Basemap: the inlet at Little Creek (water patch little_creek, by hand).
+- Rule put right: road ferries are not barred; left out unless they add to the railway network.

@@ -1,7 +1,7 @@
 # The Digital Model Railway — project state
 
 Read this first. It is meant to be enough to start a short, single-task chat without replaying the project's history.
-Last updated 1 January 2027 (Version 602). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
+Last updated 2 January 2027 (Version 603). This file is the current state and the standing rules; the version-by-version history is in CHANGELOG.md.
 
 ## What this is
 
@@ -393,7 +393,7 @@ lat, mile, lmile?, principal, gid, note, xy?, slow?}], dirLabels, segments [{own
   widen `BOX` there for more).
 - Standard time throughout, like the railways. The Union Steamships guide is printed in Daylight Saving Time: it is entered as printed in
   `boats_build.py` and shifted an hour earlier when the trips are made (`DST`).
-- Passenger services only. Steamers go in if they run at least weekly, including peak-season-only sailings. No road ferries. CP Tables 172 and
+- Passenger services only. Steamers go in if they run at least weekly, including peak-season-only sailings. Road ferries: left out unless they add to the railway network (Brendan, 2 Jan 2027: a bias, not a strict rule); one a railway's tables give as its connection goes in (Cape Charles - Little Creek). CP Tables 172 and
   173 are out (less than weekly). Okanagan Lake boats were replaced by the Greyhound bus by 1948. Black Ball: only routes touching Canada.
 - Wyes are drawn if a passenger train would use them.
 - A station that only mixed trains call at is drawn as a minor station (done on the page, from the trips; a steamer or passenger train calling
@@ -520,6 +520,7 @@ After an accepted build: `cp viz_data.json tools/.baseline_viz.json`.
 
 ## Recent versions (one line each; the detail is in CHANGELOG.md)
 
+- 603: the Pennsylvania's steamer Cape Charles - Norfolk and the Virginia Ferry Corporation Cape Charles - Little Creek (us_boats_build).
 - 602: what was dashed in the United States on Brendan's traces: 98 miles down to 5 (track_tidy.json); stations at Anderson, Cloquet, Kenova, El Paso, New Albany.
 - 601: trains smaller still at the middle zooms; train numbers never one over another (numFits).
 - 600: the Southern Pacific's 1925 link at Tucson on Brendan's trace; trains and boats shorter at the middle zooms (sizeAt in page_template.html).

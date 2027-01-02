@@ -831,10 +831,6 @@
       ]
     },
     {
-      "name": "us_boats_build",
-      "script": "us_boats_build.py"
-    },
-    {
       "name": "ak_river_build",
       "script": "ak_river_build.py",
       "needs": [
@@ -2090,6 +2086,14 @@
       ],
       "inputs": [
         "co_legs.json"
+      ]
+    },
+    {
+      "name": "us_boats_build",
+      "script": "us_boats_build.py",
+      "needs": [
+        "prr_build",
+        "co_ferry_build"
       ]
     },
     {

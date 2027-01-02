@@ -2,6 +2,9 @@
 
 Items done, answered or closed, moved out of TODO.md to keep it short (housekeeping 8 Dec 2026). Not mirrored to the project; search it, don't read it through.
 
+## V603, 2 Jan 2027
+- [x] Cape Charles - Norfolk and Cape Charles - Little Creek.
+
 ## V602, 1 Jan 2027
 - [x] Brendan's traces for what was still dashed in the United States (20 of 25 pieces).
 

@@ -140,7 +140,7 @@ Before a rebuild of a step, look here for work filed for it. Brendan's "queue", 
 - [ ] S.P. Table 37 below I.&V. Junction (to Eunice) and Table 46 (St. Martinville - Leonville): cut off or not on file.
 - [ ] CN Montreal suburban folder, 1948 (Cartierville, "via Cartierville" trains). CN Stratford table (No. 10). M.&S.C. suburban folder, 1948.
 - [ ] Boats: dated July 1948 sailings (Laurentia, Beaverford, Lady boats, Alcoa); Clarke North Shore ships; Lower St. Lawrence ferries (Matane, Rimouski, Tadoussac); Lake George and Lake
-  Champlain; Pelee Island, Wolfe Island, Northumberland ferries; Cape Charles - Norfolk; ships and landings of the Ann Arbor ferries.
+  Champlain; Pelee Island, Wolfe Island, Northumberland ferries; ships and landings of the Ann Arbor ferries.
 
 ## Confirm (built one way meanwhile)
 - [ ] Santa Fe: No. 42 has no westbound partner in the tables. Nos. 77 and 78 are taken to start and end at Fort Worth (Table 73 is headed 112-77 and 78-111). Nos. 13 and 14 (Table 23) are taken to change at Winfield.

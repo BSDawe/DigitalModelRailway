@@ -15,5 +15,6 @@ which reads the finished shapes in `basemap/sources/water_patches.json`:
   In the delta: Kwikpak, Apoon and Kwiguk Passes from World Data Bank II; Akulurak Pass, the head of Alakanuk Pass and the Andreafsky up to St. Mary's drawn by hand, approximately (`alaska_yukon_lower.py`).
 - **havana** (Version 506): Havana harbour and the coast from Cabañas to Cárdenas: the edge of the municipalities of Cuba, which is the shore with its wharves (OpenStreetMap, by way of geoBoundaries, CUB ADM2, ODbL;
   `havana_harbour.py`, which reads the finished tiles for the old shore: run it only on tiles without the patch).
+- **little_creek** (Version 603): the inlet at Little Creek, Virginia, drawn by hand, approximately, for the ferry to Cape Charles.
 
 The scripts here are the ones that made the shapes, kept as a record; their paths are to a working folder that is not in the repository.
